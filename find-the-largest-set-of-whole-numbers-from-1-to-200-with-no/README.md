@@ -2,12 +2,13 @@
 
 Result: a set of size **41** (`best.txt`), found by randomized local search.
 The greedy baseline (numbers whose base-3 digits of n-1 are 0/1) gives only 32.
-41 matches what I recall as the known optimum for n=200 (OEIS A003002), but that
-upper bound is NOT proved here.
+41 equals the published optimum: OEIS A003002 lists a(200) = 41 (`bound.py` fetches
+the b-file with curl and compares). The upper bound is cited, not proved here.
 
 ## Run
 
     python3 check.py best.txt          # verifies the set, prints "size 41" and OK
+    python3 bound.py                   # compares with OEIS A003002 (needs network, curl)
     python3 search.py 45 5 200 new.txt # re-run the search (seconds, seed, N, output)
     python3 check.py new.txt
 
