@@ -112,3 +112,12 @@ swift ocr_pdf.swift .cache/US2216523A.pdf 4 7
 The same official-grant method works with `US871900A`, `US2583794A`, `US2702450A` and `US2946182A`. To check the 1950 newspaper caption by OCR on macOS, first run `python3 period_pages.py ingham --page 3`, then `swift ocr_pdf.swift .cache/ICN1950-07-27.pdf 3 3`.
 
 The INPI title catalogue also identifies an 1891 design named *Le Récidiviste*. The available negative reproductions are hard to read. The double-start title alone cannot establish what starts the second alarm. A clearer copy of leaves 3–5 or contemporary operating instructions would help resolve this candidate. [Diette fils et Hour, French patent 216968](https://archives.inpi.fr/brevets?detail=720672)
+
+### GE announced availability before a first sale can be dated
+
+```sh
+python3 trade.py --pages --pattern snooz sim_jck_1956-02_126_5
+python3 trade.py --pages --pattern snooz sim_hardware-age-home-improvement-market_1956-02-16_177_4
+```
+
+The February 1956 *Jewelers' Circular-Keystone*, vol. 126 no. 5, printed p. 120 (scan leaf 137), pictures GE-Telechron's gray Snooz-Alarm and describes it as “soon to be available,” with a retail price under $10. The February 16 *Hardware Age* notice uses the same product photograph and describes the button and two approximately 15-minute extensions. Their shared photograph suggests that both editors had the same publicity material. The first item has month-level dating. Together they establish trade publicity by February and leave the date of the first completed retail sale open. [Jewelers' Circular-Keystone, p. 120](https://archive.org/download/sim_jck_1956-02_126_5/page/n137.jpg) · [Hardware Age, p. 214](https://archive.org/download/sim_hardware-age-home-improvement-market_1956-02-16_177_4/page/n213.jpg)
