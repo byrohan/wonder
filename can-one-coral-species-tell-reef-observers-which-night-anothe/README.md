@@ -81,3 +81,7 @@ A CSD model frozen after 2016 issued advance alerts for 5 of 35 focal events at 
 ## When the survey records visits without a target spawn
 
 For 21 later Taiwan reef/species/dates with an earlier eligible cue, cue identity and recency gave a Brier score of 0.2494 versus 0.2467 for lunar timing and prior survey effort alone. [Nightly detection model and held-out forecasts](SURVEY_RISK.md)
+
+## Using all earlier species together
+
+A historical community timing model reached the same 0.615-night CSD error as the single-cue timing adjustment. It moved two previously correct forecasts a night away in the later Taiwan test. [Community model and three dated evaluations](COMMUNITY.md)

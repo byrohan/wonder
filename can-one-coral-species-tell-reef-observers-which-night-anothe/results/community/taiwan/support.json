@@ -1,0 +1,14 @@
+{
+  "issues": 18,
+  "max_within_donor_species_on_paired": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+  },
+  "paired": 5,
+  "shared_species_on_paired": {
+    "1": 2,
+    "2": 2,
+    "3": 1
+  }
+}

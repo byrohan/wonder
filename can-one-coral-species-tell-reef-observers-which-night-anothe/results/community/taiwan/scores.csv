@@ -1,0 +1,6 @@
+reference,model,targets,issues,advance,notice_fraction,unverifiable_issues,calendar_mae,calendar_window_coverage,calendar_window_mean_nights,cue_mae,cue_window_coverage,cue_window_mean_nights,delta_mae,cue_wins,ties,calendar_wins,median_lead,calendar_width_80,cue_width_80,model_logloss_bits,reference_logloss_bits,changed_dates,scored_clusters,delta_lo,delta_hi
+target_only,community_identity,35,18,5,0.14285714285714285,13,0.6,1,4.4,0.6,1,4.2,0,0,5,0,1,2.2,2.2,1.4752073919822155,1.5012519488228284,0,1,,
+community_identity,community_shift,35,18,5,0.14285714285714285,13,0.6,1,4.2,1,1,4.2,0.4,0,3,2,1,2.2,2.6,1.5738841747008503,1.4752073919822155,2,1,,
+target_only,community_shift,35,18,5,0.14285714285714285,13,0.6,1,4.4,1,1,4.2,0.4,0,3,2,1,2.2,2.6,1.5738841747008503,1.5012519488228284,2,1,,
+cue,community_shift,35,18,5,0.14285714285714285,13,0.6,1,4.2,1,1,4.2,0.4,0,3,2,1,2.2,2.6,1.5738841747008503,1.4362344999200354,2,1,,
+target_only,full_shift,35,18,5,0.14285714285714285,13,0.6,1,4.4,1.2,1,4.2,0.6,0,2,3,1,2.2,3.0,1.9313869288065049,1.5012519488228284,3,1,,

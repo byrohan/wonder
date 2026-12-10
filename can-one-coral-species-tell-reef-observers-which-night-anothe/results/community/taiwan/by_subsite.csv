@@ -1,0 +1,3 @@
+site,subsite,reference,model,targets,issues,advance,notice_fraction,unverifiable_issues,calendar_mae,calendar_window_coverage,calendar_window_mean_nights,cue_mae,cue_window_coverage,cue_window_mean_nights,delta_mae,cue_wins,ties,calendar_wins,median_lead,calendar_width_80,cue_width_80,model_logloss_bits,reference_logloss_bits,changed_dates,scored_clusters,delta_lo,delta_hi
+Lyudao,Dabaisha,target_only,community_shift,14,11,2,0.14285714285714285,9,0,1,4.5,1,1,4.5,1,0,0,2,2.0,0.8,2.6,1.790709670135978,1.4248152048303966,2,1,,
+Lyudao,Gonggan,target_only,community_shift,21,7,3,0.14285714285714285,4,1,1,4.333333333333333,1,1,4,0,0,3,0,1,2.6,2.6,1.429333844410765,1.5522097781511164,0,1,,
