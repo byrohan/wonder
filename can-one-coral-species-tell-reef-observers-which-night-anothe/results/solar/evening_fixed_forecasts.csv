@@ -1,0 +1,162 @@
+site_id,country,site,subsite,season,freeze_date,moon,target,cue,cue_first,target_first,target_nights,target_n,issue,calendar_future_history_n,calendar_night,calendar_lo,calendar_hi,cue_night,cue_lo,cue_hi,status
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-10-14,Acropora hyacinthus,Acropora sarmentosa,2019-10-20,2019-10-20,2019-10-20,1,,,,,,,,,same_night
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-10-14,Galaxea fascicularis,Acropora sarmentosa,2019-10-20,,,0,2019-10-20,0,2019-10-21,2019-10-21,2019-10-21,2019-10-21,2019-10-21,2019-10-21,issued_target_unrecorded
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-10-14,Goniastrea pectinata,Acropora sarmentosa,2019-10-20,,,0,2019-10-20,0,2019-10-21,2019-10-21,2019-10-21,2019-10-21,2019-10-21,2019-10-21,issued_target_unrecorded
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-10-14,Platygyra daedalea,Acropora sarmentosa,2019-10-20,2019-10-19,2019-10-19,1,,,,,,,,,target_before_cue
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-11-13,Acropora hyacinthus,Acropora sarmentosa,,2019-11-19,2019-11-19,1,,,,,,,,,cue_unrecorded
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-11-13,Galaxea fascicularis,Acropora sarmentosa,,2019-11-18,2019-11-18,1,,,,,,,,,cue_unrecorded
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-11-13,Goniastrea pectinata,Acropora sarmentosa,,,,0,,,,,,,,,neither_recorded
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,2019-06-16,2019-11-13,Platygyra daedalea,Acropora sarmentosa,,,,0,,,,,,,,,neither_recorded
+83,Japan,Akajima,Maja beach,2011,2010-12-17,2011-06-16,Acropora tenuis,Montipora hispida,,2011-06-19,2011-06-19,1,,,,,,,,,cue_unrecorded
+83,Japan,Akajima,Maja beach,2012,2011-12-17,2012-06-04,Acropora tenuis,Montipora hispida,2012-06-06,2012-06-10,2012-06-10,1,2012-06-06,6,2012-06-08,2012-06-07,2012-06-11,2012-06-08,2012-06-08,2012-06-10,advance
+83,Japan,Akajima,Maja beach,2013,2012-12-17,2013-05-25,Acropora tenuis,Montipora hispida,,2013-05-31,2013-05-31,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2005,2004-12-17,2005-03-26,Echinopora lamellosa,Goniastrea minuta,,2005-03-30,2005-03-30|2005-03-31,2,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2012,2011-12-17,2012-04-07,Acropora hyacinthus,Scapophyllia cylindrica,2012-04-10,,,0,2012-04-10,1,2012-04-12,2012-04-12,2012-04-12,2012-04-11,2012-04-11,2012-04-12,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2012,2011-12-17,2012-04-07,Echinopora lamellosa,Merulina ampliata,2012-04-11,2012-04-10,2012-04-10,1,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2012,2011-12-17,2012-04-07,Pectinia lactuca,Merulina ampliata,2012-04-11,2012-04-11,2012-04-11|2012-04-12,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2012,2011-12-17,2012-04-07,Pectinia paeonia,Acropora millepora,,2012-04-11,2012-04-11|2012-04-12,2,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2014,2013-12-17,2014-04-15,Acropora hyacinthus,Scapophyllia cylindrica,2014-04-18,,,0,2014-04-18,1,2014-04-20,2014-04-20,2014-04-20,2014-04-19,2014-04-19,2014-04-20,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2014,2013-12-17,2014-04-15,Echinopora lamellosa,Goniastrea minuta,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2014,2013-12-17,2014-04-15,Merulina ampliata,Goniastrea minuta,,2014-04-19,2014-04-19,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2014,2013-12-17,2014-04-15,Pectinia lactuca,Merulina ampliata,2014-04-19,2014-04-19,2014-04-19|2014-04-20,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2014,2013-12-17,2014-04-15,Pectinia paeonia,Goniastrea pectinata,2014-04-19,2014-04-19,2014-04-19|2014-04-20,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Acanthastrea echinata,Dipsastraea favus,2015-04-08,2015-04-08,2015-04-08|2015-04-09,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Acanthastrea rotundoflora,Favites complanata,2015-04-08,,,0,2015-04-08,1,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Acropora hyacinthus,Scapophyllia cylindrica,2015-04-08,,,0,2015-04-08,1,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-10,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Dipsastraea favus,Montipora corbettensis,2015-04-08,2015-04-08,2015-04-08,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Dipsastraea matthaii,Favites complanata,2015-04-08,,,0,2015-04-08,1,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Echinophyllia aspera,Galaxea astreata,2015-04-08,,,0,2015-04-08,1,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,2015-04-09,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Echinopora lamellosa,Goniastrea minuta,2015-04-08,2015-04-08,2015-04-08|2015-04-09,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Favites abdita,Montipora corbettensis,2015-04-08,2015-04-07,2015-04-07|2015-04-08,2,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Merulina ampliata,Scapophyllia cylindrica,2015-04-08,2015-04-08,2015-04-08|2015-04-09,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Pectinia lactuca,Scapophyllia cylindrica,2015-04-08,2015-04-08,2015-04-08,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2015,2014-12-17,2015-04-04,Pectinia paeonia,Scapophyllia cylindrica,2015-04-08,2015-04-08,2015-04-08|2015-04-09,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Acanthastrea echinata,Favites abdita,2016-04-27,2016-04-28,2016-04-28,1,2016-04-27,0,2016-04-28,2016-04-28,2016-04-28,2016-04-28,2016-04-28,2016-04-28,advance
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Acanthastrea rotundoflora,Favites complanata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Acropora hyacinthus,Scapophyllia cylindrica,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Acropora millepora,Merulina ampliata,2016-04-26,,,0,2016-04-26,1,2016-04-28,2016-04-28,2016-04-28,2016-04-27,2016-04-27,2016-04-28,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Diploastrea heliopora,Goniastrea pectinata,2016-04-26,2016-04-26,2016-04-26,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Dipsastraea favus,Goniastrea pectinata,2016-04-26,,,0,2016-04-26,0,2016-04-27,2016-04-27,2016-04-27,2016-04-27,2016-04-27,2016-04-27,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Dipsastraea matthaii,Favites complanata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Echinophyllia aspera,Galaxea astreata,2016-04-25,,,0,2016-04-25,2,2016-04-26,2016-04-26,2016-04-27,2016-04-26,2016-04-26,2016-04-26,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Echinopora lamellosa,Acropora millepora,,2016-04-26,2016-04-26,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Favites abdita,Montipora corbettensis,,2016-04-27,2016-04-27,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Favites chinensis,Goniastrea pectinata,2016-04-26,,,0,2016-04-26,0,2016-04-27,2016-04-27,2016-04-27,2016-04-27,2016-04-27,2016-04-27,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Favites complanata,Platygyra sinensis,2016-04-27,,,0,2016-04-27,0,2016-04-28,2016-04-28,2016-04-28,2016-04-28,2016-04-28,2016-04-28,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Galaxea astreata,Goniastrea pectinata,2016-04-26,2016-04-25,2016-04-25|2016-04-28,2,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Galaxea fascicularis,Goniastrea pectinata,2016-04-26,2016-04-25,2016-04-25|2016-04-28,2,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Merulina ampliata,Goniastrea pectinata,2016-04-26,2016-04-26,2016-04-26|2016-04-28,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Pectinia lactuca,Scapophyllia cylindrica,,2016-04-27,2016-04-27|2016-04-28,2,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2016,2015-12-17,2016-04-22,Pectinia paeonia,Goniastrea pectinata,2016-04-26,2016-04-26,2016-04-26|2016-04-27,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Acanthastrea echinata,Favites abdita,2017-04-15,2017-04-17,2017-04-17,1,2017-04-15,3,2017-04-16,2017-04-16,2017-04-17,2017-04-16,2017-04-16,2017-04-16,advance
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Acanthastrea rotundoflora,Favites complanata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Acropora hyacinthus,Scapophyllia cylindrica,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Acropora millepora,Merulina ampliata,2017-04-17,2017-04-15,2017-04-15|2017-04-16|2017-04-17,3,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Diploastrea heliopora,Lobophyllia hemprichii,,2017-04-16,2017-04-16,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Dipsastraea favus,Goniastrea pectinata,2017-04-17,,,0,2017-04-17,0,2017-04-18,2017-04-18,2017-04-18,2017-04-18,2017-04-18,2017-04-18,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Dipsastraea matthaii,Favites complanata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Echinophyllia aspera,Galaxea astreata,2017-04-16,,,0,2017-04-16,0,2017-04-17,2017-04-17,2017-04-17,2017-04-17,2017-04-17,2017-04-17,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Echinopora lamellosa,Acropora millepora,2017-04-15,2017-04-15,2017-04-15|2017-04-16,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Favites abdita,Echinopora lamellosa,2017-04-15,2017-04-15,2017-04-15,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Favites chinensis,Goniastrea pectinata,2017-04-17,,,0,2017-04-17,0,2017-04-18,2017-04-18,2017-04-18,2017-04-18,2017-04-18,2017-04-18,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Favites complanata,Platygyra sinensis,2017-04-15,,,0,2017-04-15,0,2017-04-16,2017-04-16,2017-04-16,2017-04-16,2017-04-16,2017-04-16,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Goniastrea retiformis,Galaxea astreata,2017-04-16,,,0,2017-04-16,0,2017-04-17,2017-04-17,2017-04-17,2017-04-17,2017-04-17,2017-04-17,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Merulina ampliata,Platygyra sinensis,2017-04-15,2017-04-17,2017-04-17,1,2017-04-15,1,2017-04-16,2017-04-16,2017-04-16,2017-04-16,2017-04-16,2017-04-17,advance
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Pectinia lactuca,Goniastrea pectinata,2017-04-17,2017-04-15,2017-04-15,1,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Pectinia paeonia,Goniastrea pectinata,2017-04-17,2017-04-15,2017-04-15,1,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2017,2016-12-17,2017-04-11,Platygyra sinensis,Goniastrea retiformis,,2017-04-15,2017-04-15|2017-04-16,2,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Acanthastrea echinata,Favites abdita,2018-04-03,2018-04-04,2018-04-04|2018-04-05,2,2018-04-03,5,2018-04-05,2018-04-04,2018-04-06,2018-04-04,2018-04-04,2018-04-05,advance
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Acanthastrea rotundoflora,Favites complanata,2018-04-04,,,0,2018-04-04,1,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Acropora hyacinthus,Scapophyllia cylindrica,2018-04-03,,,0,2018-04-03,1,2018-04-05,2018-04-05,2018-04-05,2018-04-04,2018-04-04,2018-04-05,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Acropora millepora,Scapophyllia cylindrica,2018-04-03,2018-04-03,2018-04-03|2018-04-06,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Diploastrea heliopora,Lobophyllia hemprichii,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Dipsastraea favus,Goniastrea pectinata,2018-04-03,,,0,2018-04-03,3,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Dipsastraea matthaii,Favites complanata,2018-04-04,,,0,2018-04-04,1,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Echinophyllia aspera,Galaxea astreata,2018-04-04,2018-04-05,2018-04-05|2018-04-06,2,2018-04-04,1,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,advance
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Echinopora lamellosa,Lobophyllia hemprichii,,2018-04-03,2018-04-03|2018-04-05|2018-04-06,3,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Favites abdita,Goniastrea retiformis,,2018-04-03,2018-04-03|2018-04-04|2018-04-05,3,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Favites chinensis,Goniastrea pectinata,2018-04-03,,,0,2018-04-03,2,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Favites complanata,Platygyra sinensis,2018-04-03,2018-04-04,2018-04-04,1,2018-04-03,2,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,2018-04-04,advance
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Goniastrea pectinata,Galaxea astreata,2018-04-04,2018-04-03,2018-04-03|2018-04-04|2018-04-05,3,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Goniastrea retiformis,Galaxea astreata,2018-04-04,,,0,2018-04-04,0,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,2018-04-05,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Lobophyllia radians,Echinopora lamellosa,2018-04-03,2018-04-04,2018-04-04|2018-04-05,2,2018-04-03,2,2018-04-04,2018-04-04,2018-04-06,2018-04-04,2018-04-04,2018-04-05,advance
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Merulina ampliata,Platygyra sinensis,2018-04-03,2018-04-03,2018-04-03|2018-04-04|2018-04-05,3,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Pectinia lactuca,Lobophyllia hemprichii,,2018-04-05,2018-04-05,1,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Pectinia paeonia,Goniastrea pectinata,2018-04-03,2018-04-05,2018-04-05,1,2018-04-03,7,2018-04-04,2018-04-04,2018-04-05,2018-04-04,2018-04-04,2018-04-04,advance
+143,Singapore,Raffles Lighthouse,na,2018,2017-12-17,2018-03-31,Platygyra sinensis,Goniastrea retiformis,,2018-04-03,2018-04-03|2018-04-04|2018-04-05,3,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Acanthastrea echinata,Favites abdita,2019-04-23,2019-04-24,2019-04-24|2019-04-25,2,2019-04-23,4,2019-04-24,2019-04-24,2019-04-25,2019-04-24,2019-04-24,2019-04-25,advance
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Acanthastrea rotundoflora,Favites complanata,2019-04-23,,,0,2019-04-23,1,2019-04-24,2019-04-24,2019-04-24,2019-04-24,2019-04-24,2019-04-24,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Acropora hyacinthus,Scapophyllia cylindrica,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Diploastrea heliopora,Lobophyllia hemprichii,2019-04-22,,,0,2019-04-22,4,2019-04-23,2019-04-23,2019-04-24,2019-04-23,2019-04-23,2019-04-23,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Dipsastraea favus,Goniastrea pectinata,2019-04-24,2019-04-24,2019-04-24|2019-04-25,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Dipsastraea matthaii,Favites complanata,2019-04-23,,,0,2019-04-23,1,2019-04-24,2019-04-24,2019-04-24,2019-04-24,2019-04-24,2019-04-24,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Echinophyllia aspera,Galaxea astreata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Echinophyllia echinoporoides,Echinopora lamellosa,2019-04-24,,,0,2019-04-24,0,2019-04-25,2019-04-25,2019-04-25,2019-04-26,2019-04-26,2019-04-26,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Echinopora gemmacea,Echinopora lamellosa,2019-04-24,2019-04-23,2019-04-23,1,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Echinopora lamellosa,Lobophyllia hemprichii,2019-04-22,2019-04-24,2019-04-24,1,2019-04-22,6,2019-04-23,2019-04-23,2019-04-24,2019-04-23,2019-04-23,2019-04-23,advance
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Echinopora pacificus,Echinopora lamellosa,2019-04-24,2019-04-22,2019-04-22|2019-04-23,2,,,,,,,,,target_before_cue
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Favites abdita,Goniastrea retiformis,,2019-04-23,2019-04-23|2019-04-24|2019-04-25,3,,,,,,,,,cue_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Favites chinensis,Goniastrea pectinata,2019-04-24,,,0,2019-04-24,0,2019-04-25,2019-04-25,2019-04-25,2019-04-25,2019-04-25,2019-04-25,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Favites complanata,Platygyra sinensis,2019-04-23,2019-04-23,2019-04-23|2019-04-24,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Galaxea astreata,Echinopora lamellosa,2019-04-24,,,0,2019-04-24,0,2019-04-25,2019-04-25,2019-04-25,2019-04-25,2019-04-25,2019-04-25,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Goniastrea pectinata,Echinopora pacificus,2019-04-22,2019-04-24,2019-04-24,1,2019-04-22,4,2019-04-23,2019-04-23,2019-04-25,2019-04-23,2019-04-23,2019-04-23,advance
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Goniastrea retiformis,Galaxea astreata,,,,0,,,,,,,,,neither_recorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Lobophyllia radians,Echinopora lamellosa,2019-04-24,2019-04-24,2019-04-24,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Merulina ampliata,Platygyra sinensis,2019-04-23,,,0,2019-04-23,2,2019-04-24,2019-04-24,2019-04-25,2019-04-24,2019-04-24,2019-04-25,issued_target_unrecorded
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Montipora corbettensis,Favites abdita,2019-04-23,2019-04-23,2019-04-23,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Pectinia lactuca,Goniastrea pectinata,2019-04-24,2019-04-24,2019-04-24,1,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Pectinia paeonia,Goniastrea pectinata,2019-04-24,2019-04-24,2019-04-24|2019-04-25,2,,,,,,,,,same_night
+143,Singapore,Raffles Lighthouse,na,2019,2018-12-17,2019-04-19,Platygyra sinensis,Goniastrea retiformis,,2019-04-23,2019-04-23|2019-04-24|2019-04-25,3,,,,,,,,,cue_unrecorded
+145,Taiwan,Bitoujiao,na,2016,2015-12-17,2016-07-20,Favites magnistellata,Favites pentagona,2016-07-21,,,0,2016-07-21,2,2016-07-22,2016-07-22,2016-07-27,2016-07-23,2016-07-23,2016-07-23,issued_target_unrecorded
+145,Taiwan,Bitoujiao,na,2016,2015-12-17,2016-08-18,Favites magnistellata,Favites pentagona,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2013,2012-12-17,2013-04-26,Favites pentagona,Acropora anthocercis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2013,2012-12-17,2013-05-25,Favites pentagona,Acropora anthocercis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2014,2013-12-17,2014-05-15,Favites pentagona,Acropora anthocercis,2014-05-18,,,0,2014-05-18,2,2014-05-21,2014-05-21,2014-05-21,2014-05-19,2014-05-19,2014-05-20,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2014,2013-12-17,2014-05-15,Goniastrea minuta,Montipora informis,2014-05-18,,,0,2014-05-18,3,2014-05-21,2014-05-20,2014-05-21,2014-05-19,2014-05-19,2014-05-19,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2014,2013-12-17,2014-05-15,Platygyra daedalea,Montipora informis,2014-05-18,,,0,2014-05-18,2,2014-05-21,2014-05-21,2014-05-21,2014-05-19,2014-05-19,2014-05-19,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-05-04,Favites pentagona,Acropora anthocercis,2015-05-08,,,0,2015-05-08,2,2015-05-10,2015-05-10,2015-05-10,2015-05-09,2015-05-09,2015-05-10,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-05-04,Goniastrea minuta,Montipora informis,2015-05-06,,,0,2015-05-06,3,2015-05-10,2015-05-09,2015-05-10,2015-05-07,2015-05-07,2015-05-07,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-05-04,Platygyra daedalea,Montipora informis,2015-05-06,,,0,2015-05-06,2,2015-05-10,2015-05-10,2015-05-10,2015-05-07,2015-05-07,2015-05-07,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-06-03,Favites pentagona,Acropora anthocercis,2015-06-07,2015-06-09,2015-06-09,1,2015-06-07,2,2015-06-09,2015-06-09,2015-06-09,2015-06-08,2015-06-08,2015-06-09,advance
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-06-03,Goniastrea minuta,Montipora informis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2015,2014-12-17,2015-06-03,Platygyra daedalea,Montipora informis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora anthocercis,Acropora papillare,,2016-04-28,2016-04-28,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora cytherea,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora gemmifera,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora hyacinthus,Acropora papillare,,2016-04-27,2016-04-27|2016-04-28,2,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora intermedia,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Acropora robusta,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Diploastrea heliopora,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Dipsastraea speciosa,Acropora anthocercis,2016-04-28,,,0,2016-04-28,0,2016-04-29,2016-04-29,2016-04-29,2016-04-29,2016-04-29,2016-04-30,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Favites pentagona,Acropora anthocercis,2016-04-28,,,0,2016-04-28,0,2016-04-29,2016-04-29,2016-04-29,2016-04-30,2016-04-29,2016-04-30,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Goniastrea minuta,Montipora informis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Montipora venosa,Acropora anthocercis,2016-04-28,,,0,2016-04-28,0,2016-04-29,2016-04-29,2016-04-29,2016-04-29,2016-04-29,2016-04-30,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-04-22,Platygyra daedalea,Montipora informis,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora anthocercis,Acropora papillare,,2016-05-24,2016-05-24,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora cytherea,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora gemmifera,Acropora papillare,,2016-05-24,2016-05-24,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora hyacinthus,Acropora papillare,,2016-05-24,2016-05-24,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora intermedia,Acropora papillare,,2016-05-24,2016-05-24,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Acropora robusta,Acropora papillare,,,,0,,,,,,,,,neither_recorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Diploastrea heliopora,Acropora papillare,,2016-05-26,2016-05-26,1,,,,,,,,,cue_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Dipsastraea speciosa,Acropora anthocercis,2016-05-24,,,0,2016-05-24,2,2016-05-27,2016-05-27,2016-05-28,2016-05-25,2016-05-25,2016-05-26,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Favites pentagona,Acropora anthocercis,2016-05-24,,,0,2016-05-24,3,2016-05-28,2016-05-28,2016-05-28,2016-05-26,2016-05-25,2016-05-26,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Goniastrea minuta,Montipora informis,2016-05-25,,,0,2016-05-25,3,2016-05-28,2016-05-27,2016-05-28,2016-05-26,2016-05-26,2016-05-26,issued_target_unrecorded
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Montipora venosa,Acropora anthocercis,2016-05-24,2016-05-25,2016-05-25,1,2016-05-24,3,2016-05-28,2016-05-27,2016-05-28,2016-05-25,2016-05-25,2016-05-26,advance
+149,Taiwan,Lyudao,Dabaisha,2016,2015-12-17,2016-05-22,Platygyra daedalea,Montipora informis,2016-05-25,,,0,2016-05-25,2,2016-05-28,2016-05-28,2016-05-28,2016-05-26,2016-05-26,2016-05-26,issued_target_unrecorded
+150,Taiwan,Lyudao,Gonggan,2015,2014-12-17,2015-05-04,Favites magnistellata,Diploastrea heliopora,,,,0,,,,,,,,,neither_recorded
+150,Taiwan,Lyudao,Gonggan,2015,2014-12-17,2015-05-04,Favites pentagona,Diploastrea heliopora,,2015-05-10,2015-05-10,1,,,,,,,,,cue_unrecorded
+150,Taiwan,Lyudao,Gonggan,2015,2014-12-17,2015-06-03,Favites magnistellata,Diploastrea heliopora,,2015-06-08,2015-06-08|2015-06-09,2,,,,,,,,,cue_unrecorded
+150,Taiwan,Lyudao,Gonggan,2015,2014-12-17,2015-06-03,Favites pentagona,Diploastrea heliopora,,2015-06-08,2015-06-08|2015-06-09|2015-06-10,3,,,,,,,,,cue_unrecorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Dipsastraea speciosa,Acropora gemmifera,,,,0,,,,,,,,,neither_recorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Favites abdita,Acropora gemmifera,,,,0,,,,,,,,,neither_recorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Favites magnistellata,Acropora gemmifera,,,,0,,,,,,,,,neither_recorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Favites pentagona,Acropora gemmifera,,2016-04-29,2016-04-29,1,,,,,,,,,cue_unrecorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Leptoria phrygia,Acropora gemmifera,,,,0,,,,,,,,,neither_recorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-04-22,Platygyra daedalea,Acropora gemmifera,,2016-04-29,2016-04-29,1,,,,,,,,,cue_unrecorded
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Dipsastraea speciosa,Acropora gemmifera,2016-05-24,2016-05-27,2016-05-27|2016-05-28,2,2016-05-24,4,2016-05-28,2016-05-27,2016-05-30,2016-05-25,2016-05-25,2016-05-26,advance
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Favites abdita,Acropora gemmifera,2016-05-24,2016-05-28,2016-05-28,1,2016-05-24,2,2016-05-27,2016-05-27,2016-05-29,2016-05-25,2016-05-25,2016-05-26,advance
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Favites magnistellata,Acropora gemmifera,2016-05-24,2016-05-27,2016-05-27|2016-05-28,2,2016-05-24,4,2016-05-28,2016-05-27,2016-05-30,2016-05-25,2016-05-25,2016-05-26,advance
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Favites pentagona,Acropora gemmifera,2016-05-24,2016-05-28,2016-05-28|2016-05-29,2,2016-05-24,4,2016-05-28,2016-05-27,2016-05-29,2016-05-25,2016-05-25,2016-05-26,advance
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Leptoria phrygia,Acropora gemmifera,2016-05-24,2016-05-27,2016-05-27|2016-05-28|2016-05-29,3,2016-05-24,2,2016-05-27,2016-05-27,2016-05-29,2016-05-25,2016-05-25,2016-05-26,advance
+150,Taiwan,Lyudao,Gonggan,2016,2015-12-17,2016-05-22,Platygyra daedalea,Acropora gemmifera,2016-05-24,2016-05-27,2016-05-27|2016-05-28,2,2016-05-24,2,2016-05-27,2016-05-27,2016-05-29,2016-05-25,2016-05-25,2016-05-26,advance
