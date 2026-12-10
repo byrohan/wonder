@@ -85,3 +85,7 @@ For 21 later Taiwan reef/species/dates with an earlier eligible cue, cue identit
 ## Using all earlier species together
 
 A historical community timing model reached the same 0.615-night CSD error as the single-cue timing adjustment. It moved two previously correct forecasts a night away in the later Taiwan test. [Community model and three dated evaluations](COMMUNITY.md)
+
+## Bounds across all issued alerts
+
+The cue-adjusted and target-only point forecasts named identical nights on 254 of 260 alerts. Even allowing arbitrary spawning on unverified dates, the difference in successful point watches across the entire archive lies between three fewer and six more for the cue model. [Missing-outcome analysis and exhaustive check](VERIFICATION.md)

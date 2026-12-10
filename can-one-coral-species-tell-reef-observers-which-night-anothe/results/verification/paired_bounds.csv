@@ -1,0 +1,9 @@
+study,rule,reference,candidate,issues,identical_watches,guaranteed_equal,min_extra_hits,max_extra_hits,min_rate_difference,max_rate_difference
+CSD,point,target_only,cue,260,254,254,-3,6,-0.011538461538461539,0.023076923076923078
+CSD,point,calendar,cue,260,255,255,-3,5,-0.011538461538461539,0.019230769230769232
+CSD,interval,target_only,cue,260,252,258,-1,1,-0.0038461538461538464,0.0038461538461538464
+CSD,interval,calendar,cue,260,252,258,-1,1,-0.0038461538461538464,0.0038461538461538464
+Taiwan 2017–20,point,target_only,cue,18,17,17,-1,1,-0.05555555555555555,0.05555555555555555
+Taiwan 2017–20,point,calendar,cue,18,18,18,0,0,0.0,0.0
+Taiwan 2017–20,interval,target_only,cue,18,17,18,0,0,0.0,0.0
+Taiwan 2017–20,interval,calendar,cue,18,18,18,0,0,0.0,0.0
