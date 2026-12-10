@@ -15,7 +15,7 @@ python bench.py upstream upstream reference.json --verify
 python bench.py upstream upstream seconds.json
 ```
 
-For a paired run, use `python compare.py upstream fork .runs/pair --rounds 3`. This initial revision creates a second unmodified worktree as a control. A custom checkout can replace the second argument. The two inputs must be on the same machine and use the same dependencies. To profile, use `python -m cProfile -o run.stats bench.py upstream upstream profile.json`. Profiled times are diagnostic only.
+For a paired run, use `python compare.py upstream fork .runs/pair --rounds 3`. The preparation script creates a local fork at the release and applies manim.patch. A custom checkout can replace the second argument. The two inputs must be on the same machine and use the same dependencies. To profile, use `python -m cProfile -o run.stats bench.py upstream upstream profile.json`. Profiled times are diagnostic only.
 
 ## What is measured
 
@@ -23,6 +23,12 @@ For a paired run, use `python compare.py upstream fork .runs/pair --rounds 3`. T
 * Each timed process imports Manim from the requested checkout, then renders the complete suite in order with separate empty media directories. Cairo, 854 × 480, 15 fps, seed zero, opaque MP4, no cache, no preview. The timer includes scene construction, rendering, encoding and muxing. It excludes imports, source loading, verification and removing temporary directories.
 * The comparison runs verification in separate processes before timing. It checks ordered SHA-256 hashes of **every** RGBA frame passed to the writer, expanding repeats, and every RGB24 frame decoded from the MP4 with its presentation timestamp. The average rate and duration must match the reference too. RadiusOne has a slight segment-boundary rounding difference between nominal and average rate in the release.
 * The score is the ratio of the two medians of total suite seconds. The paired driver alternates AB and BA order. Per-scene ratios are diagnostic. The full target also requires upstream tests to pass. A short subset or a dry run does not qualify.
+
+## Python-only patch
+
+The first patch batches cubic sample evaluation and coordinate conversion, takes a fast path for identical adjacent anchors, interleaves leaf anchors directly and avoids repeated reductions when getting the center. The Cairo commands, order and precision remain unchanged for the tested inputs. For independent differential checks, run `PYTHONPATH="$PWD/fork" python -m pytest -q test_equivalence.py` with pytest installed. The same 36 tests pass on the reference.
+
+Three alternating paired trials gave **1.227×** overall on macOS arm64. The medians were 29.135 s for the reference and 23.746 s patched. All 2,020 raw frames and decoded frames matched, including their presentation times. FollowingGraphCamera, RadiusOne and RadiusHalf improved by about 22–25%. WarpSquare took about 3 ms longer and SquareToCircle about 1 ms longer. MovingDots was essentially flat. See python-only.json for every trial and scene digest. This is below the 2× target. Both the reference and the Python patch completed the full serial suite with 1,519 passed, 2 skipped, 5 expected failures, 2 unexpected passes and no failures.
 
 ## First measurements
 
