@@ -69,6 +69,17 @@ I found a separate regression in R6. When a user calls Cairo's `push_group()`, d
 
 The same independent checker separately rendered the release and R6 and obtained the same 3,972-frame records. The zoom scene also matched through both renderers and the external decoder at 1280×720, 30 fps, across 360 frames. [R6 primary](results/prior-audit-primary.json) · [R6 additional](results/prior-audit-holdout.json) · [720p zoom](results/zoom-720.json).
 
+## Further comparisons
+
+The renderer revision was frozen before choosing the additional PNG workload. Its rule includes every `:save_last_frame:` gallery example in the release documentation whose name appears in neither movie suite. The ten scenes keep their native still-image output. The checker compares each raw camera image with the RGBA pixels decoded from its PNG. Each timed output must match the verified digest.
+
+```sh
+python gallery_stills.py upstream candidate stills.json --rounds 3
+python updater_bench.py prior candidate updater.json --rounds 5
+python compare.py prior candidate runs/incremental --base-revision 43ae6dc3bcac7718121883052d9f562ca103b5a2 --rounds 3
+python compare.py upstream candidate runs/1080 --rounds 3 --size 1920 1080 30
+```
+
 ## Reproduce
 
 The [Apple Silicon setup](MACOS.md) gives the exact native package builds and local installation commands used here.

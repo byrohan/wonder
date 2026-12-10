@@ -50,7 +50,7 @@ def verify(a, b):
     return report
 
 
-def compare(base_runs, candidate_runs, checks):
+def compare(base_runs, candidate_runs, checks, baseline_revision=REV):
     median = statistics.median
     for r in base_runs + candidate_runs:
         if r["mode"] != "seconds" or list(r["scenes"]) != list(checks):
@@ -75,6 +75,7 @@ def compare(base_runs, candidate_runs, checks):
     totals = [[r["total"] for r in runs] for runs in (base_runs, candidate_runs)]
     return {
         "upstream": REV,
+        "baseline_revision": baseline_revision,
         "versions": base_runs[0]["versions"],
         "size": base_runs[0]["size"],
         "frames": sum(row["frames"] for row in rows.values()),
@@ -91,6 +92,9 @@ def main():
     p.add_argument("candidate", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("--rounds", type=int, default=3)
+    p.add_argument(
+        "--base-revision", default=REV, help="Exact baseline commit for this comparison"
+    )
     selection = p.add_mutually_exclusive_group()
     selection.add_argument(
         "--scenes", nargs="+", choices=SCENES + HOLDOUT, default=SCENES
@@ -121,13 +125,13 @@ def main():
         ["git", "-C", trees["base"], "rev-parse", "HEAD"], text=True
     ).strip()
     if (
-        rev != REV
+        rev != args.base_revision
         or subprocess.run(
             ["git", "-C", trees["base"], "diff", "--quiet", "HEAD", "--", "manim"],
             check=False,
         ).returncode
     ):
-        p.error("Baseline must be a clean release checkout")
+        p.error("Baseline must be clean and match --base-revision")
 
     def run(label, index):
         path = (args.out / f"{label}-{index}.json").resolve()
@@ -180,11 +184,11 @@ def main():
                 )
             times[key].append(result)
         # Keep a complete-pair checkpoint for long high-resolution runs.
-        partial = compare(times["base"], times["candidate"], checks)
+        partial = compare(times["base"], times["candidate"], checks, rev)
         partial["completed_pairs"] = i + 1
         partial["planned_pairs"] = args.rounds
         (args.out / "checkpoint.json").write_text(json.dumps(partial, indent=2) + "\n")
-    report = compare(times["base"], times["candidate"], checks)
+    report = compare(times["base"], times["candidate"], checks, rev)
     (args.out / "summary.json").write_text(json.dumps(report, indent=2) + "\n")
     for name, row in report["scenes"].items():
         print(f"{name:32} {row['speedup']:.3f}x")
