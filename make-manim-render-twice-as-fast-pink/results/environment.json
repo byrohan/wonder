@@ -1,0 +1,73 @@
+{
+  "os": "macOS 26.7.3",
+  "machine": "arm64",
+  "cpu_count": 18,
+  "python": "3.13.15",
+  "cairo": "1.18.6",
+  "system_ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "pyav_ffmpeg": {
+    "libavutil": [
+      61,
+      1,
+      102
+    ],
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavdevice": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libswscale": [
+      10,
+      1,
+      102
+    ],
+    "libswresample": [
+      7,
+      1,
+      102
+    ]
+  },
+  "packages": {
+    "manim": "0.22.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "av": "19.0.2",
+    "pycairo": "1.29.2",
+    "manimpango": "0.7.1",
+    "Pillow": "13.0.0",
+    "click": "8.3.1",
+    "cloup": "3.0.8",
+    "pytest": "9.2.0",
+    "pytest-xdist": "3.8.0",
+    "pytest-cov": "7.1.0",
+    "psutil": "7.2.2",
+    "requests": "2.34.2",
+    "matplotlib": "3.11.2",
+    "typst": "0.15.2",
+    "moderngl": "5.13.0",
+    "moderngl-window": "3.1.1",
+    "glcontext": "3.2.0",
+    "pyglet": "2.1.19",
+    "screeninfo": "0.8.1"
+  },
+  "git": {
+    "upstream": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+    "prior": "43ae6dc3bcac7718121883052d9f562ca103b5a2",
+    "candidate": "f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f"
+  }
+}

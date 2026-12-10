@@ -1,0 +1,84 @@
+{
+  "group": "primary",
+  "size": [
+    854,
+    480,
+    15
+  ],
+  "scenes": {
+    "SquareToCircle": {
+      "frames": 45,
+      "rgba": "be27ea9f387b944eab14f7ac213990f3de6b89b1bf6ce6ea1dcfad5dcd681188",
+      "decoded_rgb_and_timing": "2b0898f0f78d58fd8f2c6deffdd3d66fd86a491152dc47a86a62626097897ade",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef",
+      "last_record": "0,      45056,      45056,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef"
+    },
+    "WarpSquare": {
+      "frames": 60,
+      "rgba": "590147a1f0f24792693c14d700b6e55f79bc9c0741884019f750c870dfac591f",
+      "decoded_rgb_and_timing": "15c15da2f8cf60cf1d6b6f3baae052fb73ee652df8198332e7e21defb5eff8a1",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 2a15682ee1ea69bb78e12a8efda16606d2fbc0f1bc796831bd2f195b77468636",
+      "last_record": "0,      60416,      60416,     1024,  1229760, c48b74d7374cf5b521154672b97c9a8bfdd7ff02d704fe12e8d22ae59cdb7738"
+    },
+    "MovingDots": {
+      "frames": 45,
+      "rgba": "bfa80b9edfe044d308a2e2b4ed4defb9a23bfe91687613fc72686b9cd7b76466",
+      "decoded_rgb_and_timing": "2f96461c9bac15782cfded8fe2835d99e083032c6ff2c8912bf829caa62b07ff",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, cf37659d7965c17de166f20d3fe7bb431c21908ebdc250aed61b14b5776a5455",
+      "last_record": "0,      45056,      45056,     1024,  1229760, c4c9073cca0df1e3d017805e89592d2ea9a25293dc41c4a0db8f488712d66ac7"
+    },
+    "PointWithTrace": {
+      "frames": 90,
+      "rgba": "18782960b2841ead1473f941139c20f1e8a39ad4b4ca795a3157ff2372f2679e",
+      "decoded_rgb_and_timing": "1ae5ac2a43dfa7e625434ddc70f22e7ca9fe2e872e0b46def9e701992bba7001",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 73ed424cde47925711029fc2da411342b4a3ef327e3daad8c910bc9cc297b70a",
+      "last_record": "0,      91136,      91136,     1024,  1229760, 93fb9976583163a7373dcdd956bc4558fe6e131fa1639a375c76978146fb1d10"
+    },
+    "FollowingGraphCamera": {
+      "frames": 45,
+      "rgba": "af67e3c6a2547c4106a3d453e803157e8d78987b21b47444d67641660703a502",
+      "decoded_rgb_and_timing": "753e0dda3429131465cb078d55f478a8422c3246db38a70ff3a00fa9b6678b02",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 6cf1d439b4c8791b4baa79e500c00c54261942b4da5e1b21d0ccf3a8c7c8fce0",
+      "last_record": "0,      45056,      45056,     1024,  1229760, 3fb1f090430cab0fa393264ce7bfe8b2b31e5bcb17934d288a3a404f0059f9e8"
+    },
+    "ThreeDCameraRotation": {
+      "frames": 45,
+      "rgba": "0821ea20a417d891792a2ec7f2eef1d895c7076acb1036db0d63693646f2619c",
+      "decoded_rgb_and_timing": "811c40232bda7d7c9c89d01a638e6037e1ec88eeb5b12fb203c154d57bea0bbf",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, a3f12ab1530a052a42511440a53545afd087a8277ab48be2d82dd103daaca1a6",
+      "last_record": "0,      45056,      45056,     1024,  1229760, 4a53c90a0aa2a861c568eb123082a3afd1f7a8df21db9fcd8eeff1488790d03e"
+    },
+    "ThreeDCameraIllusionRotation": {
+      "frames": 24,
+      "rgba": "f3829256934c6cc7f3173ce85c8aac1b0c1404292ca6797d2f150c325cbceeaf",
+      "decoded_rgb_and_timing": "a0091b2e59ffd1bdf7c95754ab83bf6e8940706e357bcdcc93aa29b904e56a16",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 5c1a0286116db05e9eee55e905d51893d24a5b052ef9117ea982f38203200bf0",
+      "last_record": "0,      23552,      23552,     1024,  1229760, caa2d15b3942ad537c8cb84ba2a97e29c213ddcc68e4902e8839152623e5c391"
+    },
+    "RadiusOne": {
+      "frames": 525,
+      "rgba": "ea12061fa89135fb23a3a7b52e169445b1b19b927c99d1200295b4098200d18b",
+      "decoded_rgb_and_timing": "7ec2fca5e3757ab47ab6c9330f3c59076a653b343950d9a97b2cbb87d727bbec",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 29cc5686e324f8bdeb604f752437de15ae88e994ca816d2c6f2d1b225a2dacd6",
+      "last_record": "0,     536571,     536571,     1024,  1229760, ec4416d7b41c0a88f5111b1dea9f30302f3e16d83bb3ebce80dd90531d10381d"
+    },
+    "RadiusHalf": {
+      "frames": 1141,
+      "rgba": "8957954092c1aeffa92b9c225225cc55671a2d2f16576234135e1c870ad65858",
+      "decoded_rgb_and_timing": "59ad5dcf70521f200914228d52386b83d01a4e1ecec7e06aa6480c09a1190b31",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 29cc5686e324f8bdeb604f752437de15ae88e994ca816d2c6f2d1b225a2dacd6",
+      "last_record": "0,    1167360,    1167360,     1024,  1229760, 325824e7e4a47c52f4ba749b960092ea00f774ab7438eef0a7c43a0b2c8a947f"
+    }
+  },
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "frames": 2020
+}

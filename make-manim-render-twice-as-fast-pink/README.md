@@ -18,6 +18,13 @@ A separate commit detects a positional Python updater's `dt` parameter directly 
 
 I found a separate regression in R6. When a user calls Cairo's `push_group()`, drawing should go to the temporary group until `paint()`. R6's parallel path wrote 226 pixels into the destination immediately. The release wrote zero. The new fork checks Cairo's current group target before selecting parallel drawing. It wrote zero pixels before painting and the expected 226 afterward. Run `python group_probe.py TREE` for each of `upstream`, `prior` and `candidate`. The fork includes a regression test.
 
+## Checks on the new fork
+
+- The release passed 1,519 tests, R6 passed 1,585, and the new fork passed 1,611. Each had two skips, five expected failures and two unexpected passes. Two live OpenGL window tests failed in an initial release run while the display was asleep. Keeping the display awake for a complete release rerun resolved both. [Test results](results/tests.json).
+- A second checker sampled the raw frames earlier, at CairoRenderer.add_frame, and used an external FFmpeg 9.1 decoder. All 2,020 primary and 1,952 supplementary frames, including repeated frames and decoded timing records, agreed between release and the new code. [Nine scenes](results/new-audit-primary.json) · [15 scenes](results/new-audit-holdout.json).
+- The zoom example issued 327 RGBA perspective transforms on each build. Clipping reduced their total output from 709,351,532 to 139,982,212 pixels (80.3%). The largest transform fell from 15.67 million to 3.68 million pixels. The encoded movie packets matched. Run `python warp_work.py upstream candidate warp-work.json`. [Counts](results/warp-work.json).
+- The full revision IDs, dependency versions, architecture and FFmpeg build are in the [environment record](results/environment.json).
+
 ## Reproduce
 
 Use Python 3.13, Git, Cairo/Pango development files, pkg-config and FFmpeg. For the 15 extra examples and full tests, install LaTeX, dvisvgm and the packages listed in upstream's .github/manimdependency.json. Full tests also require OpenGL. Run these commands in this directory. Each compare.py invocation needs a fresh output directory.

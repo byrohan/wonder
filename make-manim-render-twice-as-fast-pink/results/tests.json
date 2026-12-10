@@ -1,0 +1,22 @@
+{
+  "release_initial": {
+    "summary": "2 failed, 1517 passed, 2 skipped, 5 xfailed, 2 xpassed, 8 warnings in 116.18s (0:01:56)",
+    "failures": [
+      "tests/test_scene_rendering/opengl/test_opengl_renderer.py::test_live_preview_opengl_render_with_image_sequence",
+      "tests/test_scene_rendering/opengl/test_opengl_renderer.py::test_get_frame_with_live_preview_enabled"
+    ]
+  },
+  "release": {
+    "summary": "1519 passed, 2 skipped, 5 xfailed, 2 xpassed, 9 warnings in 120.84s (0:02:00)",
+    "failures": []
+  },
+  "r6": {
+    "summary": "1585 passed, 2 skipped, 5 xfailed, 2 xpassed, 8 warnings in 113.62s (0:01:53)",
+    "failures": []
+  },
+  "new_fork": {
+    "summary": "1611 passed, 2 skipped, 5 xfailed, 2 xpassed, 8 warnings in 120.74s (0:02:00)",
+    "failures": []
+  },
+  "conditions": "Unmodified test selection, pytest -o addopts=\"\" -q, serial per tree. The initial release run had no active display in CoreGraphics. The two live-preview tests passed on a full release rerun while macOS held the display awake. Runtime comparisons use separate benchmark processes."
+}

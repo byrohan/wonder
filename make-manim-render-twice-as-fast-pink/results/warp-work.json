@@ -1,0 +1,16 @@
+{
+  "release": {
+    "transform_calls": 327,
+    "requested_output_pixels": 709351532,
+    "largest_output_pixels": 15674400,
+    "request_digest": "e536bef9d927cdddb74b9477a09f141fff94bacea5cb0d530361684c28d385c2",
+    "packet_digest": "899134cd60c83d5d2aab840a7f881344685750171a5b4202d9d568dc37282de7"
+  },
+  "candidate": {
+    "transform_calls": 327,
+    "requested_output_pixels": 139982212,
+    "largest_output_pixels": 3680331,
+    "request_digest": "fc191a7ffb4848cf3bfb5b3d972cb9389860c0f33d6ad1c3b6511571a00a5003",
+    "packet_digest": "899134cd60c83d5d2aab840a7f881344685750171a5b4202d9d568dc37282de7"
+  }
+}
