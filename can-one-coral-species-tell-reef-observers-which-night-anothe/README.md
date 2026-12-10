@@ -77,3 +77,7 @@ On all 260 broad-rule alerts, planning the next two nights produced 92 distinct 
 ## Four later seasons at the same Taiwan reefs
 
 A CSD model frozen after 2016 issued advance alerts for 5 of 35 focal events at Gonggan and Dabaisha in 2017–20. The adjusted and lunar forecasts picked identical dates on those five. [Held-out forecasts and survey-night checks](TAIWAN.md)
+
+## When the survey records visits without a target spawn
+
+For 21 later Taiwan reef/species/dates with an earlier eligible cue, cue identity and recency gave a Brier score of 0.2494 versus 0.2467 for lunar timing and prior survey effort alone. [Nightly detection model and held-out forecasts](SURVEY_RISK.md)

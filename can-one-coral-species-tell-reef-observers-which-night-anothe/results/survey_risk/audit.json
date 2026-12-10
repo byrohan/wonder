@@ -1,0 +1,38 @@
+{
+  "earlier_listed_training_trials": 278,
+  "eligible_cues": {
+    "Dabaisha": {
+      "Acropora gemmifera": [],
+      "Acropora hyacinthus": [],
+      "Dipsastraea speciosa": [
+        "Acropora gemmifera",
+        "Acropora hyacinthus"
+      ],
+      "Favites pentagona": [
+        "Acropora gemmifera",
+        "Acropora hyacinthus",
+        "Dipsastraea speciosa"
+      ]
+    },
+    "Gonggan": {
+      "Acropora gemmifera": [],
+      "Acropora hyacinthus": [
+        "Dipsastraea speciosa",
+        "Favites pentagona"
+      ],
+      "Dipsastraea speciosa": [
+        "Acropora gemmifera",
+        "Acropora hyacinthus",
+        "Favites pentagona"
+      ],
+      "Favites pentagona": [
+        "Acropora gemmifera",
+        "Acropora hyacinthus",
+        "Dipsastraea speciosa"
+      ]
+    }
+  },
+  "heldout_candidate_trials": 842,
+  "heldout_marked_trials": 188,
+  "unlisted_firsts": 1
+}
