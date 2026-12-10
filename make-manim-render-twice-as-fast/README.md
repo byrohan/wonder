@@ -35,6 +35,35 @@ The scene list and settings were posted before profiling or tuning. The runner c
 
 The comparison uses fresh processes and reverses order on alternating pairs. A separate verification pass expands repeated frames, hashes each raw RGBA buffer and checks every RGB24 image decoded from the output movie. It compares frame counts, presentation timestamps, average rates and durations. The timed passes also hash video packets, codec configuration and packet timing after rendering. This catches intermittent differences without inserting a callback in the timed frame loop.
 
+## Additional examples
+
+Fifteen more release examples, including TeX, updaters, moving and zoomed cameras, and the remaining Lissajous benchmark, measured **1.143×** (43.070 s to 37.676 s) in one completed pair. Only the first of three planned pairs was completed, so this is an exploratory comparison. MovingZoomedSceneAround took about 1% longer and dominated the additional workload. All 1,952 frames matched. This is a separate check of how well the changes generalize. It does not enter the challenge score.
+
+<details>
+<summary>Show all 15 examples</summary>
+
+| Scene | Frames | v0.22.1 (s) | Fork (s) | Speedup |
+|---|---:|---:|---:|---:|
+| OpeningManim | 225 | 1.809 | 1.726 | 1.048× |
+| WriteStuff | 60 | 0.502 | 0.484 | 1.036× |
+| UpdatersExample | 90 | 2.447 | 2.441 | 1.003× |
+| SpiralInExample | 45 | 0.251 | 0.250 | 1.007× |
+| PointMovingOnShapes | 98 | 0.154 | 0.143 | 1.081× |
+| MovingAround | 60 | 0.100 | 0.095 | 1.047× |
+| MovingAngle | 68 | 0.330 | 0.298 | 1.108× |
+| MovingGroupToDestination | 22 | 0.042 | 0.041 | 1.018× |
+| MovingFrameBox | 90 | 0.437 | 0.429 | 1.020× |
+| RotationUpdater | 67 | 0.104 | 0.096 | 1.079× |
+| ArgMinExample | 30 | 0.348 | 0.346 | 1.008× |
+| PolygonOnAxes | 60 | 0.142 | 0.131 | 1.080× |
+| MovingZoomedSceneAround | 180 | 25.969 | 26.191 | 0.991× |
+| SineCurveUnitCircle | 143 | 0.981 | 0.965 | 1.016× |
+| RadiusThreeFourths | 714 | 9.454 | 4.039 | 2.341× |
+
+</details>
+
+[Additional trial data](holdout.json). This group includes TeX compilation in fresh media directories.
+
 ## Reproduce
 
 Use Python 3.13, Git, pkg-config, Cairo and Pango development files. Follow [Manim installation](https://docs.manim.community/en/stable/installation.html) for platform prerequisites. The nine primary scenes need no TeX. Run from this folder in a clean clone. Each comparison needs a new output directory.
@@ -50,11 +79,10 @@ python stress.py upstream fork --cases 64
 
 The preparation step clones the exact release, verifies the bundle, creates a second Git worktree at the measured commit and checks that its diff matches the readable patch. Use `git -C fork log --oneline -5` to inspect the commits or `git -C fork diff 16ea443 HEAD -- manim` for just the engine changes. To profile the release, use `python -m cProfile -o baseline.stats bench.py upstream upstream profile.json`.
 
-The supplementary commands below are independent of the main result. The 15-scene check requires LaTeX and dvisvgm.
+The supplementary command is independent of the main result. The 15-scene check requires LaTeX and dvisvgm.
 
 ```sh
-python compare.py upstream fork .runs/extra --holdout --rounds 3
-python compare.py upstream fork .runs/hd --size 1920 1080 30 --rounds 3
+python compare.py upstream fork .runs/extra --holdout --rounds 1
 ```
 
 ## Tests
