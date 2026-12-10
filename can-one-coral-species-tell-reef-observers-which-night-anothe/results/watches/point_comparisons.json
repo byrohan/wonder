@@ -1,0 +1,45 @@
+{
+  "calendar": {
+    "logloss_bits": 1.7277449037527,
+    "mae": 0.6346153846153846
+  },
+  "calendar_to_cue": {
+    "better": 2,
+    "dated_point_changes": 2,
+    "summed_change": -2,
+    "ties": 102,
+    "worse": 0
+  },
+  "calibration_sources_all_issues": {
+    "pooled": 84,
+    "published_quantiles": 20,
+    "subsite": 156
+  },
+  "calibration_sources_paired": {
+    "pooled": 36,
+    "published_quantiles": 9,
+    "subsite": 59
+  },
+  "cue": {
+    "logloss_bits": 1.7176706849588208,
+    "mae": 0.6153846153846154
+  },
+  "target_only": {
+    "logloss_bits": 1.7346323818091933,
+    "mae": 0.6442307692307693
+  },
+  "target_only_to_calendar": {
+    "better": 1,
+    "dated_point_changes": 1,
+    "summed_change": -1,
+    "ties": 103,
+    "worse": 0
+  },
+  "target_only_to_cue": {
+    "better": 3,
+    "dated_point_changes": 3,
+    "summed_change": -3,
+    "ties": 101,
+    "worse": 0
+  }
+}

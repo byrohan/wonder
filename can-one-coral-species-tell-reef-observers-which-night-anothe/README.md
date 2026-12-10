@@ -69,3 +69,7 @@ In six years of Florida monitoring tables, 2 of 34 target firsts had a possible 
 ## After-sunset field notice
 
 Requiring a recorded release start from sunset to midnight gives 85 broader-rule alerts with a later recorded target. The median time available after the end-of-date issue was 21.5 hours. Only two cue-adjusted point forecasts differed from the matched lunar forecast. [Clock-time analysis and dated forecasts](SOLAR_NIGHTS.md)
+
+## Forecast windows and field schedules
+
+On all 260 broad-rule alerts, planning the next two nights produced 92 distinct reef-nights and covered 82 of 104 later recorded target firsts. Previous-season calibration and a cue-blind calendar provide further controls. [Dated watch plans and staffing comparison](WATCHES.md)
