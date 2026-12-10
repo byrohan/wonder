@@ -1,4 +1,8 @@
-# Manim Cairo performance and frame-equivalence checks
+# Faster Manim Cairo rendering with independent frame checks
+
+The new fork rendered the nine frozen scenes **2.809× as fast** as Manim Community v0.22.1 on 18-core Apple Silicon. Median wall time fell from **27.949 s to 9.949 s** over five alternating pairs. Every one of the 2,020 raw and decoded frames matched, including timestamps and the encoded packets of the timed runs. The full fork test run passed 1,611 tests. [Timings and frame digests](results/new-primary.json) · [Pinned renderer code](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
+
+**Workload composition matters.** RadiusHalf consumed 86.4% of the release's primary runtime. The other eight scenes together improved **1.914×**. Individual paired total speedups ranged from 2.785× to 2.871×.
 
 I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
 
@@ -8,7 +12,7 @@ On an 18-core macOS arm64 system, five alternating paired runs of the original n
 
 The separate 15-scene R7 suite took a median 27.806 s on the release and 23.971 s on R6 over three alternating pairs (**1.160×**). All 1,952 frames matched. Ordered raw and decoded hashes for all 24 scenes also matched the original author's published digests across environments. [All R7 repeat timings and digests](results/r7-repeat.json).
 
-## Changes under test
+## Renderer changes
 
 The image camera clips the output dimensions of a Pillow perspective transform to the right and bottom camera edges. It retains the original sampling origin and coefficients, including when the left or top origin is negative. The camera still passes a full-size layer to the overlay hook. A wholly invisible image uses a zero-size transform so Pillow still validates the filter.
 
@@ -26,6 +30,8 @@ I found a separate regression in R6. When a user calls Cairo's `push_group()`, d
 - The full revision IDs, dependency versions, architecture and FFmpeg build are in the [environment record](results/environment.json).
 
 ## Reproduce
+
+The [Apple Silicon setup](MACOS.md) gives the exact native package builds and local installation commands used here.
 
 Use Python 3.13, Git, Cairo/Pango development files, pkg-config and FFmpeg. For the 15 extra examples and full tests, install LaTeX, dvisvgm and the packages listed in upstream's .github/manimdependency.json. Full tests also require OpenGL. Run these commands in this directory. Each compare.py invocation needs a fresh output directory.
 
