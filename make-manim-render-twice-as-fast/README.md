@@ -24,6 +24,12 @@ The guarded fork stays serial for custom camera classes, gradients, changed clip
 
 The bundled fork is based directly on the release. The changes are split into geometry and Cairo commits. Read [the unified patch](manim.patch) or inspect the Git history after running prepare.sh.
 
+### Secondary size check
+
+Using the same guarded revision and nine scenes at **1280 × 720 and 30 fps**, median total time across three paired trials dropped from **126.573 s to 41.935 s** (3.018×). All **4,037 frames** agreed in both raw and decoded comparisons, including presentation timestamps and durations. This is a separate workload from the frozen 480p challenge score. RadiusHalf improved 3.598× and contributed roughly 88% of the baseline total. SquareToCircle, WarpSquare and MovingDots were within 1% of baseline. [Full 720p trial data](guarded-720p.json).
+
+Run `python compare.py upstream fork .runs/medium --rounds 3 --size 1280 720 30` after setup. A separate test run overlapped verification and the start of the first baseline trial. The first timing pair differed from the next two, so all trials are included.
+
 ## Earlier parallel prototype
 
 [The previous revision](https://github.com/byrohan/wonder/tree/c250b6e59d2275cc16fd186c4343fa936d86d0ce/make-manim-render-twice-as-fast) used fewer fallback checks.
