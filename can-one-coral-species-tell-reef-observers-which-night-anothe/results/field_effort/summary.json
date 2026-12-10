@@ -1,0 +1,188 @@
+{
+  "florida_including_net_records": {
+    "any_reef_at_least_1": 18,
+    "any_reef_at_least_2": 14,
+    "cycles": 38,
+    "firsts_with_prior_night_survey_no": 7,
+    "many": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": 0.0,
+      "policy_rows": 2,
+      "statuses": {
+        "same_night": 2
+      },
+      "targets": 2,
+      "unverifiable_issues": 0
+    },
+    "no": 76,
+    "reef_visits": 80,
+    "reefs": 11,
+    "same_reef_at_least_1": 2,
+    "same_reef_at_least_2": 1,
+    "same_reef_cue_and_prior_night_survey_no": 1,
+    "source_rows": 155,
+    "species_nights": 131,
+    "strict": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "target_firsts": 40,
+    "yes": 55
+  },
+  "florida_night": {
+    "any_reef_at_least_1": 18,
+    "any_reef_at_least_2": 14,
+    "cycles": 28,
+    "firsts_with_prior_night_survey_no": 4,
+    "many": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": 0.0,
+      "policy_rows": 2,
+      "statuses": {
+        "same_night": 2
+      },
+      "targets": 2,
+      "unverifiable_issues": 0
+    },
+    "no": 60,
+    "reef_visits": 58,
+    "reefs": 11,
+    "same_reef_at_least_1": 2,
+    "same_reef_at_least_2": 1,
+    "same_reef_cue_and_prior_night_survey_no": 1,
+    "source_rows": 133,
+    "species_nights": 109,
+    "strict": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "target_firsts": 34,
+    "yes": 49
+  },
+  "florida_table_outcomes": {
+    "False": 91,
+    "True": 69
+  },
+  "florida_table_rows": 160,
+  "florida_wild_night": {
+    "any_reef_at_least_1": 13,
+    "any_reef_at_least_2": 11,
+    "cycles": 27,
+    "firsts_with_prior_night_survey_no": 4,
+    "many": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": 0.0,
+      "policy_rows": 2,
+      "statuses": {
+        "same_night": 2
+      },
+      "targets": 2,
+      "unverifiable_issues": 0
+    },
+    "no": 59,
+    "reef_visits": 54,
+    "reefs": 10,
+    "same_reef_at_least_1": 1,
+    "same_reef_at_least_2": 0,
+    "same_reef_cue_and_prior_night_survey_no": 0,
+    "source_rows": 96,
+    "species_nights": 96,
+    "strict": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "target_firsts": 27,
+    "yes": 37
+  },
+  "utila_including_daytime": {
+    "any_reef_at_least_1": 1,
+    "any_reef_at_least_2": 0,
+    "cycles": 7,
+    "firsts_with_prior_night_survey_no": 7,
+    "many": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "no": 44,
+    "reef_visits": 36,
+    "reefs": 2,
+    "same_reef_at_least_1": 1,
+    "same_reef_at_least_2": 0,
+    "same_reef_cue_and_prior_night_survey_no": 1,
+    "source_rows": 58,
+    "species_nights": 58,
+    "strict": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "target_firsts": 10,
+    "yes": 14
+  },
+  "utila_night": {
+    "any_reef_at_least_1": 1,
+    "any_reef_at_least_2": 0,
+    "cycles": 3,
+    "firsts_with_prior_night_survey_no": 4,
+    "many": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "no": 28,
+    "reef_visits": 16,
+    "reefs": 1,
+    "same_reef_at_least_1": 1,
+    "same_reef_at_least_2": 0,
+    "same_reef_cue_and_prior_night_survey_no": 1,
+    "source_rows": 38,
+    "species_nights": 38,
+    "strict": {
+      "advance": 0,
+      "issues": 0,
+      "notice_fraction": null,
+      "policy_rows": 0,
+      "statuses": {},
+      "targets": 0,
+      "unverifiable_issues": 0
+    },
+    "target_firsts": 7,
+    "yes": 10
+  },
+  "utila_table_outcomes": {
+    "False": 44,
+    "True": 14
+  },
+  "utila_table_rows": 58
+}

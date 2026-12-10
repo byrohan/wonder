@@ -61,3 +61,7 @@ At Landaa Giraavaru in the Maldives, the only pair qualifying in the 2021–23 t
 ## Using several cues and adjusting for an early or late season
 
 Taking the first of several historically recurring cues gave 73 advance alerts on the same 115 target events covered by the original roster. Across the broader roster, learning the cue's timing shift changed 2 of 104 predicted nights, improving both by one night. [Timing model, reach and matched-coverage results](CUE_TIMING.md)
+
+## Surveys that record both spawning and nondetection
+
+In six years of Florida monitoring tables, 2 of 34 target firsts had a possible earlier species at the same reef. Pooling across reefs gave 18 of 34. The Utila nighttime series had one same-reef opportunity in seven firsts. [Source tables, survey limits and reproduction](FIELD_EFFORT.md)

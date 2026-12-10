@@ -1,0 +1,35 @@
+reef,moon,target,first,target_previous_date,max_same_reef_lead,max_any_reef_lead
+Elbow Reef,2020-08-03,Acropora palmata,2020-08-06,missing,0,1
+Elbow Reef,2021-07-23,Acropora palmata,2021-07-27,survey_no,0,2
+Elbow Reef,2023-08-01,Acropora palmata,2023-08-05,missing,0,3
+Elbow Reef,2024-07-21,Acropora palmata,2024-07-22,missing,0,0
+Elbow Reef,2025-08-09,Acropora palmata,2025-08-13,survey_no,0,0
+Emerald Reef,2020-09-02,Montastraea cavernosa,2020-09-07,missing,0,0
+Horseshoe Reef,2020-08-03,Montastraea cavernosa,2020-08-09,missing,0,4
+Horseshoe Reef,2020-08-03,Orbicella faveolata,2020-08-09,missing,0,4
+Horseshoe Reef,2020-08-03,Pseudodiploria strigosa,2020-08-09,missing,0,4
+Horseshoe Reef,2021-08-22,Montastraea cavernosa,2021-08-29,missing,1,1
+Horseshoe Reef,2021-08-22,Orbicella faveolata,2021-08-28,missing,0,0
+Horseshoe Reef,2022-08-11,Montastraea cavernosa,2022-08-17,missing,0,4
+Horseshoe Reef,2022-08-11,Orbicella faveolata,2022-08-17,missing,0,4
+Horseshoe Reef,2023-08-01,Montastraea cavernosa,2023-08-07,missing,0,5
+Horseshoe Reef,2023-08-01,Orbicella faveolata,2023-08-07,missing,0,5
+North Dry Rocks,2020-08-03,Acropora cervicornis,2020-08-05,missing,0,0
+North Dry Rocks,2020-08-03,Acropora palmata,2020-08-05,missing,0,0
+North Dry Rocks,2021-07-23,Acropora cervicornis,2021-07-25,missing,0,0
+North Dry Rocks,2021-07-23,Acropora palmata,2021-07-25,missing,0,0
+North Dry Rocks,2022-08-11,Acropora cervicornis,2022-08-13,missing,0,0
+North Dry Rocks,2022-08-11,Acropora palmata,2022-08-13,missing,0,0
+North Dry Rocks,2023-08-01,Acropora cervicornis,2023-08-02,missing,0,0
+North Dry Rocks,2023-08-01,Acropora palmata,2023-08-02,missing,0,0
+North North Dry Rocks,2023-08-30,Orbicella faveolata,2023-09-05,missing,0,0
+North North Dry Rocks,2024-08-19,Eusmilia fastigiata,2024-08-25,missing,0,0
+North North Dry Rocks,2024-08-19,Montastraea cavernosa,2024-08-25,missing,0,0
+North North Dry Rocks,2024-08-19,Orbicella faveolata,2024-08-25,missing,0,0
+North North Dry Rocks,2025-08-09,Eusmilia fastigiata,2025-08-15,missing,0,2
+North North Dry Rocks,2025-08-09,Montastraea cavernosa,2025-08-15,missing,0,2
+North North Dry Rocks,2025-08-09,Orbicella faveolata,2025-08-15,missing,0,2
+Rainbow Reef,2020-08-03,Acropora cervicornis,2020-08-06,survey_no,0,1
+Rainbow Reef,2020-08-03,Orbicella faveolata,2020-08-10,survey_no,4,5
+Rainbow Reef,2020-09-02,Orbicella faveolata,2020-09-08,missing,0,1
+Sand Island,2023-08-01,Acropora palmata,2023-08-04,missing,0,2

@@ -1,0 +1,109 @@
+year,page,date,reef,origin,observed
+2020,8,08-05,North Dry Rocks,wild,APAL-
+2020,8,08-05,North Dry Rocks,outplant,APAL+ ACER+
+2020,8,08-05,Rainbow Reef,outplant,ACER-
+2020,8,08-05,Lirman Nursery,nursery,ACER-
+2020,8,08-06,Elbow Reef,wild,APAL+
+2020,8,08-06,Rainbow Reef,outplant,ACER+
+2020,8,08-06,Lirman Nursery,nursery,ACER+
+2020,8,08-07,Elbow Reef,wild,APAL+
+2020,8,08-07,Rainbow Reef,outplant,ACER+
+2020,8,08-07,Lirman Nursery,nursery,ACER+
+2020,8,08-08,Elbow Reef,wild,APAL-
+2020,8,08-08,North Dry Rocks,wild,APAL-
+2020,8,08-08,North Dry Rocks,outplant,APAL- ACER+
+2020,8,08-09,Horseshoe Reef,wild,APAL- ACER- OFAV+ PSTR+ MCAV+
+2020,8,08-09,Rainbow Reef,wild,OFAV-
+2020,8,08-09,Bill Baggs,wild,CNAT- PCLI- PSTR-
+2020,8,08-10,Rainbow Reef,wild,OFAV+
+2020,8,08-10,Bill Baggs,wild,CNAT- PCLI- PSTR-
+2020,8,08-11,Bill Baggs,wild,CNAT- PCLI- PSTR-
+2020,9,09-07,Emerald Reef,wild,MCAV+
+2020,9,09-07,Bill Baggs,wild,MCAV- CNAT- PCLI- PSTR-
+2020,9,09-08,Emerald Reef,wild,MCAV+
+2020,9,09-08,Rainbow Reef,wild,OFAV+
+2020,9,09-08,Bill Baggs,wild,MCAV- CNAT- PCLI- PSTR-
+2020,9,09-09,Emerald Reef,wild,MCAV+
+2020,9,09-09,Bill Baggs,wild,MCAV- CNAT- PCLI- PSTR-
+2020,9,09-10,Bill Baggs,wild,MCAV- CNAT- PCLI- PSTR-
+2020,9,09-10,McArthur Causeway,wild,CNAT-
+2021,5,07-25,North Dry Rocks,wild,APAL+
+2021,5,07-25,North Dry Rocks,outplant,APAL+ ACER+
+2021,5,07-26,Elbow Reef,wild,APAL-
+2021,5,07-26,Elbow Reef,outplant,APAL-
+2021,5,07-27,Elbow Reef,wild,APAL+
+2021,5,07-27,Elbow Reef,outplant,APAL+
+2021,5,07-28,Elbow Reef,wild,APAL+
+2021,5,07-28,Elbow Reef,outplant,APAL+
+2021,5,08-28,Horseshoe Reef,wild,OFAV+
+2021,5,08-29,Horseshoe Reef,wild,OFAV+ MCAV+
+2021,5,08-31,DLAB Patch,wild,PSTR- SSID- EFAS- CNAT-
+2022,8,04-26,DLAB Patch,wild,DLAB+
+2022,8,07-15,North Dry Rocks,wild,APAL-
+2022,8,07-15,North Dry Rocks,outplant,APAL- ACER-
+2022,8,07-16,North Dry Rocks,wild,APAL-
+2022,8,07-16,North Dry Rocks,outplant,APAL- ACER-
+2022,8,08-13,North Dry Rocks,wild,APAL+
+2022,8,08-13,North Dry Rocks,outplant,APAL+ ACER+
+2022,8,08-14,North Dry Rocks,wild,APAL+
+2022,8,08-14,North Dry Rocks,outplant,APAL+ ACER+
+2022,8,08-17,Horseshoe Reef,wild,OFAV+ MCAV+
+2022,8,09-16,DLAB Patch,wild,OFAV- MCAV- PSTR-
+2022,8,09-17,DLAB Patch,wild,OFAV- MCAV- PSTR-
+2023,10,04-16,DLAB Patch,wild,DLAB+
+2023,10,04-17,DLAB Patch,wild,DLAB-
+2023,10,05-15,DLAB Patch,wild,DLAB+
+2023,10,05-16,DLAB Patch,wild,DLAB-
+2023,10,05-17,DLAB Patch,wild,DLAB-
+2023,10,08-02,North Dry Rocks,wild,APAL+
+2023,10,08-02,North Dry Rocks,outplant,APAL+ ACER+
+2023,10,08-03,North Dry Rocks,wild,APAL+
+2023,10,08-03,North Dry Rocks,outplant,APAL+ ACER+
+2023,10,08-04,Sand Island,outplant,APAL+
+2023,10,08-05,Elbow Reef,wild,APAL+
+2023,10,08-05,Elbow Reef,outplant,APAL-
+2023,10,08-07,Horseshoe Reef,wild,OFAV+ MCAV+ PSTR-
+2023,10,08-08,Horseshoe Reef,wild,OFAV+ MCAV-
+2023,10,09-05,North North Dry Rocks,wild,OFAV+ MCAV-
+2024,11,04-04,DLAB Patch,wild,DLAB-
+2024,11,04-04,Braintown Reef,wild,DLAB-
+2024,11,04-05,DLAB Patch,wild,DLAB-
+2024,11,04-05,Braintown Reef,wild,DLAB-
+2024,11,05-02,DLAB Patch,wild,DLAB-
+2024,11,05-02,Braintown Reef,wild,DLAB-
+2024,11,05-03,DLAB Patch,wild,DLAB+
+2024,11,05-03,Braintown Reef,wild,DLAB+
+2024,11,05-04,Braintown Reef,wild,DLAB-
+2024,11,07-22,Elbow Reef,wild,APAL-
+2024,11,07-22,Elbow Reef,outplant,APAL+
+2024,11,07-25,Elbow Reef,wild,APAL-
+2024,11,07-25,Elbow Reef,outplant,APAL-
+2024,11,07-26,Elbow Reef,wild,APAL+
+2024,11,07-26,Elbow Reef,outplant,APAL+
+2024,11,07-27,Elbow Reef,wild,APAL+
+2024,11,07-27,Elbow Reef,outplant,APAL+
+2024,11,08-21,Reef Renewal,nursery,APAL- ACER+
+2024,11,08-22,Elbow Reef,wild,APAL-
+2024,11,08-22,Elbow Reef,outplant,APAL-
+2024,11,08-24,Elbow Reef,wild,APAL-
+2024,11,08-24,Elbow Reef,outplant,APAL-
+2024,11,08-25,North North Dry Rocks,wild,OFAV+ MCAV+ PSTR- EFAS+
+2025,11,04-21,DLAB Patch,wild,DLAB-
+2025,11,04-21,Braintown Reef,wild,DLAB-
+2025,11,04-22,DLAB Patch,wild,DLAB-
+2025,11,04-22,Braintown Reef,wild,DLAB-
+2025,11,05-21,DLAB Patch,wild,DLAB-
+2025,11,05-22,DLAB Patch,wild,DLAB+
+2025,11,05-23,DLAB Patch,wild,DLAB-
+2025,11,08-10,Elbow Reef,wild,APAL-
+2025,11,08-10,Elbow Reef,outplant,APAL-
+2025,11,08-11,Elbow Reef,wild,APAL-
+2025,11,08-11,Elbow Reef,outplant,APAL-
+2025,11,08-12,Elbow Reef,wild,APAL-
+2025,11,08-12,Elbow Reef,outplant,APAL-
+2025,11,08-13,Elbow Reef,wild,APAL+
+2025,11,08-13,Elbow Reef,outplant,APAL+
+2025,11,08-14,Elbow Reef,wild,APAL+
+2025,11,08-14,Elbow Reef,outplant,APAL+
+2025,11,08-15,North North Dry Rocks,wild,OFAV+ MCAV+ EFAS+
+2025,11,09-13,Braintown Reef,wild,CNAT- MCAV- PSTR-
