@@ -1,0 +1,220 @@
+{
+  "upstream": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+  "versions": {
+    "python": "3.13.15",
+    "platform": "darwin",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "cairo": "1.18.6",
+    "pycairo": "1.29.2",
+    "av": "19.0.2"
+  },
+  "size": [
+    1920,
+    1080,
+    30
+  ],
+  "frames": 4037,
+  "baseline_s": [
+    98.54972204199294,
+    98.85091183293844,
+    98.8675644560135
+  ],
+  "candidate_s": [
+    31.750447625061497,
+    32.20419504097663,
+    31.458042084996123
+  ],
+  "speedup": 3.113370652290039,
+  "scenes": {
+    "SquareToCircle": {
+      "frames": 90,
+      "timing": [
+        "30/1",
+        "3"
+      ],
+      "raw_digest": "f546cec45d2ef554825b082b46cd5d8bbb929cd9a52ed3f328b0b6e86bc81fe1",
+      "decoded_digest": "f00ef9f4e52586569833904d16e34101d33ad0824a75aad22ee328c831dc8b79",
+      "packet_digest": "a904ef6c78cf109fb92067f1d79d9445b0031a2abcb35d786f84566ee7f1c69d",
+      "base_s": [
+        0.25095245899865404,
+        0.2483804160146974,
+        0.252922874991782
+      ],
+      "candidate_s": [
+        0.2497686249553226,
+        0.2512176249874756,
+        0.2525396660203114
+      ],
+      "speedup": 0.9989444769695807
+    },
+    "WarpSquare": {
+      "frames": 120,
+      "timing": [
+        "30/1",
+        "4"
+      ],
+      "raw_digest": "505b2aacab91d304b02c3581c0f074d711e4c4c81f7e635ee3bd0f880dadc389",
+      "decoded_digest": "51460b981f03af5d5e3b8f11f5132e204b59960a01a8ab065b2105860f152fc4",
+      "packet_digest": "3a085a83b3c63a6cfae6aea3727275f9dbc4928d0878415818c95f74d8746cd6",
+      "base_s": [
+        0.27279520797310397,
+        0.272715208993759,
+        0.2740551249589771
+      ],
+      "candidate_s": [
+        0.27383029204793274,
+        0.27398991701193154,
+        0.2765296249999665
+      ],
+      "speedup": 0.9956395875736714
+    },
+    "MovingDots": {
+      "frames": 90,
+      "timing": [
+        "30/1",
+        "3"
+      ],
+      "raw_digest": "05ef5bfe128a80e3bc82271cfd4061256f7ff60848ca8c108df95d53f271dc73",
+      "decoded_digest": "96c0a936af85090649b3af5a1a074b1bcb621141877921d8e8ead861e9402111",
+      "packet_digest": "a5389f28c4da52dcc07e7b64e73619fe1ae5c47eb49d58c43915771c190159d1",
+      "base_s": [
+        0.1961652499740012,
+        0.19822483300231397,
+        0.1984420829685405
+      ],
+      "candidate_s": [
+        0.19679683301365003,
+        0.19650841696420684,
+        0.19699883402790874
+      ],
+      "speedup": 1.0072562142733512
+    },
+    "PointWithTrace": {
+      "frames": 180,
+      "timing": [
+        "30/1",
+        "6"
+      ],
+      "raw_digest": "39eca108d7f35a9774dde32144d8992ac428892f523ba07f72f1a955027f32ae",
+      "decoded_digest": "15fb1c2c8cfddf71d127f5dc992e470655c029563126262fcc7d8122a41c9132",
+      "packet_digest": "c91296279541eeed141ae805742a89f7a281b5cd964087f1d2daaa7be1f827e6",
+      "base_s": [
+        0.38275124999927357,
+        0.38395529199624434,
+        0.3849545410485007
+      ],
+      "candidate_s": [
+        0.37925462500425056,
+        0.38442645798204467,
+        0.3816221670131199
+      ],
+      "speedup": 1.0061137040371249
+    },
+    "FollowingGraphCamera": {
+      "frames": 90,
+      "timing": [
+        "30/1",
+        "3"
+      ],
+      "raw_digest": "83dcbae265bce7c8259906686a218e13754c317d256727f477ab799defd921df",
+      "decoded_digest": "060ffb85ce0cbf74ea35624038f0392d40a949a8366479e455a604b9f72ede70",
+      "packet_digest": "50569229829b02020ae5d3ea36a91c8d3cd12f002f49b43fa5bacdabb0f1809e",
+      "base_s": [
+        0.46130937500856817,
+        0.46343179198447615,
+        0.45994866598630324
+      ],
+      "candidate_s": [
+        0.37801858299644664,
+        0.37692570802755654,
+        0.3767962499987334
+      ],
+      "speedup": 1.2238734721030025
+    },
+    "ThreeDCameraRotation": {
+      "frames": 90,
+      "timing": [
+        "30/1",
+        "3"
+      ],
+      "raw_digest": "37c02261f6120b1854f239140d189f4b3d33746e8f93d2dfa55b0834580dd60f",
+      "decoded_digest": "4eaeddde706f31d8dea5b93d7fcc9f2254349dc892716bdd829cd8e61a454682",
+      "packet_digest": "513e54ef1777706bd903996292ba2eae3d205b5de954bd12c9c7f8b39b10316a",
+      "base_s": [
+        1.6153118329821154,
+        1.6391907499637455,
+        1.6276595000526868
+      ],
+      "candidate_s": [
+        0.5362548340344802,
+        0.5373274579760619,
+        0.5355713339522481
+      ],
+      "speedup": 3.035235109783703
+    },
+    "ThreeDCameraIllusionRotation": {
+      "frames": 48,
+      "timing": [
+        "30/1",
+        "8/5"
+      ],
+      "raw_digest": "13aec48ca11f831980c05213e9f494c1a24dcf3012a65e774d21fae768866083",
+      "decoded_digest": "598e8c852c4b69d023ed55e18a0a53be152c980257efc30d891b2571ca53e001",
+      "packet_digest": "1b9e9715cf523b9fd362f31f1e3110081f45fd6e2f813c28ded13bd5c0eae077",
+      "base_s": [
+        1.213669500022661,
+        1.234141291002743,
+        1.2200494580320083
+      ],
+      "candidate_s": [
+        0.37614462501369417,
+        0.3749764169915579,
+        0.381424541992601
+      ],
+      "speedup": 3.243564780402193
+    },
+    "RadiusOne": {
+      "frames": 1048,
+      "timing": [
+        "30/1",
+        "524/15"
+      ],
+      "raw_digest": "7645370a18e9138d1997ee7efcf2983cbf4af940d083959ef5acc8b2b9748c55",
+      "decoded_digest": "099c107a0c40249a43d54bae82e577b422b03c99165ed7f75cc4fb2ac09de7de",
+      "packet_digest": "d3492ee8935f681bf9a1cc46c94c06c7d86b9ff02fb497fa05b4325eccc07048",
+      "base_s": [
+        6.579402167000808,
+        6.5786340839695185,
+        6.5710967920022085
+      ],
+      "candidate_s": [
+        4.114072374999523,
+        4.184487499995157,
+        4.127633499971125
+      ],
+      "speedup": 1.593802861619264
+    },
+    "RadiusHalf": {
+      "frames": 2281,
+      "timing": [
+        "30/1",
+        "2281/30"
+      ],
+      "raw_digest": "ac477ce010bd76f490f366bd2ae8bad077bd6fbbed71476bbb6ddaa311e97338",
+      "decoded_digest": "ae97dd639a44c71acddad42eaac170270c300175cd031a8fc55f63c7d077ee7d",
+      "packet_digest": "df64a805e5faaa3ebde5cdf0c637cb690d6ec2c3e213d1d0f7c27de4917cae2b",
+      "base_s": [
+        87.57736500003375,
+        87.83223816601094,
+        87.87843541597249
+      ],
+      "candidate_s": [
+        25.246306832996197,
+        25.624335541040637,
+        24.92892616702011
+      ],
+      "speedup": 3.4790133363671525
+    }
+  }
+}

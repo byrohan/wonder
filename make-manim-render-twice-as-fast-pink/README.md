@@ -2,6 +2,8 @@
 
 The new fork rendered the nine frozen scenes **2.809× as fast** as Manim Community v0.22.1 on 18-core Apple Silicon. Median wall time fell from **27.949 s to 9.949 s** over five alternating pairs. Every one of the 2,020 raw and decoded frames matched, including timestamps and the encoded packets of the timed runs. The full fork test run passed 1,611 tests. [Timings and frame digests](results/new-primary.json) · [Pinned renderer code](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
 
+The same nine scenes at **1920×1080 and 30 fps** took 98.851 s on the release and 31.750 s on the fork, a **3.113×** speedup over three complete pairs. All 4,037 raw and decoded frames, timing and timed video packets matched. [1080p results](results/new-1080.json).
+
 The 15 supplementary examples informed the zoom-camera change. They measure the revised renderer on that known workload.
 
 **Workload composition matters.** RadiusHalf consumed 86.4% of the release's primary runtime. The other eight scenes together improved **1.914×**. Individual paired total speedups ranged from 2.785× to 2.871×.
