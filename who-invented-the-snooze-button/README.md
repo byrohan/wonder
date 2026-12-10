@@ -69,3 +69,30 @@ The two title searches returned 461 distinct shelfmarks together. The following 
 | [Louis-Ambroise-Antonin Petit, November 27, 1888, no. 194367](https://archives.inpi.fr/brevets?detail=691756) | Leaf 3 describes recurring rings at regular intervals from the time set, with five minutes as an example. The sleeper's intervention ends the sequence. |
 
 These manuscripts document timed repeat alarms in the nineteenth century. A short repeat interval, a silence control and the word *répétition* can all be present even when the clock starts its next interval automatically.
+
+### Contemporary ads and patent notices
+
+`period_pages.py` additionally requires [pypdf](https://pypi.org/project/pypdf/). It saves the original PDFs by filename and reports one-based PDF pages. The complete three-volume *Keystone* search downloads about 2 GB. The dated ad links below can also be opened directly.
+
+```sh
+python3 period_pages.py jan --page 49 --pattern 'alternately for 15'
+python3 period_pages.py apr --page 407 --pattern '855,775'
+python3 period_pages.py jan apr nov --pattern 'tra[uon]tt?ma[nm]|87[1il][,. ]*9[0o][0o]'
+python3 period_pages.py ingham --page 3
+```
+
+- Western Clock Manufacturing Company’s ad for the **Alternating**, at printed p. 88 (PDF p. 49), specifies a 20-second interval over a total run of 15 minutes. The company also advertised this schedule in September 1906. Its 1907 catalog lists a separate shutoff. The period evidence establishes a commercial automatic alarm before Trautman filed and distinguishes its two time values from a 20-minute nap. The ad carries a patent-pending notice without a number. [January 1907 ad](https://pubs.nawcc.org/images/stories/Keystone/Full_PDFs/Vol28_Jan-Mar1907.pdf#page=49) · [September 1906 ad](https://clockhistory.com/0/document-1614-1.html) · [1907 catalog, p. 17](https://clockhistory.com/0/document-5491-1.html)
+- The same trade journal later reported William S. Hawthorne’s repeating alarm patent 855775, assigned to Western Clock Manufacturing Company. This identifies an independent contemporary inventor and shows that the journal covered competing mechanisms. The ad does not establish a patent-to-model match. Searching all three parts of the journal's 1907 volume 28 yielded zero text matches for the Trautman surname variants or patent number, across 333, 833 and 260 PDF pages respectively. OCR quality and the publication window limit this negative result. [Patent column, PDF p. 407](https://pubs.nawcc.org/images/stories/Keystone/Full_PDFs/Vol28_Apr-Oct1907.pdf#page=407) · [Hawthorne patent](https://patents.google.com/patent/US855775A/en)
+- A July 27, 1950 *Ingham County News* photograph and caption describe GE's **Repeater** as waking the owner at the same time every morning. The photograph is on p. 3, below the county fair item, under “Well Timed.” The August 1950 *Radio & Television Retailing* announcement prices the Repeater at $7.95. These are dated commercial records for a GE alarm whose distinguishing feature was its daily reset. [July newspaper photograph](https://www.cadl.org/lhonline/ICN1950-07-27.pdf#page=3) · [August trade notice](https://www.worldradiohistory.com/Archive-Radio-Retailing/50s/Radio-Retailing-1950-08.pdf#page=64)
+- Herman D. Parks filed GE's twenty-four-hour alarm patent in 1949. John R. Gummersall Sr.'s 1953 application names Parks's patent as the type of electric clock to which he adds his auxiliary, manually rotated short-delay control. The 1957 GE application by Robert L. Boyles and William C. Wingler names Gummersall. This documents what the inventors cited. Neither a license from Gummersall nor the individual designer of model 7H241 has been verified in those sources. [Parks](https://patents.google.com/patent/US2583794A/en) · [Gummersall](https://patents.google.com/patent/US2702450A/en) · [Boyles and Wingler](https://patents.google.com/patent/US2946182A/en)
+
+### Push-button stops and the length of Trautman's delay
+
+```sh
+python3 french_scans.py 804822 4 5 --size 2400
+python3 french_scans.py 816818 3 4 5 --size 2400
+python3 period_pages.py trautman --page 3
+```
+
+- Adolf Hummel's 1899 French application 291604, leaf 5, combines a once-daily cam with a self-clearing alarm stop and includes push-button variants. A January 4, 1900 German trade report describes his commercially offered *Universal-Wecker* in the same terms. It names the Hamburg-Amerikanische Uhrenfabrik of Schramberg as the seller. The report gives no patent number. In February 1900 that company itself filed French application 297050 for an instantaneous, one-handed vertical-pressure stop. Its leaf 5 expressly requires returning the lever to its original position by hand for a new alarm. The company's patent and Hummel's application describe different reset operations. [Hummel application](https://archives.inpi.fr/brevets?detail=804822) · [Trade report](https://epilog.de/universal-wecker.verkehrszeitung-und-industrielle-rundschau.1900) · [Company application](https://archives.inpi.fr/brevets?detail=816818)
+- On the first and second drawing sheets of Trautman's patent, compare ratchet 11 on arbor 12 with pawl 13 on the freely pivoting lever 8. The specification gives the release condition as the lever clearing the escapement arm. Converting a guessed tooth count into minutes would additionally require that angular travel and the arbor's rotation period. An hourly arbor would take ten seconds per degree. The patent supplies no dimension for the required angle. [Original specification and drawings](https://patentimages.storage.googleapis.com/b3/63/83/420ca66ebf700f/US871900.pdf)
