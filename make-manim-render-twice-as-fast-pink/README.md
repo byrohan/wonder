@@ -75,6 +75,8 @@ The same independent checker separately rendered the release and R6 and obtained
 
 ## Further comparisons
 
+3 alternating pairs against the prior R6 fork gave 10.092 s to 9.865 s, 1.023× incremental speedup. All 2,020 frames and timed packet digests matched. Isolated Mobject.update microbenchmarks (30,000 calls per form, five fresh-process pairs): plain one-argument functions 9.59×, plain dt functions 11.32×, bound methods 0.987×, partials 0.997×, decorated functions 0.976×. This direct comparison separates additions from the larger gains inherited from R6. [Direct renderer comparison](results/incremental.json) · [Updater trials](results/updater.json).
+
 The renderer revision was frozen before choosing the additional PNG workload. Its rule includes every `:save_last_frame:` gallery example in the release documentation whose name appears in neither movie suite. The ten scenes keep their native still-image output. The checker compares each raw camera image with the RGBA pixels decoded from its PNG. Each timed output must match the verified digest.
 
 ```sh
