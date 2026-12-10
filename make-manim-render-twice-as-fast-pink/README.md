@@ -75,11 +75,12 @@ The same independent checker separately rendered the release and R6 and obtained
 
 ## Further comparisons
 
-For upstream review, the image transform change is available on a [standalone branch](https://github.com/byrohan/manim/tree/773158957787fb491a64ab3d2ca0bbb79a8fa2e0) based directly on v0.22.1. Its full production diff adds 12 lines and removes 16 in one camera method. With that change alone the zoom example improved **4.335×**, from 16.594 s to 3.828 s in 3 alternating pairs. All 180 frames matched and its 13 viewport regression tests passed. [Standalone results](results/viewport-only.json).
+For upstream review, the image transform change is available on a [standalone branch](https://github.com/byrohan/manim/tree/773158957787fb491a64ab3d2ca0bbb79a8fa2e0) based directly on v0.22.1. Its full production diff adds 12 lines and removes 16 in one camera method. With that change alone the zoom example improved **4.335×**, from 16.594 s to 3.828 s in 3 alternating pairs. All 180 frames matched and its 13 viewport regression tests passed. A second seed with 2,048 generated cases also matched all 6,144 camera buffers, including alpha and in-place edits. [Standalone timings](results/viewport-only.json) · [Stress evidence](results/viewport-stress.json).
 
 ```sh
 git -C upstream fetch --depth 1 https://github.com/byrohan/manim.git 773158957787fb491a64ab3d2ca0bbb79a8fa2e0 && git -C upstream worktree add --detach ../viewport-only 773158957787fb491a64ab3d2ca0bbb79a8fa2e0
 python compare.py upstream viewport-only runs/viewport --rounds 3 --scenes MovingZoomedSceneAround
+python image_cases.py upstream viewport-only viewport-stress.json --cases 2048 --seed 20261209
 ```
 
 3 alternating pairs against the prior R6 fork gave 10.092 s to 9.865 s, 1.023× incremental speedup. All 2,020 frames and timed packet digests matched. Isolated Mobject.update microbenchmarks (30,000 calls per form, five fresh-process pairs): plain one-argument functions 9.59×, plain dt functions 11.32×, bound methods 0.987×, partials 0.997×, decorated functions 0.976×. This direct comparison separates additions from the larger gains inherited from R6. [Direct renderer comparison](results/incremental.json) · [Updater trials](results/updater.json).
