@@ -1,0 +1,53 @@
+{
+  "upstream": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+  "baseline_revision": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+  "versions": {
+    "python": "3.13.15",
+    "platform": "darwin",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "cairo": "1.18.6",
+    "pycairo": "1.29.2",
+    "av": "19.0.2"
+  },
+  "size": [
+    854,
+    480,
+    15
+  ],
+  "frames": 180,
+  "baseline_s": [
+    16.80851195799187,
+    16.5925990830292,
+    16.594060292001814
+  ],
+  "candidate_s": [
+    3.8276424999930896,
+    3.827711707970593,
+    3.819669042015448
+  ],
+  "speedup": 4.33532136087207,
+  "scenes": {
+    "MovingZoomedSceneAround": {
+      "frames": 180,
+      "timing": [
+        "15/1",
+        "12"
+      ],
+      "raw_digest": "5abb43abc73d72fe44de56526a80854f4b992c548007e0962a23bd7ea6fd94a9",
+      "decoded_digest": "541be8d6ca989a72dd8ceb4d4d2875eac6de8dc3bb6b32ead1e5b96417a357f7",
+      "packet_digest": "899134cd60c83d5d2aab840a7f881344685750171a5b4202d9d568dc37282de7",
+      "base_s": [
+        16.80851195799187,
+        16.5925990830292,
+        16.594060292001814
+      ],
+      "candidate_s": [
+        3.8276424999930896,
+        3.827711707970593,
+        3.819669042015448
+      ],
+      "speedup": 4.33532136087207
+    }
+  }
+}
