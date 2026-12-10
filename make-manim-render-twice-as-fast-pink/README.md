@@ -2,6 +2,8 @@
 
 The new fork rendered the nine frozen scenes **2.809× as fast** as Manim Community v0.22.1 on 18-core Apple Silicon. Median wall time fell from **27.949 s to 9.949 s** over five alternating pairs. Every one of the 2,020 raw and decoded frames matched, including timestamps and the encoded packets of the timed runs. The full fork test run passed 1,611 tests. [Timings and frame digests](results/new-primary.json) · [Pinned renderer code](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
 
+The 15 supplementary examples informed the zoom-camera change. They measure the revised renderer on that known workload.
+
 **Workload composition matters.** RadiusHalf consumed 86.4% of the release's primary runtime. The other eight scenes together improved **1.914×**. Individual paired total speedups ranged from 2.785× to 2.871×.
 
 The 15 additional release examples improved **2.499×** in three alternating pairs, from 27.871 s to 11.151 s. All 1,952 frames matched. The zoom scene fell from 16.874 s to 3.841 s. Removing that scene leaves 1.506× on the other 14. [Supplementary timings and digests](results/new-holdout.json).
@@ -64,6 +66,8 @@ I found a separate regression in R6. When a user calls Cairo's `push_group()`, d
 - A second checker sampled the raw frames earlier, at CairoRenderer.add_frame, and used an external FFmpeg 9.1 decoder. All 2,020 primary and 1,952 supplementary frames, including repeated frames and decoded timing records, agreed between release and the new code. [Nine scenes](results/new-audit-primary.json) · [15 scenes](results/new-audit-holdout.json).
 - The zoom example issued 327 RGBA perspective transforms on each build. Clipping reduced their total output from 709,351,532 to 139,982,212 pixels (80.3%). The largest transform fell from 15.67 million to 3.68 million pixels. The encoded movie packets matched. Run `python warp_work.py upstream candidate warp-work.json`. [Counts](results/warp-work.json).
 - The full revision IDs, dependency versions, architecture and FFmpeg build are in the [environment record](results/environment.json).
+
+The same independent checker separately rendered the release and R6 and obtained the same 3,972-frame records. The zoom scene also matched through both renderers and the external decoder at 1280×720, 30 fps, across 360 frames. [R6 primary](results/prior-audit-primary.json) · [R6 additional](results/prior-audit-holdout.json) · [720p zoom](results/zoom-720.json).
 
 ## Reproduce
 

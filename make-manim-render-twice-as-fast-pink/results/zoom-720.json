@@ -1,0 +1,20 @@
+{
+  "group": "zoom",
+  "size": [
+    1280,
+    720,
+    30
+  ],
+  "scenes": {
+    "MovingZoomedSceneAround": {
+      "frames": 360,
+      "rgba": "fe6b482a79b083718151089284bd0dfaa55d07ee8285236af65ba824a7a575da",
+      "decoded_rgb_and_timing": "5e026adbf49f9805602f78d204caf6dcbc771054014254c05d0527892119553d",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,      512,  2764800, 5a5ea7ca5afff022204639c3f5676d4bc9838e82fbbd7ff6a671c51f25c7e555",
+      "last_record": "0,     183808,     183808,      512,  2764800, 3df2dc815c2ccc5f42ab036f59144daf8903df4c158d54921f31ade7e2c685a1"
+    }
+  },
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "frames": 360
+}

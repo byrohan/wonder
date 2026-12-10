@@ -1,0 +1,132 @@
+{
+  "group": "holdout",
+  "size": [
+    854,
+    480,
+    15
+  ],
+  "scenes": {
+    "OpeningManim": {
+      "frames": 225,
+      "rgba": "49efce169f302fcbc8b6c5a92f420aae0dbd1902a8daceea8317eae83bdb884f",
+      "decoded_rgb_and_timing": "acf0ce66bd7fa7bff1499f88895feb54b1f1d822c565006263585c3f6c93d3ce",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef",
+      "last_record": "0,     229376,     229376,     1024,  1229760, cc2377ad54edc215b38ec3bf5b053d778909e7af06084ae7a408f0bd20d008b2"
+    },
+    "WriteStuff": {
+      "frames": 60,
+      "rgba": "4ccbef3b5d858437190e95be97b5b69f30399ad294895087a296715435c45e50",
+      "decoded_rgb_and_timing": "5cd21523fb7b68e170e5b1dd0a7135f77712d5a17019f9d49d2bddc3686e4ca1",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef",
+      "last_record": "0,      60416,      60416,     1024,  1229760, 0db3b1b4583199d7971f2bc1a087010397908f556e5a9324af40cbc297039735"
+    },
+    "UpdatersExample": {
+      "frames": 90,
+      "rgba": "73ce58989ce4a7e58219fa14486757625b6db3f239efd1d1f74761396e3b585a",
+      "decoded_rgb_and_timing": "904f2064a50065e47522f7c5d1f344e87933be9170232b89e541ddfaa17f973b",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, b825f0322228b34ac45a43f6c7a40b786e0df058f11c6e66aa52e958920ecb47",
+      "last_record": "0,      91136,      91136,     1024,  1229760, 062adbc89f1f89772e4ab22e8b64a92a6469a3798e7a17c0b42086fe3831bcdf"
+    },
+    "SpiralInExample": {
+      "frames": 45,
+      "rgba": "a6f26a72dc1809dab6fdf2ce30a70612fceacda02afb6e2b7d400c2fec92d810",
+      "decoded_rgb_and_timing": "60884a665a8b9edfc1b36ec4045a7cbb325c391712a62421d72149ad8d641855",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef",
+      "last_record": "0,      45056,      45056,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef"
+    },
+    "PointMovingOnShapes": {
+      "frames": 98,
+      "rgba": "5d8d0d77a2fa52771834f0b3b27855ebdf291594bf5e265d1d73dbdacdc9b7bc",
+      "decoded_rgb_and_timing": "bc7a4d4a4e2d23032ffebf07c03cfb6545dab8d6ec14a3bb79ede5167240c4c7",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, c92aad981f8d1391a00b44d4fe4808fd6597a84da34d409666836f3dc9df0320",
+      "last_record": "0,      99328,      99328,     1024,  1229760, 53060b1a631ce23adc537dd5d27e45de095ea351976be4d6907dacf536c380b0"
+    },
+    "MovingAround": {
+      "frames": 60,
+      "rgba": "cacc8637e6787069f4fd4fd2b3e454ad5376b53751c2f70ccf458e158781ed8d",
+      "decoded_rgb_and_timing": "02a9db305ca4654728e9dbca5914c1453fe681eb8ea240fada332a5cbaa638a8",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, cfdc8b8004d7807695a1a09df6151d8ebfe3ede63c8b97284d95ed2b6ea11222",
+      "last_record": "0,      60416,      60416,     1024,  1229760, a730c05099062e0b99be95bbc9840dfad336bd512a7f7a0ca5751f8fc28ead83"
+    },
+    "MovingAngle": {
+      "frames": 68,
+      "rgba": "ef17dc1ba9de4cbc20527fa52c7c88b921bb906def50559ac59094607b016aea",
+      "decoded_rgb_and_timing": "157adddc9c664b31d3b8dcf00b2fe12b9b311c76845c225ced80636b4a55b3d9",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 33cea3af3a8e14d0a7a191d07004dfdd7256551eaa811bd0c94ee161c0195aa8",
+      "last_record": "0,      68608,      68608,     1024,  1229760, 001888e73abf757655a66eb0e6f8d0dcb5871ce9124597f8f05b56079bc9d060"
+    },
+    "MovingGroupToDestination": {
+      "frames": 22,
+      "rgba": "2ab472cae3953a62c5a0074397e9e0673836239dbc3c9cdf3ac5a7e44915ba9a",
+      "decoded_rgb_and_timing": "19f2b1d9a94389c1dacd21c3327d490ee4c1f1cb7c1ae5a8eba7e0fde570ee42",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 215e01ef41456b5fac007c13efac909e23218bab05c860ce381810bbc26b9ba2",
+      "last_record": "0,      21504,      21504,     1024,  1229760, cf777c4cd2277cb54846320de5c47788836c00ea54ed1be9e0942dca34313236"
+    },
+    "MovingFrameBox": {
+      "frames": 90,
+      "rgba": "35be36a63dc9d15b590cacf0317e970321f1c2d4c14b93959005c2109880d28a",
+      "decoded_rgb_and_timing": "ddfcd06a153c0f187e6fcd9da293920a6472293209623db6821b904ac6d2fcd9",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 78acea98451f234c639c160c816dfefc5efad4c7c5a388b88e07344a01b95cef",
+      "last_record": "0,      91136,      91136,     1024,  1229760, 99c26ca8915546771bce4dcdb9e52c4291dcb64719bfbcc27f7a8639f55d6c52"
+    },
+    "RotationUpdater": {
+      "frames": 67,
+      "rgba": "2d021e907729ce490db68a70c537504f5272fba78491115d09d9dc0db32ad095",
+      "decoded_rgb_and_timing": "c2f77c5250bfc2766413fb899e784e32d1bdb98f7e75f60f6062b285ca9d4281",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 706bbedf8ffff076da830c02999792ef76f165730bc1ddc69a512385b7bde353",
+      "last_record": "0,      67584,      67584,     1024,  1229760, 38571386c0123681a6bceed5e906eee0212e9cbe37272b41e8d23fdaa4952e2b"
+    },
+    "ArgMinExample": {
+      "frames": 30,
+      "rgba": "1af8bdbd47bfe6e510a331984c8c550c50d6d8b228eaa36f65aae53b2ce54ae4",
+      "decoded_rgb_and_timing": "d1a63cdbc839bb7a3326f5af231ecda61f685af3a4effd594d7fb3ab0a6a323d",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, ef5e8c3a90e7d06befc475d1b91cddde89b410383cbc0f3b811d84df578d8a85",
+      "last_record": "0,      29696,      29696,     1024,  1229760, e2a42a6ecbacd8f8a30a25a2838aff597dc8333b6ec27dce718d3877c9400313"
+    },
+    "PolygonOnAxes": {
+      "frames": 60,
+      "rgba": "a7e270d2ce6797f6b5b6f97b8dc6e45da2c5c6033781f2b910dcea4bc075f98c",
+      "decoded_rgb_and_timing": "f3009342228f15795913a8d98df7bf5b73bc887b543425ed2babafd761180573",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 1bda573517b428b70b4bfb1820782b29afe66f92375280827913fc195d88653b",
+      "last_record": "0,      60416,      60416,     1024,  1229760, 1fee114192ff16b28ab430d8d5b8316ef2b89284dfcf0039dbc6699452d78a8b"
+    },
+    "MovingZoomedSceneAround": {
+      "frames": 180,
+      "rgba": "e385ffa25adca08778156561cde61240488081a2b41d301fbb1939f49c00cc58",
+      "decoded_rgb_and_timing": "44578bfb891e63271e4243535377ca74adbe7e46c81512b362b618bc69ffb294",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, c9b7c959666a14231752367627c1b4f364e1c5a8371629b77e2a91ded5dd7cbd",
+      "last_record": "0,     183296,     183296,     1024,  1229760, f8257c19450b0c0c749c362fdc094ab0c4a7add623f2579d166d268cac7d3428"
+    },
+    "SineCurveUnitCircle": {
+      "frames": 143,
+      "rgba": "e8d51ba6314b784d80cbfc6832528e35b90334a6cae26291149e62c21db6f83a",
+      "decoded_rgb_and_timing": "82e7caa203b26dbd74c3d5923d79f0da3eee829b8379122b2da48214236fe946",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 44378e6f0839d791cc9075b5e435b2b1a62b5e339e58263fa46872546afee909",
+      "last_record": "0,     145403,     145403,     1024,  1229760, c220bd14cc4af802d2a7b7cbbda2ffb10c1388e770d4c30b4fda8c98f9f6e456"
+    },
+    "RadiusThreeFourths": {
+      "frames": 714,
+      "rgba": "0e2e8c02138ca5bc5b68b8733f59a83a404d583465b7b9c4fa3219bb6a7851b0",
+      "decoded_rgb_and_timing": "74f5e9e5131f55d6b401b35967fa5c6f96b103ca641c7896013fb2a927d5f953",
+      "time_base": "#tb 0: 1/15360",
+      "first_record": "0,          0,          0,     1024,  1229760, 29cc5686e324f8bdeb604f752437de15ae88e994ca816d2c6f2d1b225a2dacd6",
+      "last_record": "0,     730112,     730112,     1024,  1229760, f1968dfd446a0472a105431ca5f9211d9fb8bd37df1dbd63c89e34de2c2994d6"
+    }
+  },
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "frames": 1952
+}
