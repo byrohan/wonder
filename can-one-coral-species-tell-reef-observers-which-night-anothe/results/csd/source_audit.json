@@ -1,0 +1,17 @@
+{
+  "astronomical_minus_catalog_days": {
+    "0": 6176,
+    "1": 2
+  },
+  "counts": {
+    "astronomy_disagrees_in_situ_verified": 2,
+    "explicitly_indirect": 6,
+    "in_situ": 3569,
+    "in_situ_verified_binomial": 3324,
+    "known_release": 2463,
+    "known_release_and_time": 2002,
+    "raw_multispecies_multinight_site_calendar_months": 167,
+    "source_records": 6178,
+    "uncertain_taxon_in_situ": 245
+  }
+}

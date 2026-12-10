@@ -1,0 +1,2026 @@
+site_id,country,site,subsite,hemisphere,season,moon,species,night,phase,obs_ids,reference_ids
+1,American Samoa,Faga’alu,na,S,1988,1988-10-24,Porites cylindrica,1988-10-27,3,1,69
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Acropora muricata,1995-11-10,4,3,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Lobophyllia hemprichii,1995-11-12,6,8,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Merulina ampliata,1995-11-11,5,4,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Merulina ampliata,1995-11-12,6,9,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Montipora grisea,1995-11-11,5,5,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Montipora turgescens,1995-11-11,5,6,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Oxypora lacera,1995-11-11,5,7,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Oxypora lacera,1995-11-12,6,10,97
+1,American Samoa,Faga’alu,na,S,1995,1995-11-06,Porites cylindrica,1995-11-09,3,2,97
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1982,1982-12-01,Acropora gemmifera,1982-12-06,5,11,132
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1982,1982-12-01,Acropora humilis,1982-12-06,5,12,132
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1982,1982-12-01,Acropora loripes,1982-12-06,5,13,132
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1982,1982-12-01,Acropora nasuta,1982-12-06,5,14,132
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1983,1983-11-20,Goniastrea edwardsi,1983-11-25,5,19,3
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1983,1983-11-20,Goniastrea stelligera,1983-11-25,5,20,3
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1983,1983-11-20,Lobophyllia radians,1983-11-25,5,21,3
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1983,1983-11-20,Mycedium elephantotus,1983-11-25,5,22,3
+2,Australia,Big Broadhurst Reef,Big Broadhurst_1,S,1983,1983-11-20,Mycedium elephantotus,1983-11-26,6,46,3
+3,Australia,Big Broadhurst Reef,Big Broadhurst_2,S,1982,1982-12-01,Acropora gemmifera,1982-12-06,5,52,49
+3,Australia,Big Broadhurst Reef,Big Broadhurst_2,S,1982,1982-12-01,Acropora humilis,1982-12-06,5,53,49
+3,Australia,Big Broadhurst Reef,Big Broadhurst_2,S,1982,1982-12-01,Acropora loripes,1982-12-06,5,54,49
+3,Australia,Big Broadhurst Reef,Big Broadhurst_2,S,1982,1982-12-01,Acropora nasuta,1982-12-06,5,55,49
+4,Australia,Big Broadhurst Reef,Big Broadhurst_3,S,1987,1987-12-05,Acropora hyacinthus,1987-12-10,5,56,136
+4,Australia,Big Broadhurst Reef,Big Broadhurst_3,S,1987,1987-12-05,Acropora hyacinthus,1987-12-11,6,58,136
+4,Australia,Big Broadhurst Reef,Big Broadhurst_3,S,1987,1987-12-05,Acropora monticulosa,1987-12-10,5,57,136
+4,Australia,Big Broadhurst Reef,Big Broadhurst_3,S,1987,1987-12-05,Acropora monticulosa,1987-12-11,6,59,136
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora aculeus,1983-11-25,5,60,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora aculeus,1983-11-26,6,67,132
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora cerealis,1983-11-26,6,68,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora gemmifera,1983-11-26,6,69,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora grandis,1983-11-25,5,61,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora humilis,1983-11-26,6,70,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora hyacinthus,1983-11-26,6,71,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora intermedia,1983-11-25,5,62,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora intermedia,1983-11-26,6,72,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora millepora,1983-11-26,6,73,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora muricata,1983-11-26,6,74,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora nasuta,1983-11-26,6,75,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora secale,1983-11-26,6,76,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora selago,1983-11-26,6,77,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Acropora valida,1983-11-26,6,78,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Cyphastrea chalcidicum,1983-11-25,5,63,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Goniastrea pectinata,1983-11-25,5,64,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Merulina ampliata,1983-11-25,5,65,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Merulina ampliata,1983-11-26,6,79,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Montipora turgescens,1983-11-26,6,80,3
+5,Australia,Bowden Reef,na,S,1983,1983-11-20,Platygyra daedalea,1983-11-25,5,66,3
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora gemmifera,1986-11-20,4,85,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora hyacinthus,1986-11-19,3,81,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora hyacinthus,1986-11-20,4,86,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora millepora,1986-11-19,3,82,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora millepora,1986-11-20,4,87,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora muricata,1986-11-19,3,83,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora valida,1986-11-19,3,84,136
+6,Australia,Bowden Reef,SW Lagoon,S,1986,1986-11-16,Acropora valida,1986-11-20,4,88,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora humilis,1987-12-10,5,93,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora hyacinthus,1987-12-09,4,90,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora hyacinthus,1987-12-10,5,94,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora intermedia,1987-12-10,5,95,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora millepora,1987-12-09,4,91,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora millepora,1987-12-10,5,96,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora muricata,1987-12-09,4,92,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Acropora valida,1987-12-10,5,97,136
+6,Australia,Bowden Reef,SW Lagoon,S,1987,1987-12-05,Platygyra daedalea,1987-12-10,5,99,136
+9,Australia,Davies Reef,na,S,1990,1990-12-02,Turbinaria stellulata,1990-12-06,4,122,4
+9,Australia,Davies Reef,na,S,1990,1990-12-02,Turbinaria stellulata,1990-12-07,5,123,4
+11,Australia,Fantome Island,na,S,1992,1992-11-10,Acropora millepora,1992-11-13,3,129,136
+12,Australia,Heron Island,Heron_1,S,2005,2005-11-16,Acropora millepora,2005-11-21,5,164,30
+12,Australia,Heron Island,Heron_1,S,2005,2005-11-16,Montipora digitata,2005-11-20,4,163,30
+19,Australia,Lizard Island,Lizard_2,S,2011,2011-11-11,Pocillopora meandrina,2011-11-11,0,382,115
+19,Australia,Lizard Island,Lizard_2,S,2011,2011-11-11,Pocillopora meandrina,2011-11-12,1,387,115
+20,Australia,Lizard Island,Trimodal,S,2011,2011-11-11,Pocillopora meandrina,2011-11-11,0,409,115
+23,Australia,Magnetic Island,Geoffrey Bay,S,1991,1992-03-19,Montipora digitata,1992-03-20,1,510,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Acropora valida,1993-11-02,3,558,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Favites pentagona,1993-11-05,6,597,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Galaxea fascicularis,1993-11-03,4,564|566|567,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Galaxea fascicularis,1993-11-04,5,575|576|577|578|579|580|581,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Galaxea fascicularis,1993-11-05,6,601|602|603,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Goniastrea favulus,1993-11-04,5,583,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Goniopora columna,1993-11-05,6,604,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Goniopora minor,1993-11-04,5,584,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Goniopora pandoraensis,1993-11-04,5,585,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Hydnophora pilosa,1993-11-05,6,605,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Lobophyllia hemprichii,1993-11-05,6,607|608,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora grisea,1993-11-04,5,587,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora hispida,1993-11-02,3,559,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora hispida,1993-11-03,4,568|569,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora hoffmeisteri,1993-11-04,5,588,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora informis,1993-11-02,3,560,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora spumosa,1993-11-02,3,561,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora spumosa,1993-11-04,5,589,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Montipora turtlensis,1993-11-03,4,571|572,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Oxypora lacera,1993-11-05,6,611,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Platygyra daedalea,1993-11-05,6,612,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Platygyra sinensis,1993-11-04,5,591,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Platygyra sinensis,1993-11-05,6,613,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1993,1993-10-30,Turbinaria mesenterina,1993-11-04,5,593|594|595|596,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1995,1995-11-07,Acropora millepora,1995-11-07,0,632,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1995,1995-11-07,Acropora pulchra,1995-11-07,0,633,136
+23,Australia,Magnetic Island,Geoffrey Bay,S,1995,1995-11-07,Acropora tenuis,1995-11-07,0,634,136
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora cytherea,1984-10-14,4,712,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora divaricata,1984-10-14,4,713,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora humilis,1984-10-14,4,714,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora hyacinthus,1984-10-13,3,709,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora hyacinthus,1984-10-14,4,715,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora hyacinthus,1984-10-15,5,729,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora intermedia,1984-10-14,4,716,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora microphthalma,1984-10-14,4,717,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora microphthalma,1984-10-16,6,745,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora millepora,1984-10-14,4,718,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora muricata,1984-10-14,4,719,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora pulchra,1984-10-14,4,720,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora pulchra,1984-10-18,8,775,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora solitaryensis,1984-10-15,5,730,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora tenuis,1984-10-14,4,721,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora tenuis,1984-10-16,6,746,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora tenuis,1984-10-17,7,767,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora valida,1984-10-14,4,722,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Acropora valida,1984-10-18,8,776,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Coelastrea aspera,1984-10-14,4,723,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Coelastrea aspera,1984-10-15,5,731,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Coelastrea aspera,1984-10-16,6,747,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Coelastrea aspera,1984-10-17,7,768,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Coelastrea palauensis,1984-10-16,6,748,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Cyphastrea chalcidicum,1984-10-16,6,749,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Cyphastrea microphthalma,1984-10-15,5,732,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Dipsastraea pallida,1984-10-14,4,724,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Dipsastraea pallida,1984-10-15,5,733,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Favites pentagona,1984-10-15,5,736,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Favites pentagona,1984-10-16,6,751,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Favites valenciennesi,1984-10-16,6,752,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Galaxea fascicularis,1984-10-14,4,725,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Galaxea fascicularis,1984-10-15,5,739,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Galaxea fascicularis,1984-10-16,6,754,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Goniastrea favulus,1984-10-14,4,726,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Lobophyllia hemprichii,1984-10-16,6,757,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Lobophyllia hemprichii,1984-10-17,7,770,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora aequituberculata,1984-10-15,5,742,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora aequituberculata,1984-10-16,6,758,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora digitata,1984-10-11,1,707,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora digitata,1984-10-12,2,708,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora digitata,1984-10-13,3,710,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora hispida,1984-10-14,4,727,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Montipora informis,1984-10-13,3,711,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Pectinia lactuca,1984-10-16,6,762,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Pectinia paeonia,1984-10-16,6,763,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Pectinia paeonia,1984-10-17,7,773,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Platygyra daedalea,1984-10-16,6,764,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Platygyra daedalea,1984-10-17,7,774,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Platygyra sinensis,1984-10-14,4,728,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Platygyra sinensis,1984-10-15,5,743,135
+25,Australia,Magnetic Island,Nelly Bay_1,S,1984,1984-10-10,Turbinaria frondens,1984-10-16,6,766,135
+26,Australia,Magnetic Island,Nelly Bay_2,S,1981,1981-11-12,Acropora humilis,1981-11-16,4,787,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1981,1981-11-12,Acropora millepora,1981-11-16,4,788,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1981,1981-11-12,Acropora muricata,1981-11-16,4,789,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1982,1982-11-01,Acropora hyacinthus,1982-11-06,5,798,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1982,1982-11-01,Acropora millepora,1982-11-06,5,799,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1982,1982-11-01,Acropora muricata,1982-11-06,5,800,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1982,1982-11-01,Acropora tenuis,1982-11-06,5,801,49
+26,Australia,Magnetic Island,Nelly Bay_2,S,1982,1982-11-01,Platygyra sinensis,1982-11-06,5,803,49
+27,Australia,Magnetic Island,Nelly Bay_3,S,1981,1981-10-13,Coelastrea aspera,1981-10-18,5,808,2
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora humilis,1983-10-25,3,815,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora hyacinthus,1983-10-25,3,816,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora intermedia,1983-10-25,3,817,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora millepora,1983-10-25,3,819,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora muricata,1983-10-25,3,820,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora pulchra,1983-10-25,3,821,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora tenuis,1983-10-25,3,822,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Acropora valida,1983-10-25,3,823,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Coelastrea aspera,1983-10-25,3,824,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Coelastrea aspera,1983-10-26,4,828,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Cyphastrea chalcidicum,1983-10-26,4,829,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Cyphastrea microphthalma,1983-10-26,4,830,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Favites pentagona,1983-10-26,4,831,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Favites valenciennesi,1983-10-25,3,825,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Favites valenciennesi,1983-10-26,4,832,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Galaxea fascicularis,1983-10-26,4,833,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Goniastrea favulus,1983-10-25,3,826,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Goniastrea favulus,1983-10-26,4,834,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Montipora digitata,1983-10-24,2,811,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Moseleya latistellata,1983-10-28,6,849,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Mycedium elephantotus,1983-10-28,6,850,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Platygyra daedalea,1983-10-26,4,835,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Platygyra sinensis,1983-10-25,3,827,3
+27,Australia,Magnetic Island,Nelly Bay_3,S,1983,1983-10-22,Platygyra sinensis,1983-10-26,4,836,3
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Acropora nasuta,1984-11-13,4,952,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Acropora samoensis,1984-11-13,4,953,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Acropora sarmentosa,1984-11-13,4,954,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Acropora selago,1984-11-13,4,955,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Dipsastraea matthaii,1984-11-15,6,988,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Favites chinensis,1984-11-14,5,972,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Favites chinensis,1984-11-15,6,991,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Favites halicora,1984-11-14,5,973,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Favites magnistellata,1984-11-14,5,974,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Goniastrea retiformis,1984-11-14,5,977,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Goniastrea retiformis,1984-11-15,6,994,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Leptoria phrygia,1984-11-14,5,979,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Lobophyllia corymbosa,1984-11-14,5,980,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1984,1984-11-09,Pectinia alcicornis,1984-11-13,4,960,135
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Ctenactis echinata,1993-12-04,5,1013,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Dipsastraea favus,1993-12-04,5,1014,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Favites abdita,1993-12-04,5,1015|1016,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Favites halicora,1993-12-04,5,1017,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Favites magnistellata,1993-12-04,5,1018,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Galaxea fascicularis,1993-12-04,5,1019,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Goniastrea pectinata,1993-12-04,5,1020,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Goniastrea retiformis,1993-12-04,5,1021,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Goniopora columna,1993-12-04,5,1022,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Lobophyllia hemprichii,1993-12-04,5,1024,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Oulophyllia bennettae,1993-12-04,5,1025|1026,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Pectinia lactuca,1993-12-04,5,1027,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Platygyra lamellina,1993-12-04,5,1029|1030,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1993,1993-11-29,Platygyra sinensis,1993-12-04,5,1031,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Astrea curta,1994-11-23,5,1032,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Coelastrea aspera,1994-11-23,5,1033|1034,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Cyphastrea serailia,1994-11-23,5,1035,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Dipsastraea favus,1994-11-23,5,1036|1037,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Dipsastraea lizardensis,1994-11-23,5,1038,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Echinopora lamellosa,1994-11-23,5,1039,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Favites abdita,1994-11-23,5,1040|1041,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Favites flexuosa,1994-11-23,5,1042|1043,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Favites halicora,1994-11-23,5,1044,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Favites magnistellata,1994-11-23,5,1045|1046|1047,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Galaxea fascicularis,1994-11-23,5,1048|1049,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Goniastrea retiformis,1994-11-23,5,1050,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Leptoria phrygia,1994-11-23,5,1051,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Oulophyllia crispa,1994-11-23,5,1052,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Pectinia paeonia,1994-11-23,5,1053,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Platygyra lamellina,1994-11-23,5,1055|1056|1057|1058,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Platygyra pini,1994-11-23,5,1059,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,1994,1994-11-18,Sandalolitha robusta,1994-11-23,5,1062|1063,136
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora acuminata,2016-11-17,3,1211,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora arafura,2016-11-17,3,1212,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora cerealis,2016-11-17,3,1213,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora millepora,2016-11-17,3,1215,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora muricata,2016-11-17,3,1216,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora nasuta,2016-11-17,3,1217,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Acropora selago,2016-11-17,3,1218,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Dipsastraea pallida,2016-11-19,5,1226,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Echinophyllia orpheensis,2016-11-19,5,1228,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Pectinia paeonia,2016-11-19,5,1233,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Platygyra daedalea,2016-11-19,5,1234,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Platygyra sinensis,2016-11-19,5,1235,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Porites cylindrica,2016-11-17,3,1220,8
+36,Australia,Orpheus Island,Little Pioneer Bay,S,2016,2016-11-14,Porites lutea,2016-11-19,5,1236,8
+38,Australia,Orpheus Island,Northeast Reef,S,1992,1992-11-10,Acropora pulchra,1992-11-13,3,1262,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora aspera,1994-11-22,4,1274|1275,129|136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora austera,1994-11-22,4,1276,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora cerealis,1994-11-22,4,1277,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora gemmifera,1994-11-22,4,1278|1279|1280,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora hyacinthus,1994-11-22,4,1281|1282|1283,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora intermedia,1994-11-22,4,1284,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora millepora,1994-11-22,4,1285|1286,129|136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora muricata,1994-11-22,4,1287,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora nasuta,1994-11-22,4,1288|1289,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora papillare,1994-11-22,4,1290|1291|1292|1293|1294|1295|1296,129|136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora pulchra,1994-11-22,4,1297|1298|1299|1300|1301|1302,129|136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora robusta,1994-11-22,4,1303|1304|1305|1306,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora secale,1994-11-22,4,1307|1308,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora spathulata,1994-11-22,4,1309|1310|1311|1312,129|136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Acropora valida,1994-11-22,4,1313,136
+38,Australia,Orpheus Island,Northeast Reef,S,1994,1994-11-18,Goniastrea favulus,1994-11-22,4,1314|1315|1316,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora cerealis,1995-12-06,-1,1318,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora gemmifera,1995-12-06,-1,1319,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora humilis,1995-12-06,-1,1320,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora hyacinthus,1995-12-06,-1,1321,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora intermedia,1995-12-06,-1,1322,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora millepora,1995-12-06,-1,1323|1324,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora nasuta,1995-12-06,-1,1326,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora papillare,1995-12-06,-1,1327,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora robusta,1995-12-06,-1,1329,136
+38,Australia,Orpheus Island,Northeast Reef,S,1995,1995-12-07,Acropora spathulata,1995-12-06,-1,1330|1331,136
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Acropora cerealis,1983-11-24,4,1381,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Acropora muricata,1983-11-24,4,1383,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Acropora nasuta,1983-11-24,4,1384,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Acropora tenuis,1983-11-24,4,1385,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Caulastraea furcata,1983-11-22,2,1380,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Coelastrea aspera,1983-11-25,5,1413,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Dipsastraea pallida,1983-11-24,4,1387,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Echinophyllia orpheensis,1983-11-25,5,1414,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites abdita,1983-11-24,4,1390,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites abdita,1983-11-25,5,1417,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites complanata,1983-11-24,4,1391,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites complanata,1983-11-25,5,1418,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites halicora,1983-11-24,4,1393,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites magnistellata,1983-11-24,4,1394,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Favites magnistellata,1983-11-25,5,1420,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Galaxea fascicularis,1983-11-25,5,1421,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Goniastrea favulus,1983-11-24,4,1396,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Goniastrea retiformis,1983-11-24,4,1399,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Goniastrea retiformis,1983-11-25,5,1423,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Leptoria phrygia,1983-11-25,5,1425,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Lobophyllia corymbosa,1983-11-24,4,1401,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Lobophyllia hemprichii,1983-11-25,5,1427,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Montipora hispida,1983-11-24,4,1403,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Oulophyllia crispa,1983-11-24,4,1404,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Pectinia alcicornis,1983-11-25,5,1433,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Pectinia paeonia,1983-11-25,5,1435,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra daedalea,1983-11-25,5,1436,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra daedalea,1983-11-26,6,1442,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra lamellina,1983-11-24,4,1408,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra pini,1983-11-25,5,1437,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra pini,1983-11-26,6,1443,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Platygyra sinensis,1983-11-24,4,1409,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Porites cylindrica,1983-11-24,4,1411|1412,3
+40,Australia,Orpheus Island,Pioneer Bay_1,S,1983,1983-11-20,Porites lobata,1983-11-25,5,1438,3
+41,Australia,Orpheus Island,Pioneer Bay_2,S,1982,1982-12-01,Coelastrea aspera,1982-12-06,5,1461,49
+41,Australia,Orpheus Island,Pioneer Bay_2,S,1982,1982-12-01,Dipsastraea pallida,1982-12-06,5,1462,49
+41,Australia,Orpheus Island,Pioneer Bay_2,S,1982,1982-12-01,Favites chinensis,1982-12-06,5,1464,49
+41,Australia,Orpheus Island,Pioneer Bay_2,S,1982,1982-12-01,Goniastrea favulus,1982-12-05,4,1455,49
+41,Australia,Orpheus Island,Pioneer Bay_2,S,1982,1982-12-01,Platygyra sinensis,1982-12-06,5,1468,49
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora cytherea,1991-11-26,4,1515,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora elseyi,1991-11-26,4,1516,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora hyacinthus,1991-11-26,4,1517,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora intermedia,1991-11-26,4,1518,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora longicyathus,1991-11-26,4,1519,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora millepora,1991-11-26,4,1520,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora nasuta,1991-11-26,4,1521,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Acropora pulchra,1991-11-26,4,1522,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,1991,1991-11-22,Caulastraea furcata,1991-11-24,2,1512,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2008,2008-11-13,Acropora millepora,2008-11-17,4,1568,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2008,2008-11-13,Acropora nasuta,2008-11-17,4,1569,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2008,2008-11-13,Acropora spathulata,2008-11-17,4,1570,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2008,2008-11-13,Acropora tenuis,2008-11-17,4,1571,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2010,2010-11-22,Acropora millepora,2010-11-27,5,1577,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2010,2010-11-22,Acropora nasuta,2010-11-27,5,1578,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2010,2010-11-22,Acropora tenuis,2010-11-26,4,1574,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2010,2010-11-22,Dipsastraea speciosa,2010-11-26,4,1575,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2010,2010-11-22,Porites cylindrica,2010-11-26,4,1576,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2011,2011-11-11,Acropora millepora,2011-11-15,4,1579,136
+42,Australia,Orpheus Island,Pioneer Bay_3,S,2011,2011-11-11,Acropora tenuis,2011-11-15,4,1581,136
+43,Australia,Pandora,Pandora Reef,S,1994,1994-10-19,Acropora intermedia,1994-10-24,5,1602,136
+43,Australia,Pandora,Pandora Reef,S,1994,1994-10-19,Acropora millepora,1994-10-24,5,1603,136
+43,Australia,Pandora,Pandora Reef,S,1994,1994-10-19,Acropora muricata,1994-10-24,5,1604,136
+53,Chagos Archipelago,Salomon Atoll,na,S,2005,2006-02-13,Danafungia horrida,2006-02-18,5,1746,88
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora gemmifera,2016-10-22,6,1753,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora gemmifera,2016-10-23,7,1758,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora humilis,2016-10-22,6,1754,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora humilis,2016-10-23,7,1759,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora hyacinthus,2016-10-22,6,1755,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora hyacinthus,2016-10-23,7,1760,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora millepora,2016-10-22,6,1756,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Acropora millepora,2016-10-23,7,1761,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-10-16,Platygyra daedalea,2016-10-22,6,1757,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-11-15,Acropora humilis,2016-11-21,6,1763,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-11-15,Acropora humilis,2016-11-22,7,1766,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-11-15,Acropora hyacinthus,2016-11-22,7,1767,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-11-15,Acropora millepora,2016-11-21,6,1764,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2016,2016-11-15,Acropora millepora,2016-11-22,7,1768,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora gemmifera,2017-12-09,5,1771,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora gemmifera,2017-12-10,6,1780,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora humilis,2017-12-09,5,1772,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora humilis,2017-12-10,6,1781,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora hyacinthus,2017-12-09,5,1773,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora hyacinthus,2017-12-10,6,1782,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora millepora,2017-12-09,5,1774,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora sarmentosa,2017-12-08,4,1770,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Acropora sarmentosa,2017-12-09,5,1776,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Galaxea fascicularis,2017-12-09,5,1777,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Goniastrea pectinata,2017-12-09,5,1778,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2017,2017-12-04,Platygyra daedalea,2017-12-09,5,1779,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora digitifera,2018-10-31,6,1801,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora gemmifera,2018-10-30,5,1787,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora gemmifera,2018-10-31,6,1803,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora humilis,2018-10-30,5,1788,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora humilis,2018-10-31,6,1804,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora hyacinthus,2018-10-30,5,1789,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora hyacinthus,2018-10-31,6,1805,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora millepora,2018-10-30,5,1792,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora millepora,2018-10-31,6,1809,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora muricata,2018-10-30,5,1793,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora muricata,2018-10-31,6,1810,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora sarmentosa,2018-10-30,5,1795,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora sarmentosa,2018-10-31,6,1813,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora tenuis,2018-10-30,5,1797,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Acropora tenuis,2018-10-31,6,1818,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-10-25,Echinopora lamellosa,2018-10-30,5,1799,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Acropora hyacinthus,2018-11-30,7,1828,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Acropora sarmentosa,2018-11-28,5,1819,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Acropora sarmentosa,2018-11-29,6,1822,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Galaxea fascicularis,2018-11-29,6,1824,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Goniastrea pectinata,2018-11-29,6,1825,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2018,2018-11-23,Platygyra daedalea,2018-11-29,6,1826,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora cytherea,2019-10-20,6,1839,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora gemmifera,2019-10-20,6,1840,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora gemmifera,2019-10-21,7,1860,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora humilis,2019-10-19,5,1832,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora humilis,2019-10-20,6,1841,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora hyacinthus,2019-10-20,6,1842,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora millepora,2019-10-20,6,1844,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora muricata,2019-10-20,6,1845,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora muricata,2019-10-21,7,1861,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora sarmentosa,2019-10-20,6,1850,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Acropora tenuis,2019-10-20,6,1857,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Leptoria phrygia,2019-10-20,6,1859,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Merulina scabricula,2019-10-18,4,1830,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Merulina scabricula,2019-10-19,5,1835,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-10-14,Platygyra daedalea,2019-10-19,5,1836,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora florida,2019-11-19,6,1879,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora gemmifera,2019-11-19,6,1880,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora humilis,2019-11-19,6,1881,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora hyacinthus,2019-11-19,6,1882,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora millepora,2019-11-18,5,1871,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora millepora,2019-11-19,6,1885,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora muricata,2019-11-19,6,1887|1888,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora spicifera,2019-11-19,6,1894,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora tenuis,2019-11-18,5,1873,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Acropora tenuis,2019-11-19,6,1895,13
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,S,2019,2019-11-13,Galaxea fascicularis,2019-11-18,5,1875,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora gemmifera,2008-10-20,5,1899,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora gemmifera,2008-10-21,6,1909,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora humilis,2008-10-20,5,1900,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora humilis,2008-10-21,6,1910,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora hyacinthus,2008-10-20,5,1901,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora hyacinthus,2008-10-21,6,1911,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora millepora,2008-10-20,5,1902,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora muricata,2008-10-20,5,1903,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora sarmentosa,2008-10-20,5,1906,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora sarmentosa,2008-10-21,6,1913,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora tenuis,2008-10-20,5,1908,13
+56,Fiji,Votua,Votua Village MPA,S,2008,2008-10-15,Acropora tenuis,2008-10-21,6,1915,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora digitifera,2010-10-30,7,1926,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora gemmifera,2010-10-30,7,1927,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora humilis,2010-10-29,6,1917,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora humilis,2010-10-30,7,1928,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora millepora,2010-10-29,6,1918,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora millepora,2010-10-30,7,1929,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora muricata,2010-10-29,6,1919,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora tenuis,2010-10-29,6,1922,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Acropora tenuis,2010-10-30,7,1930,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Galaxea fascicularis,2010-10-29,6,1924,13
+56,Fiji,Votua,Votua Village MPA,S,2010,2010-10-23,Platygyra daedalea,2010-10-29,6,1925,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora gemmifera,2011-10-18,6,1934,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora hyacinthus,2011-10-18,6,1935,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora hyacinthus,2011-10-19,7,1944,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora millepora,2011-10-18,6,1936,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora millepora,2011-10-19,7,1945,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora muricata,2011-10-18,6,1937,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora muricata,2011-10-19,7,1946,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora tenuis,2011-10-18,6,1941,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Acropora tenuis,2011-10-19,7,1949,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Goniastrea pectinata,2011-10-17,5,1933,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-10-12,Goniastrea pectinata,2011-10-18,6,1943,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Acropora hyacinthus,2011-11-16,5,1950,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Acropora hyacinthus,2011-11-17,6,1955,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Acropora sarmentosa,2011-11-16,5,1952,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Acropora sarmentosa,2011-11-17,6,1957,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Goniastrea pectinata,2011-11-16,5,1954,13
+56,Fiji,Votua,Votua Village MPA,S,2011,2011-11-11,Goniastrea pectinata,2011-11-17,6,1958,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora gemmifera,2012-11-04,5,1961,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora gemmifera,2012-11-05,6,1969,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora hyacinthus,2012-11-04,5,1962,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora hyacinthus,2012-11-05,6,1970,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora millepora,2012-11-04,5,1963,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora millepora,2012-11-05,6,1971,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora muricata,2012-11-04,5,1964,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora muricata,2012-11-05,6,1972,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora sarmentosa,2012-11-03,4,1959,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora sarmentosa,2012-11-04,5,1966,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora sarmentosa,2012-11-05,6,1974,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora tenuis,2012-11-04,5,1967,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-10-30,Acropora tenuis,2012-11-05,6,1975,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora gemmifera,2012-12-04,5,1977,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora gemmifera,2012-12-05,6,1982,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora hyacinthus,2012-12-04,5,1978,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora hyacinthus,2012-12-05,6,1983,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora millepora,2012-12-04,5,1979,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora millepora,2012-12-05,6,1984,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora tenuis,2012-12-04,5,1981,13
+56,Fiji,Votua,Votua Village MPA,S,2012,2012-11-29,Acropora tenuis,2012-12-05,6,1986,13
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-01-24,Echinopora gemmacea,2016-01-29,5,1992,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-01-24,Leptoria phrygia,2016-01-29,5,1993,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-02-22,Acanthastrea echinata,2016-02-28,6,1996,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-02-22,Favites chinensis,2016-02-27,5,1994,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-02-22,Favites chinensis,2016-02-28,6,1997,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-02-22,Platygyra daedalea,2016-02-28,6,1998,60
+57,France,Reunion Island,Etang-Sale Coast,S,2015,2016-02-22,Platygyra daedalea,2016-02-29,7,1999,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Echinopora gemmacea,2017-01-17,5,2001,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Echinopora gemmacea,2017-01-18,6,2004,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Echinopora gemmacea,2017-01-19,7,2006,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Goniastrea stelligera,2017-01-19,7,2007,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Leptoria phrygia,2017-01-17,5,2002,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Leptoria phrygia,2017-01-18,6,2005,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Leptoria phrygia,2017-01-19,7,2008,60
+57,France,Reunion Island,Etang-Sale Coast,S,2016,2017-01-12,Platygyra daedalea,2017-01-17,5,2003,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2012,2012-10-29,Acropora muricata,2012-11-02,4,2009,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2013,2013-10-19,Acropora muricata,2013-10-21,2,2010,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2013,2013-10-19,Acropora muricata,2013-10-22,3,2011,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2014,2014-11-07,Acropora muricata,2014-11-08,1,2012,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2014,2014-11-07,Acropora muricata,2014-11-09,2,2013,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2015,2015-10-27,Acropora muricata,2015-11-01,5,2014,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2015,2015-11-26,Acropora muricata,2015-11-29,3,2015,60
+58,France,Reunion Island,Saint-Pierre Lagoon,S,2016,2016-10-16,Acropora muricata,2016-10-19,3,2016,60
+62,French Polynesia,Moorea,na,S,2002,2002-09-21,Acropora acuminata,2002-10-01,10,2027,16
+62,French Polynesia,Moorea,na,S,2002,2002-09-21,Acropora pulchra,2002-09-30,9,2026,16
+62,French Polynesia,Moorea,na,S,2002,2002-09-21,Acropora retusa,2002-10-02,11,2028,16
+62,French Polynesia,Moorea,na,S,2002,2002-09-21,Acropora secale,2002-10-04,13,2029,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora cytherea,2002-10-27,7,2034,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora globiceps,2002-10-29,9,2041,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora hyacinthus,2002-10-27,7,2035,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora lutkeni,2002-10-27,7,2036,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora lutkeni,2002-10-29,9,2042,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora polystoma,2002-10-29,9,2043,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora retusa,2002-10-26,6,2033,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora retusa,2002-10-27,7,2037,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora retusa,2002-10-30,10,2044,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora secale,2002-10-25,5,2031,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora secale,2002-10-27,7,2038,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora secale,2002-10-28,8,2040,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora striata,2002-10-20,0,2030,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora striata,2002-10-25,5,2032,16
+62,French Polynesia,Moorea,na,S,2002,2002-10-20,Acropora striata,2002-10-27,7,2039,16
+62,French Polynesia,Moorea,na,S,2002,2002-11-19,Acropora austera,2002-11-25,6,2045,16
+70,Hawaiian Islands,Kaneohe Bay,Coconut Island,N,2016,2016-06-20,Montipora capitata,2016-06-05,-15,2107,108
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-25,1,2145,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-26,2,2148,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-27,3,2152,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-28,4,2157,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-29,5,2160,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-30,6,2164,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora dilatata,1983-07-31,7,2168,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-25,1,2146,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-26,2,2150,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-27,3,2154,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-28,4,2158,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-29,5,2162,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-30,6,2166,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora studeri,1983-07-31,7,2170,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-25,1,2147,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-26,2,2151,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-27,3,2155,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-28,4,2159,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-29,5,2163,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-30,6,2167,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrilli,1983-07-31,7,2171,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrucosa,1983-07-10,-14,2138,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrucosa,1983-07-11,-13,2140,55
+73,Hawaiian Islands,Kaneohe Bay,na,N,1983,1983-07-24,Montipora verrucosa,1983-07-12,-12,2142,55
+74,Hawaiian Islands,Molokini,na,N,1991,1991-04-28,Pocillopora meandrina,1991-04-30,2,2211,33
+74,Hawaiian Islands,Molokini,na,N,1991,1991-04-28,Pocillopora meandrina,1991-05-01,3,2212,33
+74,Hawaiian Islands,Molokini,na,N,1994,1994-04-25,Pocillopora meandrina,1994-04-28,3,2213,33
+74,Hawaiian Islands,Molokini,na,N,1995,1995-04-15,Pocillopora meandrina,1995-04-20,5,2214,33
+74,Hawaiian Islands,Molokini,na,N,1995,1995-05-14,Pocillopora meandrina,1995-05-17,3,2215,33
+74,Hawaiian Islands,Molokini,na,N,1996,1996-04-03,Pocillopora meandrina,1996-04-09,6,2216,33
+74,Hawaiian Islands,Molokini,na,N,1996,1996-05-03,Pocillopora meandrina,1996-05-05,2,2217,33
+74,Hawaiian Islands,Molokini,na,N,1997,1997-04-22,Pocillopora meandrina,1997-04-22,0,2218,33
+74,Hawaiian Islands,Molokini,na,N,1997,1997-04-22,Pocillopora meandrina,1997-04-23,1,2219,33
+74,Hawaiian Islands,Molokini,na,N,1997,1997-04-22,Pocillopora meandrina,1997-04-24,2,2220,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-04-11,Pocillopora meandrina,1998-04-14,3,2221,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-04-11,Pocillopora meandrina,1998-04-15,4,2222,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-04-11,Pocillopora meandrina,1998-04-16,5,2223,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-04-11,Pocillopora meandrina,1998-04-17,6,2224,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-05-11,Pocillopora meandrina,1998-05-12,1,2225,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-05-11,Pocillopora meandrina,1998-05-13,2,2226,33
+74,Hawaiian Islands,Molokini,na,N,1998,1998-05-11,Pocillopora meandrina,1998-05-14,3,2227,33
+75,India,Vaan Island,na,N,2006,2006-03-15,Acropora cytherea,2006-03-24,9,2228,110
+75,India,Vaan Island,na,N,2007,2007-04-02,Acropora cytherea,2007-03-28,-5,2229,110
+77,Indonesia,Pulau Weh,Iboih,N,2009,2009-04-09,Acropora digitifera,2009-04-17,8,2261,73
+77,Indonesia,Pulau Weh,Iboih,N,2009,2009-04-09,Acropora humilis,2009-04-16,7,2259,73
+77,Indonesia,Pulau Weh,Iboih,N,2009,2009-04-09,Acropora nasuta,2009-04-16,7,2260,73
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora eurystoma,1981-05-19,0,2379,116
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora eurystoma,1981-05-20,1,2380,116
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora eurystoma,1981-05-21,2,2381,116
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora humilis,1981-05-24,5,2382,116
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora humilis,1981-05-25,6,2383,116
+82,Israel,Eilat,na,N,1981,1981-05-19,Acropora humilis,1981-05-26,7,2384,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Acropora pharaonis,1981-06-16,-1,2385,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Acropora pharaonis,1981-06-17,0,2386,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Acropora pharaonis,1981-06-18,1,2387,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-21,4,2388,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-22,5,2389,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-23,6,2390,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-24,7,2391,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-25,8,2392,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Dipsastraea favus,1981-06-26,9,2393,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Platygyra lamellina,1981-06-30,13,2394,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Platygyra lamellina,1981-07-01,14,2395,116
+82,Israel,Eilat,na,N,1981,1981-06-17,Pocillopora verrucosa,1981-07-01,14,2396,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Acropora hyacinthus,1981-07-09,-8,2402,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Acropora hyacinthus,1981-07-10,-7,2403,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Acropora hyacinthus,1981-07-11,-6,2404,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Astreopora myriophthalma,1981-07-16,-1,2405,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Astreopora myriophthalma,1981-07-17,0,2406,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Astreopora myriophthalma,1981-07-18,1,2407,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Dipsastraea favus,1981-07-20,3,2408,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Dipsastraea favus,1981-07-21,4,2409,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Dipsastraea favus,1981-07-22,5,2411,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Galaxea fascicularis,1981-07-21,4,2410,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Galaxea fascicularis,1981-07-22,5,2412,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Galaxea fascicularis,1981-07-23,6,2413,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Galaxea fascicularis,1981-07-24,7,2414,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Goniastrea retiformis,1981-07-24,7,2415,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Goniastrea retiformis,1981-07-25,8,2416,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Goniastrea retiformis,1981-07-26,9,2417,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Goniastrea retiformis,1981-07-27,10,2418,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Platygyra lamellina,1981-07-02,-15,2397,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Platygyra lamellina,1981-07-03,-14,2399,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Platygyra lamellina,1981-07-04,-13,2400,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Platygyra lamellina,1981-07-05,-12,2401,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Pocillopora verrucosa,1981-07-02,-15,2398,116
+82,Israel,Eilat,na,N,1981,1981-07-17,Pocillopora verrucosa,1981-07-31,14,2419,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Astreopora myriophthalma,1981-08-15,0,2424,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Astreopora myriophthalma,1981-08-16,1,2425,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Astreopora myriophthalma,1981-08-17,2,2426,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Galaxea fascicularis,1981-08-19,4,2427,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Galaxea fascicularis,1981-08-20,5,2428,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Galaxea fascicularis,1981-08-21,6,2429,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Galaxea fascicularis,1981-08-22,7,2430,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Platygyra lamellina,1981-08-01,-14,2420,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Platygyra lamellina,1981-08-02,-13,2422,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Platygyra lamellina,1981-08-03,-12,2423,116
+82,Israel,Eilat,na,N,1981,1981-08-15,Pocillopora verrucosa,1981-08-01,-14,2421,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora eurystoma,1982-06-06,0,2431,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora eurystoma,1982-06-07,1,2432,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora eurystoma,1982-06-08,2,2433,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora humilis,1982-06-12,6,2434,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora humilis,1982-06-13,7,2435,116
+82,Israel,Eilat,na,N,1982,1982-06-06,Acropora humilis,1982-06-14,8,2436,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Acropora pharaonis,1982-07-04,-2,2437,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Acropora pharaonis,1982-07-05,-1,2438,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Acropora pharaonis,1982-07-06,0,2439,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-09,3,2440,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-10,4,2441,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-11,5,2442,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-12,6,2443,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-13,7,2444,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Dipsastraea favus,1982-07-14,8,2445,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Platygyra lamellina,1982-07-19,13,2446,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Platygyra lamellina,1982-07-20,14,2448,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Pocillopora verrucosa,1982-07-19,13,2447,116
+82,Israel,Eilat,na,N,1982,1982-07-06,Pocillopora verrucosa,1982-07-20,14,2449,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Acropora hyacinthus,1982-07-26,-10,2454,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Acropora hyacinthus,1982-07-27,-9,2455,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Acropora hyacinthus,1982-07-28,-8,2456,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Astreopora myriophthalma,1982-08-03,-2,2457,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Astreopora myriophthalma,1982-08-04,-1,2458,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Astreopora myriophthalma,1982-08-05,0,2459,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Dipsastraea favus,1982-08-05,0,2460,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Dipsastraea favus,1982-08-06,1,2461,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Dipsastraea favus,1982-08-07,2,2463,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Galaxea fascicularis,1982-08-06,1,2462,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Galaxea fascicularis,1982-08-07,2,2464,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Galaxea fascicularis,1982-08-08,3,2465,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Galaxea fascicularis,1982-08-09,4,2466,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Goniastrea retiformis,1982-08-09,4,2467,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Goniastrea retiformis,1982-08-10,5,2468,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Goniastrea retiformis,1982-08-11,6,2469,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Goniastrea retiformis,1982-08-12,7,2470,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Platygyra lamellina,1982-07-21,-15,2450,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Platygyra lamellina,1982-07-22,-14,2451,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Platygyra lamellina,1982-07-23,-13,2452,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Platygyra lamellina,1982-07-24,-12,2453,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Platygyra lamellina,1982-08-19,14,2471,116
+82,Israel,Eilat,na,N,1982,1982-08-05,Pocillopora verrucosa,1982-08-19,14,2472,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Astreopora myriophthalma,1982-09-01,-2,2476,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Astreopora myriophthalma,1982-09-02,-1,2477,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Astreopora myriophthalma,1982-09-03,0,2478,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Galaxea fascicularis,1982-09-04,1,2479,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Galaxea fascicularis,1982-09-05,2,2480,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Galaxea fascicularis,1982-09-06,3,2481,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Galaxea fascicularis,1982-09-07,4,2482,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Platygyra lamellina,1982-08-20,-14,2473,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Platygyra lamellina,1982-08-21,-13,2475,116
+82,Israel,Eilat,na,N,1982,1982-09-03,Pocillopora verrucosa,1982-08-20,-14,2474,116
+82,Israel,Eilat,na,N,2015,2015-07-02,Acropora eurystoma,2015-07-05,3,5940,156
+82,Israel,Eilat,na,N,2016,2016-06-20,Acropora eurystoma,2016-07-02,12,5941,156
+82,Israel,Eilat,na,N,2017,2017-06-09,Acropora eurystoma,2017-06-12,3,5942,156
+82,Israel,Eilat,na,N,2017,2017-07-09,Acropora eurystoma,2017-06-29,-10,5943,156
+82,Israel,Eilat,na,N,2017,2017-07-09,Acropora eurystoma,2017-06-30,-9,5944,156
+82,Israel,Eilat,na,N,2017,2017-07-09,Acropora eurystoma,2017-07-08,-1,5945,156
+82,Israel,Eilat,na,N,2017,2017-07-09,Acropora eurystoma,2017-07-12,3,5946,156
+82,Israel,Eilat,na,N,2017,2017-07-09,Acropora eurystoma,2017-07-13,4,5947,156
+82,Israel,Eilat,na,N,2018,2018-06-28,Acropora eurystoma,2018-06-13,-15,5948,156
+82,Israel,Eilat,na,N,2018,2018-06-28,Acropora eurystoma,2018-06-27,-1,5949,156
+82,Israel,Eilat,na,N,2018,2018-06-28,Acropora eurystoma,2018-06-28,0,5950,156
+82,Israel,Eilat,na,N,2018,2018-06-28,Acropora eurystoma,2018-07-02,4,5951,156
+82,Israel,Eilat,na,N,2018,2018-06-28,Acropora eurystoma,2018-07-06,8,5952,156
+83,Japan,Akajima,Maja beach,N,2002,2002-05-26,Acropora tenuis,2002-05-29,3,2486,50
+83,Japan,Akajima,Maja beach,N,2004,2004-06-03,Acropora tenuis,2004-06-01,-2,2489,50
+83,Japan,Akajima,Maja beach,N,2006,2006-06-12,Acropora digitifera,2006-06-16,4,2492,50
+83,Japan,Akajima,Maja beach,N,2006,2006-06-12,Acropora tenuis,2006-06-16,4,2493,50
+83,Japan,Akajima,Maja beach,N,2007,2007-06-01,Acropora digitifera,2007-06-07,6,2494,50
+83,Japan,Akajima,Maja beach,N,2007,2007-06-01,Acropora tenuis,2007-06-07,6,2495,50
+83,Japan,Akajima,Maja beach,N,2008,2008-05-20,Acropora digitifera,2008-05-27,7,2497,50
+83,Japan,Akajima,Maja beach,N,2008,2008-05-20,Acropora tenuis,2008-05-27,7,2498,50
+83,Japan,Akajima,Maja beach,N,2008,2008-05-20,Montipora hispida,2008-05-23,3,2496,50
+83,Japan,Akajima,Maja beach,N,2009,2009-06-08,Acropora tenuis,2009-06-08,0,2499,50
+83,Japan,Akajima,Maja beach,N,2010,2010-05-28,Acropora tenuis,2010-06-03,6,2501,50
+83,Japan,Akajima,Maja beach,N,2010,2010-05-28,Montipora hispida,2010-06-01,4,2500,50
+83,Japan,Akajima,Maja beach,N,2011,2011-06-16,Acropora hyacinthus,2011-06-19,3,2503,50
+83,Japan,Akajima,Maja beach,N,2011,2011-06-16,Acropora tenuis,2011-06-19,3,2504,50
+83,Japan,Akajima,Maja beach,N,2011,2011-06-16,Montipora aequituberculata,2011-06-18,2,2502,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Acropora gemmifera,2012-06-10,6,2509,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Acropora tenuis,2012-06-10,6,2510,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Favites chinensis,2012-06-07,3,2506,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Montipora aequituberculata,2012-06-07,3,2507,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Montipora hispida,2012-06-06,2,2505,50
+83,Japan,Akajima,Maja beach,N,2012,2012-06-04,Montipora hispida,2012-06-08,4,2508,50
+83,Japan,Akajima,Maja beach,N,2013,2013-05-25,Acropora gemmifera,2013-05-31,6,2511,50
+83,Japan,Akajima,Maja beach,N,2013,2013-05-25,Acropora tenuis,2013-05-31,6,2512,50
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora aspera,1989-06-19,0,2513,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora digitifera,1989-06-19,0,2514,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora grandis,1989-06-19,0,2515,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora hyacinthus,1989-06-19,0,2516,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora intermedia,1989-06-19,0,2517,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora muricata,1989-06-19,0,2518,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora nasuta,1989-06-19,0,2519,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora pulchra,1989-06-19,0,2520,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora valenciennesi,1989-06-19,0,2521,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Acropora valida,1989-06-19,0,2522,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Dipsastraea pallida,1989-06-22,3,2525,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Dipsastraea speciosa,1989-06-25,6,2532,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Lobophyllia corymbosa,1989-06-22,3,2526,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Oxypora lacera,1989-06-28,9,2539,52
+84,Japan,Akajima,na,N,1989,1989-06-19,Platygyra daedalea,1989-06-26,7,2536,52
+84,Japan,Akajima,na,N,1990,1990-05-10,Acropora cytherea,1990-05-06,-4,2545,52
+84,Japan,Akajima,na,N,1990,1990-05-10,Acropora hyacinthus,1990-05-15,5,2546,52
+84,Japan,Akajima,na,N,1990,1990-05-10,Acropora hyacinthus,1990-05-16,6,2547,52
+84,Japan,Akajima,na,N,1990,1990-05-10,Acropora intermedia,1990-05-16,6,2548,52
+84,Japan,Akajima,na,N,1990,1990-05-10,Acropora muricata,1990-05-16,6,2549,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora abrotanoides,1990-06-14,6,2569,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora digitifera,1990-06-05,-3,2550,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora florida,1990-06-20,12,2574,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora gemmifera,1990-06-05,-3,2551,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora hyacinthus,1990-06-05,-3,2552,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora hyacinthus,1990-06-21,13,2575,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora intermedia,1990-06-05,-3,2553,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora intermedia,1990-06-09,1,2559,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora intermedia,1990-06-21,13,2576,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora microphthalma,1990-06-05,-3,2554,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora microphthalma,1990-06-14,6,2570,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora microphthalma,1990-06-21,13,2577,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora millepora,1990-06-07,-1,2557,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora muricata,1990-06-05,-3,2555,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora muricata,1990-06-09,1,2560,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora nasuta,1990-06-05,-3,2556,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora nasuta,1990-06-07,-1,2558,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora nasuta,1990-06-14,6,2571,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora nasuta,1990-06-21,13,2578,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Acropora valida,1990-06-14,6,2572,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Cyphastrea chalcidicum,1990-06-11,3,2562,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Galaxea fascicularis,1990-06-15,7,2573,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Montipora digitata,1990-06-11,3,2565,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Montipora informis,1990-06-11,3,2566,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Montipora turgescens,1990-06-11,3,2567,52
+84,Japan,Akajima,na,N,1990,1990-06-08,Platygyra lamellina,1990-06-11,3,2568,52
+84,Japan,Akajima,na,N,1990,1990-07-08,Merulina ampliata,1990-07-14,6,2262,52
+84,Japan,Akajima,na,N,1990,1990-07-08,Porites lutea,1990-07-13,5,2585,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Dipsastraea favus,1990-08-11,5,2267,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Dipsastraea favus,1990-08-13,7,2274,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Favites abdita,1990-08-12,6,2270,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Favites flexuosa,1990-08-12,6,2271,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Goniastrea pectinata,1990-08-12,6,2272,52
+84,Japan,Akajima,na,N,1990,1990-08-06,Goniastrea pectinata,1990-08-13,7,2276,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora cytherea,1991-05-26,-2,2280,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora cytherea,1991-05-27,-1,2289,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora digitifera,1991-05-26,-2,2281,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora digitifera,1991-05-27,-1,2290,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora gemmifera,1991-05-26,-2,2282,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora gemmifera,1991-05-27,-1,2291,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora hyacinthus,1991-05-26,-2,2283,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora hyacinthus,1991-05-27,-1,2292,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora intermedia,1991-05-26,-2,2284,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora intermedia,1991-05-27,-1,2293,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora longicyathus,1991-05-27,-1,2294,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora loripes,1991-05-26,-2,2285,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora microphthalma,1991-05-27,-1,2295,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora monticulosa,1991-05-26,-2,2286,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora monticulosa,1991-05-27,-1,2296,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora muricata,1991-05-26,-2,2287,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora muricata,1991-05-27,-1,2297,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora nasuta,1991-05-26,-2,2288,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora nasuta,1991-05-27,-1,2298,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora robusta,1991-05-27,-1,2299,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Acropora valenciennesi,1991-05-27,-1,2300,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Hydnophora rigida,1991-06-04,7,2306,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Montipora aequituberculata,1991-05-30,2,2301,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Montipora aequituberculata,1991-05-31,3,2302,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Montipora digitata,1991-05-31,3,2303,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Montipora informis,1991-05-31,3,2304,52
+84,Japan,Akajima,na,N,1991,1991-05-28,Montipora informis,1991-06-01,4,2305,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora akajimensis,1991-07-01,4,2322,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora digitifera,1991-06-29,2,2308,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora florida,1991-06-29,2,2309,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora florida,1991-06-30,3,2318,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora gemmifera,1991-06-29,2,2310,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora hyacinthus,1991-06-30,3,2319,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Acropora intermedia,1991-06-30,3,2320,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Caulastraea furcata,1991-06-29,2,2311,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Cyphastrea chalcidicum,1991-06-29,2,2312,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Echinopora gemmacea,1991-07-02,5,2323,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Echinopora pacificus,1991-06-29,2,2313,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Favites halicora,1991-06-29,2,2314,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Goniastrea retiformis,1991-06-29,2,2315,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Hydnophora rigida,1991-07-03,6,2324,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Platygyra pini,1991-06-29,2,2316,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Platygyra sinensis,1991-06-29,2,2317,52
+84,Japan,Akajima,na,N,1991,1991-06-27,Porites lutea,1991-07-03,6,2325,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora anthocercis,1991-07-31,4,2328,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora florida,1991-07-30,3,2326,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora humilis,1991-07-30,3,2327,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora humilis,1991-07-31,4,2329,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora microphthalma,1991-08-03,7,2356,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora samoensis,1991-07-31,4,2330,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Acropora valida,1991-07-31,4,2331,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Cyphastrea serailia,1991-07-31,4,2332,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Dipsastraea amicorum,1991-08-01,5,2339,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Dipsastraea favus,1991-08-01,5,2340,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Dipsastraea favus,1991-08-02,6,2350,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Dipsastraea matthaii,1991-08-01,5,2341,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Dipsastraea pallida,1991-08-01,5,2342,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Favites abdita,1991-08-01,5,2343,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Favites flexuosa,1991-08-01,5,2344,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Favites magnistellata,1991-07-31,4,2333,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Favites magnistellata,1991-08-01,5,2346,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Favites magnistellata,1991-08-03,7,2357,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Galaxea fascicularis,1991-07-31,4,2334,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Goniastrea retiformis,1991-08-01,5,2348,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Goniastrea retiformis,1991-08-02,6,2352,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Hydnophora exesa,1991-08-03,7,2358,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Merulina ampliata,1991-07-31,4,2336,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Merulina ampliata,1991-08-02,6,2353,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Montipora venosa,1991-08-01,5,2349,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Montipora venosa,1991-08-02,6,2354,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Platygyra contorta,1991-08-02,6,2355,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Platygyra daedalea,1991-08-03,7,2359,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Platygyra ryukyuensis,1991-07-31,4,2337,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Platygyra sinensis,1991-07-31,4,2338,52
+84,Japan,Akajima,na,N,1991,1991-07-27,Platygyra sinensis,1991-08-03,7,2360,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Acropora microclados,1991-08-31,6,2591,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Acropora valida,1991-08-30,5,2587,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Favites valenciennesi,1991-08-31,6,2592,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Goniastrea pectinata,1991-08-30,5,2590,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Goniastrea pectinata,1991-08-31,6,2593,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Goniastrea pectinata,1991-09-01,7,2594,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Goniastrea retiformis,1991-09-01,7,2595,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Montipora efflorescens,1991-09-01,7,2596,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Montipora informis,1991-08-27,2,2361,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Montipora turgescens,1991-09-01,7,2597,52
+84,Japan,Akajima,na,N,1991,1991-08-25,Platygyra ryukyuensis,1991-09-01,7,2598,52
+84,Japan,Akajima,na,N,1995,1995-06-13,Acropora akajimensis,1995-06-18,5,2601,35
+84,Japan,Akajima,na,N,1995,1995-06-13,Acropora austera,1995-06-18,5,2599,35
+84,Japan,Akajima,na,N,1995,1995-06-13,Acropora tenuis,1995-06-18,5,2604,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora akajimensis,1997-06-23,2,2610,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora tenuis,1997-06-22,1,2605,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora tenuis,1997-06-23,2,2611,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora verweyi,1997-06-23,2,2614,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora yongei,1997-06-22,1,2608,35
+84,Japan,Akajima,na,N,1997,1997-06-21,Acropora yongei,1997-06-23,2,2616,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora akajimensis,1998-06-16,6,2625,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora austera,1998-06-14,4,2618,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora austera,1998-06-15,5,2622,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora tenuis,1998-06-14,4,2620,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora tenuis,1998-06-15,5,2623,35
+84,Japan,Akajima,na,N,1998,1998-06-10,Acropora tenuis,1998-06-16,6,2627,35
+84,Japan,Akajima,na,N,1999,1999-05-30,Acropora austera,1999-06-02,3,2630,35
+84,Japan,Akajima,na,N,1999,1999-05-30,Acropora nasuta,1999-06-02,3,2631,104
+84,Japan,Akajima,na,N,1999,1999-05-30,Acropora tenuis,1999-06-02,3,2633,35
+84,Japan,Akajima,na,N,1999,1999-05-30,Acropora vaughani,1999-06-02,3,2634,35
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Acropora hyacinthus,2006-07-17,6,2689,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Acropora hyacinthus,2006-07-18,7,2693,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Acropora japonica,2006-07-17,6,2690,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Acropora japonica,2006-07-18,7,2694,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Favites pentagona,2006-07-16,5,2688,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Favites pentagona,2006-07-17,6,2691,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Favites pentagona,2006-07-18,7,2695,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Platygyra contorta,2006-07-17,6,2692,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-07-11,Platygyra contorta,2006-07-18,7,2696,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-08-09,Favites pentagona,2006-08-14,5,2697,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-08-09,Favites pentagona,2006-08-15,6,2698,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2006,2006-08-09,Favites pentagona,2006-08-16,7,2699,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-06-30,Acropora hyacinthus,2007-07-06,6,2700,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-06-30,Favites pentagona,2007-07-08,8,2701,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-06-30,Favites pentagona,2007-07-09,9,2702,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-06-30,Favites pentagona,2007-07-10,10,2703,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-07-30,Acropora japonica,2007-08-05,6,2704,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-07-30,Favites pentagona,2007-08-05,6,2705,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2007,2007-07-30,Platygyra contorta,2007-08-06,7,2706,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Acropora hyacinthus,2008-07-23,5,2707,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Acropora japonica,2008-07-23,5,2708,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Favites pentagona,2008-07-24,6,2709,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Favites pentagona,2008-07-25,7,2710,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Platygyra contorta,2008-07-26,8,2711,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2008,2008-07-18,Platygyra contorta,2008-07-27,9,2712,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Acropora hyacinthus,2009-07-19,12,2717,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Acropora japonica,2009-07-19,12,2718,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Favites pentagona,2009-07-15,8,2713,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Favites pentagona,2009-07-16,9,2714,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Platygyra contorta,2009-07-17,10,2715,140
+88,Japan,Kochi,Biological Institute of Kuroshio,N,2009,2009-07-07,Platygyra contorta,2009-07-18,11,2716,140
+93,Japan,Sekisei,East Moat of Kuro Island,N,2010,2010-04-28,Acropora nasuta,2010-05-07,9,2898,34
+93,Japan,Sekisei,East Moat of Kuro Island,N,2011,2011-05-17,Acropora nasuta,2011-05-17,0,2899,34
+93,Japan,Sekisei,East Moat of Kuro Island,N,2012,2012-05-06,Acropora nasuta,2012-05-10,4,2901,34
+93,Japan,Sekisei,East Moat of Kuro Island,N,2012,2012-05-06,Acropora selago,2012-05-08,2,2900,34
+94,Japan,Sekisei,Katagua,N,1999,1999-04-30,Acropora hyacinthus,1999-05-04,4,2902,34
+94,Japan,Sekisei,Katagua,N,1999,1999-04-30,Acropora selago,1999-05-04,4,2903,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora gemmifera,2000-05-20,2,2904,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora humilis,2000-05-20,2,2905,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora hyacinthus,2000-05-20,2,2906,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora nasuta,2000-05-20,2,2907,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora robusta,2000-05-20,2,2908,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora selago,2000-05-20,2,2909,34
+94,Japan,Sekisei,Katagua,N,2000,2000-05-18,Acropora tenuis,2000-05-20,2,2910,34
+94,Japan,Sekisei,Katagua,N,2005,2005-05-24,Acropora cytherea,2005-05-21,-3,2911,34
+94,Japan,Sekisei,Katagua,N,2005,2005-05-24,Acropora humilis,2005-05-21,-3,2912,34
+94,Japan,Sekisei,Katagua,N,2005,2005-05-24,Acropora hyacinthus,2005-05-21,-3,2913,34
+94,Japan,Sekisei,Katagua,N,2005,2005-05-24,Acropora muricata,2005-05-21,-3,2914,34
+94,Japan,Sekisei,Katagua,N,2005,2005-05-24,Acropora nasuta,2005-05-21,-3,2915,34
+94,Japan,Sekisei,Katagua,N,2007,2007-06-01,Acropora muricata,2007-05-30,-2,2916,34
+95,Japan,Sekisei,Marugu,N,2000,2000-05-18,Acropora florida,2000-05-18,0,2917,34
+95,Japan,Sekisei,Marugu,N,2000,2000-05-18,Acropora hyacinthus,2000-05-18,0,2918,34
+95,Japan,Sekisei,Marugu,N,2000,2000-05-18,Acropora vaughani,2000-05-18,0,2919,34
+96,Japan,Sekisei,Milky Way,N,2006,2006-05-13,Acropora hyacinthus,2006-05-12,-1,2920,34
+98,Japan,Sekisei,St. A,N,2001,2001-05-07,Acropora cytherea,2001-05-07,0,2922,103
+98,Japan,Sekisei,St. A,N,2001,2001-05-07,Acropora hyacinthus,2001-05-07,0,2923,103
+98,Japan,Sekisei,St. A,N,2001,2001-05-07,Acropora muricata,2001-05-07,0,2924,103
+99,Japan,Sekisei,Uromagai,N,2000,2000-05-18,Acropora florida,2000-05-19,1,2925,34
+99,Japan,Sekisei,Uromagai,N,2000,2000-05-18,Acropora nasuta,2000-05-19,1,2926,34
+99,Japan,Sekisei,Uromagai,N,2000,2000-05-18,Acropora selago,2000-05-19,1,2927,34
+99,Japan,Sekisei,Uromagai,N,2003,2003-05-16,Acropora selago,2003-05-17,1,2928,34
+101,Japan,Sesoko,na,N,2014,2014-06-13,Acropora tenuis,2014-06-12,-1,2983,48
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora cytherea,2017-06-05,-4,3096,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora cytherea,2017-06-06,-3,3110,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora digitifera,2017-06-05,-4,3098,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora digitifera,2017-06-06,-3,3112,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora florida,2017-06-05,-4,3099,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora florida,2017-06-06,-3,3114,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora florida,2017-06-08,-1,3138,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora florida,2017-06-10,1,3146,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora gemmifera,2017-06-05,-4,3100,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora gemmifera,2017-06-06,-3,3115,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora humilis,2017-06-05,-4,3101,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora hyacinthus,2017-06-05,-4,3102,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora hyacinthus,2017-06-06,-3,3116,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora intermedia,2017-06-05,-4,3103,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora intermedia,2017-06-06,-3,3118,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora microphthalma,2017-06-05,-4,3104,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora microphthalma,2017-06-06,-3,3119,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora muricata,2017-06-05,-4,3106,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora muricata,2017-06-06,-3,3121,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora nana,2017-06-06,-3,3122,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora nana,2017-06-08,-1,3139,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora nana,2017-06-10,1,3147,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora nasuta,2017-06-05,-4,3107,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora nasuta,2017-06-06,-3,3123,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora robusta,2017-06-06,-3,3124,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora tenuis,2017-06-05,-4,3108,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora tenuis,2017-06-06,-3,3126,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora tenuis,2017-06-07,-2,3134,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora tenuis,2017-06-08,-1,3140,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Acropora verweyi,2017-06-06,-3,3128,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Montipora stellata,2017-06-07,-2,3136,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Montipora stellata,2017-06-08,-1,3142,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Montipora stellata,2017-06-09,0,3144,92
+105,Japan,Sesoko,Sesoko Point,N,2017,2017-06-09,Montipora stellata,2017-06-10,1,3150,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora abrotanoides,2018-05-29,0,3171,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora akajimensis,2018-05-29,0,3179,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora akajimensis,2018-05-30,1,3204,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora austera,2018-05-29,0,3173,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora cytherea,2018-05-28,-1,3160,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora cytherea,2018-05-29,0,3174,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora digitifera,2018-05-28,-1,3161,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora digitifera,2018-05-29,0,3176,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora florida,2018-05-29,0,3181,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora florida,2018-05-30,1,3206,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora gemmifera,2018-05-28,-1,3162,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora gemmifera,2018-05-29,0,3182,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora humilis,2018-05-29,0,3183,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora hyacinthus,2018-05-28,-1,3163,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora hyacinthus,2018-05-29,0,3184,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora intermedia,2018-05-28,-1,3164,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora intermedia,2018-05-29,0,3188,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora intermedia,2018-05-30,1,3208,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora microphthalma,2018-05-28,-1,3165,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora microphthalma,2018-05-29,0,3189,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora muricata,2018-05-28,-1,3166,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora muricata,2018-05-29,0,3191,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora nana,2018-05-29,0,3192,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora nasuta,2018-05-28,-1,3167,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora nasuta,2018-05-29,0,3193,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora papillare,2018-05-29,0,3194,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora robusta,2018-05-29,0,3195,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora tenuis,2018-05-28,-1,3168,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora tenuis,2018-05-29,0,3199,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora tenuis,2018-05-30,1,3210,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora tenuis,2018-05-31,2,3215,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora valida,2018-05-28,-1,3169,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora valida,2018-05-29,0,3200,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora verweyi,2018-05-29,0,3201,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Acropora verweyi,2018-05-30,1,3212,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Cyphastrea japonica,2018-06-01,3,3230,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Cyphastrea serailia,2018-05-31,2,3216,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Dipsastraea pallida,2018-05-31,2,3217,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Dipsastraea pallida,2018-06-01,3,3231,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Dipsastraea speciosa,2018-05-31,2,3218,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Dipsastraea truncata,2018-05-31,2,3219,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Dipsastraea truncata,2018-06-01,3,3232,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Echinophyllia echinoporoides,2018-05-31,2,3220,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Favites colemani,2018-06-01,3,3233,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Favites halicora,2018-05-31,2,3221,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Favites halicora,2018-06-01,3,3234,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Favites stylifera,2018-05-31,2,3222,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Favites stylifera,2018-06-01,3,3235,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Hydnophora rigida,2018-06-03,5,3247,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia corymbosa,2018-05-31,2,3223,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia corymbosa,2018-06-01,3,3236,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia radians,2018-05-31,2,3224,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia radians,2018-06-01,3,3237,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia recta,2018-05-31,2,3225,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Lobophyllia recta,2018-06-01,3,3238,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Montipora aequituberculata,2018-06-01,3,3239,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Montipora stellata,2018-06-02,4,3245,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Montipora stellata,2018-06-03,5,3250,92
+105,Japan,Sesoko,Sesoko Point,N,2018,2018-05-29,Platygyra pini,2018-05-31,2,3229,92
+106,Japan,Sesoko,Sesoko Station,N,2014,2014-06-13,Acropora digitifera,2014-06-10,-3,3380,50
+106,Japan,Sesoko,Sesoko Station,N,2014,2014-06-13,Acropora tenuis,2014-06-10,-3,3381,50
+106,Japan,Sesoko,Sesoko Station,N,2015,2015-06-03,Acropora digitifera,2015-05-31,-3,3383,50
+106,Japan,Sesoko,Sesoko Station,N,2015,2015-06-03,Acropora tenuis,2015-05-31,-3,3386,50
+106,Japan,Sesoko,Sesoko Station,N,2016,2016-05-22,Acropora digitifera,2016-05-27,5,3389,50
+106,Japan,Sesoko,Sesoko Station,N,2016,2016-05-22,Acropora tenuis,2016-05-28,6,3390,50
+106,Japan,Sesoko,Sesoko Station,N,2016,2016-05-22,Montipora hispida,2016-05-25,3,3388,50
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Favites chinensis,1986-06-27,5,3410,56
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Favites chinensis,1986-06-28,6,3412,56
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Galaxea fascicularis,1986-06-29,7,3415,56
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Galaxea fascicularis,1986-06-30,8,3417,56
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Platygyra pini,1986-06-24,2,3407,56
+107,Japan,Sesoko,Sesoko_1,N,1986,1986-06-22,Platygyra pini,1986-06-25,3,3408,56
+108,Japan,Sesoko,Sesoko_2,N,1993,1993-07-04,Coelastrea aspera,1993-07-07,3,3546,113
+112,Kenya,Nyali,na,S,2004,2004-12-26,Leptoria phrygia,2004-12-31,5,3772,87
+113,Malaysia,Lankayan Island,Lankayan Island,N,2012,2012-04-07,Acropora florida,2012-04-11,4,3775,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2012,2012-04-07,Acropora hyacinthus,2012-04-11,4,3776,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2012,2012-04-07,Acropora millepora,2012-04-11,4,3778,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2013,2013-04-26,Acropora hyacinthus,2013-04-26,0,3779,22
+113,Malaysia,Lankayan Island,Lankayan Island,N,2014,2014-04-15,Acropora millepora,2014-04-16,1,3783,22
+113,Malaysia,Lankayan Island,Lankayan Island,N,2015,2015-05-04,Acropora florida,2015-05-01,-3,3784,120
+113,Malaysia,Lankayan Island,Lankayan Island,N,2015,2015-05-04,Acropora hyacinthus,2015-05-01,-3,3786,120
+113,Malaysia,Lankayan Island,Lankayan Island,N,2019,2019-04-19,Acropora florida,2019-04-19,0,3794,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2019,2019-04-19,Acropora millepora,2019-04-19,0,3796,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2019,2019-04-19,Acropora millepora,2019-04-23,4,3803|3804,36
+113,Malaysia,Lankayan Island,Lankayan Island,N,2019,2019-04-19,Cyphastrea microphthalma,2019-04-23,4,3805,36
+114,Malaysia,Mabul Island,Paradise_2,N,2007,2007-06-01,Acropora loripes,2007-06-07,6,3812,59
+114,Malaysia,Mabul Island,Paradise_2,N,2007,2007-06-01,Acropora selago,2007-06-06,5,3810,59
+114,Malaysia,Mabul Island,Paradise_2,N,2007,2007-06-01,Acropora selago,2007-06-07,6,3814,59
+114,Malaysia,Mabul Island,Paradise_2,N,2007,2007-06-01,Goniastrea pectinata,2007-06-06,5,3811,59
+114,Malaysia,Mabul Island,Paradise_2,N,2007,2007-06-30,Acropora loripes,2007-07-06,6,3817,59
+114,Malaysia,Mabul Island,Paradise_2,N,2009,2009-04-09,Acropora humilis,2009-04-16,7,3820,131
+114,Malaysia,Mabul Island,Paradise_2,N,2009,2009-04-09,Galaxea fascicularis,2009-04-16,7,3821,131
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora florida,2019-03-23,2,3825,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora florida,2019-03-24,3,3831,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora gemmifera,2019-03-23,2,3826,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora intermedia,2019-03-23,2,3827,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora muricata,2019-03-23,2,3829,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Acropora nasuta,2019-03-23,2,3830,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Lobophyllia radians,2019-03-24,3,3832,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Merulina ampliata,2019-03-24,3,3833,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Montipora crassituberculata,2019-03-22,1,3823,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-03-21,Montipora samarensis,2019-03-22,1,3824,122
+115,Malaysia,Pulau Bidong,na,N,2019,2019-04-19,Acropora muricata,2019-04-21,2,3835,122
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-04-15,Acropora humilis,2014-04-14,-1,3837,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-04-15,Acropora millepora,2014-04-13,-2,3836,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-04-15,Acropora millepora,2014-04-14,-1,3838,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-04-15,Acropora nasuta,2014-04-14,-1,3839,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-04-15,Acropora valida,2014-04-14,-1,3840,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-10-08,Acropora digitifera,2014-10-07,-1,3847,18
+116,Malaysia,Pulau Tioman,TDC House Reef,N,2014,2014-10-08,Acropora tenuis,2014-10-07,-1,3848,18
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Coelastrea aspera,2002-05-30,4,3860,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Coelastrea aspera,2002-05-31,5,3871,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Coelastrea palauensis,2002-05-31,5,3872,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Cyphastrea microphthalma,2002-05-31,5,3873,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Dipsastraea speciosa,2002-05-30,4,3861,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Dipsastraea speciosa,2002-05-31,5,3874,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Favites abdita,2002-05-30,4,3862,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Favites halicora,2002-05-31,5,3875,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Goniastrea edwardsi,2002-05-31,5,3876,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Goniastrea pectinata,2002-05-30,4,3864,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Merulina ampliata,2002-05-30,4,3865,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Merulina ampliata,2002-05-31,5,3877,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Paragoniastrea australensis,2002-05-30,4,3867,105
+118,Palau,Babeldaob,na,N,2002,2002-05-26,Pectinia alcicornis,2002-05-30,4,3868,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora aequituberculata,2002-09-23,2,3880,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora aequituberculata,2002-09-24,3,3887,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora altasepta,2002-09-23,2,3881,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora cactus,2002-09-23,2,3882,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora cactus,2002-09-24,3,3888,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora crassituberculata,2002-09-23,2,3883,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora digitata,2002-09-22,1,3878,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora hispida,2002-09-23,2,3884,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora hispida,2002-09-24,3,3889,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora malampaya,2002-09-22,1,3879,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora malampaya,2002-09-23,2,3885,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora malampaya,2002-09-24,3,3890,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora samarensis,2002-09-24,3,3891,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora stellata,2002-09-23,2,3886,105
+118,Palau,Babeldaob,na,N,2002,2002-09-21,Montipora stellata,2002-09-24,3,3892,105
+118,Palau,Babeldaob,na,N,2003,2003-02-17,Montipora altasepta,2003-02-19,2,3893,105
+118,Palau,Babeldaob,na,N,2003,2003-02-17,Montipora cactus,2003-02-19,2,3894,105
+118,Palau,Babeldaob,na,N,2003,2003-02-17,Montipora hispida,2003-02-19,2,3895,105
+118,Palau,Babeldaob,na,N,2003,2003-02-17,Montipora malampaya,2003-02-19,2,3896,105
+118,Palau,Babeldaob,na,N,2003,2003-02-17,Montipora stellata,2003-02-19,2,3897,105
+119,Palau,Ioul Lukes,na,N,2010,2010-04-28,Acropora humilis,2010-05-04,6,3899,12
+127,Panama,Uva Island,na,N,1990,1990-03-11,Pavona varians,1990-03-13,2,3943,40
+127,Panama,Uva Island,na,N,1990,1990-03-11,Pavona varians,1990-03-14,3,3945,40
+127,Panama,Uva Island,na,N,1992,1992-02-18,Pavona varians,1992-02-20,2,3948,40
+127,Panama,Uva Island,na,N,1992,1992-02-18,Pavona varians,1992-02-21,3,3950,40
+127,Panama,Uva Island,na,N,1992,1992-02-18,Pavona varians,1992-02-22,4,3952,40
+127,Panama,Uva Island,na,N,1993,1993-03-08,Pavona varians,1993-03-08,0,3955,40
+127,Panama,Uva Island,na,N,1993,1993-03-08,Pavona varians,1993-03-09,1,3957,40
+127,Panama,Uva Island,na,N,1993,1993-03-08,Pavona varians,1993-03-11,3,3959,40
+127,Panama,Uva Island,na,N,1994,1994-01-27,Pavona varians,1994-01-29,2,3961,40
+127,Panama,Uva Island,na,N,1994,1994-01-27,Pavona varians,1994-01-30,3,3962|3963|3964,40
+127,Panama,Uva Island,na,N,1994,1994-01-27,Pavona varians,1994-01-31,4,3967,40
+127,Panama,Uva Island,na,N,1997,1997-01-23,Pavona varians,1997-01-25,2,3970|3971,40
+127,Panama,Uva Island,na,N,1997,1997-01-23,Pavona varians,1997-01-26,3,3975|3976,40
+127,Panama,Uva Island,na,N,1997,1997-01-23,Pavona varians,1997-01-27,4,3978,40
+127,Panama,Uva Island,na,N,1997,1997-04-22,Pavona varians,1997-04-24,2,3981|3982,40
+127,Panama,Uva Island,na,N,1997,1997-04-22,Pavona varians,1997-04-25,3,3985,40
+127,Panama,Uva Island,na,N,1997,1997-05-22,Pavona varians,1997-05-24,2,3986,40
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora digitifera,2003-04-12,-5,3990,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora gemmifera,2003-04-12,-5,3991,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora gemmifera,2003-04-13,-4,3995,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora hyacinthus,2003-04-12,-5,3992,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora hyacinthus,2003-04-13,-4,3996,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora millepora,2003-04-12,-5,3993,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora millepora,2003-04-13,-4,3997,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora nasuta,2003-04-12,-5,3994,8
+128,Papua New Guinea,Kimbe Bay,Lemukat,S,2002,2003-04-17,Acropora secale,2003-04-13,-4,3998,8
+133,Philippines,Cabarruyan Island,na,N,2006,2006-03-15,Acropora cytherea,2006-03-20,5,4090,47
+133,Philippines,Cabarruyan Island,na,N,2006,2006-03-15,Acropora florida,2006-03-20,5,4091,47
+133,Philippines,Cabarruyan Island,na,N,2006,2006-04-14,Astreopora myriophthalma,2006-04-15,1,4092,47
+133,Philippines,Cabarruyan Island,na,N,2006,2006-04-14,Favites colemani,2006-04-17,3,4093,47
+133,Philippines,Cabarruyan Island,na,N,2006,2006-04-14,Favites halicora,2006-04-17,3,4094,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acanthastrea echinata,2007-05-07,5,4107,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora insignis,2007-05-06,4,4102,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora loripes,2007-05-05,3,4099,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora loripes,2007-05-06,4,4103,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora sarmentosa,2007-05-05,3,4100,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora tenuis,2007-05-05,3,4101,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora tenuis,2007-05-06,4,4104,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Acropora valida,2007-05-06,4,4105,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Diploastrea heliopora,2007-05-07,5,4109,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Favites abdita,2007-05-07,5,4110,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Favites colemani,2007-05-07,5,4111,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Favites complanata,2007-05-07,5,4112,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Favites flexuosa,2007-05-07,5,4113,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Favites halicora,2007-05-07,5,4114,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Hydnophora exesa,2007-05-07,5,4116,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Platygyra daedalea,2007-05-07,5,4117,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-05-02,Platygyra pini,2007-05-07,5,4118,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Acanthastrea echinata,2007-06-06,5,4130,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Astreopora myriophthalma,2007-06-04,3,4120,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Astreopora myriophthalma,2007-06-05,4,4121,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Astreopora myriophthalma,2007-06-06,5,4131,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Cyphastrea japonica,2007-06-05,4,4122,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Dipsastraea faviaformis,2007-06-05,4,4123,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Dipsastraea faviaformis,2007-06-06,5,4132,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Favites abdita,2007-06-06,5,4133,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Favites acuticollis,2007-06-05,4,4124,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Favites acuticollis,2007-06-06,5,4134,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Favites pentagona,2007-06-05,4,4125,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Merulina ampliata,2007-06-06,5,4136,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Micromussa amakusensis,2007-06-06,5,4137,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Montipora caliculata,2007-06-05,4,4127,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Montipora tuberculosa,2007-06-05,4,4128,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Paragoniastrea russelli,2007-06-06,5,4138,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Platygyra pini,2007-06-05,4,4129,47
+133,Philippines,Cabarruyan Island,na,N,2007,2007-06-01,Platygyra pini,2007-06-06,5,4139,47
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora downingi,2013-04-29,4,4150,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora hemprichii,2013-04-29,4,4151,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora loripes,2013-04-29,4,4152,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora parapharaonis,2013-04-29,4,4153,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora pharaonis,2013-04-29,4,4154,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora plantaginea,2013-04-29,4,4155,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Acropora variolosa,2013-04-29,4,4156,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Echinopora hirsutissima,2013-04-28,3,4148,14
+135,Saudi Arabia,Abu Madafi,na,N,2013,2013-04-25,Porites lutea,2013-04-28,3,4149,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora anthocercis,2011-04-16,-2,4157,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora gemmifera,2011-04-16,-2,4158,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora hyacinthus,2011-04-16,-2,4159,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora lamarcki,2011-04-16,-2,4160,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora microclados,2011-04-16,-2,4161,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora parapharaonis,2011-04-16,-2,4162,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora pharaonis,2011-04-16,-2,4163,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora plantaginea,2011-04-16,-2,4164,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora polystoma,2011-04-16,-2,4165,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora samoensis,2011-04-16,-2,4166,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora selago,2011-04-16,-2,4167,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora valida,2011-04-16,-2,4168,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-04-18,Acropora variolosa,2011-04-16,-2,4169,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-05-17,Pocillopora verrucosa,2011-05-31,14,4170,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-06-15,Acropora humilis,2011-06-17,2,4171,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-06-15,Acropora lutkeni,2011-06-17,2,4172,14
+136,Saudi Arabia,Al Fahal,na,N,2011,2011-06-15,Montipora tuberculosa,2011-06-17,2,4173,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora anthocercis,2012-04-06,0,4174,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora anthocercis,2012-04-07,1,4187,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora downingi,2012-04-06,0,4175,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora gemmifera,2012-04-06,0,4176,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora gemmifera,2012-04-07,1,4188,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora hemprichii,2012-04-06,0,4177,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora hemprichii,2012-04-07,1,4189,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora lamarcki,2012-04-06,0,4178,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora lutkeni,2012-04-06,0,4179,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora lutkeni,2012-04-07,1,4190,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora maryae,2012-04-06,0,4180,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora pharaonis,2012-04-06,0,4181,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora plantaginea,2012-04-06,0,4182,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora plantaginea,2012-04-07,1,4191,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora plantaginea,2012-04-09,3,4197,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora samoensis,2012-04-06,0,4183,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora samoensis,2012-04-07,1,4192,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora squarrosa,2012-04-06,0,4184,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora valida,2012-04-06,0,4185,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora valida,2012-04-07,1,4193,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora variolosa,2012-04-06,0,4186,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Acropora variolosa,2012-04-07,1,4194,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Echinopora hirsutissima,2012-04-08,2,4195,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Goniastrea retiformis,2012-04-08,2,4196,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Goniastrea retiformis,2012-04-09,3,4198,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Goniastrea stelligera,2012-04-12,6,4199,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-04-06,Platygyra sinensis,2012-04-12,6,4200,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora eurystoma,2012-05-09,3,4214,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora hemprichii,2012-05-09,3,4215,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora humilis,2012-05-09,3,4216,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora lutkeni,2012-05-09,3,4217,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora secale,2012-05-09,3,4218,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Acropora valida,2012-05-09,3,4219,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Cyphastrea microphthalma,2012-05-07,1,4204,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Cyphastrea microphthalma,2012-05-08,2,4210,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Goniastrea edwardsi,2012-05-10,4,4222,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Goniastrea retiformis,2012-05-07,1,4205,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Goniastrea retiformis,2012-05-08,2,4211,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Goniastrea retiformis,2012-05-10,4,4223,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites columnaris,2012-05-06,0,4201,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites columnaris,2012-05-07,1,4206,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites lobata,2012-05-07,1,4207,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites lutea,2012-05-06,0,4202|4203,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites lutea,2012-05-07,1,4208|4209,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites lutea,2012-05-08,2,4212|4213,14
+136,Saudi Arabia,Al Fahal,na,N,2012,2012-05-06,Porites lutea,2012-05-09,3,4220|4221,14
+136,Saudi Arabia,Al Fahal,na,N,2013,2013-04-25,Acropora plantaginea,2013-04-22,-3,4224,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora lutkeni,2011-05-17,0,4225,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora lutkeni,2011-05-18,1,4230,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora microclados,2011-05-17,0,4226,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora plantaginea,2011-05-17,0,4227,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora valida,2011-05-17,0,4228,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora valida,2011-05-18,1,4231,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Acropora verweyi,2011-05-17,0,4229,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Diploastrea heliopora,2011-05-21,4,4232|4233,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Echinopora hirsutissima,2011-05-22,5,4235,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Goniastrea edwardsi,2011-05-21,4,4234,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Goniastrea edwardsi,2011-05-22,5,4236,14
+137,Saudi Arabia,Dreams Beach,na,N,2011,2011-05-17,Goniastrea stelligera,2011-05-22,5,4237,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acanthastrea brevis,2012-06-09,5,4256,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acanthastrea brevis,2012-06-10,6,4265,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acanthastrea brevis,2012-06-11,7,4268,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acropora humilis,2012-06-06,2,4240,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acropora humilis,2012-06-07,3,4246,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acropora humilis,2012-06-09,5,4257,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Acropora humilis,2012-06-11,7,4269,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Diploastrea heliopora,2012-06-07,3,4247,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Dipsastraea speciosa,2012-06-06,2,4241,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Dipsastraea speciosa,2012-06-07,3,4248,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Dipsastraea veroni,2012-06-06,2,4242,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Echinophyllia aspera,2012-06-09,5,4258,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Echinopora hirsutissima,2012-06-06,2,4243,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Echinopora hirsutissima,2012-06-07,3,4249,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Echinopora hirsutissima,2012-06-08,4,4251,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Favites paraflexuosus,2012-06-06,2,4244,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Favites pentagona,2012-06-09,5,4259,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Favites spinosa,2012-06-07,3,4250,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Galaxea fascicularis,2012-06-10,6,4266,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Galaxea fascicularis,2012-06-11,7,4270,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea edwardsi,2012-06-08,4,4252,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea edwardsi,2012-06-09,5,4260,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea stelligera,2012-06-08,4,4253,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea stelligera,2012-06-09,5,4261,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea stelligera,2012-06-10,6,4267,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Goniastrea stelligera,2012-06-11,7,4271,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Leptoria phrygia,2012-06-08,4,4254,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Montipora efflorescens,2012-06-05,1,4238,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Montipora efflorescens,2012-06-06,2,4245,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Montipora turgescens,2012-06-05,1,4239,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Oxypora crassispinosa,2012-06-09,5,4262,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Porites solida,2012-06-08,4,4255,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Porites solida,2012-06-09,5,4263,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-06-04,Turbinaria stellulata,2012-06-09,5,4264,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Dipsastraea matthaii,2012-07-05,2,4277,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Galaxea fascicularis,2012-07-02,-1,4274,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Goniastrea edwardsi,2012-06-30,-3,4272,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Montipora efflorescens,2012-06-30,-3,4273,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Montipora efflorescens,2012-07-03,0,4275,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Montipora efflorescens,2012-07-04,1,4276,14
+137,Saudi Arabia,Dreams Beach,na,N,2012,2012-07-03,Montipora efflorescens,2012-07-05,2,4278,14
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Acanthastrea brevis,2014-04-21,6,4283,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Acropora nasuta,2014-04-19,4,4279,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Acropora nasuta,2014-04-20,5,4280,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Acropora pharaonis,2014-04-20,5,4281,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Acropora valida,2014-04-20,5,4282,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-04-15,Dipsastraea speciosa,2014-04-21,6,4284,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Acropora humilis,2014-05-17,3,4292,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Echinophyllia aspera,2014-05-20,6,4295,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Echinophyllia aspera,2014-05-21,7,4296,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Galaxea astreata,2014-05-16,2,4290,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Galaxea astreata,2014-05-17,3,4293,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Galaxea astreata,2014-05-19,5,4294,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Montipora cocosensis,2014-05-15,1,4285,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Montipora informis,2014-05-15,1,4286,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Montipora tuberculosa,2014-05-15,1,4287,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Platygyra lamellina,2014-05-15,1,4288,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Platygyra lamellina,2014-05-16,2,4291,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-05-14,Platygyra sinensis,2014-05-15,1,4289,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-06-13,Galaxea astreata,2014-06-15,2,4297,15
+138,Saudi Arabia,Fsar,na,N,2014,2014-06-13,Galaxea astreata,2014-06-16,3,4298,15
+139,Saudi Arabia,Qita al Kirsh,na,N,2012,2012-05-06,Pocillopora verrucosa,2012-05-20,14,4299,14
+139,Saudi Arabia,Qita al Kirsh,na,N,2013,2013-04-25,Echinopora hirsutissima,2013-04-27,2,4300,14
+139,Saudi Arabia,Qita al Kirsh,na,N,2013,2013-04-25,Favites abdita,2013-04-27,2,4301,14
+139,Saudi Arabia,Qita al Kirsh,na,N,2013,2013-04-25,Goniastrea retiformis,2013-04-27,2,4302,14
+139,Saudi Arabia,Qita al Kirsh,na,N,2013,2013-04-25,Porites lutea,2013-04-27,2,4303,14
+140,Saudi Arabia,Shi'b Nizar E,na,N,2013,2013-04-25,Acropora lamarcki,2013-04-25,0,4304,14
+140,Saudi Arabia,Shi'b Nizar E,na,N,2013,2013-04-25,Acropora pharaonis,2013-04-25,0,4305,14
+140,Saudi Arabia,Shi'b Nizar E,na,N,2013,2013-04-25,Acropora plantaginea,2013-04-25,0,4306,14
+140,Saudi Arabia,Shi'b Nizar E,na,N,2013,2013-04-25,Acropora valida,2013-04-25,0,4307,14
+140,Saudi Arabia,Shi'b Nizar E,na,N,2013,2013-04-25,Acropora variolosa,2013-04-25,0,4308,14
+141,Saudi Arabia,Shi'b Nizar NE,na,N,2013,2013-04-25,Favites abdita,2013-04-26,1,4309,14
+141,Saudi Arabia,Shi'b Nizar NE,na,N,2013,2013-04-25,Goniastrea retiformis,2013-04-26,1,4310,14
+142,Saudi Arabia,Tarut Bay,na,N,1993,1993-05-06,Acropora clathrata,1993-05-04,-2,4313,31
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Acropora hyacinthus,2002-04-03,5,4329,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Acropora millepora,2002-04-01,3,4315,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Acropora millepora,2002-04-02,4,4322,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Acropora millepora,2002-04-03,5,4330,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Echinopora lamellosa,2002-04-03,5,4331,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Favites halicora,2002-04-01,3,4316,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Goniastrea minuta,2002-04-01,3,4317,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Goniastrea minuta,2002-04-02,4,4325,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Goniastrea minuta,2002-04-03,5,4333,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Goniastrea pectinata,2002-04-01,3,4318,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Merulina ampliata,2002-04-03,5,4334,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Pectinia paeonia,2002-04-02,4,4326,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Platygyra ryukyuensis,2002-04-01,3,4319,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Platygyra ryukyuensis,2002-04-02,4,4327,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Platygyra sinensis,2002-04-01,3,4320,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Platygyra sinensis,2002-04-02,4,4328,46
+143,Singapore,Raffles Lighthouse,na,N,2002,2002-03-29,Scapophyllia cylindrica,2002-04-01,3,4321,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Echinopora lamellosa,2003-04-22,5,4347,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Goniastrea minuta,2003-04-20,3,4336,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Merulina ampliata,2003-04-20,3,4337,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Merulina ampliata,2003-04-21,4,4343,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Merulina ampliata,2003-04-22,5,4350,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Merulina ampliata,2003-04-23,6,4356,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Oulophyllia bennettae,2003-04-20,3,4338,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia lactuca,2003-04-21,4,4344,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia lactuca,2003-04-22,5,4351,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia paeonia,2003-04-20,3,4339,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia paeonia,2003-04-21,4,4345,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia paeonia,2003-04-22,5,4352,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Pectinia paeonia,2003-04-23,6,4357,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-20,3,4340,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-21,4,4346,46
+143,Singapore,Raffles Lighthouse,na,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-22,5,4353,46
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora florida,2005-03-30,4,4367,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora humilis,2005-03-31,5,4376,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora hyacinthus,2005-03-29,3,4360,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora hyacinthus,2005-03-31,5,4377,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora millepora,2005-03-29,3,4361,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Acropora millepora,2005-03-31,5,4378,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Echinopora lamellosa,2005-03-30,4,4368,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Echinopora lamellosa,2005-03-31,5,4379,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Euphyllia ancora,2005-03-30,4,4369,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Favites halicora,2005-03-29,3,4362,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Favites halicora,2005-03-30,4,4370,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Goniastrea pectinata,2005-03-29,3,4364,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Goniastrea pectinata,2005-03-30,4,4372,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Merulina ampliata,2005-03-28,2,4358,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Merulina ampliata,2005-03-29,3,4365,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Merulina ampliata,2005-03-30,4,4373,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Merulina ampliata,2005-03-31,5,4381,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Pectinia alcicornis,2005-03-30,4,4374,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Pectinia lactuca,2005-03-30,4,4375,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Pectinia paeonia,2005-03-31,5,4382,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Scapophyllia cylindrica,2005-03-28,2,4359,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Scapophyllia cylindrica,2005-03-29,3,4366,47
+143,Singapore,Raffles Lighthouse,na,N,2005,2005-03-26,Scapophyllia cylindrica,2005-03-31,5,4383,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Acropora digitifera,2007-04-08,5,4410,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Acropora millepora,2007-04-08,5,4411,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Acropora tenuis,2007-04-06,3,4386,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Acropora tenuis,2007-04-07,4,4393,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Echinopora gemmacea,2007-04-08,5,4412,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Echinopora lamellosa,2007-04-07,4,4394,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Echinopora lamellosa,2007-04-08,5,4413,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites abdita,2007-04-06,3,4387,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites abdita,2007-04-07,4,4395,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites abdita,2007-04-08,5,4414,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites chinensis,2007-04-06,3,4388,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites chinensis,2007-04-07,4,4396,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Favites halicora,2007-04-07,4,4397,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Goniastrea edwardsi,2007-04-07,4,4399,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Goniastrea pectinata,2007-04-07,4,4400,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Goniastrea pectinata,2007-04-08,5,4415,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Goniastrea retiformis,2007-04-07,4,4401,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina ampliata,2007-04-06,3,4389,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina ampliata,2007-04-07,4,4402,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina ampliata,2007-04-08,5,4416,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina scabricula,2007-04-06,3,4390,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina scabricula,2007-04-07,4,4403,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Merulina scabricula,2007-04-08,5,4417,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Montipora danae,2007-04-08,5,4418,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Oulophyllia bennettae,2007-04-08,5,4419,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pachyseris speciosa,2007-04-06,3,4391,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pachyseris speciosa,2007-04-08,5,4420,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pavona frondifera,2007-04-06,3,4392,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pectinia alcicornis,2007-04-07,4,4404,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pectinia alcicornis,2007-04-08,5,4421,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pectinia lactuca,2007-04-07,4,4405,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Pectinia lactuca,2007-04-08,5,4422,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra daedalea,2007-04-07,4,4406,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra daedalea,2007-04-08,5,4423,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra lamellina,2007-04-07,4,4407,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra lamellina,2007-04-08,5,4424,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra pini,2007-04-07,4,4408,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra pini,2007-04-08,5,4425,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra sinensis,2007-04-07,4,4409,47
+143,Singapore,Raffles Lighthouse,na,N,2007,2007-04-03,Platygyra sinensis,2007-04-08,5,4426,47
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Acanthastrea echinata,2012-04-12,5,4481|4482,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Acanthastrea rotundoflora,2012-04-11,4,4443,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Diploastrea heliopora,2012-04-11,4,4444,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Dipsastraea favus,2012-04-11,4,4445,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Dipsastraea favus,2012-04-12,5,4483,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Dipsastraea matthaii,2012-04-11,4,4446,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Dipsastraea speciosa,2012-04-12,5,4484,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Echinophyllia aspera,2012-04-12,5,4485,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Echinophyllia echinoporoides,2012-04-12,5,4486|4487,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Echinopora gemmacea,2012-04-12,5,4488|4489,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Echinopora lamellosa,2012-04-10,3,4427,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites abdita,2012-04-11,4,4447|4448|4449|4450|4451|4452,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites abdita,2012-04-12,5,4490|4491|4492|4493,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites chinensis,2012-04-11,4,4453,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites complanata,2012-04-10,3,4428|4429|4430,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites complanata,2012-04-11,4,4454,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites complanata,2012-04-12,5,4494,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Favites valenciennesi,2012-04-12,5,4495,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Galaxea astreata,2012-04-11,4,4455|4456,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Galaxea astreata,2012-04-12,5,4496|4497|4498,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Galaxea fascicularis,2012-04-11,4,4457,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Galaxea fascicularis,2012-04-12,5,4499,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea minuta,2012-04-10,3,4431|4432,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea minuta,2012-04-11,4,4458|4459,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea minuta,2012-04-12,5,4500,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea pectinata,2012-04-10,3,4433,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea pectinata,2012-04-11,4,4460|4461,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea pectinata,2012-04-12,5,4501|4502,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Goniastrea retiformis,2012-04-10,3,4434|4435,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Leptoria phrygia,2012-04-12,5,4503,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Lobophyllia corymbosa,2012-04-11,4,4462,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Lobophyllia corymbosa,2012-04-12,5,4504|4505,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Lobophyllia hemprichii,2012-04-10,3,4436,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Lobophyllia radians,2012-04-11,4,4463,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Merulina ampliata,2012-04-11,4,4464,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Merulina ampliata,2012-04-12,5,4506|4507,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Montipora corbettensis,2012-04-10,3,4437,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Montipora corbettensis,2012-04-11,4,4465,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Montipora informis,2012-04-12,5,4508,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Montipora verrucosa,2012-04-10,3,4438|4439,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Oulophyllia bennettae,2012-04-12,5,4509,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Pectinia lactuca,2012-04-11,4,4466,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Pectinia lactuca,2012-04-12,5,4510|4511,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Pectinia paeonia,2012-04-11,4,4467|4468,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Pectinia paeonia,2012-04-12,5,4512,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Platygyra pini,2012-04-10,3,4440|4441,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Platygyra pini,2012-04-11,4,4469|4470,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Platygyra pini,2012-04-12,5,4513|4514|4515,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Platygyra sinensis,2012-04-11,4,4471|4472|4473|4474|4475|4476|4477|4478|4479,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Platygyra sinensis,2012-04-12,5,4516|4517|4518|4519|4520|4521|4522,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Scapophyllia cylindrica,2012-04-10,3,4442,127
+143,Singapore,Raffles Lighthouse,na,N,2012,2012-04-07,Scapophyllia cylindrica,2012-04-11,4,4480,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Acanthastrea echinata,2014-04-20,5,4550,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Acanthastrea rotundoflora,2014-04-20,5,4551,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Dipsastraea favus,2014-04-19,4,4535,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Dipsastraea matthaii,2014-04-20,5,4552|4553,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Echinophyllia aspera,2014-04-19,4,4536,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Euphyllia ancora,2014-04-18,3,4523,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Euphyllia ancora,2014-04-20,5,4554,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Favites abdita,2014-04-19,4,4537|4538,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Favites abdita,2014-04-20,5,4555|4556|4557|4558,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Favites complanata,2014-04-19,4,4539|4540|4541,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Galaxea astreata,2014-04-18,3,4524|4525|4526|4527|4528,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Galaxea fascicularis,2014-04-18,3,4529,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Galaxea fascicularis,2014-04-20,5,4559,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Goniastrea pectinata,2014-04-19,4,4542,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Goniastrea pectinata,2014-04-20,5,4560,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Goniastrea retiformis,2014-04-19,4,4543|4544,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Lobophyllia hemprichii,2014-04-19,4,4545,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Lobophyllia recta,2014-04-20,5,4561,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Lobophyllia valenciennesii,2014-04-20,5,4562,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Merulina ampliata,2014-04-19,4,4546,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Merulina scabricula,2014-04-18,3,4530,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Montipora corbettensis,2014-04-18,3,4531,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Montipora verrucosa,2014-04-18,3,4532,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Pectinia lactuca,2014-04-19,4,4547,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Pectinia lactuca,2014-04-20,5,4563,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Pectinia paeonia,2014-04-19,4,4548,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Pectinia paeonia,2014-04-20,5,4564,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Platygyra sinensis,2014-04-18,3,4533,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Platygyra sinensis,2014-04-19,4,4549,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Platygyra sinensis,2014-04-20,5,4565|4566|4567|4568|4569|4570,127
+143,Singapore,Raffles Lighthouse,na,N,2014,2014-04-15,Scapophyllia cylindrica,2014-04-18,3,4534,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Acanthastrea echinata,2015-04-08,4,4579,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Acanthastrea echinata,2015-04-09,5,4600,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Acropora millepora,2015-04-10,6,4612,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Acropora valida,2015-04-09,5,4601,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Diploastrea heliopora,2015-04-08,4,4580,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Dipsastraea favus,2015-04-08,4,4581,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Echinopora gemmacea,2015-04-07,3,4571,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Echinopora gemmacea,2015-04-08,4,4582,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Echinopora lamellosa,2015-04-08,4,4583,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Echinopora lamellosa,2015-04-09,5,4602,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Euphyllia ancora,2015-04-08,4,4584|4585,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Favites abdita,2015-04-07,3,4572,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Favites abdita,2015-04-08,4,4586,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Favites chinensis,2015-04-08,4,4587,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Favites complanata,2015-04-08,4,4588,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Favites valenciennesi,2015-04-07,3,4573,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea astreata,2015-04-08,4,4589,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea astreata,2015-04-09,5,4603|4604,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea astreata,2015-04-10,6,4613,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea fascicularis,2015-04-08,4,4590,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea fascicularis,2015-04-09,5,4605,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Galaxea fascicularis,2015-04-10,6,4614,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea edwardsi,2015-04-07,3,4574,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea minuta,2015-04-08,4,4591,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea pectinata,2015-04-07,3,4575,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea pectinata,2015-04-08,4,4592,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea pectinata,2015-04-09,5,4606|4607,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Goniastrea pectinata,2015-04-10,6,4615,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Lobophyllia hemprichii,2015-04-07,3,4576,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Lobophyllia recta,2015-04-07,3,4577,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Merulina ampliata,2015-04-08,4,4593|4594,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Merulina ampliata,2015-04-09,5,4608,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Montipora corbettensis,2015-04-08,4,4595,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Pectinia lactuca,2015-04-08,4,4596,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Pectinia paeonia,2015-04-08,4,4597,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Pectinia paeonia,2015-04-09,5,4609,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Platygyra daedalea,2015-04-08,4,4598,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Platygyra sinensis,2015-04-07,3,4578,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Platygyra sinensis,2015-04-09,5,4610,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Scapophyllia cylindrica,2015-04-08,4,4599,127
+143,Singapore,Raffles Lighthouse,na,N,2015,2015-04-04,Scapophyllia cylindrica,2015-04-09,5,4611,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Acanthastrea echinata,2016-04-28,6,4638|4639,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Diploastrea heliopora,2016-04-26,4,4622|4623,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Echinopora lamellosa,2016-04-26,4,4624,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Echinopora pacificus,2016-04-25,3,4616,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Favites abdita,2016-04-27,5,4633,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Galaxea astreata,2016-04-25,3,4617|4618,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Galaxea astreata,2016-04-28,6,4640|4641,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Galaxea fascicularis,2016-04-25,3,4619,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Galaxea fascicularis,2016-04-28,6,4642|4643,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Goniastrea pectinata,2016-04-26,4,4625,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Goniastrea pectinata,2016-04-27,5,4634,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Goniastrea retiformis,2016-04-26,4,4626|4627,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Lobophyllia hemprichii,2016-04-25,3,4620,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Lobophyllia hemprichii,2016-04-26,4,4628,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Lobophyllia hemprichii,2016-04-28,6,4644,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Merulina ampliata,2016-04-26,4,4629|4630,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Merulina ampliata,2016-04-28,6,4645,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Mycedium elephantotus,2016-04-25,3,4621,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Pectinia lactuca,2016-04-27,5,4635,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Pectinia lactuca,2016-04-28,6,4646,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Pectinia paeonia,2016-04-26,4,4631|4632,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Pectinia paeonia,2016-04-27,5,4636,127
+143,Singapore,Raffles Lighthouse,na,N,2016,2016-04-22,Platygyra sinensis,2016-04-27,5,4637,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Acanthastrea echinata,2017-04-17,6,4668,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Acropora millepora,2017-04-15,4,4647,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Acropora millepora,2017-04-16,5,4657,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Acropora millepora,2017-04-17,6,4669,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Acropora valida,2017-04-15,4,4648,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Diploastrea heliopora,2017-04-16,5,4658,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Echinopora lamellosa,2017-04-15,4,4649|4650,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Echinopora lamellosa,2017-04-16,5,4659,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Echinopora pacificus,2017-04-16,5,4660,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Favites abdita,2017-04-15,4,4651,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Galaxea astreata,2017-04-16,5,4661|4662|4663,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Galaxea fascicularis,2017-04-15,4,4652,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Galaxea fascicularis,2017-04-16,5,4664,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Galaxea fascicularis,2017-04-17,6,4670,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Goniastrea pectinata,2017-04-17,6,4671,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Lobophyllia radians,2017-04-17,6,4672,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Merulina ampliata,2017-04-17,6,4673|4674,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Montipora corbettensis,2017-04-16,5,4665,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Pectinia lactuca,2017-04-15,4,4653,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Pectinia paeonia,2017-04-15,4,4654|4655,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Platygyra sinensis,2017-04-15,4,4656,127
+143,Singapore,Raffles Lighthouse,na,N,2017,2017-04-11,Platygyra sinensis,2017-04-16,5,4666|4667,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acanthastrea echinata,2018-04-04,4,4688|4689|4690,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acanthastrea echinata,2018-04-05,5,4717|4718,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora intermedia,2018-04-03,3,4675,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora intermedia,2018-04-04,4,4691,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora millepora,2018-04-03,3,4676,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora millepora,2018-04-06,6,4747,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora valida,2018-04-03,3,4677,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Acropora valida,2018-04-04,4,4692,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Coelastrea aspera,2018-04-04,4,4693,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinophyllia aspera,2018-04-05,5,4719,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinophyllia aspera,2018-04-06,6,4748,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinophyllia echinoporoides,2018-04-05,5,4720,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora gemmacea,2018-04-04,4,4694,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora lamellosa,2018-04-03,3,4678,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora lamellosa,2018-04-05,5,4721|4722,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora lamellosa,2018-04-06,6,4749,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora pacificus,2018-04-04,4,4695,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Echinopora pacificus,2018-04-06,6,4750,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Euphyllia ancora,2018-04-03,3,4679,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Euphyllia ancora,2018-04-04,4,4696,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Euphyllia ancora,2018-04-05,5,4723,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Favites abdita,2018-04-03,3,4680,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Favites abdita,2018-04-04,4,4697|4698,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Favites abdita,2018-04-05,5,4724|4725|4726,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Favites complanata,2018-04-04,4,4699|4700|4701,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea astreata,2018-04-04,4,4702,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea astreata,2018-04-05,5,4727|4728|4729|4730|4731,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea astreata,2018-04-06,6,4751|4752,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea fascicularis,2018-04-03,3,4681,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea fascicularis,2018-04-04,4,4703,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea fascicularis,2018-04-05,5,4732|4733|4734,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Galaxea fascicularis,2018-04-06,6,4753,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea favulus,2018-04-05,5,4735,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea minuta,2018-04-03,3,4682,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea minuta,2018-04-04,4,4704,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea minuta,2018-04-05,5,4736,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea pectinata,2018-04-03,3,4683,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea pectinata,2018-04-04,4,4705|4706,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Goniastrea pectinata,2018-04-05,5,4737,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Lobophyllia radians,2018-04-04,4,4707,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Lobophyllia radians,2018-04-05,5,4738,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Merulina ampliata,2018-04-03,3,4684,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Merulina ampliata,2018-04-04,4,4708|4709,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Merulina ampliata,2018-04-05,5,4739,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Merulina scabricula,2018-04-05,5,4740,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Montipora corbettensis,2018-04-04,4,4710,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Montipora corbettensis,2018-04-06,6,4754,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Pectinia alcicornis,2018-04-03,3,4685,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Pectinia lactuca,2018-04-05,5,4741,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Pectinia paeonia,2018-04-05,5,4742|4743|4744,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Platygyra pini,2018-04-04,4,4711,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Platygyra sinensis,2018-04-03,3,4686,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Platygyra sinensis,2018-04-04,4,4712|4713|4714|4715,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Platygyra sinensis,2018-04-05,5,4745|4746,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Scapophyllia cylindrica,2018-04-03,3,4687,127
+143,Singapore,Raffles Lighthouse,na,N,2018,2018-03-31,Scapophyllia cylindrica,2018-04-04,4,4716,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Acanthastrea echinata,2019-04-24,5,4767,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Acanthastrea echinata,2019-04-25,6,4781,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Acropora millepora,2019-04-25,6,4782,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Alveopora spongiosa,2019-04-25,6,4783,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Dipsastraea favus,2019-04-24,5,4768,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Dipsastraea favus,2019-04-25,6,4784,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Echinopora gemmacea,2019-04-23,4,4758,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Echinopora lamellosa,2019-04-24,5,4769,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Echinopora pacificus,2019-04-22,3,4755,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Echinopora pacificus,2019-04-23,4,4759,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites abdita,2019-04-23,4,4760,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites abdita,2019-04-24,5,4770,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites abdita,2019-04-25,6,4785,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites complanata,2019-04-23,4,4761,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites complanata,2019-04-24,5,4771,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites pentagona,2019-04-23,4,4762,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Favites pentagona,2019-04-25,6,4786,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Galaxea fascicularis,2019-04-25,6,4787|4788,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Goniastrea minuta,2019-04-23,4,4763|4764,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Goniastrea pectinata,2019-04-24,5,4772|4773,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Lobophyllia hemprichii,2019-04-22,3,4756,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Lobophyllia radians,2019-04-24,5,4774,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Merulina scabricula,2019-04-24,5,4775,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Montipora corbettensis,2019-04-23,4,4765,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Montipora informis,2019-04-22,3,4757,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Pectinia lactuca,2019-04-24,5,4776,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Pectinia paeonia,2019-04-24,5,4777|4778,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Pectinia paeonia,2019-04-25,6,4789,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Platygyra pini,2019-04-24,5,4779,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Platygyra sinensis,2019-04-23,4,4766,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Platygyra sinensis,2019-04-24,5,4780,127
+143,Singapore,Raffles Lighthouse,na,N,2019,2019-04-19,Platygyra sinensis,2019-04-25,6,4790|4791,127
+144,Solomon Islands,Gizo,na,S,1999,1999-11-23,Acropora echinata,1999-11-26,3,4792,8
+144,Solomon Islands,Gizo,na,S,1999,1999-11-23,Acropora millepora,1999-11-26,3,4793,8
+144,Solomon Islands,Gizo,na,S,1999,1999-11-23,Acropora millepora,1999-11-27,4,4797,8
+144,Solomon Islands,Gizo,na,S,1999,1999-11-23,Acropora tenuis,1999-11-26,3,4794,8
+144,Solomon Islands,Gizo,na,S,1999,1999-11-23,Acropora tenuis,1999-11-27,4,4798,8
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Echinophyllia echinoporoides,2014-07-20,8,4837|4838,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Favites flexuosa,2014-07-20,8,4839|4840,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Favites magnistellata,2014-07-19,7,4831|4832|4833|4834,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Favites pentagona,2014-07-17,5,4803|4804|4805|4806|4807|4808,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Favites pentagona,2014-07-18,6,4811|4812|4813|4814|4815|4816|4817|4818|4819|4820|4821|4822|4823|4824|4825|4826|4827|4828,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Favites valenciennesi,2014-07-19,7,4835|4836,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Paragoniastrea australensis,2014-07-16,4,4800|4801,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Paragoniastrea russelli,2014-07-16,4,4799|4802,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Paragoniastrea russelli,2014-07-17,5,4809|4810,17|19
+145,Taiwan,Bitoujiao,na,N,2014,2014-07-12,Platygyra lamellina,2014-07-18,6,4829|4830,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-02,Favites magnistellata,2015-07-04,2,4843|4844,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-02,Favites pentagona,2015-07-02,0,4841|4842,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Astrea curta,2015-08-02,2,4847|4848,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Coelastrea aspera,2015-08-01,1,4845|4846,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Echinophyllia aspera,2015-08-03,3,4853|4854,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Favites pentagona,2015-08-02,2,4849|4850|4851|4852,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Favites pentagona,2015-08-03,3,4855|4856|4857|4858|4859|4860|4861|4862|4863|4864|4865|4866,17|19
+145,Taiwan,Bitoujiao,na,N,2015,2015-07-31,Goniastrea retiformis,2015-08-03,3,4867|4868,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Astrea curta,2016-07-23,3,4875|4876|4877|4878,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea aspera,2016-07-25,5,4913|4914,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea aspera,2016-07-26,6,4937|4938,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea aspera,2016-07-27,7,4989|4990|4991|4992|4993|4994,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea aspera,2016-07-28,8,5025|5026,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea palauensis,2016-07-26,6,4939|4940,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Coelastrea palauensis,2016-07-27,7,4995|4996,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-21,1,4869|4870,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-22,2,4873|4874,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-23,3,4879|4880|4881|4882|4883|4884|4885|4886|4887|4888|4889|4890,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-24,4,4891|4892|4893|4894|4895|4896|4897|4898|4899|4900|4901|4902|4903|4904|4905|4906|4907|4908,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-25,5,4915|4916|4917|4918|4919|4920|4921|4922|4923|4924|4925|4926|4927|4928|4929|4930|4931|4932,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-26,6,4941|4942|4943|4944|4945|4946|4947|4948|4949|4950|4951|4952|4953|4954|4955|4956|4957|4958|4959|4960|4961|4962|4963|4964|4965|4966|4967|4968|4969|4970|4971|4972|4973|4974|4975|4976|4977|4978|4979|4980|4981|4982|4983|4984|4985|4986,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-27,7,4997|4998|4999|5000|5001|5002|5003|5004|5005|5006|5007|5008|5009|5010|5011|5012|5013|5014|5015|5016|5017|5018|5019|5020|5021|5022|5023|5024,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Favites pentagona,2016-07-28,8,5027|5028|5029|5030|5031|5032|5033|5034|5035|5036|5037|5038|5039|5040|5041|5042|5043|5044|5045|5046,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Goniastrea retiformis,2016-07-24,4,4909|4910,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Goniastrea retiformis,2016-07-25,5,4933|4934|4935|4936,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Hydnophora exesa,2016-07-28,8,5047|5048,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Paragoniastrea australensis,2016-07-21,1,4871|4872,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Paragoniastrea australensis,2016-07-24,4,4911|4912,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-07-20,Paragoniastrea australensis,2016-07-26,6,4987|4988,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-08-18,Dipsastraea pallida,2016-08-21,3,5051|5052,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-08-18,Dipsastraea speciosa,2016-08-21,3,5053|5054,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-08-18,Hydnophora exesa,2016-08-18,0,5049|5050,17|19
+145,Taiwan,Bitoujiao,na,N,2016,2016-08-18,Hydnophora exesa,2016-08-21,3,5055|5056|5057|5058,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Favites chinensis,2014-08-21,10,5087|5088,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Favites flexuosa,2014-08-19,8,5071|5072,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Mycedium mancaoi,2014-08-16,5,5061|5062,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Mycedium mancaoi,2014-08-17,6,5065|5066,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Mycedium robokaki,2014-08-17,6,5067|5068,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Pectinia lactuca,2014-08-20,9,5081|5082,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Pectinia paeonia,2014-08-20,9,5083|5084,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra daedalea,2014-08-19,8,5073|5074,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra lamellina,2014-08-19,8,5075|5076,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra pini,2014-08-19,8,5077|5078,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra pini,2014-08-21,10,5089|5090,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra ryukyuensis,2014-08-16,5,5063|5064,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra ryukyuensis,2014-08-19,8,5079|5080,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra ryukyuensis,2014-08-20,9,5085|5086,17|19
+147,Taiwan,Longdong,na,N,2014,2014-08-11,Platygyra ryukyuensis,2014-08-21,10,5091|5092,17|19
+147,Taiwan,Longdong,na,N,2016,2016-07-20,Echinophyllia echinoporoides,2016-07-23,3,5093|5094,17|19
+147,Taiwan,Longdong,na,N,2016,2016-07-20,Echinophyllia echinoporoides,2016-07-24,4,5095|5096|5097|5098,17|19
+147,Taiwan,Longdong,na,N,2016,2016-07-20,Echinophyllia echinoporoides,2016-07-26,6,5103|5104,17|19
+147,Taiwan,Longdong,na,N,2016,2016-07-20,Platygyra sinensis,2016-07-28,8,5105|5106,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Cyphastrea chalcidicum,2016-08-21,3,5139|5140|5141|5142|5143|5144,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Cyphastrea chalcidicum,2016-08-22,4,5163|5164|5165|5166|5167|5168,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Cyphastrea microphthalma,2016-08-19,1,5115|5116,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Cyphastrea microphthalma,2016-08-21,3,5145|5146,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Cyphastrea microphthalma,2016-08-22,4,5169|5170,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Mycedium robokaki,2016-08-23,5,5181|5182|5183|5184,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Platygyra daedalea,2016-08-19,1,5117|5118,17|19
+147,Taiwan,Longdong,na,N,2016,2016-08-18,Platygyra ryukyuensis,2016-08-18,0,5113|5114,17|19
+148,Taiwan,Lyudao,Chaikou,N,2010,2010-04-28,Favites abdita,2010-05-05,7,5225,84
+148,Taiwan,Lyudao,Chaikou,N,2010,2010-04-28,Favites magnistellata,2010-05-05,7,5226,84
+148,Taiwan,Lyudao,Chaikou,N,2010,2010-04-28,Favites pentagona,2010-05-05,7,5227,84
+148,Taiwan,Lyudao,Chaikou,N,2010,2010-04-28,Favites pentagona,2010-05-06,8,5229,84
+148,Taiwan,Lyudao,Chaikou,N,2010,2010-04-28,Goniastrea edwardsi,2010-05-05,7,5228,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Dipsastraea speciosa,2011-04-25,7,5232,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Favites abdita,2011-04-24,6,5230,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Favites abdita,2011-04-25,7,5233,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Favites pentagona,2011-04-24,6,5231,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Favites pentagona,2011-04-25,7,5234,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Favites pentagona,2011-04-26,8,5237,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Goniastrea edwardsi,2011-04-25,7,5235,84
+148,Taiwan,Lyudao,Chaikou,N,2011,2011-04-18,Platygyra ryukyuensis,2011-04-25,7,5236,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Dipsastraea pallida,2012-04-14,7,5245,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Dipsastraea speciosa,2012-04-13,6,5241,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Dipsastraea speciosa,2012-04-14,7,5246,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Favites pentagona,2012-04-13,6,5242,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Montipora informis,2012-04-10,3,5238,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Montipora informis,2012-04-11,4,5239,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Montipora venosa,2012-04-11,4,5240,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Platygyra daedalea,2012-04-14,7,5247,84
+148,Taiwan,Lyudao,Chaikou,N,2012,2012-04-07,Platygyra ryukyuensis,2012-04-13,6,5243,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Dipsastraea speciosa,2013-05-03,7,5248,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Dipsastraea speciosa,2013-05-04,8,5257,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Favites abdita,2013-05-03,7,5249,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Favites pentagona,2013-05-03,7,5250,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Hydnophora microconos,2013-05-03,7,5251,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Leptoria phrygia,2013-05-03,7,5252,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Platygyra daedalea,2013-05-03,7,5253,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Platygyra sinensis,2013-05-03,7,5254,84
+148,Taiwan,Lyudao,Chaikou,N,2013,2013-04-26,Platygyra sinensis,2013-05-04,8,5258,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Dipsastraea pallida,2014-04-22,7,5262,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Dipsastraea speciosa,2014-04-22,7,5263,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Favites abdita,2014-04-21,6,5260,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Favites abdita,2014-04-22,7,5264,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Favites pentagona,2014-04-21,6,5261,84
+148,Taiwan,Lyudao,Chaikou,N,2014,2014-04-15,Favites pentagona,2014-04-22,7,5265,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-04-28,Goniastrea edwardsi,2010-05-04,6,5266,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-04-28,Montipora informis,2010-05-04,6,5267,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora anthocercis,2010-06-02,5,5268,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora clathrata,2010-06-02,5,5269,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora gemmifera,2010-06-02,5,5270,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora hyacinthus,2010-06-02,5,5271,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora verweyi,2010-06-02,5,5272,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Acropora verweyi,2010-06-03,6,5275,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Favites pentagona,2010-06-03,6,5276,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Goniastrea minuta,2010-06-02,5,5273,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Montipora hoffmeisteri,2010-06-03,6,5277,84
+149,Taiwan,Lyudao,Dabaisha,N,2010,2010-05-28,Montipora informis,2010-06-02,5,5274,84
+149,Taiwan,Lyudao,Dabaisha,N,2011,2011-04-18,Pocillopora verrucosa,2011-04-20,2,5278,84
+149,Taiwan,Lyudao,Dabaisha,N,2011,2011-04-18,Pocillopora verrucosa,2011-04-21,3,5279,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-04-07,Pocillopora verrucosa,2012-04-09,2,5280,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora anthocercis,2012-05-10,4,5283,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora cytherea,2012-05-10,4,5284,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora gemmifera,2012-05-10,4,5285,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora hyacinthus,2012-05-10,4,5286,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora intermedia,2012-05-10,4,5287,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora papillare,2012-05-09,3,5281,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora papillare,2012-05-10,4,5288,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Acropora robusta,2012-05-10,4,5289,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Diploastrea heliopora,2012-05-11,5,5290|5291,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Dipsastraea pallida,2012-05-11,5,5292,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Dipsastraea pallida,2012-05-12,6,5297,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Dipsastraea speciosa,2012-05-11,5,5293,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Dipsastraea speciosa,2012-05-12,6,5298,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Favites abdita,2012-05-12,6,5299,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Favites pentagona,2012-05-12,6,5300,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Goniastrea minuta,2012-05-12,6,5301,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Goniastrea stelligera,2012-05-12,6,5302,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Leptoria phrygia,2012-05-12,6,5303,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Montipora informis,2012-05-11,5,5294,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Montipora spongodes,2012-05-11,5,5295,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Montipora venosa,2012-05-11,5,5296,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Montipora venosa,2012-05-12,6,5304,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Platygyra daedalea,2012-05-12,6,5305,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Platygyra pini,2012-05-12,6,5306,84
+149,Taiwan,Lyudao,Dabaisha,N,2012,2012-05-06,Pocillopora verrucosa,2012-05-09,3,5282,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Goniastrea minuta,2013-05-02,6,5311,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Montipora informis,2013-05-01,5,5309,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Montipora spongodes,2013-05-01,5,5310,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Montipora spongodes,2013-05-02,6,5312,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Montipora venosa,2013-05-02,6,5313,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Platygyra daedalea,2013-05-02,6,5314,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Pocillopora verrucosa,2013-04-27,1,5307,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-04-26,Pocillopora verrucosa,2013-04-28,2,5308,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-05-25,Acropora cytherea,2013-05-28,3,5316,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-05-25,Acropora gemmifera,2013-05-28,3,5317,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-05-25,Acropora hyacinthus,2013-05-28,3,5318,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-05-25,Acropora robusta,2013-05-28,3,5319,84
+149,Taiwan,Lyudao,Dabaisha,N,2013,2013-05-25,Acropora verweyi,2013-05-28,3,5320,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora akajimensis,2014-05-18,3,5324,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora anthocercis,2014-05-18,3,5322,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora cytherea,2014-05-18,3,5323,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora gemmifera,2014-05-18,3,5325,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora hyacinthus,2014-05-18,3,5326,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora intermedia,2014-05-18,3,5327,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora monticulosa,2014-05-18,3,5328,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora papillare,2014-05-18,3,5329,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora robusta,2014-05-18,3,5330,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Acropora verweyi,2014-05-18,3,5331,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Goniastrea edwardsi,2014-05-18,3,5332,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Montipora informis,2014-05-18,3,5333,84
+149,Taiwan,Lyudao,Dabaisha,N,2014,2014-05-15,Pocillopora verrucosa,2014-05-16,1,5321,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora akajimensis,2015-05-08,4,5338,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora anthocercis,2015-05-08,4,5336,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora cytherea,2015-05-07,3,5335,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora cytherea,2015-05-08,4,5337,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora gemmifera,2015-05-08,4,5339,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora hyacinthus,2015-05-08,4,5340,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora intermedia,2015-05-08,4,5341,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora robusta,2015-05-08,4,5342,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Acropora verweyi,2015-05-08,4,5343,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-05-04,Montipora informis,2015-05-06,2,5334,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora anthocercis,2015-06-07,4,5346,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora clathrata,2015-06-07,4,5347,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora cytherea,2015-06-07,4,5348,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora gemmifera,2015-06-07,4,5349,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora hyacinthus,2015-06-07,4,5350,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora intermedia,2015-06-07,4,5351,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora papillare,2015-06-06,3,5345,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora robusta,2015-06-07,4,5352,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Acropora verweyi,2015-06-07,4,5353,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Diploastrea heliopora,2015-06-07,4,5354|5355,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Dipsastraea speciosa,2015-06-09,6,5357,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Favites magnistellata,2015-06-09,6,5358,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Favites pentagona,2015-06-09,6,5359,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Montipora venosa,2015-06-09,6,5360,84
+149,Taiwan,Lyudao,Dabaisha,N,2015,2015-06-03,Pocillopora verrucosa,2015-06-04,1,5344,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-04-22,Acropora anthocercis,2016-04-28,6,5362,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-04-22,Acropora hyacinthus,2016-04-27,5,5361,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-04-22,Acropora hyacinthus,2016-04-28,6,5363,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora anthocercis,2016-05-24,2,5365,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora gemmifera,2016-05-24,2,5366,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora hyacinthus,2016-05-24,2,5367,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora intermedia,2016-05-24,2,5368,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora lutkeni,2016-05-24,2,5369,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Acropora verweyi,2016-05-24,2,5370,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Diploastrea heliopora,2016-05-26,4,5373,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Montipora informis,2016-05-25,3,5371,84
+149,Taiwan,Lyudao,Dabaisha,N,2016,2016-05-22,Montipora venosa,2016-05-25,3,5372,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Acropora gemmifera,2013-05-31,6,5378,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Acropora hyacinthus,2013-05-31,6,5379,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Acropora robusta,2013-05-31,6,5380,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Diploastrea heliopora,2013-05-30,5,5374,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Favites magnistellata,2013-05-31,6,5381,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Favites pentagona,2013-05-31,6,5382,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Goniastrea edwardsi,2013-05-31,6,5383,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Hydnophora microconos,2013-05-31,6,5384,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Lobophyllia hemprichii,2013-05-30,5,5375,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Montipora venosa,2013-05-31,6,5385,84
+150,Taiwan,Lyudao,Gonggan,N,2013,2013-05-25,Pavona explanulata,2013-05-31,6,5386,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-04-15,Dipsastraea speciosa,2014-04-23,8,5389,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-04-15,Favites magnistellata,2014-04-23,8,5390,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Acropora gemmifera,2014-05-21,6,5393,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Acropora gemmifera,2014-05-22,7,5398,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Acropora hyacinthus,2014-05-21,6,5394,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Diploastrea heliopora,2014-05-21,6,5395,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Dipsastraea lizardensis,2014-05-21,6,5396,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Dipsastraea lizardensis,2014-05-22,7,5399,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Dipsastraea speciosa,2014-05-22,7,5400,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Dipsastraea speciosa,2014-05-23,8,5407,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Favites abdita,2014-05-22,7,5401,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Favites magnistellata,2014-05-22,7,5402,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Favites magnistellata,2014-05-23,8,5408,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Favites pentagona,2014-05-22,7,5403,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Favites pentagona,2014-05-23,8,5409,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Leptoria phrygia,2014-05-22,7,5404,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Montipora venosa,2014-05-19,4,5391,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Platygyra daedalea,2014-05-22,7,5405,84
+150,Taiwan,Lyudao,Gonggan,N,2014,2014-05-15,Platygyra daedalea,2014-05-23,8,5410,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-05-04,Cyphastrea chalcidicum,2015-05-07,3,5411,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-05-04,Dipsastraea speciosa,2015-05-10,6,5412,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-05-04,Favites pentagona,2015-05-10,6,5413,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-05-04,Goniastrea pectinata,2015-05-10,6,5414,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Acropora anthocercis,2015-06-06,3,5420,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Acropora gemmifera,2015-06-06,3,5421,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Cyphastrea chalcidicum,2015-06-05,2,5418,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Dipsastraea lizardensis,2015-06-08,5,5423,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Dipsastraea speciosa,2015-06-08,5,5424,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Dipsastraea speciosa,2015-06-09,6,5434,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites abdita,2015-06-08,5,5425,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites magnistellata,2015-06-08,5,5426,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites magnistellata,2015-06-09,6,5435,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites pentagona,2015-06-08,5,5427,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites pentagona,2015-06-09,6,5436,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Favites pentagona,2015-06-10,7,5441,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Goniastrea minuta,2015-06-08,5,5428,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Goniastrea minuta,2015-06-09,6,5437,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Leptoria phrygia,2015-06-08,5,5429,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Montipora informis,2015-06-04,1,5417,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Montipora informis,2015-06-05,2,5419,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Montipora venosa,2015-06-08,5,5430,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Montipora venosa,2015-06-09,6,5438,84
+150,Taiwan,Lyudao,Gonggan,N,2015,2015-06-03,Platygyra daedalea,2015-06-08,5,5431,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-04-22,Favites pentagona,2016-04-29,7,5442,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-04-22,Platygyra daedalea,2016-04-29,7,5443,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Acropora anthocercis,2016-05-24,2,5444,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Acropora gemmifera,2016-05-24,2,5445,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Acropora gemmifera,2016-05-25,3,5448,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Acropora hyacinthus,2016-05-24,2,5446,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Astrea curta,2016-05-28,6,5459,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Cyphastrea chalcidicum,2016-05-28,6,5460,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Dipsastraea lizardensis,2016-05-28,6,5461,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Dipsastraea pallida,2016-05-27,5,5450,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Dipsastraea pallida,2016-05-28,6,5462,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Dipsastraea speciosa,2016-05-27,5,5451,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Dipsastraea speciosa,2016-05-28,6,5463,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Favites abdita,2016-05-28,6,5464,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Favites magnistellata,2016-05-27,5,5452,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Favites magnistellata,2016-05-28,6,5465,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Favites pentagona,2016-05-28,6,5466,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Favites pentagona,2016-05-29,7,5477,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Galaxea fascicularis,2016-05-28,6,5467,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Goniastrea edwardsi,2016-05-28,6,5468,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Leptoria phrygia,2016-05-27,5,5453,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Leptoria phrygia,2016-05-28,6,5469,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Leptoria phrygia,2016-05-29,7,5478,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Montipora informis,2016-05-24,2,5447,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Montipora informis,2016-05-25,3,5449,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Montipora venosa,2016-05-27,5,5454,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Montipora venosa,2016-05-28,6,5470,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Montipora venosa,2016-05-29,7,5479,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra daedalea,2016-05-27,5,5455,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra daedalea,2016-05-28,6,5471,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra pini,2016-05-28,6,5472,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra pini,2016-05-29,7,5480,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra ryukyuensis,2016-05-28,6,5473,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra sinensis,2016-05-27,5,5456,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra sinensis,2016-05-28,6,5474,84
+150,Taiwan,Lyudao,Gonggan,N,2016,2016-05-22,Platygyra sinensis,2016-05-29,7,5481,84
+151,Taiwan,Lyudao,Zongliao,N,2015,2015-05-04,Acropora gemmifera,2015-05-14,10,5486,84
+151,Taiwan,Lyudao,Zongliao,N,2015,2015-05-04,Acropora hyacinthus,2015-05-15,11,5487,84
+151,Taiwan,Lyudao,Zongliao,N,2015,2015-05-04,Dipsastraea speciosa,2015-05-10,6,5483,84
+151,Taiwan,Lyudao,Zongliao,N,2015,2015-05-04,Favites pentagona,2015-05-10,6,5484,84
+151,Taiwan,Lyudao,Zongliao,N,2015,2015-05-04,Platygyra ryukyuensis,2015-05-10,6,5485,84
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Favites abdita,2003-04-22,5,5612,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Galaxea fascicularis,2003-04-22,5,5613,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Goniastrea pectinata,2003-04-22,5,5614,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Goniastrea pectinata,2003-04-23,6,5618,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Goniastrea pectinata,2003-04-24,7,5622,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra daedalea,2003-04-22,5,5615,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra daedalea,2003-04-23,6,5619,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra daedalea,2003-04-24,7,5623,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-22,5,5616,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-23,6,5620,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra ryukyuensis,2003-04-24,7,5624,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra sinensis,2003-04-22,5,5617,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra sinensis,2003-04-23,6,5621,106
+157,Thailand,Chumphon,Chumphon Reef_1,N,2003,2003-04-17,Platygyra sinensis,2003-04-24,7,5625,106
+160,Thailand,Chumphon,Koh Tao,N,2010,2010-02-28,Acropora hyacinthus,2010-03-03,3,5653,126
+160,Thailand,Chumphon,Koh Tao,N,2010,2010-02-28,Acropora muricata,2010-03-04,4,5654,126
+160,Thailand,Chumphon,Koh Tao,N,2010,2010-03-30,Lobophyllia agaricia,2010-04-04,5,5655,126
+160,Thailand,Chumphon,Koh Tao,N,2012,2012-03-08,Acropora florida,2012-03-11,3,5656,126
+160,Thailand,Chumphon,Koh Tao,N,2012,2012-03-08,Lobophyllia agaricia,2012-03-11,3,5657,126
+162,Thailand,Rayong,Koh Kudee,N,2013,2013-10-19,Favites abdita,2013-10-24,5,5659,78
+162,Thailand,Rayong,Koh Kudee,N,2013,2013-10-19,Favites chinensis,2013-10-24,5,5660,78
+162,Thailand,Rayong,Koh Kudee,N,2013,2013-10-19,Goniastrea retiformis,2013-10-24,5,5661,78
+168,United Arab Emirates,Saih Al Shaib,JR3,N,2009,2009-04-09,Cyphastrea microphthalma,2009-04-07,-2,5797,10
+168,United Arab Emirates,Saih Al Shaib,JR3,N,2009,2009-05-09,Cyphastrea microphthalma,2009-05-08,-1,5801,10
+182,Fiji,Viti Levu,"Nasese Reef, Suva Reef",S,1989,1989-10-15,Acropora millepora,1989-10-20,5,5902,150
+182,Fiji,Viti Levu,"Nasese Reef, Suva Reef",S,1989,1989-10-15,Acropora nasuta,1989-10-20,5,5904,150
+182,Fiji,Viti Levu,"Nasese Reef, Suva Reef",S,1989,1989-10-15,Platygyra daedalea,1989-10-20,5,5909,150
+182,Fiji,Viti Levu,"Nasese Reef, Suva Reef",S,1989,1989-10-15,Platygyra sinensis,1989-10-20,5,5910,150
+183,Israel,Eilat,Eilat Coral Nature Reserve,N,2016,2016-06-20,Turbinaria reniformis,2016-06-25,5,5816,155
+183,Israel,Eilat,Eilat Coral Nature Reserve,N,2016,2016-06-20,Turbinaria reniformis,2016-06-26,6,5817,155
+183,Israel,Eilat,Eilat Coral Nature Reserve,N,2016,2016-06-20,Turbinaria reniformis,2016-06-27,7,5818,155
+187,Tanzania,Zanzibar,Chumbe Island Coral Park,S,2010,2010-11-21,Porites rus,2010-11-26,5,5819,147
+188,Thailand,Chonburi,Samaesan,N,2017,2017-02-11,Acropora humilis,2017-02-18,7,5820,148
+188,Thailand,Chonburi,Samaesan,N,2017,2017-02-11,Acropora hyacinthus,2017-02-06,-5,5821,148
+188,Thailand,Chonburi,Samaesan,N,2017,2017-02-11,Acropora millepora,2017-02-06,-5,5918,152
+188,Thailand,Chonburi,Samaesan,N,2017,2017-03-12,Platygyra sinensis,2017-03-17,5,6156,158

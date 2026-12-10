@@ -1,0 +1,31 @@
+site_id,country,site,subsite,season,eligible_targets,targets,issues,advance,notice_fraction,unverifiable_issues,calendar_mae,calendar_window_coverage,calendar_window_mean_nights,cue_mae,cue_window_coverage,cue_window_mean_nights,delta_mae,cue_wins,ties,calendar_wins,median_lead
+55,Fiji,Vatuolalai,Vatuolalai Village MPA,2019,4,4,2,0,0.0,2,,,,,,,,,,,
+82,Israel,Eilat,na,2015,8,0,1,0,,1,,,,,,,,,,,
+82,Israel,Eilat,na,2016,8,0,1,0,,1,,,,,,,,,,,
+82,Israel,Eilat,na,2017,8,0,2,0,,2,,,,,,,,,,,
+82,Israel,Eilat,na,2018,8,0,1,0,,1,,,,,,,,,,,
+83,Japan,Akajima,Maja beach,2011,1,1,0,0,0.0,0,,,,,,,,,,,
+83,Japan,Akajima,Maja beach,2012,1,1,1,1,1.0,0,2,1,5,2,1,3,0,0,1,0,4
+83,Japan,Akajima,Maja beach,2013,1,1,0,0,0.0,0,,,,,,,,,,,
+84,Japan,Akajima,na,1995,5,0,0,0,,0,,,,,,,,,,,
+84,Japan,Akajima,na,1997,5,0,0,0,,0,,,,,,,,,,,
+84,Japan,Akajima,na,1998,5,0,0,0,,0,,,,,,,,,,,
+84,Japan,Akajima,na,1999,6,0,1,0,,1,,,,,,,,,,,
+88,Japan,Kochi,Biological Institute of Kuroshio,2008,1,1,1,1,1.0,0,1,0,1,1,0,1,0,0,1,0,2
+88,Japan,Kochi,Biological Institute of Kuroshio,2009,2,2,1,1,0.5,0,1,0,1,1,1,2,0,0,1,0,2
+143,Singapore,Raffles Lighthouse,na,2005,1,1,0,0,0.0,0,,,,,,,,,,,
+143,Singapore,Raffles Lighthouse,na,2007,4,2,3,2,1.0,1,0.5,1,1.5,0.5,0.5,1.5,0,0,2,0,1.0
+143,Singapore,Raffles Lighthouse,na,2012,8,4,4,0,0.0,4,,,,,,,,,,,
+143,Singapore,Raffles Lighthouse,na,2014,10,3,5,0,0.0,5,,,,,,,,,,,
+143,Singapore,Raffles Lighthouse,na,2015,18,10,8,1,0.1,7,1,0,1,1,1,2,0,0,1,0,2
+143,Singapore,Raffles Lighthouse,na,2016,25,11,13,2,0.18181818181818182,11,0,1,1,0,1,1,0,0,2,0,1.0
+143,Singapore,Raffles Lighthouse,na,2017,23,9,12,1,0.1111111111111111,11,1,1,2,1,0,1,0,0,1,0,2
+143,Singapore,Raffles Lighthouse,na,2018,24,14,16,7,0.5,9,0.5714285714285714,0.8571428571428571,1.8571428571428572,0.2857142857142857,0.8571428571428571,1.5714285714285714,-0.2857142857142857,2,5,0,1
+143,Singapore,Raffles Lighthouse,na,2019,28,14,12,3,0.21428571428571427,9,0.3333333333333333,1,2,0.3333333333333333,0.6666666666666666,1.3333333333333333,0,0,3,0,1
+145,Taiwan,Bitoujiao,na,2016,1,0,1,0,,1,,,,,,,,,,,
+149,Taiwan,Lyudao,Dabaisha,2013,1,0,0,0,,0,,,,,,,,,,,
+149,Taiwan,Lyudao,Dabaisha,2014,6,1,6,1,1.0,5,2,0,2,0,1,3,-2,1,0,0,2
+149,Taiwan,Lyudao,Dabaisha,2015,12,15,13,8,0.5333333333333333,5,0.75,1,2.25,2,0.25,2.25,1.25,0,0,8,3.0
+149,Taiwan,Lyudao,Dabaisha,2016,16,10,6,0,0.0,6,,,,,,,,,,,
+150,Taiwan,Lyudao,Gonggan,2015,2,3,0,0,0.0,0,,,,,,,,,,,
+150,Taiwan,Lyudao,Gonggan,2016,6,8,6,6,0.75,0,0.5,1,3.3333333333333335,2.3333333333333335,0,2,1.8333333333333333,0,0,6,3.0

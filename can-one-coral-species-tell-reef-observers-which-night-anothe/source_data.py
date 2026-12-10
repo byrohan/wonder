@@ -102,7 +102,7 @@ def load_observations(path=None):
         location = sites[r['Subsite_ID']]
         joined = by_site[obs_id]
         for field in ['Country', 'Site', 'Subsite']:
-            assert location[field] == joined[field]
+            assert location[field].strip() == joined[field].strip()
         for field in ['Genus', 'O_n', 'Species', 'Date', 'DoNFM', 'DoSRtNFM', 'Situation']:
             assert r[field] == joined[field]
         genus, epithet = taxon['Current_Genus'].strip(), taxon['Current_Species'].strip()
@@ -127,14 +127,17 @@ def load_observations(path=None):
         if moon_diff:
             totals['astronomy_disagrees_in_situ_verified'] += 1
             continue
+        if re.search(r'\b(?:trap[s]?|inference|inferred)\b', r['Comments'], re.I):
+            totals['explicitly_indirect'] += 1
+            continue
         release = r['Gamete_release'].strip().lower()
         assert release in {'bundles', 'eggs', 'sperm', 'both separately', 'not recorded'}
         confirmed = release != 'not recorded'
         # Exact / approximate are both allowed. Unknown time is distinct from
         # an unspecified release type; date-only records are retained if release is recorded.
         timed = bool(r['Start_time'].strip() or r['End_time'].strip())
-        site = Site(r['Subsite_ID'], location['Country'], location['Site'],
-                    location['Subsite'], location['Latitude'])
+        site = Site(r['Subsite_ID'], location['Country'], location['Site'].strip(),
+                    location['Subsite'].strip(), location['Latitude'])
         rows.append(Observation(obs_id, site, genus + ' ' + epithet, night, moon, phase,
                                 r['Ref_ID'], confirmed, timed, r['Start_time'], r['End_time']))
         totals['known_release'] += int(confirmed)
