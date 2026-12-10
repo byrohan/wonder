@@ -73,3 +73,7 @@ Requiring a recorded release start from sunset to midnight gives 85 broader-rule
 ## Forecast windows and field schedules
 
 On all 260 broad-rule alerts, planning the next two nights produced 92 distinct reef-nights and covered 82 of 104 later recorded target firsts. Previous-season calibration and a cue-blind calendar provide further controls. [Dated watch plans and staffing comparison](WATCHES.md)
+
+## Four later seasons at the same Taiwan reefs
+
+A CSD model frozen after 2016 issued advance alerts for 5 of 35 focal events at Gonggan and Dabaisha in 2017–20. The adjusted and lunar forecasts picked identical dates on those five. [Held-out forecasts and survey-night checks](TAIWAN.md)

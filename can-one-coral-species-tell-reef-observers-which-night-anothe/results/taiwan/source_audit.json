@@ -1,0 +1,15 @@
+{
+  "csd_focal_nights": 49,
+  "missing_clocks_test": 7,
+  "old_positive_dates_unlisted": 2,
+  "overlapping_old_nights": 49,
+  "test_cycles": 15,
+  "test_firsts": 35,
+  "test_firsts_with_earlier_focal_record": 9,
+  "test_listed_visits": 53,
+  "test_positive_dates_unlisted": 1,
+  "test_unlisted_positive_visits": 1,
+  "workbook_holdout": 47,
+  "workbook_pre2017": 67,
+  "workbook_species_dates": 114
+}
