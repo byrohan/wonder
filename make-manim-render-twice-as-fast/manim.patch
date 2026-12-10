@@ -307,6 +307,105 @@ index 6dfc081..81cef46 100644
      def set_cairo_context_color(
          self, ctx: cairo.Context, rgbas: FloatRGBALike_Array, vmobject: VMobject
      ) -> Self:
+diff --git a/manim/camera/three_d_camera.py b/manim/camera/three_d_camera.py
+index e20512a..2fa8fba 100644
+--- a/manim/camera/three_d_camera.py
++++ b/manim/camera/three_d_camera.py
+@@ -12,6 +12,7 @@ import numpy as np
+ 
+ from manim.mobject.mobject import Mobject
+ from manim.mobject.three_d.three_d_utils import (
++    _axis_gradient_cache,
+     get_3d_vmob_end_corner,
+     get_3d_vmob_end_corner_unit_normal,
+     get_3d_vmob_start_corner,
+@@ -91,7 +92,11 @@ class ThreeDCamera(Camera):
+ 
+     def capture_mobjects(self, mobjects: Iterable[Mobject], **kwargs: Any) -> None:
+         self.reset_rotation_matrix()
+-        super().capture_mobjects(mobjects, **kwargs)
++        token = _axis_gradient_cache.set({})
++        try:
++            super().capture_mobjects(mobjects, **kwargs)
++        finally:
++            _axis_gradient_cache.reset(token)
+ 
+     def get_value_trackers(self) -> list[ValueTracker]:
+         """A list of :class:`ValueTrackers <.ValueTracker>` of phi, theta, focal_distance,
+@@ -324,19 +329,20 @@ class ThreeDCamera(Camera):
+         points = points - frame_center
+         points = np.dot(points, rot_matrix.T)
+         zs = points[:, 2]
+-        for i in 0, 1:
+-            if self.exponential_projection:
+-                # Proper projection would involve multiplying
+-                # x and y by d / (d-z).  But for points with high
+-                # z value that causes weird artifacts, and applying
+-                # the exponential helps smooth it out.
+-                factor = np.exp(zs / focal_distance)
+-                lt0 = zs < 0
+-                factor[lt0] = focal_distance / (focal_distance - zs[lt0])
+-            else:
+-                factor = focal_distance / (focal_distance - zs)
+-                factor[(focal_distance - zs) < 0] = 10**6
+-            points[:, i] *= factor * zoom
++        if self.exponential_projection:
++            # Proper projection would involve multiplying
++            # x and y by d / (d-z).  But for points with high
++            # z value that causes weird artifacts, and applying
++            # the exponential helps smooth it out.
++            factor = np.exp(zs / focal_distance)
++            lt0 = zs < 0
++            factor[lt0] = focal_distance / (focal_distance - zs[lt0])
++        else:
++            factor = focal_distance / (focal_distance - zs)
++            factor[(focal_distance - zs) < 0] = 10**6
++        scale = factor * zoom
++        points[:, 0] *= scale
++        points[:, 1] *= scale
+         return points
+ 
+     def project_point(self, point: Point3D) -> Point3D:
+diff --git a/manim/mobject/graphing/coordinate_systems.py b/manim/mobject/graphing/coordinate_systems.py
+index bfbe80b..1a6b8ff 100644
+--- a/manim/mobject/graphing/coordinate_systems.py
++++ b/manim/mobject/graphing/coordinate_systems.py
+@@ -30,6 +30,7 @@ from manim.mobject.mobject import Mobject
+ from manim.mobject.opengl.opengl_compatibility import ConvertToOpenGL
+ from manim.mobject.opengl.opengl_surface import OpenGLSurface
+ from manim.mobject.text.tex_mobject import MathTex
++from manim.mobject.three_d.three_d_utils import _axis_gradient_cache
+ from manim.mobject.three_d.three_dimensions import Surface
+ from manim.mobject.types.vectorized_mobject import (
+     VDict,
+@@ -2526,14 +2527,22 @@ class ThreeDAxes(Axes):
+     def _set_axis_shading(self) -> None:
+         def make_func(axis):
+             vect = self.light_source
+-            return lambda: (
+-                axis.get_edge_center(-vect),
+-                axis.get_edge_center(vect),
+-            )
++
++            def endpoints():
++                cache = _axis_gradient_cache.get()
++                if cache is not None and axis in cache:
++                    return cache[axis]
++                points = (axis.get_edge_center(-vect), axis.get_edge_center(vect))
++                if cache is not None:
++                    cache[axis] = points
++                return points
++
++            return endpoints
+ 
+         for axis in self:
++            shared_endpoints = make_func(axis)
+             for submob in axis.family_members_with_points():
+-                submob.get_gradient_start_and_end_points = make_func(axis)
++                submob.get_gradient_start_and_end_points = shared_endpoints
+                 submob.get_unit_normal = lambda a: np.ones(3)
+                 submob.set_sheen(0.2)
+ 
 diff --git a/manim/mobject/mobject.py b/manim/mobject/mobject.py
 index a68ae33..f8338d0 100644
 --- a/manim/mobject/mobject.py
@@ -338,6 +437,32 @@ index a68ae33..f8338d0 100644
          return remove_list_redundancies(list(self._iter_family(set())))
  
      def _iter_family(self, active_path: MutableSet[Mobject]) -> Iterator[Mobject]:
+diff --git a/manim/mobject/three_d/three_d_utils.py b/manim/mobject/three_d/three_d_utils.py
+index 997efea..63f2da0 100644
+--- a/manim/mobject/three_d/three_d_utils.py
++++ b/manim/mobject/three_d/three_d_utils.py
+@@ -14,6 +14,7 @@ __all__ = [
+ ]
+ 
+ 
++from contextvars import ContextVar
+ from typing import TYPE_CHECKING, Literal
+ 
+ import numpy as np
+@@ -27,6 +28,13 @@ if TYPE_CHECKING:
+     from ..types.vectorized_mobject import VMobject
+ 
+ 
++# ThreeDAxes pieces share world-space endpoints for one camera capture.
++# Keep nested and concurrent renders independent, including exceptional exits.
++_axis_gradient_cache: ContextVar[dict[VMobject, tuple[Point3D, Point3D]] | None] = (
++    ContextVar("_axis_gradient_cache", default=None)
++)
++
++
+ def get_3d_vmob_gradient_start_and_end_points(
+     vmob: VMobject,
+ ) -> tuple[Point3D, Point3D]:
 diff --git a/manim/mobject/types/vectorized_mobject.py b/manim/mobject/types/vectorized_mobject.py
 index 700f1bf..733f7c5 100644
 --- a/manim/mobject/types/vectorized_mobject.py
@@ -449,12 +574,104 @@ index 3b36e00..e5598e0 100644
  }
  
  
+diff --git a/tests/module/test_axis_projection.py b/tests/module/test_axis_projection.py
+new file mode 100644
+index 0000000..60f885d
+--- /dev/null
++++ b/tests/module/test_axis_projection.py
+@@ -0,0 +1,86 @@
++"""Ensure the 3D optimization neither retains stale endpoints nor changes projection math."""
++
++from __future__ import annotations
++
++from unittest.mock import patch
++
++import numpy as np
++import pytest
++
++from manim import OUT, RIGHT, ThreeDAxes, ThreeDCamera
++from manim.camera.camera import Camera
++from manim.mobject.three_d.three_d_utils import _axis_gradient_cache
++
++
++def _projection_reference(cam, points):
++    depth = cam.get_focal_distance()
++    zoom = cam.get_zoom()
++    points = np.dot(points - cam.frame_center, cam.get_rotation_matrix().T)
++    zs = points[:, 2]
++    for i in 0, 1:
++        if cam.exponential_projection:
++            factor = np.exp(zs / depth)
++            lt0 = zs < 0
++            factor[lt0] = depth / (depth - zs[lt0])
++        else:
++            factor = depth / (depth - zs)
++            factor[(depth - zs) < 0] = 10**6
++        points[:, i] *= factor * zoom
++    return points
++
++
++@pytest.mark.parametrize("exp", [True, False])
++@pytest.mark.parametrize("count", [0, 1, 2, 4, 33, 512])
++def test_projection_is_bit_exact(exp, count):
++    cam = ThreeDCamera(
++        pixel_width=320,
++        pixel_height=180,
++        phi=0.9,
++        theta=0.1,
++        zoom=0.78,
++        exponential_projection=exp,
++        focal_distance=5.1,
++    )
++    pts = np.random.default_rng(241).normal(size=(count, 3)) * 12.0
++    np.testing.assert_array_equal(
++        cam.project_points(pts), _projection_reference(cam, pts)
++    )
++
++
++def test_axis_gradient_is_scoped_to_a_capture():
++    cam = ThreeDCamera(pixel_width=320, pixel_height=180, phi=0.9, theta=0.1)
++    axes = ThreeDAxes()
++    axis = axes.x_axis
++    getter = axis.pieces[0].get_gradient_start_and_end_points
++    before = np.array(getter())
++    assert _axis_gradient_cache.get() is None
++    with patch.object(axis, "get_edge_center", wraps=axis.get_edge_center) as calls:
++        cam.capture_mobjects([axes])
++        assert calls.call_count == 2
++    assert _axis_gradient_cache.get() is None
++    axis.shift(RIGHT + OUT)
++    after = np.array(getter())
++    np.testing.assert_allclose(after, before + RIGHT + OUT)
++    cam.reset()
++    cam.capture_mobjects([axes])
++    # Bypass the scoped cache for the reference draw.
++    direct = ThreeDCamera(pixel_width=320, pixel_height=180, phi=0.9, theta=0.1)
++    Camera.capture_mobjects(direct, [axes])
++    np.testing.assert_array_equal(cam.pixel_array, direct.pixel_array)
++
++
++def test_nested_capture_restores_outer_cache_on_error():
++    cam = ThreeDCamera(pixel_width=320, pixel_height=180)
++    outer = {}
++    token = _axis_gradient_cache.set(outer)
++    try:
++        with (
++            patch.object(
++                Camera, "capture_mobjects", side_effect=RuntimeError("capture failed")
++            ),
++            pytest.raises(RuntimeError, match="capture failed"),
++        ):
++            cam.capture_mobjects([])
++        assert _axis_gradient_cache.get() is outer
++    finally:
++        _axis_gradient_cache.reset(token)
 diff --git a/tests/module/test_cairo_equivalence.py b/tests/module/test_cairo_equivalence.py
 new file mode 100644
-index 0000000..51c9603
+index 0000000..fa76eb9
 --- /dev/null
 +++ b/tests/module/test_cairo_equivalence.py
-@@ -0,0 +1,121 @@
+@@ -0,0 +1,123 @@
 +"""Differential tests against the release algorithms, run with either tree first on PYTHONPATH."""
 +
 +from __future__ import annotations
@@ -560,9 +777,11 @@ index 0000000..51c9603
 +    ref = _context()
 +    # Independently derive splits using adjacent pairs, not the vectorized method.
 +    boundaries = [0]
-+    for i in range(4, count, 4):
-+        if not vm.consider_points_equals_2d(points[i - 1], points[i]):
-+            boundaries.append(i)
++    boundaries.extend(
++        i
++        for i in range(4, count, 4)
++        if not vm.consider_points_equals_2d(points[i - 1], points[i])
++    )
 +    boundaries.append(count)
 +    for start, end in itertools.pairwise(boundaries):
 +        if end - start < 4:
@@ -578,10 +797,10 @@ index 0000000..51c9603
 +    assert list(actual.copy_path()) == list(ref.copy_path())
 diff --git a/tests/module/test_cairo_long_paths.py b/tests/module/test_cairo_long_paths.py
 new file mode 100644
-index 0000000..77dc8ee
+index 0000000..d871844
 --- /dev/null
 +++ b/tests/module/test_cairo_long_paths.py
-@@ -0,0 +1,205 @@
+@@ -0,0 +1,204 @@
 +"""Check accelerated paths against direct scalar Cairo drawing, including invalidation."""
 +
 +from __future__ import annotations
@@ -589,7 +808,6 @@ index 0000000..77dc8ee
 +import os
 +from unittest.mock import patch
 +
-+import cairo
 +import numpy as np
 +import pytest
 +
@@ -641,7 +859,7 @@ index 0000000..77dc8ee
 +    )
 +
 +
-+@pytest.mark.parametrize("width,height", [(426, 240), (854, 480), (1280, 720)])
++@pytest.mark.parametrize(("width", "height"), [(426, 240), (854, 480), (1280, 720)])
 +def test_parallel_translucent_strokes_and_interleaved_fills(width, height):
 +    batch = []
 +    for i, x in enumerate([-4.9, 0, 4.9, -2.45, 2.45]):

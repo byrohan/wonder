@@ -14,8 +14,8 @@ from pathlib import Path
 def run(tree, cases, seed):
     sys.path.insert(0, str(tree.resolve()))
     import cairo
-    import numpy as np
     import manim as m
+    import numpy as np
 
     if Path(m.__file__).resolve() != tree.resolve() / "manim" / "__init__.py":
         raise ValueError("Camera imported from wrong checkout")

@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 rev=16ea443e2a5f1d79db0a721161411ce916d6e733
-fork=6e50434a7f5f572c62219133c9895cf7cc72fc49
+fork=43ae6dc3bcac7718121883052d9f562ca103b5a2
 git clone --branch v0.22.1 --depth 1 https://github.com/ManimCommunity/manim.git upstream
 test "$(git -C upstream rev-parse HEAD)" = "$rev"
 git -C upstream bundle verify ../fork.bundle

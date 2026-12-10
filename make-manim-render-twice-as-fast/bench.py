@@ -27,6 +27,21 @@ GALLERY = (
 )
 LISSAJOUS = ("RadiusOne", "RadiusHalf")
 SCENES = BASIC + GALLERY + LISSAJOUS
+EXTRA_BASIC = ("OpeningManim", "WriteStuff", "UpdatersExample", "SpiralInExample")
+EXTRA_GALLERY = (
+    "PointMovingOnShapes",
+    "MovingAround",
+    "MovingAngle",
+    "MovingGroupToDestination",
+    "MovingFrameBox",
+    "RotationUpdater",
+    "ArgMinExample",
+    "PolygonOnAxes",
+    "MovingZoomedSceneAround",
+    "SineCurveUnitCircle",
+)
+EXTRA_BENCH = ("RadiusThreeFourths",)
+HOLDOUT = EXTRA_BASIC + EXTRA_GALLERY + EXTRA_BENCH
 SOURCES = {
     "example_scenes/basic.py": "7d249b0e3441f01a4866d1fc3ca56d278f97c92e2e4eaa89ab40591f22f1189f",
     "docs/source/examples.rst": "0605e53c8c44dda386fa92e923a85fcad8150a0c8690eaa24138f84d081b3e0c",
@@ -42,10 +57,13 @@ def load_scenes(source):
             )
     basic, docs, bench = [source / name for name in SOURCES]
     namespace = runpy.run_path(str(basic))
-    result = {name: namespace[name] for name in BASIC}
+    result = {name: namespace[name] for name in BASIC + EXTRA_BASIC}
     gallery = docs.read_text(encoding="utf8")
-    for name in GALLERY:
-        start = gallery.index(f"    class {name}(")
+    for name in GALLERY + EXTRA_GALLERY:
+        match = re.search(rf"(?m)^ +class {name}\(", gallery)
+        if match is None:
+            raise ValueError(f"Missing upstream example {name}")
+        start = match.start()
         block = re.split(r"\n(?=\S)", gallery[start:], maxsplit=1)[0]
         namespace = {"__name__": "gallery"}
         exec(  # noqa: S102 - exact gallery source digest checked above
@@ -56,8 +74,26 @@ def load_scenes(source):
         )
         result[name] = namespace[name]
     namespace = runpy.run_path(str(bench))
-    result.update({name: namespace[name] for name in LISSAJOUS})
+    result.update({name: namespace[name] for name in LISSAJOUS + EXTRA_BENCH})
     return result
+
+
+def video_digest(path):
+    """Fingerprint encoded packets outside the timer. Ignore container metadata."""
+    import av
+
+    h = hashlib.sha256()
+    with av.open(str(path)) as container:
+        video = container.streams.video[0]
+        h.update(video.codec_context.extradata or b"")
+        h.update(str(video.time_base).encode())
+        for packet in container.demux(video):
+            if packet.size:
+                h.update(
+                    f"{packet.pts},{packet.dts},{packet.duration},{packet.size}|".encode()
+                )
+                h.update(bytes(packet))
+    return h.hexdigest()
 
 
 def check_movie(path, raw, width, height, fps):
@@ -128,9 +164,8 @@ def render(cls, verify, width, height, fps):
         movie = Path(scene.renderer.file_writer.movie_file_path)
         if not movie.is_file() or movie.stat().st_size == 0:
             raise ValueError("No movie produced")
-        if verify:
-            return check_movie(movie, raw, width, height, fps)
-        return elapsed
+        result = check_movie(movie, raw, width, height, fps) if verify else elapsed
+        return result, video_digest(movie)
 
 
 def main():
@@ -138,7 +173,7 @@ def main():
     parser.add_argument("tree", type=Path)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--scenes", nargs="+", choices=SCENES, default=SCENES)
+    parser.add_argument("--scenes", nargs="+", choices=SCENES + HOLDOUT, default=SCENES)
     parser.add_argument("--verify", action="store_true")
     parser.add_argument(
         "--size",
@@ -171,9 +206,10 @@ def main():
         "size": args.size,
         "mode": "verify" if args.verify else "seconds",
         "scenes": {},
+        "packets": {},
     }
     for name in args.scenes:
-        result = render(scenes[name], args.verify, *args.size)
+        result, data["packets"][name] = render(scenes[name], args.verify, *args.size)
         data["scenes"][name] = result
         print(
             name,

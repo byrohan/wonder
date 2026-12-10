@@ -11,7 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from bench import REV, SCENES
+from bench import HOLDOUT, REV, SCENES
 
 HERE = Path(__file__).resolve().parent
 
@@ -91,9 +91,19 @@ def main():
     p.add_argument("candidate", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("--rounds", type=int, default=3)
-    p.add_argument("--scenes", nargs="+", choices=SCENES, default=SCENES)
+    selection = p.add_mutually_exclusive_group()
+    selection.add_argument(
+        "--scenes", nargs="+", choices=SCENES + HOLDOUT, default=SCENES
+    )
+    selection.add_argument(
+        "--holdout",
+        action="store_true",
+        help="15 supplementary examples (TeX required)",
+    )
     p.add_argument("--size", nargs=3, default=(854, 480, 15), type=int)
     args = p.parse_args()
+    if args.holdout:
+        args.scenes = HOLDOUT
     if args.rounds < 1 or len(set(args.scenes)) != len(args.scenes):
         p.error("Use positive rounds and distinct scene names")
     args.out.mkdir(parents=True, exist_ok=False)
@@ -144,6 +154,12 @@ def main():
 
     ref, test = run("base", "verify"), run("candidate", "verify")
     checks = verify(ref, test)
+    if ref["packets"] != test["packets"]:
+        raise ValueError(
+            "Encoded video packets differ despite equivalent decoded output"
+        )
+    for name in checks:
+        checks[name]["packet_digest"] = ref["packets"][name]
     print(
         "Identical frames and timing:",
         sum(v["frames"] for v in checks.values()),
@@ -155,6 +171,13 @@ def main():
             result = run(key, i + 1)
             if result["versions"] != ref["versions"] or result["size"] != ref["size"]:
                 raise ValueError("Verification and timing environment differ")
+            if result["packets"] != ref["packets"]:
+                different = [
+                    n for n in checks if result["packets"][n] != ref["packets"][n]
+                ]
+                raise ValueError(
+                    f"Timed output differs from verified stream: {different}"
+                )
             times[key].append(result)
     report = compare(times["base"], times["candidate"], checks)
     (args.out / "summary.json").write_text(json.dumps(report, indent=2) + "\n")
