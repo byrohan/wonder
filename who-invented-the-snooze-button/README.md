@@ -96,3 +96,19 @@ python3 period_pages.py trautman --page 3
 
 - Adolf Hummel's 1899 French application 291604, leaf 5, combines a once-daily cam with a self-clearing alarm stop and includes push-button variants. A January 4, 1900 German trade report describes his commercially offered *Universal-Wecker* in the same terms. It names the Hamburg-Amerikanische Uhrenfabrik of Schramberg as the seller. The report gives no patent number. In February 1900 that company itself filed French application 297050 for an instantaneous, one-handed vertical-pressure stop. Its leaf 5 expressly requires returning the lever to its original position by hand for a new alarm. The company's patent and Hummel's application describe different reset operations. [Hummel application](https://archives.inpi.fr/brevets?detail=804822) · [Trade report](https://epilog.de/universal-wecker.verkehrszeitung-und-industrielle-rundschau.1900) · [Company application](https://archives.inpi.fr/brevets?detail=816818)
 - On the first and second drawing sheets of Trautman's patent, compare ratchet 11 on arbor 12 with pawl 13 on the freely pivoting lever 8. The specification gives the release condition as the lever clearing the escapement arm. Converting a guessed tooth count into minutes would additionally require that angular travel and the arbor's rotation period. An hourly arbor would take ten seconds per degree. The patent supplies no dimension for the required angle. [Original specification and drawings](https://patentimages.storage.googleapis.com/b3/63/83/420ca66ebf700f/US871900.pdf)
+
+### Schlenker's two different alarms
+
+US 1967995, filed July 3, 1933 by Max Schlenker for Western Clock Company, explains that a brief first alarm stops automatically and a longer call follows, with ten minutes as an example. Westclox's 1935 catalog, p. 4, advertises this pattern on the Siesta model and separately describes its push-in shutoff. Five years after his 1933 filing, Schlenker filed US 2216523 for General Time Instruments Corporation. Its knob 39 silences a ringing alarm for a user-adjustable interval. The patent describes pushing it for a temporary stop and pulling it for permanent silence. The Siesta catalog documents the earlier commercial feature. A product using the 1938 mechanism still needs identification. [1933 filing](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/1967995) · [1935 catalog, p. 4](https://clockhistory.com/0/document-4232-1.html) · [1938 filing](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2216523)
+
+Use the original-grant option to reproduce the US findings directly from the USPTO, including when searchable HTML is unavailable. The PDFs can be opened in any PDF reader. The optional Swift command uses Apple's Vision framework to transcribe image-only pages on macOS. OCR can split words or interleave columns. Check the photographed page before quoting it.
+
+```sh
+python3 patents.py US1967995A US2216523A --us-scan
+swift ocr_pdf.swift .cache/US1967995A.pdf 4 4
+swift ocr_pdf.swift .cache/US2216523A.pdf 4 7
+```
+
+The same official-grant method works with `US871900A`, `US2583794A`, `US2702450A` and `US2946182A`. To check the 1950 newspaper caption by OCR on macOS, first run `python3 period_pages.py ingham --page 3`, then `swift ocr_pdf.swift .cache/ICN1950-07-27.pdf 3 3`.
+
+The INPI title catalogue also identifies an 1891 design named *Le Récidiviste*. The available negative reproductions are hard to read. The double-start title alone cannot establish what starts the second alarm. A clearer copy of leaves 3–5 or contemporary operating instructions would help resolve this candidate. [Diette fils et Hour, French patent 216968](https://archives.inpi.fr/brevets?detail=720672)

@@ -70,6 +70,19 @@ def load_patent(doc, cache):
     return parser
 
 
+def us_scan(doc, cache):
+    match = re.fullmatch(r'US([0-9]+)A', doc)
+    if not match:
+        raise ValueError('Use a historical US grant number, e.g. US871900A')
+    url = 'https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/' + match[1]
+    path = cache / f'{doc}.pdf'
+    data = fetch(url, path)
+    if not data.startswith(b'%PDF-'):
+        path.unlink()
+        raise ValueError('Expected the original US grant PDF')
+    print(f'{doc} | {url} | {path}')
+
+
 def search(term, cutoff, cache):
     docs = []
     page = 0
@@ -92,6 +105,7 @@ def search(term, cutoff, cache):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--cache', type=Path, default=Path('.cache'))
+    ap.add_argument('--us-scan', action='store_true', help='Fetch the original US grant PDF directly from USPTO')
     ap.add_argument('--query', help='Search query or CPC code, grouped by patent family')
     ap.add_argument('--before', default=CUTOFF)
     ap.add_argument('--match', help='Show full source paragraphs matching this regex')
@@ -104,7 +118,17 @@ def main():
         ap.exit(1, 'No publication IDs supplied or returned.\n')
     pat = re.compile(args.match, re.I) if args.match else None
     for doc in dict.fromkeys(docs):
-        source = load_patent(doc, args.cache)
+        if args.us_scan:
+            us_scan(doc, args.cache)
+            continue
+        try:
+            source = load_patent(doc, args.cache)
+        except subprocess.CalledProcessError:
+            if not re.fullmatch(r'US[0-9]+A', doc):
+                raise
+            print('[Searchable HTML unavailable. Inspect the original facsimile instead.]')
+            us_scan(doc, args.cache)
+            continue
         print(f'\n{doc} | {BASE}patent/{doc}/en | scan {source.pdf}')
         if not source.sections:
             print('[No description in HTML. Inspect the original scan.]')
