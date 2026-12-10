@@ -179,6 +179,11 @@ def main():
                     f"Timed output differs from verified stream: {different}"
                 )
             times[key].append(result)
+        # Keep a complete-pair checkpoint for long high-resolution runs.
+        partial = compare(times["base"], times["candidate"], checks)
+        partial["completed_pairs"] = i + 1
+        partial["planned_pairs"] = args.rounds
+        (args.out / "checkpoint.json").write_text(json.dumps(partial, indent=2) + "\n")
     report = compare(times["base"], times["candidate"], checks)
     (args.out / "summary.json").write_text(json.dumps(report, indent=2) + "\n")
     for name, row in report["scenes"].items():

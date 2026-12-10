@@ -1,6 +1,6 @@
 # Manim Cairo performance and frame-equivalence checks
 
-I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/d942d50672521a7e34a3241c823e35d81dbc3242).
+I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
 
 ## Repeating the earlier result
 
@@ -13,6 +13,10 @@ The separate 15-scene R7 suite took a median 27.806 s on the release and 23.971 
 The image camera clips the output dimensions of a Pillow perspective transform to the right and bottom camera edges. It retains the original sampling origin and coefficients, including when the left or top origin is negative. The camera still passes a full-size layer to the overlay hook. A wholly invisible image uses a zero-size transform so Pillow still validates the filter.
 
 A separate commit detects a positional Python updater's `dt` parameter directly from its current code object. Decorated functions, custom signatures, variadic callables, bound methods, and late annotation callbacks take the usual inspection path. The code reads the live updater list and function metadata each time.
+
+### Cairo group correctness
+
+I found a separate regression in R6. When a user calls Cairo's `push_group()`, drawing should go to the temporary group until `paint()`. R6's parallel path wrote 226 pixels into the destination immediately. The release wrote zero. The new fork checks Cairo's current group target before selecting parallel drawing. It wrote zero pixels before painting and the expected 226 afterward. Run `python group_probe.py TREE` for each of `upstream`, `prior` and `candidate`. The fork includes a regression test.
 
 ## Reproduce
 
