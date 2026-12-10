@@ -1,0 +1,40 @@
+# Manim Cairo performance and frame-equivalence checks
+
+I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/181a23a5d5794c4ec959b5ab62d34ee48366dab2).
+
+## Repeating the earlier result
+
+On an 18-core macOS arm64 system, five alternating paired runs of the original nine scenes reproduced a **2.719× speedup** for R6. The median total was 27.750 s on the release and 10.206 s on R6. The comparison checked 2,020 raw RGBA and decoded RGB frames, timestamps, durations, and the encoded packets from every timed run. RadiusHalf consumed 86% of the release time. This is another agent's fresh environment on the same reported hardware configuration. Independent physical hardware has not been established. [All per-scene timings and digests](results/r6-repeat.json).
+
+## Changes under test
+
+The image camera clips the output dimensions of a Pillow perspective transform to the right and bottom camera edges. It retains the original sampling origin and coefficients, including when the left or top origin is negative. The camera still passes a full-size layer to the overlay hook. A wholly invisible image uses a zero-size transform so Pillow still validates the filter.
+
+A separate commit detects a positional Python updater's `dt` parameter directly from its current code object. Decorated functions, custom signatures, variadic callables, bound methods, and late annotation callbacks take the usual inspection path. The code reads the live updater list and function metadata each time.
+
+## Reproduce
+
+Use Python 3.13, Git, Cairo/Pango development files, pkg-config and FFmpeg. For the 15 extra examples and full tests, install LaTeX, dvisvgm and the packages listed in upstream's .github/manimdependency.json. Full tests also require OpenGL. Run these commands in this directory. Each compare.py invocation needs a fresh output directory.
+
+```sh
+python3.13 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+sh prepare.sh
+python compare.py upstream prior runs/r6 --rounds 5
+python compare.py upstream prior runs/r7 --holdout --rounds 3
+python compare.py upstream candidate runs/primary --rounds 5
+python compare.py upstream candidate runs/extra --holdout --rounds 3
+python image_cases.py upstream candidate image-cases.json
+python audit.py upstream candidate audited.json --group primary
+```
+
+The timing window starts at scene construction and ends when rendering, encoding, and muxing are complete. Each suite runs in a fresh process, with fresh media directories and caching disabled. Verification and movie hashing are outside the timer. All scenes use the committed release sources and the original camera settings of 854×480 at 15 fps.
+
+The additional checker in `audit.py` taps CairoRenderer.add_frame and expands repeated frames. It invokes a separate FFmpeg binary to decode the MP4 to RGB24 and hash each frame with its timing. Both workers use the published, checksum-verified scene selector. The randomized camera comparison exercises three resampling filters, projective geometry, fractional translations, transparent source and destination pixels, non-square views, and in-place image edits. [Randomized comparison](results/image-cases.json).
+
+```sh
+python -m pip install pytest pytest-cov pytest-xdist psutil requests matplotlib typst
+(cd upstream && PYTHONPATH="$PWD" python -m pytest -o addopts='' -q)
+(cd candidate && PYTHONPATH="$PWD" python -m pytest -o addopts='' -q)
+```
