@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.runs/
+upstream/
+fork/
+*.so
+*.pyd
+build/
