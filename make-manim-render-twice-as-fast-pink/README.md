@@ -4,6 +4,42 @@ The new fork rendered the nine frozen scenes **2.809× as fast** as Manim Commun
 
 **Workload composition matters.** RadiusHalf consumed 86.4% of the release's primary runtime. The other eight scenes together improved **1.914×**. Individual paired total speedups ranged from 2.785× to 2.871×.
 
+The 15 additional release examples improved **2.499×** in three alternating pairs, from 27.871 s to 11.151 s. All 1,952 frames matched. The zoom scene fell from 16.874 s to 3.841 s. Removing that scene leaves 1.506× on the other 14. [Supplementary timings and digests](results/new-holdout.json).
+
+<details>
+<summary>Per-scene median wall time at 854×480 and 15 fps</summary>
+
+| Suite | Scene | Frames | Release (s) | New fork (s) | Speedup |
+|---|---|---:|---:|---:|---:|
+| Frozen | SquareToCircle | 45 | 0.059 | 0.057 | 1.032× |
+| Frozen | WarpSquare | 60 | 0.050 | 0.049 | 1.014× |
+| Frozen | MovingDots | 45 | 0.040 | 0.038 | 1.050× |
+| Frozen | PointWithTrace | 90 | 0.073 | 0.071 | 1.019× |
+| Frozen | FollowingGraphCamera | 45 | 0.146 | 0.103 | 1.420× |
+| Frozen | ThreeDCameraRotation | 45 | 0.800 | 0.234 | 3.419× |
+| Frozen | ThreeDCameraIllusionRotation | 24 | 0.629 | 0.178 | 3.527× |
+| Frozen | RadiusOne | 525 | 2.013 | 1.244 | 1.618× |
+| Frozen | RadiusHalf | 1,141 | 24.134 | 7.954 | 3.034× |
+| Additional | OpeningManim | 225 | 1.167 | 1.141 | 1.023× |
+| Additional | WriteStuff | 60 | 0.318 | 0.314 | 1.015× |
+| Additional | UpdatersExample | 90 | 1.619 | 1.598 | 1.013× |
+| Additional | SpiralInExample | 45 | 0.157 | 0.152 | 1.031× |
+| Additional | PointMovingOnShapes | 98 | 0.078 | 0.072 | 1.087× |
+| Additional | MovingAround | 60 | 0.050 | 0.048 | 1.031× |
+| Additional | MovingAngle | 68 | 0.194 | 0.181 | 1.070× |
+| Additional | MovingGroupToDestination | 22 | 0.021 | 0.020 | 1.014× |
+| Additional | MovingFrameBox | 90 | 0.264 | 0.259 | 1.020× |
+| Additional | RotationUpdater | 67 | 0.050 | 0.050 | 1.007× |
+| Additional | ArgMinExample | 30 | 0.224 | 0.220 | 1.019× |
+| Additional | PolygonOnAxes | 60 | 0.074 | 0.072 | 1.021× |
+| Additional | MovingZoomedSceneAround | 180 | 16.874 | 3.841 | 4.394× |
+| Additional | SineCurveUnitCircle | 143 | 0.637 | 0.597 | 1.067× |
+| Additional | RadiusThreeFourths | 714 | 6.159 | 2.603 | 2.366× |
+
+The suite score divides the medians of complete suite totals. Each table row gives a per-scene median.
+
+</details>
+
 I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/f02ed7e8803e67c839b8874edfa6ba9b8ba9ff7f).
 
 ## Repeating the earlier result
