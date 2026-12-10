@@ -31,3 +31,9 @@ size-41 sets are all different and are in `more_sets/`; verify them with
 
 `check2.py` is a second checker written a different way (bit masks, by common
 difference) so the result does not rest on one script.
+
+## Calibration on smaller ranges
+
+`python3 search.py 40 1 N` (one seed, 40 s) gave 16, 27, 35, 40 for N = 50, 100,
+150, 174, exactly the OEIS A003002 values at those N. So the search reaches the
+known optimum where it is known, which makes "41 and no 42" at N = 200 credible.
