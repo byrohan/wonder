@@ -20,3 +20,14 @@ reached 41 in 45 s here, six other seeds stopped at 40).
 - `search.py` keeps, for every number, how many pairs in the set block it; adds
   random unblocked numbers; when stuck removes 1-3 random members and refills,
   mostly rejecting moves that shrink the set.
+
+## Longer runs (no 42 found)
+
+Eight more seeds (11-18) for 180 s each, about 37 million moves in total: six
+ended at 41, two at 40, none at 42, which agrees with the OEIS value. The six
+size-41 sets are all different and are in `more_sets/`; verify them with
+
+    for f in more_sets/*.txt; do python3 check2.py $f; done
+
+`check2.py` is a second checker written a different way (bit masks, by common
+difference) so the result does not rest on one script.
