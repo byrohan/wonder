@@ -121,3 +121,13 @@ python3 trade.py --pages --pattern snooz sim_hardware-age-home-improvement-marke
 ```
 
 The February 1956 *Jewelers' Circular-Keystone*, vol. 126 no. 5, printed p. 120 (scan leaf 137), pictures GE-Telechron's gray Snooz-Alarm and describes it as “soon to be available,” with a retail price under $10. The February 16 *Hardware Age* notice uses the same product photograph and describes the button and two approximately 15-minute extensions. Their shared photograph suggests that both editors had the same publicity material. The first item has month-level dating. Together they establish trade publicity by February and leave the date of the first completed retail sale open. [Jewelers' Circular-Keystone, p. 120](https://archive.org/download/sim_jck_1956-02_126_5/page/n137.jpg) · [Hardware Age, p. 214](https://archive.org/download/sim_hardware-age-home-improvement-market_1956-02-16_177_4/page/n213.jpg)
+
+### Where the June 8 date circulated
+
+The English Wikipedia page *1956 in science* first used the word “snooze” in a revision dated October 8, 2019. Its newly added entry assigned June 8 to GE's introduction and cited the Telechron collector page. The separate *1956* article already included the June 8 claim in a March 2006 revision. An April 2009 Dartmouth class newsletter repeated it on p. 6 and explicitly asked for confirmation. These documents trace the claim's circulation. None is a release notice from 1956. [2006 revision](https://en.wikipedia.org/w/index.php?oldid=45721552) · [Dartmouth class newsletter, p. 6](https://1956.dartmouth.org/s/1353/images/gid310/editor_documents/apr09.pdf#page=6) · [2019 insertion](https://en.wikipedia.org/w/index.php?diff=920238198&oldid=920096248)
+
+```sh
+python3 date_claim.py
+```
+
+The default query checks the visible revisions of the science page in chronological order. An optional article title and starting timestamp allow a bounded search. The exact insertion date on the separate year page remains open.
