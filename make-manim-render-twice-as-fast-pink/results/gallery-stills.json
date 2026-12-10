@@ -1,0 +1,111 @@
+{
+  "rgba": {
+    "ManimCELogo": "48a90401820cfa3b99cb595e02a351c37e7d152dada6fa00adf7c69d167af4fd",
+    "BraceAnnotation": "ac37596138c0e33949d46b9eb0febf3fccedc16d2113991d08b19b6917b277c7",
+    "VectorArrow": "2de5ff26e87f0d9667d1f7c72b1c3363ffbedee6d81f12f2f353573a73411094",
+    "GradientImageFromArray": "3078305517f0e151c006f0bff72e2d1034cde25e8b1d35a2476f21254b5f92da",
+    "SinAndCosFunctionPlot": "a53d2deb64da2a0379620167f9ed2ee93f8015666ae1936c4826c919929bfcc3",
+    "GraphAreaPlot": "c8a5120fafa3154b16fd074015779da5ca39a034971865002850e50ab1c876bc",
+    "HeatDiagramPlot": "3636fa81bd0c761d50041aa7deff02aac19f43e1b545789538906793f4ec02c8",
+    "FixedInFrameMObjectTest": "730d4b7d00f4b1f7cefcf55bd04c83613d58a29188e577d2e6fff623de7d0543",
+    "ThreeDLightSourcePosition": "57211ce9bcb37b058cc3766210dc79cbcf27b58b6260dc2d08f8431a51643be0",
+    "ThreeDSurfacePlot": "c2d7434854d8aeabfcfd8e2786f7347d29f5f906da04b5e5b099f131aeda0729"
+  },
+  "size": [
+    854,
+    480
+  ],
+  "per_scene_s": {
+    "release": [
+      {
+        "ManimCELogo": 0.0972847500233911,
+        "BraceAnnotation": 0.1935354580054991,
+        "VectorArrow": 0.04114679200574756,
+        "GradientImageFromArray": 0.008098375052213669,
+        "SinAndCosFunctionPlot": 1.081351333996281,
+        "GraphAreaPlot": 0.29081337503157556,
+        "HeatDiagramPlot": 0.2871229579905048,
+        "FixedInFrameMObjectTest": 0.08203275001142174,
+        "ThreeDLightSourcePosition": 0.12497925001662225,
+        "ThreeDSurfacePlot": 0.1503037090296857
+      },
+      {
+        "ManimCELogo": 0.0973285420332104,
+        "BraceAnnotation": 0.19081245799316093,
+        "VectorArrow": 0.040395083953626454,
+        "GradientImageFromArray": 0.00797029200475663,
+        "SinAndCosFunctionPlot": 1.06689220800763,
+        "GraphAreaPlot": 0.2792320419684984,
+        "HeatDiagramPlot": 0.28587404201971367,
+        "FixedInFrameMObjectTest": 0.08173741603968665,
+        "ThreeDLightSourcePosition": 0.12485462502809241,
+        "ThreeDSurfacePlot": 0.14951062499312684
+      },
+      {
+        "ManimCELogo": 0.09886291698785499,
+        "BraceAnnotation": 0.19109958299668506,
+        "VectorArrow": 0.04045874997973442,
+        "GradientImageFromArray": 0.008071459014900029,
+        "SinAndCosFunctionPlot": 1.0715047499979846,
+        "GraphAreaPlot": 0.2823614159715362,
+        "HeatDiagramPlot": 0.28486020799027756,
+        "FixedInFrameMObjectTest": 0.08110129198757932,
+        "ThreeDLightSourcePosition": 0.12533820798853412,
+        "ThreeDSurfacePlot": 0.14963541697943583
+      }
+    ],
+    "candidate": [
+      {
+        "ManimCELogo": 0.09661700000287965,
+        "BraceAnnotation": 0.19078487501246855,
+        "VectorArrow": 0.04035075003048405,
+        "GradientImageFromArray": 0.007978459005244076,
+        "SinAndCosFunctionPlot": 1.0808574999682605,
+        "GraphAreaPlot": 0.28002012497745454,
+        "HeatDiagramPlot": 0.2849841249990277,
+        "FixedInFrameMObjectTest": 0.04419337504077703,
+        "ThreeDLightSourcePosition": 0.09926945803454146,
+        "ThreeDSurfacePlot": 0.12033524998696521
+      },
+      {
+        "ManimCELogo": 0.09719091700389981,
+        "BraceAnnotation": 0.19042083399835974,
+        "VectorArrow": 0.03998604096705094,
+        "GradientImageFromArray": 0.008098541002254933,
+        "SinAndCosFunctionPlot": 1.071679042011965,
+        "GraphAreaPlot": 0.2774718329892494,
+        "HeatDiagramPlot": 0.2827739579952322,
+        "FixedInFrameMObjectTest": 0.04397379205329344,
+        "ThreeDLightSourcePosition": 0.09937766700750217,
+        "ThreeDSurfacePlot": 0.11980595800559968
+      },
+      {
+        "ManimCELogo": 0.09985704097198322,
+        "BraceAnnotation": 0.19478108396288007,
+        "VectorArrow": 0.04000987496692687,
+        "GradientImageFromArray": 0.00808262499049306,
+        "SinAndCosFunctionPlot": 1.0660047920537181,
+        "GraphAreaPlot": 0.27556091599399224,
+        "HeatDiagramPlot": 0.28282062499783933,
+        "FixedInFrameMObjectTest": 0.0439183340058662,
+        "ThreeDLightSourcePosition": 0.09931491600582376,
+        "ThreeDSurfacePlot": 0.11931179097155109
+      }
+    ]
+  },
+  "total_s": {
+    "release": [
+      2.3566687511629425,
+      2.3246073340415023,
+      2.333293999894522
+    ],
+    "candidate": [
+      2.245390917058103,
+      2.2307785830344073,
+      2.229661998921074
+    ]
+  },
+  "complete_pairs": 3,
+  "planned_pairs": 3,
+  "speedup": 1.0459549942068516
+}

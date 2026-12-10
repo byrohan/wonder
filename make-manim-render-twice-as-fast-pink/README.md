@@ -4,6 +4,8 @@ The new fork rendered the nine frozen scenes **2.809× as fast** as Manim Commun
 
 The same nine scenes at **1920×1080 and 30 fps** took 98.851 s on the release and 31.750 s on the fork, a **3.113×** speedup over three complete pairs. All 4,037 raw and decoded frames, timing and timed video packets matched. [1080p results](results/new-1080.json).
 
+On a fresh workload selected after freezing the patch, **ten gallery stills improved 1.046×** (2.333 s to 2.231 s, three alternating pairs). Every PNG matched its raw RGBA camera image and the release output. These examples include text, plots, a gradient image and 3D surfaces. [PNG timings and hashes](results/gallery-stills.json).
+
 The 15 supplementary examples informed the zoom-camera change. They measure the revised renderer on that known workload.
 
 **Workload composition matters.** RadiusHalf consumed 86.4% of the release's primary runtime. The other eight scenes together improved **1.914×**. Individual paired total speedups ranged from 2.785× to 2.871×.
