@@ -1,168 +1,325 @@
 diff --git a/manim/camera/_parallel.py b/manim/camera/_parallel.py
 new file mode 100644
-index 0000000..7b30183
+index 0000000..46c52a9
 --- /dev/null
 +++ b/manim/camera/_parallel.py
-@@ -0,0 +1,55 @@
-+"""Prototype: draw independent vertical strips using distinct Cairo contexts."""
-+from concurrent.futures import ThreadPoolExecutor, wait
+@@ -0,0 +1,158 @@
++"""Concurrent Cairo drawing for heavy batches with disjoint device-space bounds."""
++
++from __future__ import annotations
++
 +import math
++import os
++from concurrent.futures import ThreadPoolExecutor, wait
++from functools import lru_cache
++from typing import TYPE_CHECKING
++
 +import cairo
++import numpy as np
 +
-+_pool = ThreadPoolExecutor(max_workers=8)
++from manim.mobject.types.vectorized_mobject import VMobject
 +
-+def draw_disjoint(camera, batch, pixels, master):
-+    matrix = master.get_matrix()
-+    if matrix.xy or matrix.yx or matrix.xx <= 0:
++if TYPE_CHECKING:
++    from manim.camera.camera import Camera
++    from manim.typing import PixelArray
++
++
++_DRAW_HOOKS = frozenset(
++    {
++        "get_stroke_width",
++        "get_fill_rgbas",
++        "get_stroke_rgbas",
++        "get_subpath_split_indices_from_points",
++        "consider_points_equals_2d",
++    }
++)
++
++
++@lru_cache(maxsize=1)
++def _pool(pid: int) -> ThreadPoolExecutor:
++    # A forked process cannot use the parent's worker threads.
++    return ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 1))
++
++
++def _default_context(ctx: cairo.Context, width: int, height: int) -> bool:
++    """Only parallelize the unmodified, axis-aligned image context."""
++    matrix = ctx.get_matrix()
++    target = ctx.get_target()
++    if (
++        matrix.xy
++        or matrix.yx
++        or matrix.xx <= 0
++        or target.get_device_offset() != (0, 0)
++        or target.get_device_scale() != (1, 1)
++        or ctx.get_operator() != cairo.OPERATOR_OVER
++        or ctx.get_antialias() != cairo.ANTIALIAS_DEFAULT
++        or ctx.get_fill_rule() != cairo.FILL_RULE_WINDING
++        or ctx.get_tolerance() != 0.1
++        or ctx.get_miter_limit() != 10
++        or ctx.get_dash_count()
++    ):
 +        return False
++    ctx.save()
++    try:
++        ctx.identity_matrix()
++        return list(ctx.copy_clip_rectangle_list()) == [
++            cairo.Rectangle(0, 0, width, height)
++        ]
++    except cairo.Error:
++        return False
++    finally:
++        ctx.restore()
++
++
++def _strips(
++    batch: list[VMobject], matrix: cairo.Matrix, line_scale: float, width: int
++) -> list[tuple[int, int, list[int]]]:
++    """Merge intersecting horizontal spans, retaining painter's order inside each."""
++    if line_scale < 0 or not math.isfinite(line_scale):
++        return []
 +    intervals = []
 +    for i, vm in enumerate(batch):
-+        x = vm.points[:,0]
-+        if not len(x):
-+            return False
-+        lo, hi = x.min(), x.max()
-+        width = max(vm.get_stroke_width(),vm.get_stroke_width(True))
-+        pad = width * camera.cairo_line_width_multiple * 5 * matrix.xx + 1
-+        if not math.isfinite(lo + hi + pad):
-+            return False
-+        left = math.floor(lo * matrix.xx + matrix.x0 - pad)
-+        right = math.ceil(hi * matrix.xx + matrix.x0 + pad)
-+        intervals.append((left, right, i))
-+    groups = []
-+    end = -math.inf
-+    for a, b, index in sorted(intervals):
-+        if a >= end:
-+            groups.append([a, b, []])
-+            end = b
-+        else:
-+            end = max(end, b)
-+            groups[-1][1] = end
-+        groups[-1][2].append(index)
++        # Do not execute custom rendering hooks or compute gradients in workers.
++        if (
++            not _DRAW_HOOKS.isdisjoint(vars(vm))
++            or type(vm).get_stroke_width is not VMobject.get_stroke_width
++            or type(vm).get_stroke_rgbas is not VMobject.get_stroke_rgbas
++            or type(vm).get_fill_rgbas is not VMobject.get_fill_rgbas
++            or type(vm).consider_points_equals_2d
++            is not VMobject.consider_points_equals_2d
++            or type(vm).get_subpath_split_indices_from_points
++            is not VMobject.get_subpath_split_indices_from_points
++            or len(vm.get_fill_rgbas()) != 1
++            or len(vm.get_stroke_rgbas()) != 1
++            or len(vm.get_stroke_rgbas(True)) != 1
++            or not len(vm.points)
++            or vm.points.dtype != np.float64
++        ):
++            return []
++        # A cubic lies in its control polygon. Cairo's default miter limit
++        # bounds a join by ten half-widths. Include another pixel for AA.
++        xs = vm.points[:, 0]
++        stroke = max(vm.get_stroke_width(), vm.get_stroke_width(True))
++        margin = 5 * stroke * line_scale * matrix.xx + 1
++        lo = xs.min() * matrix.xx + matrix.x0 - margin
++        hi = xs.max() * matrix.xx + matrix.x0 + margin
++        if not (-1e6 < lo <= hi < 1e6):
++            return []
++        intervals.append((math.floor(lo), math.ceil(hi), i))
++
++    groups: list[tuple[int, int, list[int]]] = []
++    start = 0
++    end = 0
++    members: list[int] = []
++    for left, right, index in sorted(intervals):
++        if members and 0 < end < left < width:
++            edge = (left + end) // 2
++            groups.append((start, edge, sorted(members)))
++            start, members = edge, []
++        end = max(end, right)
++        members.append(index)
++    groups.append((start, width, sorted(members)))
++    return groups
++
++
++def draw_disjoint(
++    camera: Camera, batch: list[VMobject], pixels: PixelArray, master: cairo.Context
++) -> bool:
++    """Draw in independent, pixel-aligned vertical strips or decline the batch."""
++    height, width = pixels.shape[:2]
++    if not _default_context(master, width, height) or (os.cpu_count() or 1) < 2:
++        return False
++    matrix = master.get_matrix()
++    groups = _strips(batch, matrix, camera.cairo_line_width_multiple, width)
 +    if len(groups) < 2:
 +        return False
-+    height, width = pixels.shape[:2]
-+    def draw(group):
-+        left, right, indices = group
-+        surface = cairo.ImageSurface.create_for_data(pixels.data, cairo.FORMAT_ARGB32, width, height)
++
++    def draw(left: int, right: int, indices: list[int]) -> None:
++        # Each worker owns its context and surface. Integer clips prevent
++        # writes into any other strip. Keep the original CTM for rounding.
++        surface = cairo.ImageSurface.create_for_data(
++            pixels.data, cairo.FORMAT_ARGB32, width, height
++        )
 +        ctx = cairo.Context(surface)
-+        ctx.rectangle(left, 0, right-left, height)
++        ctx.rectangle(left, 0, right - left, height)
 +        ctx.clip()
 +        ctx.set_matrix(matrix)
-+        for index in sorted(indices):
-+            camera.display_vectorized(batch[index],ctx)
++        for index in indices:
++            camera.display_vectorized(batch[index], ctx)
 +        surface.flush()
++
 +    target = master.get_target()
 +    target.flush()
-+    tasks = [_pool.submit(draw, group) for group in groups]
-+    wait(tasks)
-+    target.mark_dirty()
++    pool = _pool(os.getpid())
++    tasks = []
++    try:
++        tasks.extend(pool.submit(draw, *group) for group in groups)
++    finally:
++        # Even if submission or a worker fails, do not let the next frame
++        # overwrite pixels while any worker still owns them.
++        wait(tasks)
++        target.mark_dirty()
 +    for task in tasks:
 +        task.result()
 +    return True
 diff --git a/manim/camera/camera.py b/manim/camera/camera.py
-index 6dfc081..00b9ed0 100644
+index 6dfc081..81cef46 100644
 --- a/manim/camera/camera.py
 +++ b/manim/camera/camera.py
-@@ -148,6 +148,7 @@ class Camera:
+@@ -17,6 +17,7 @@ import numpy as np
+ from PIL import Image
+ 
+ from manim._config import config, logger
++from manim.camera._parallel import draw_disjoint
+ from manim.constants import *
+ from manim.mobject.mobject import Mobject
+ from manim.mobject.types.point_cloud_mobject import PMobject
+@@ -148,6 +149,10 @@ class Camera:
  
          self.rgb_max_val = np.iinfo(self.pixel_array_dtype).max
          self.pixel_array_to_cairo_context: dict[int, cairo.Context] = {}
-+        self._path_prefixes = {}
++        # Store geometry, not pixels. Excluded from the animation cache key.
++        self._path_prefixes: dict[
++            int, tuple[Point3D_Array, cairo.Matrix, cairo.Path]
++        ] = {}
  
          # Contains the correct method to process a list of Mobjects of the
          # corresponding class.  If a Mobject is not an instance of a class in
-@@ -671,9 +672,22 @@ class Camera:
+@@ -671,6 +676,34 @@ class Camera:
              The Pixel array to add the VMobjects to.
          """
          ctx = self.get_cairo_context(pixel_array)
-+        if type(self) is Camera:
-+            vmobjects = list(vmobjects)
-+            start = next((i for i, v in enumerate(vmobjects) if len(v.points) >= 512), None)
-+            if start is not None and sum(len(v.points) for v in vmobjects[start:]) >= 8192:
-+                for vm in vmobjects[:start]:
-+                    self.display_vectorized(vm, ctx)
-+                vmobjects = vmobjects[start:]
-+                if self._display_disjoint(vmobjects, pixel_array, ctx):
-+                    return
++        if type(self) is Camera and not (
++            {
++                "display_vectorized",
++                "set_cairo_context_path",
++                "transform_points_pre_display",
++                "apply_stroke",
++                "apply_fill",
++                "set_cairo_context_color",
++                "get_fill_rgbas",
++                "get_stroke_rgbas",
++            }
++            & vars(self).keys()
++        ):
++            # Leave small batches and custom cameras on the serial path.
++            batch = list(vmobjects)
++            start = next(
++                (i for i, vm in enumerate(batch) if len(vm.points) >= 512), len(batch)
++            )
++            for vm in batch[:start]:
++                self.display_vectorized(vm, ctx)
++            if start == len(batch):
++                return
++            suffix = batch[start:]
++            if sum(len(vm.points) for vm in suffix) >= 8192 and draw_disjoint(
++                self, suffix, pixel_array, ctx
++            ):
++                return
++            vmobjects = suffix
          for vmobject in vmobjects:
              self.display_vectorized(vmobject, ctx)
  
-+    def _display_disjoint(self, batch, pixels, master):
-+        from ._parallel import draw_disjoint
-+        return draw_disjoint(self, batch, pixels, master)
-+
-     def display_vectorized(self, vmobject: VMobject, ctx: cairo.Context) -> Self:
-         """Displays a VMobject in the cairo context
- 
-@@ -724,8 +738,55 @@ class Camera:
+@@ -724,8 +757,16 @@ class Camera:
          if len(split_indices) == 0:
              return self
  
 -        # Precompute flat xy array for fast indexing
 -        pts_xy = points[:, :2].ravel()  # [x0, y0, x1, y1, ...]
-+        if (
-+            nppcc == 4 and len(points) >= 256 and len(points) % 4 == 0
-+            and len(split_indices) == 1 and points.dtype == np.float64
-+        ):
-+            m = ctx.get_matrix()
-+            prefix = self._path_prefixes.get(id(vmobject))
-+            start = 0
-+            if prefix:
-+                old, matrix, path = prefix
-+                if matrix == m and len(old) <= len(points) and np.array_equal(old, points[:len(old)]):
-+                    ctx.identity_matrix()
-+                    ctx.append_path(path)
-+                    ctx.set_matrix(m)
-+                    start = len(old)
-+            if not start:
-+                ctx.new_sub_path()
-+                ctx.move_to(*points[0,:2])
-+            if start < len(points):
-+                curves = points[start:].reshape(-1,4,3)[:,1:,:2].reshape(-1,6).tolist()
-+                for curve in curves:
-+                    ctx.curve_to(*curve)
-+            if len(points)-start >= 128 and len(points) <= 8192:
-+                ctx.identity_matrix()
-+                path = ctx.copy_path()
-+                ctx.set_matrix(m)
-+                if len(self._path_prefixes) >= 128 and id(vmobject) not in self._path_prefixes:
-+                    self._path_prefixes.pop(next(iter(self._path_prefixes)), None)
-+                self._path_prefixes[id(vmobject)] = points.copy(), m, path
-+            if vmobject.consider_points_equals_2d(points[0],points[-1]):
-+                ctx.close_path()
-+            return self
-+        # Convert a batch of coordinates at once instead of allocating
-+        # six NumPy scalars per call to curve_to.
 +        if nppcc == 4 and len(points) >= 32 and len(points) % 4 == 0:
-+            curves = (
-+                points.reshape(-1, 4, points.shape[1])[:, 1:, :2]
-+                .reshape(-1, 6)
-+                .tolist()
-+            )
++            # The common single-subpath case includes growing traces.
 +            for start, end in split_indices:
 +                start, end = int(start), int(end)
-+                ctx.new_sub_path()
-+                ctx.move_to(points[start, 0], points[start, 1])
-+                for curve in curves[start // 4 : end // 4]:
-+                    ctx.curve_to(*curve)
-+                if vmobject.consider_points_equals_2d(points[start], points[end - 1]):
-+                    ctx.close_path()
++                self._append_cubics(
++                    ctx, vmobject, points[start:end], len(split_indices) == 1
++                )
 +            return self
++
 +        pts_xy = points[:, :2].ravel()
  
          # Local references for speed (avoid attribute lookups in loop)
          _move_to = ctx.move_to
+@@ -766,6 +807,67 @@ class Camera:
+ 
+         return self
+ 
++    def _append_cubics(
++        self,
++        ctx: cairo.Context,
++        vmobject: VMobject,
++        points: Point3D_Array,
++        single_path: bool,
++    ) -> None:
++        """Submit complete cubics, reusing only a verified unchanged prefix."""
++        # Copy the open path in device coordinates. Replaying under the
++        # identity matrix avoids a round trip through the inverse transform.
++        reusable = (
++            single_path
++            and len(points) >= 256
++            and points.dtype == np.float64
++            and type(self) is Camera
++            and ctx.get_target().get_device_offset() == (0, 0)
++            and ctx.get_target().get_device_scale() == (1, 1)
++        )
++        start = 0
++        if reusable:
++            matrix = ctx.get_matrix()
++            entry = self._path_prefixes.get(id(vmobject))
++            if entry is not None:
++                old, old_matrix, path = entry
++                if old_matrix == matrix and np.array_equal(old, points[: len(old)]):
++                    ctx.identity_matrix()
++                    try:
++                        ctx.append_path(path)
++                    finally:
++                        ctx.set_matrix(matrix)
++                    start = len(old)
++
++        if not start:
++            ctx.new_sub_path()
++            ctx.move_to(points[0, 0], points[0, 1])
++        if start < len(points):
++            # Convert coordinates in bulk instead of constructing six NumPy
++            # scalars per curve. The initial anchor of each curve is implicit.
++            curves = points[start:].reshape(-1, 4, points.shape[1])[:, 1:, :2]
++            for curve in curves.reshape(-1, 6).tolist():
++                ctx.curve_to(*curve)
++
++        # Amortize copying over at least 32 new curves. Bound both the
++        # snapshot count and size, even if a scene keeps adding new objects.
++        if reusable and len(points) - start >= 128 and len(points) <= 8192:
++            ctx.identity_matrix()
++            try:
++                snapshot = ctx.copy_path()
++            finally:
++                ctx.set_matrix(matrix)
++            if (
++                len(self._path_prefixes) >= 64
++                and id(vmobject) not in self._path_prefixes
++            ):
++                self._path_prefixes.clear()
++            self._path_prefixes[id(vmobject)] = points.copy(), matrix, snapshot
++
++        # Never cache close_path: appending a new segment can reopen the path.
++        if vmobject.consider_points_equals_2d(points[0], points[-1]):
++            ctx.close_path()
++
+     def set_cairo_context_color(
+         self, ctx: cairo.Context, rgbas: FloatRGBALike_Array, vmobject: VMobject
+     ) -> Self:
 diff --git a/manim/mobject/mobject.py b/manim/mobject/mobject.py
-index a68ae33..61f90d0 100644
+index a68ae33..f8338d0 100644
 --- a/manim/mobject/mobject.py
 +++ b/manim/mobject/mobject.py
-@@ -2411,6 +2411,15 @@ class Mobject:
+@@ -2411,6 +2411,17 @@ class Mobject:
          all_points = self.get_points_defining_boundary()
          if len(all_points) == 0:
              return result
 +        if (
 +            self.dim == 3
-+            and all_points.shape[1] == 3
++            and type(all_points) is np.ndarray
++            and all_points.shape[1:] == (3,)
++            and all_points.dtype == np.float64
 +            and direction[0] == direction[1] == direction[2] == 0
 +            and getattr(self.get_extremum_along_dim, "__func__", None)
 +            is Mobject.get_extremum_along_dim
@@ -172,17 +329,17 @@ index a68ae33..61f90d0 100644
          for dim in range(self.dim):
              result[dim] = self.get_extremum_along_dim(
                  all_points,
-@@ -2694,6 +2703,8 @@ class Mobject:
+@@ -2694,6 +2705,8 @@ class Mobject:
          :meth:`~.Mobject.family_members_with_points`, :meth:`~.Mobject.align_data`
  
          """
-+        if not self.submobjects:
++        if not self.submobjects and type(self)._iter_family is Mobject._iter_family:
 +            return [self]
          return remove_list_redundancies(list(self._iter_family(set())))
  
      def _iter_family(self, active_path: MutableSet[Mobject]) -> Iterator[Mobject]:
 diff --git a/manim/mobject/types/vectorized_mobject.py b/manim/mobject/types/vectorized_mobject.py
-index 700f1bf..cc8dfed 100644
+index 700f1bf..733f7c5 100644
 --- a/manim/mobject/types/vectorized_mobject.py
 +++ b/manim/mobject/types/vectorized_mobject.py
 @@ -15,6 +15,7 @@ import itertools as it
@@ -231,7 +388,7 @@ index 700f1bf..cc8dfed 100644
          # A boundary is a split where the previous curve's end anchor is not
          # close to the next curve's start anchor. This is an allocation-light
          # vectorization of np.isclose semantics: NaN is never close, while
-@@ -1515,6 +1530,19 @@ class VMobject(Mobject):
+@@ -1515,6 +1530,21 @@ class VMobject(Mobject):
              The short length-pieces of the nth curve.
          """
          if sample_points is None:
@@ -247,11 +404,13 @@ index 700f1bf..cc8dfed 100644
 +                is VMobject.get_nth_curve_points
 +                and 0 <= n < len(self.points) // 4
 +            ):
-+                return _default_cubic_lengths(self.get_nth_curve_points(n).tobytes()).copy()
++                return _default_cubic_lengths(
++                    self.get_nth_curve_points(n).tobytes()
++                ).copy()
              sample_points = 10
  
          curve = self.get_nth_curve_function(n)
-@@ -1789,7 +1817,21 @@ class VMobject(Mobject):
+@@ -1789,7 +1819,25 @@ class VMobject(Mobject):
          return list(it.chain.from_iterable(zip(s, e, strict=True)))
  
      def get_points_defining_boundary(self) -> Point3D_Array:
@@ -263,6 +422,10 @@ index 700f1bf..cc8dfed 100644
 +            and len(self.points) >= self.n_points_per_cubic_curve
 +            and len(self.points) % self.n_points_per_cubic_curve == 0
 +            and getattr(self.get_anchors, "__func__", None) is VMobject.get_anchors
++            and type(self).get_family is Mobject.get_family
++            and type(self)._iter_family is Mobject._iter_family
++            and type(self).get_start_anchors is VMobject.get_start_anchors
++            and type(self).get_end_anchors is VMobject.get_end_anchors
 +        ):
 +            starts, ends = self.get_start_anchors(), self.get_end_anchors()
 +            anchors = np.empty(
@@ -286,3 +449,341 @@ index 3b36e00..e5598e0 100644
  }
  
  
+diff --git a/tests/module/test_cairo_equivalence.py b/tests/module/test_cairo_equivalence.py
+new file mode 100644
+index 0000000..51c9603
+--- /dev/null
++++ b/tests/module/test_cairo_equivalence.py
+@@ -0,0 +1,121 @@
++"""Differential tests against the release algorithms, run with either tree first on PYTHONPATH."""
++
++from __future__ import annotations
++
++import itertools
++
++import cairo
++import numpy as np
++import pytest
++
++from manim import Camera, Circle, Dot, Mobject, Square, VGroup, VMobject
++
++
++@pytest.mark.parametrize("dtype", [np.float32, np.float64, np.int64])
++@pytest.mark.parametrize("n", [1, 2, 10, 17])
++def test_cubic_lengths(dtype, n):
++    vm = VMobject()
++    vm.points = (100 * np.random.default_rng(819).normal(size=(64, 3))).astype(dtype)
++    for i in range(vm.get_num_curves()):
++        f = vm.get_nth_curve_function(i)
++        samples = np.array([f(t) for t in np.linspace(0, 1, n)])
++        expected = np.linalg.norm(samples[1:] - samples[:-1], axis=1)
++        np.testing.assert_array_equal(vm.get_nth_curve_length_pieces(i, n), expected)
++
++
++def test_scalar_only_curve_override():
++    class Special(VMobject):
++        def get_nth_curve_function(self, n):
++            def scalar(t):
++                assert np.ndim(t) == 0
++                return np.array([t, t, t])
++
++            return scalar
++
++    vm = Special()
++    vm.points = np.zeros((4, 3))
++    np.testing.assert_array_equal(vm.get_nth_curve_length_pieces(0, 2), [np.sqrt(3)])
++
++
++def test_boundary_points_copies_and_updates():
++    class CustomAnchors(Circle):
++        def get_anchors(self):
++            return [np.array([12.0, -2.0, 1.0])]
++
++    for vm in (
++        VMobject(),
++        Dot(),
++        Circle(),
++        Square(),
++        CustomAnchors(),
++        VGroup(Circle(), Square()),
++    ):
++        for _ in range(2):
++            expected = np.array(
++                tuple(
++                    itertools.chain.from_iterable(
++                        sm.get_anchors() for sm in vm.get_family()
++                    )
++                )
++            )
++            actual = vm.get_points_defining_boundary()
++            np.testing.assert_array_equal(actual, expected)
++            assert not np.shares_memory(actual, vm.points)
++            if len(expected):
++                center = [
++                    (expected[:, i].min() + expected[:, i].max()) / 2 for i in range(3)
++                ]
++                np.testing.assert_array_equal(vm.get_center(), center)
++            vm.shift([1, 2, 3])
++
++
++def test_center_respects_extremum_override():
++    class Special(Mobject):
++        def get_extremum_along_dim(self, points=None, dim=0, key=0):
++            return 100 + dim
++
++    m = Special()
++    m.points = np.zeros((4, 3))
++    np.testing.assert_array_equal(m.get_center(), [100, 101, 102])
++
++
++def _context():
++    ctx = cairo.Context(cairo.ImageSurface(cairo.FORMAT_ARGB32, 100, 100))
++    ctx.translate(50, 50)
++    ctx.scale(12.5, -12.5)
++    return ctx
++
++
++@pytest.mark.parametrize("count", [1, 4, 28, 32, 33, 120, 400])
++@pytest.mark.parametrize("layout", ["native", "strided", "float32"])
++def test_cairo_path_equals_scalar_reference(count, layout):
++    rng = np.random.default_rng(5629)
++    points = rng.normal(size=(count, 6))[:, ::2]
++    if layout != "strided":
++        points = points.astype(
++            "float32" if layout == "float32" else "float64", order="C"
++        )
++    for i in range(4, count, 4):
++        if i % 20:
++            points[i, :2] = points[i - 1, :2]
++    vm = VMobject()
++    vm.points = points
++    ref = _context()
++    # Independently derive splits using adjacent pairs, not the vectorized method.
++    boundaries = [0]
++    for i in range(4, count, 4):
++        if not vm.consider_points_equals_2d(points[i - 1], points[i]):
++            boundaries.append(i)
++    boundaries.append(count)
++    for start, end in itertools.pairwise(boundaries):
++        if end - start < 4:
++            continue
++        ref.new_sub_path()
++        ref.move_to(*points[start, :2])
++        for i in range(start, end - 3, 4):
++            ref.curve_to(*points[i + 1 : i + 4, :2].ravel())
++        if vm.consider_points_equals_2d(points[start], points[end - 1]):
++            ref.close_path()
++    actual = _context()
++    Camera(pixel_width=100, pixel_height=100).set_cairo_context_path(actual, vm)
++    assert list(actual.copy_path()) == list(ref.copy_path())
+diff --git a/tests/module/test_cairo_long_paths.py b/tests/module/test_cairo_long_paths.py
+new file mode 100644
+index 0000000..77dc8ee
+--- /dev/null
++++ b/tests/module/test_cairo_long_paths.py
+@@ -0,0 +1,205 @@
++"""Check accelerated paths against direct scalar Cairo drawing, including invalidation."""
++
++from __future__ import annotations
++
++import os
++from unittest.mock import patch
++
++import cairo
++import numpy as np
++import pytest
++
++from manim import BLUE, GREEN, RED, YELLOW, Camera, Circle, Dot, VMobject
++from manim.camera import camera as camera_module
++from manim.camera._parallel import draw_disjoint
++from manim.utils.hashing import get_json
++
++
++def _trace(x, k, phase=0, n=190):
++    t = np.linspace(phase, phase + 6.0, n)
++    points = np.column_stack((x + 0.5 * np.cos(t * k), 1.3 * np.sin(t * 3), 0 * t))
++    vm = VMobject(stroke_color=BLUE, stroke_width=2.0, stroke_opacity=0.75)
++    vm.set_points_as_corners(points)
++    return vm
++
++
++def _reference_path(ctx, vm):
++    ctx.new_path()
++    pts = vm.points
++    for a, b in vm.get_subpath_split_indices_from_points(pts, n_dims=2):
++        if b - a < 4:
++            continue
++        ctx.new_sub_path()
++        ctx.move_to(*pts[a, :2])
++        for j in range(a, b - 3, 4):
++            ctx.curve_to(*pts[j + 1 : j + 4, :2].ravel())
++        if vm.consider_points_equals_2d(pts[a], pts[b - 1]):
++            ctx.close_path()
++
++
++def _reference(camera, batch):
++    ctx = camera.get_cairo_context(camera.pixel_array)
++    for vm in batch:
++        _reference_path(ctx, vm)
++        camera.apply_stroke(ctx, vm, background=True)
++        camera.apply_fill(ctx, vm)
++        camera.apply_stroke(ctx, vm)
++    ctx.get_target().flush()
++    return camera.pixel_array
++
++
++def _camera(w=854, h=480):
++    return Camera(
++        pixel_width=w,
++        pixel_height=h,
++        background_color="#442266",
++        background_opacity=0.63,
++    )
++
++
++@pytest.mark.parametrize("width,height", [(426, 240), (854, 480), (1280, 720)])
++def test_parallel_translucent_strokes_and_interleaved_fills(width, height):
++    batch = []
++    for i, x in enumerate([-4.9, 0, 4.9, -2.45, 2.45]):
++        v = _trace(x, 3 + i)
++        v.set_stroke(YELLOW, width=4.5, opacity=0.55, background=True)
++        v.set_fill(RED, opacity=0.13)
++        batch.extend([v, Dot([x, 0, 0], color=GREEN, radius=0.37)])
++    for i, x in enumerate([0, -4.9, 4.9, -2.45, 2.45]):
++        batch.append(_trace(x, 4 + i, phase=0.7, n=240))
++    cam, ref = _camera(width, height), _camera(width, height)
++    with patch.object(camera_module, "draw_disjoint", wraps=draw_disjoint) as attempt:
++        for frame in range(4):
++            cam.reset()
++            ref.reset()
++            batch[0].points[5, 1] += 0.017
++            batch[2].add_points_as_corners([[0.3, -1 + frame / 3, 0]])
++            cam.display_multiple_non_background_colored_vmobjects(
++                batch, cam.pixel_array
++            )
++            np.testing.assert_array_equal(cam.pixel_array, _reference(ref, batch))
++    assert attempt.call_count == 4
++    if (os.cpu_count() or 1) > 1:
++        direct = _camera(width, height)
++        assert draw_disjoint(
++            direct,
++            batch,
++            direct.pixel_array,
++            direct.get_cairo_context(direct.pixel_array),
++        )
++        np.testing.assert_array_equal(direct.pixel_array, ref.pixel_array)
++
++
++def test_prefix_edits_closure_transform_and_shrink():
++    cam = _camera()
++    vm = _trace(0, 5)
++    actual = cam.get_cairo_context(cam.pixel_array)
++    ref = _camera()
++    other = ref.get_cairo_context(ref.pixel_array)
++    before = get_json(cam)
++    for step in range(12):
++        if step == 1:
++            vm.points[-1] = vm.points[0]
++        elif step == 2:
++            vm.add_points_as_corners([[1.0, 0.0, 0.0]])
++        elif step == 3:
++            vm.points[1, 1] -= 0.13
++        elif step == 4:
++            actual.translate(0.03, -0.18)
++            other.translate(0.03, -0.18)
++        elif step == 5:
++            vm.points = vm.points[:-208]
++        elif step == 6:
++            vm.points[12, 0] += 0.1
++        elif step == 7:
++            vm.points[12] = vm.points[11]
++        elif step == 8:
++            vm.points = vm.points.astype(np.float32)
++        elif step == 9:
++            vm.points = vm.points.astype(np.float64)
++        else:
++            vm.add_points_as_corners([[0.25, 1.0, 0.5]])
++        cam.set_cairo_context_path(actual, vm)
++        _reference_path(other, vm)
++        assert list(actual.copy_path()) == list(other.copy_path())
++    assert cam._path_prefixes
++    assert get_json(cam) == before
++
++
++def test_lengths_follow_mutation_and_do_not_alias():
++    vm = Circle()
++    first = vm.get_nth_curve_length_pieces(0)
++    first[:] = -99
++    vm.points[2, 1] += 0.125
++    curve = vm.get_nth_curve_function(0)
++    s = np.array([curve(t) for t in np.linspace(0, 1, 10)])
++    np.testing.assert_array_equal(
++        vm.get_nth_curve_length_pieces(0), np.linalg.norm(np.diff(s, axis=0), axis=1)
++    )
++
++
++@pytest.mark.parametrize(
++    "case",
++    ["overlap", "gradient", "dash", "clip", "rotate", "nan", "subclass", "thick"],
++)
++def test_declines_unsafe_partitions(case):
++    cam = _camera()
++    ctx = cam.get_cairo_context(cam.pixel_array)
++    a, b = _trace(-1.5, 3), _trace(1.5, 4)
++    if case == "overlap":
++        b.shift([-3, 0, 0])
++    elif case == "gradient":
++        a.set_fill([RED, YELLOW], opacity=0.5)
++    elif case == "dash":
++        ctx.set_dash([0.04, 0.08])
++    elif case == "clip":
++        ctx.arc(0, 0, 3, 0, 6.3)
++        ctx.clip()
++    elif case == "rotate":
++        ctx.rotate(0.2)
++    elif case == "nan":
++        a.points[4, 0] = np.nan
++    elif case == "subclass":
++
++        class Custom(VMobject):
++            def get_stroke_width(self, background=False):
++                raise AssertionError("Custom hook reached")
++
++        a = Custom().set_points(a.points)
++    elif case == "thick":
++        a.set_stroke(width=100)
++    before = cam.pixel_array.copy()
++    assert not draw_disjoint(cam, [a, b], cam.pixel_array, ctx)
++    np.testing.assert_array_equal(cam.pixel_array, before)
++
++
++def test_custom_instance_methods_not_called_in_workers():
++    cam = _camera()
++    ctx = cam.get_cairo_context(cam.pixel_array)
++    a, b = _trace(-2, 3), _trace(2, 4)
++
++    def custom(background=False):
++        raise AssertionError("The parallel planner invoked a custom hook")
++
++    a.get_stroke_width = custom
++    assert not draw_disjoint(cam, [a, b], cam.pixel_array, ctx)
++
++
++def test_cached_default_length_is_exact_for_implicit_samples():
++    vm = _trace(0, 4)
++    for i in range(55):
++        for _ in range(2):
++            f = vm.get_nth_curve_function(i)
++            points = np.array([f(t) for t in np.linspace(0, 1, 10)])
++            expected = np.linalg.norm(np.diff(points, axis=0), axis=1)
++            np.testing.assert_array_equal(vm.get_nth_curve_length_pieces(i), expected)
++            vm.points[4 * i + 1, 0] -= 0.1
++
++
++def test_snapshot_count_is_bounded():
++    cam = _camera()
++    ctx = cam.get_cairo_context(cam.pixel_array)
++    objects = [_trace(i / 100, 2, n=80) for i in range(135)]
++    for vm in objects:
++        cam.set_cairo_context_path(ctx, vm)
++    assert 0 < len(cam._path_prefixes) <= 64

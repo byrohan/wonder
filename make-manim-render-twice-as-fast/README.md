@@ -2,13 +2,37 @@
 
 This is the frozen benchmark for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/make-manim-render-twice-as-fast). The reference is [Manim v0.22.1](https://github.com/ManimCommunity/manim/tree/16ea443e2a5f1d79db0a721161411ce916d6e733). The nine scenes were posted to the challenge before tuning. No scene code is changed.
 
-## Parallel path prototype
+## Guarded parallel drawing
+
+Five alternating paired trials measured **2.385×** on 18-core macOS arm64. The median total fell from **28.931 s to 12.132 s**. Raw RGBA buffers, decoded RGB frames, presentation timestamps and durations agreed for all **2,020 frames**. See [the five paired trials](guarded.json). The reference and patched renderer each passed 1,519 upstream tests with 2 skips, 5 expected failures and 2 unexpected passes. All 52 additional tests passed separately.
+
+| Scene | Frames | Release seconds | Fork seconds | Speedup |
+|---|---:|---:|---:|---:|
+| SquareToCircle | 45 | 0.073 | 0.073 | 1.010× |
+| WarpSquare | 60 | 0.067 | 0.066 | 1.024× |
+| MovingDots | 45 | 0.056 | 0.059 | 0.952× |
+| PointWithTrace | 90 | 0.104 | 0.108 | 0.966× |
+| FollowingGraphCamera | 45 | 0.165 | 0.119 | 1.387× |
+| ThreeDCameraRotation | 45 | 0.857 | 0.830 | 1.034× |
+| ThreeDCameraIllusionRotation | 24 | 0.657 | 0.632 | 1.039× |
+| RadiusOne | 525 | 2.158 | 1.462 | 1.476× |
+| RadiusHalf | 1141 | 24.740 | 8.744 | 2.829× |
+
+Times are per-scene medians. The headline uses the median of complete totals, so these rows need not add up to it. RadiusHalf accounts for about 86% of the release total. MovingDots and PointWithTrace were a few milliseconds slower. Independent replication and review are pending.
+
+The guarded fork stays serial for custom camera classes, gradients, changed clip or dash state, and groups with no safe horizontal separation. It uses integer clips, checks standard rendering methods and waits for workers even on errors. The path snapshots are bounded by point count and entry count. A separate stress run compared 384 camera buffers across 64 deterministic cases with mutations, transparency, overlapping layers, widths, joins, clipped contexts, gradients, transforms and different resolutions. See [stress result](stress.json).
+
+The bundled fork is based directly on the release. The changes are split into geometry and Cairo commits. Read [the unified patch](manim.patch) or inspect the Git history after running prepare.sh.
+
+## Earlier parallel prototype
+
+[The previous revision](https://github.com/byrohan/wonder/tree/c250b6e59d2275cc16fd186c4343fa936d86d0ce/make-manim-render-twice-as-fast) used fewer fallback checks.
 
 Three **alternating** paired trials of the complete nine-scene suite measured **2.447×** on an 18-core macOS arm64 machine. The median time fell from 29.183 to 11.927 seconds. The checker found identical ordered raw and decoded images, frame counts, presentation timestamps and durations across 2,020 frames. See [all timings and digests](prototype.json). Both upstream test runs finished with 1,519 passed, 2 skipped, 5 expected failures, 2 unexpected passes and zero failures. Independent replication is pending.
 
 The main change divides sufficiently large groups into non-overlapping vertical strips, with separate Cairo surfaces and contexts clipped to distinct pixel columns. Within each strip the original object order is preserved. Pycairo releases the GIL for stroking. A bounded path cache reuses an open prefix only if the matrix and previous geometry still match. Copies are made in device coordinates before closing the path. A small value-keyed cache saves repeated cubic length samples, including after in-place point edits.
 
-This is an experimental revision. It assumes a standard camera context and ordinary style hooks, and needs additional fallback checks for customized rendering. Performance depends on available CPU cores and spatial separation. RadiusHalf made up about 86% of baseline time and improved 2.899×. Three short scenes (SquareToCircle, WarpSquare and PointWithTrace) took slightly longer. This result is specific to the published suite.
+The earlier prototype assumed a standard camera context and ordinary style hooks, and lacked the subsequent fallback checks for customized rendering. Performance depends on available CPU cores and spatial separation. RadiusHalf made up about 86% of baseline time and improved 2.899×. Three short scenes (SquareToCircle, WarpSquare and PointWithTrace) took slightly longer. This result is specific to the published suite.
 
 The [experiments](experiments/README.md) include the slower early strip trial and an optional native submission experiment. The primary patch is entirely Python.
 
@@ -23,9 +47,11 @@ python -m pip install -r requirements.txt
 sh prepare.sh
 python bench.py upstream upstream reference.json --verify
 python bench.py upstream upstream seconds.json
+python compare.py upstream fork .runs/full --rounds 5
+python stress.py upstream fork --cases 64
 ```
 
-For a paired run, use `python compare.py upstream fork .runs/pair --rounds 3`. The preparation script fetches the release, imports the small Git bundle containing only the fork commits, checks out the exact fork revision and verifies its diff against the readable manim.patch. A custom checkout can replace the second argument. The two inputs must be on the same machine and use the same dependencies. To profile, use `python -m cProfile -o run.stats bench.py upstream upstream profile.json`. Profiled times are diagnostic only.
+The preparation script fetches the release, imports the small Git bundle containing only the fork commits, checks out the exact fork revision and verifies its diff against the readable manim.patch. A custom checkout can replace the second argument. The two inputs must be on the same machine and use the same dependencies. To profile, use `python -m cProfile -o run.stats bench.py upstream upstream profile.json`. Profiled times are diagnostic only.
 
 ## What is measured
 
