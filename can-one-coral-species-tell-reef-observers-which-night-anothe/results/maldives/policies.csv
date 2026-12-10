@@ -1,0 +1,3 @@
+site_id,country,site,subsite,season,freeze_date,target,cue,train_moon_max,target_cycles,joint_cycles,positive_cycles,joint_seasons,positive_seasons,target_moons,target_phases,joint_moons,joint_lags
+1,Maldives,Landaa Giraavaru,house reef,2024,2023-12-17,Acropora squarrosa,Acropora plantaginea,2023-04-06,2,2,2,2,2,2021-11-19|2022-11-08,6|3,2021-11-19|2022-11-08,2|1
+1,Maldives,Landaa Giraavaru,house reef,2025,2023-12-17,Acropora squarrosa,Acropora plantaginea,2023-04-06,2,2,2,2,2,2021-11-19|2022-11-08,6|3,2021-11-19|2022-11-08,2|1

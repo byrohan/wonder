@@ -1,0 +1,6 @@
+site_id,country,site,subsite,season,freeze_date,moon,target,cue,cue_first,target_first,target_nights,target_n,issue,calendar_future_history_n,calendar_night,calendar_lo,calendar_hi,cue_night,cue_lo,cue_hi,status
+1,Maldives,Landaa Giraavaru,house reef,2024,2023-12-17,2024-03-25,Acropora squarrosa,Acropora plantaginea,2024-03-31,,,0,2024-03-31,0,2024-04-01,2024-04-01,2024-04-01,2024-04-01,2024-04-01,2024-04-02,issued_target_unrecorded
+1,Maldives,Landaa Giraavaru,house reef,2024,2023-12-17,2024-04-24,Acropora squarrosa,Acropora plantaginea,,,,0,,,,,,,,,neither_recorded
+1,Maldives,Landaa Giraavaru,house reef,2024,2023-12-17,2024-10-17,Acropora squarrosa,Acropora plantaginea,2024-10-19,,,0,2024-10-19,2,2024-10-20,2024-10-20,2024-10-23,2024-10-20,2024-10-20,2024-10-21,issued_target_unrecorded
+1,Maldives,Landaa Giraavaru,house reef,2024,2023-12-17,2024-11-16,Acropora squarrosa,Acropora plantaginea,2024-11-21,2024-11-21,2024-11-21,1,,,,,,,,,same_night
+1,Maldives,Landaa Giraavaru,house reef,2025,2023-12-17,2025-04-13,Acropora squarrosa,Acropora plantaginea,,,,0,,,,,,,,,neither_recorded

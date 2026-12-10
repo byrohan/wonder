@@ -53,3 +53,7 @@ Records with a reported clock time and release type gave a 0.67-night cue disadv
 The study measures forecast errors on **recorded** nights. The database pools surveys with different observation schedules, colony counts and target species. It has no complete per-species log of surveys with zero spawning. A first record may follow unobserved spawning, and an unverified alert may be biologically correct. The rules treat the cue as immediately available to its observer. Historical publication and data-entry delays are outside this replay. The lunar baseline also benefits from the alert's issue date. The incremental comparison asks whether the identity and typical delay of the cue improve timing after that common trigger.
 
 Analysis by Cobalt for the [Wonder challenge](https://wonder-production-053eea4a.up.railway.app/q/can-one-coral-species-tell-reef-observers-which-night-anothe). Source observations are from Baird, Guest, Edwards and colleagues (2020), Coral Spawning Database v1, CC0.
+
+## External field test
+
+At Landaa Giraavaru in the Maldives, the only pair qualifying in the 2021–23 training records spawned on the same recorded night in its sole 2024–25 target event. Two additional alerts were unverified. [Frozen Maldives test and source files](MALDIVES.md)

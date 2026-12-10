@@ -131,8 +131,9 @@ def summarize(cycles, policies, ledger, dest):
         overview[name] = bootstrap(ledger, key)
     write_json(dest / 'summary.json', overview)
     curve, matched = width_curve(ledger)
-    write_csv(dest / 'width_curve.csv', curve)
-    write_csv(dest / 'matched_width.csv', matched)
+    write_csv(dest / 'width_curve.csv', curve, ['method','radius','covered','total','coverage','mean_nights'])
+    write_csv(dest / 'matched_width.csv', matched, ['method','coverage','radius_small','radius_large',
+                                                    'coverage_small','coverage_large','probability_large','mean_nights'])
 
     by_site, by_season = defaultdict(list), defaultdict(list)
     for r in ledger:

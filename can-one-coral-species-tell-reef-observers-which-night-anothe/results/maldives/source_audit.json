@@ -1,0 +1,36 @@
+{
+  "Errington 2025": {
+    "astronomy_minus_reported_phase": {
+      "-1": 138,
+      "0": 23
+    },
+    "counts": {
+      "data_rows": 467,
+      "landaa_acropora_rows": 179,
+      "missing_release_clock": 17,
+      "retained": 161
+    },
+    "rejected_names": {
+      "cyntherea": 1
+    }
+  },
+  "Monfared 2023": {
+    "astronomy_minus_reported_phase": {
+      "-3": 1,
+      "0": 422,
+      "1": 1
+    },
+    "counts": {
+      "data_rows": 1200,
+      "landaa_acropora_rows": 490,
+      "missing_release_clock": 66,
+      "retained": 424
+    },
+    "rejected_names": {}
+  },
+  "training_geography": {
+    "island_target_policies": 1,
+    "total_within_zone_policies": 0,
+    "zones": 9
+  }
+}

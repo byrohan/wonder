@@ -97,12 +97,16 @@ def predict(history, moon, issue):
     return out
 
 
-def replay(cycles, min_seasons=2):
+def replay(cycles, min_seasons=2, first_test_season=None, freeze_by=None):
     ledgers, policies = [], []
     for site, local_cycles in groupby(sorted(cycles, key=lambda c: (c.site, c.moon)), key=lambda c: c.site):
         local_cycles = list(local_cycles)
         for season, test in groupby(local_cycles, key=lambda c: c.season):
+            if first_test_season is not None and season < first_test_season:
+                continue
             freeze = site.season_start(season) - 15 * DAY
+            if freeze_by is not None:
+                freeze = min(freeze, freeze_by)
             # Discard a whole cycle if its latest possible date crosses the freeze.
             train = [c for c in local_cycles if c.moon + LAST_PHASE * DAY < freeze]
             chosen = select_pairs(train, min_seasons)

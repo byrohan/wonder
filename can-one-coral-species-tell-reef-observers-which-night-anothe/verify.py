@@ -18,7 +18,7 @@ def read_rows(path):
         return list(csv.DictReader(f))
 
 
-def check(folder):
+def check(folder, first_season=None, freeze_by=None):
     db = sqlite3.connect(':memory:')
     db.executescript("""
         CREATE TABLE nights (sid INTEGER, yr INTEGER, moon TEXT, sp TEXT, night TEXT,
@@ -31,11 +31,15 @@ def check(folder):
     db.executemany('INSERT INTO nights VALUES (?,?,?,?,?,?)',
                    [(r['site_id'], r['season'], r['moon'], r['species'], r['night'], r['phase']) for r in nights])
     for sid, yr in db.execute('SELECT DISTINCT sid, yr FROM nights').fetchall():
+        if first_season is not None and yr < first_season:
+            continue
         # The paired season boundary is encoded by the source season convention.
         # Derive latitude independently from a released hemisphere field.
         sample = next(r for r in nights if int(r['site_id']) == sid)
         start_month = 7 if sample['hemisphere'] == 'S' else 1
         freeze = date(yr, start_month, 1) - timedelta(days=15)
+        if freeze_by is not None:
+            freeze = min(freeze, freeze_by)
         db.execute('INSERT INTO cutoffs VALUES (?,?,?)', (sid, yr, freeze.isoformat()))
     db.executescript("""
         CREATE TABLE firsts AS
@@ -125,4 +129,7 @@ def check(folder):
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('folder', nargs='?', type=Path, default=Path(__file__).resolve().parent / 'results/csd')
-    check(cli.parse_args().folder)
+    cli.add_argument('--first-season', type=int)
+    cli.add_argument('--freeze-by', type=date.fromisoformat)
+    args = cli.parse_args()
+    check(args.folder, args.first_season, args.freeze_by)
