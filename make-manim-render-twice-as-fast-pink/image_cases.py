@@ -31,8 +31,13 @@ def sample(tree, seed, count):
             source[::2, :, 3] = 0
         cam.pixel_array[:] = bg
         obj = manim.ImageMobject(source)
-        obj.set_resampling_algorithm((Image.Resampling.NEAREST, Image.Resampling.BILINEAR,
-                                      Image.Resampling.BICUBIC)[index % 3])
+        obj.set_resampling_algorithm(
+            (
+                Image.Resampling.NEAREST,
+                Image.Resampling.BILINEAR,
+                Image.Resampling.BICUBIC,
+            )[index % 3]
+        )
         # Mix affine and projective maps, clipping at all four edges. Occasionally
         # flatten the image to a line to exercise the degenerate-geometry path.
         obj.stretch_to_fit_width(rng.uniform(0.1, 50))
@@ -71,7 +76,9 @@ def main():
     if args.cases <= 0:
         p.error("Expected at least one case")
     if args.sample:
-        args.output.write_text(json.dumps(sample(args.candidate, args.seed, args.cases)))
+        args.output.write_text(
+            json.dumps(sample(args.candidate, args.seed, args.cases))
+        )
         return
     if args.base.resolve() == args.candidate.resolve():
         p.error("Expected separate checkouts")
@@ -79,15 +86,34 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         for i, tree in enumerate((args.base, args.candidate)):
             out = Path(tmp) / f"hashes-{i}.json"
-            subprocess.run([sys.executable, __file__, args.base, tree, out, "--seed", str(args.seed),
-                            "--cases", str(args.cases), "--sample"], check=True,
-                           env=dict(os.environ, PYTHONHASHSEED="0"))
+            subprocess.run(
+                [
+                    sys.executable,
+                    __file__,
+                    args.base,
+                    tree,
+                    out,
+                    "--seed",
+                    str(args.seed),
+                    "--cases",
+                    str(args.cases),
+                    "--sample",
+                ],
+                check=True,
+                env=dict(os.environ, PYTHONHASHSEED="0"),
+            )
             evidence.append(json.loads(out.read_text()))
     for key, base in evidence[0].items():
         if evidence[1][key] != base:
             raise ValueError(f"Case {key} differs with seed {args.seed}")
-    report = {"cases": args.cases, "seed": args.seed, "frames": args.cases * 3,
-              "sha256_of_frame_hashes": hashlib.sha256(json.dumps(evidence[0], separators=(",", ":")).encode()).hexdigest()}
+    report = {
+        "cases": args.cases,
+        "seed": args.seed,
+        "frames": args.cases * 3,
+        "sha256_of_frame_hashes": hashlib.sha256(
+            json.dumps(evidence[0], separators=(",", ":")).encode()
+        ).hexdigest(),
+    }
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     print(report)
 

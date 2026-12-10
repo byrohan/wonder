@@ -1,0 +1,346 @@
+{
+  "upstream": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+  "versions": {
+    "python": "3.13.15",
+    "platform": "darwin",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "cairo": "1.18.6",
+    "pycairo": "1.29.2",
+    "av": "19.0.2"
+  },
+  "size": [
+    854,
+    480,
+    15
+  ],
+  "frames": 1952,
+  "baseline_s": [
+    27.725522043008823,
+    27.87642487307312,
+    27.805876748927403
+  ],
+  "candidate_s": [
+    24.60313116706675,
+    23.97051870910218,
+    23.746895288990345
+  ],
+  "speedup": 1.1600031307778436,
+  "scenes": {
+    "OpeningManim": {
+      "frames": 225,
+      "timing": [
+        "15/1",
+        "15"
+      ],
+      "raw_digest": "292f58705cdaa38514b1bd6b5afe8b40bd3c0cbd203ea52f1fea81c4368b2bf6",
+      "decoded_digest": "83e2eb441ef3138e1d9135ff946c858d4d84ac3de97e8275e9078c60adf41e01",
+      "packet_digest": "62fac6f08b17ed6b1180eb98cfb0f0dd2de854b94363e280d26148fece3d4ad6",
+      "base_s": [
+        1.1402125000022352,
+        1.2058442910201848,
+        1.1491229590028524
+      ],
+      "candidate_s": [
+        1.1335124170291238,
+        1.116092916985508,
+        1.0933196669793688
+      ],
+      "speedup": 1.029594347849242
+    },
+    "WriteStuff": {
+      "frames": 60,
+      "timing": [
+        "15/1",
+        "4"
+      ],
+      "raw_digest": "cdbd8dd7ff4cfa1d5fb6b0b3b31c50d76518584098290fda2b1969410d68db5f",
+      "decoded_digest": "688ace25e0513d5fb10cdc7e70d47e419376821eb7a2f5950ed0fb83fd5614fa",
+      "packet_digest": "e68db212cba044a019bb3b7a140b7e3a8dfd97b23e8f5d98da42f5ea3fa2a5e1",
+      "base_s": [
+        0.322747458005324,
+        0.3130110829952173,
+        0.31087549997027963
+      ],
+      "candidate_s": [
+        0.32466462498996407,
+        0.30684800003655255,
+        0.31344929203623906
+      ],
+      "speedup": 0.9986019778887518
+    },
+    "UpdatersExample": {
+      "frames": 90,
+      "timing": [
+        "15/1",
+        "6"
+      ],
+      "raw_digest": "e8c321d5b0024177d6dcd88466e5de7588a22a137f47f9541d3b6d9b233a0f53",
+      "decoded_digest": "2568bb64f9197060244b80e778943265e10967965164e689740b2aa72d059baf",
+      "packet_digest": "3315bc4bf3019b44d01f481705f917b337bc3f7e2ebd9f5bb8c2bf3f5f6e2c31",
+      "base_s": [
+        1.6138238330022432,
+        1.5932279159897007,
+        1.6300634170183912
+      ],
+      "candidate_s": [
+        1.707560500013642,
+        1.5986121249734424,
+        1.5865085000405088
+      ],
+      "speedup": 1.0095155715330593
+    },
+    "SpiralInExample": {
+      "frames": 45,
+      "timing": [
+        "15/1",
+        "3"
+      ],
+      "raw_digest": "5c895a243831ce3fada46eb48a24e107a692ed79509742978ee19ab60ff084d5",
+      "decoded_digest": "9ccdc709879551bcee69941fa2245a88951d1024412bc25664393377fbd618a7",
+      "packet_digest": "6b3f7fab013bc62422bcaa1d5ac6c5f59f9ee7c77e1f83de962556c0addb1db9",
+      "base_s": [
+        0.1560333750094287,
+        0.15313812502427027,
+        0.16390883299754933
+      ],
+      "candidate_s": [
+        0.17712591704912484,
+        0.15094391704769805,
+        0.14968754100846127
+      ],
+      "speedup": 1.033717542656074
+    },
+    "PointMovingOnShapes": {
+      "frames": 98,
+      "timing": [
+        "15/1",
+        "98/15"
+      ],
+      "raw_digest": "7152bbe60357c32668a1177e7ddc6a9d55a6d8ebebe8c001a604f711dfd12825",
+      "decoded_digest": "7d3c8b3b2c11e700a117a3895544802d0f8fe10b06ff941d40f17045009f3ae1",
+      "packet_digest": "a17eb3c58c5d4220569fcc81ab418f93cef9dea9e4904f375002cc6120321a9c",
+      "base_s": [
+        0.07792724994942546,
+        0.07623479096218944,
+        0.08344358298927546
+      ],
+      "candidate_s": [
+        0.08083962497767061,
+        0.07156741700600833,
+        0.07156004098942503
+      ],
+      "speedup": 1.0888649221877493
+    },
+    "MovingAround": {
+      "frames": 60,
+      "timing": [
+        "15/1",
+        "4"
+      ],
+      "raw_digest": "5804d21d772c7c821b840976b4cca20efaad1fd14622badf41f6285ddd4ff928",
+      "decoded_digest": "47c4a956e6b6faa474c1c43120376fccad5dd611b2bbcc1a3816f5b54f3c2762",
+      "packet_digest": "b17ba4adf7a16d7a86836894492c23b1f4b6e2194d3d1fff4b3785cf1515ef33",
+      "base_s": [
+        0.04861245903884992,
+        0.04833737498847768,
+        0.05434112495277077
+      ],
+      "candidate_s": [
+        0.05727133300388232,
+        0.048084207985084504,
+        0.04822437500115484
+      ],
+      "speedup": 1.0080474664044021
+    },
+    "MovingAngle": {
+      "frames": 68,
+      "timing": [
+        "15/1",
+        "68/15"
+      ],
+      "raw_digest": "65cd671048965d94d7eb7b2e626411fbe881295cf3b437c8e6a8a6a254a15fc5",
+      "decoded_digest": "802cf06f06a429a87edd1ecacf26be4176e6c79bded832c51e77157194969090",
+      "packet_digest": "21cea1de2e5e615a2e388ba66a0ca27bb2ab1ba26c7eea600f1a3cd60d5571ad",
+      "base_s": [
+        0.1951606670045294,
+        0.19341512501705438,
+        0.20755175000522286
+      ],
+      "candidate_s": [
+        0.20509316702373326,
+        0.1810692090075463,
+        0.17945762496674433
+      ],
+      "speedup": 1.0778236016726388
+    },
+    "MovingGroupToDestination": {
+      "frames": 22,
+      "timing": [
+        "15/1",
+        "22/15"
+      ],
+      "raw_digest": "2b4bd23ac6b72196b931c070f7facb4cfaaa846f38ca869002f8eabe876e0f7d",
+      "decoded_digest": "2403194c1e9c02e8959ba56549a1fbdbf203be86523beb463766650c4bf8fa3a",
+      "packet_digest": "f4bd7c46543ee21af021b5268544b4d532c632f2291fb261ad8fd6f5602aa526",
+      "base_s": [
+        0.020050291961524636,
+        0.02066466602263972,
+        0.02189570799237117
+      ],
+      "candidate_s": [
+        0.023485999961849302,
+        0.020108208991587162,
+        0.01998774998355657
+      ],
+      "speedup": 1.0276731274916313
+    },
+    "MovingFrameBox": {
+      "frames": 90,
+      "timing": [
+        "15/1",
+        "6"
+      ],
+      "raw_digest": "472cebc4095ce3bb60f258ab5fc3a904932e7af1aa06dfe1696f280045514607",
+      "decoded_digest": "f8d3b0a91af032f55336c0802b3572515ad949976ad1f2b223a114fcaf7a1007",
+      "packet_digest": "69805dc00e0415dd5f16f374bc0ab931d674823356895dc50053349bdf28d315",
+      "base_s": [
+        0.2630572500056587,
+        0.26112633297452703,
+        0.2737247499753721
+      ],
+      "candidate_s": [
+        0.2830229999963194,
+        0.25622237502830103,
+        0.25563595799030736
+      ],
+      "speedup": 1.0266755585908636
+    },
+    "RotationUpdater": {
+      "frames": 67,
+      "timing": [
+        "15/1",
+        "67/15"
+      ],
+      "raw_digest": "42ca1fbe82b32f60d0b91157957ecef50cff2e6301f9d9dee3df26098bf06267",
+      "decoded_digest": "b0ff22e82ecc24459b0604d3e364528375726663f7c849869c223fec3f6b5098",
+      "packet_digest": "76afb33be98cd3676791cf0adba1a01059810ad738f2616dfe0d2723a1e2c0ad",
+      "base_s": [
+        0.049985542020294815,
+        0.05010291701182723,
+        0.05311529099708423
+      ],
+      "candidate_s": [
+        0.05194341600872576,
+        0.05025104101514444,
+        0.0502965830382891
+      ],
+      "speedup": 0.9961495192165551
+    },
+    "ArgMinExample": {
+      "frames": 30,
+      "timing": [
+        "15/1",
+        "2"
+      ],
+      "raw_digest": "54e5762bd13c4277562cf4e87825c7db457dc4b7e9afaeaaecd1de6f79769d63",
+      "decoded_digest": "12ee94b02e2686d385c16774632a75adb89808a87f0a39fed30bdbd9a9f76708",
+      "packet_digest": "4f07808ac806027ceef2e1def1aa92bbac66021cbcdf1009a61a033f8418775e",
+      "base_s": [
+        0.21496491698781028,
+        0.22996212501311675,
+        0.22281483304686844
+      ],
+      "candidate_s": [
+        0.2413188749924302,
+        0.21780458296416327,
+        0.21329216595040634
+      ],
+      "speedup": 1.0230034190030315
+    },
+    "PolygonOnAxes": {
+      "frames": 60,
+      "timing": [
+        "15/1",
+        "4"
+      ],
+      "raw_digest": "65bede02541452edbfc6bc5b409ccd93a5d4dcd56e264ba7afcfb7077be48371",
+      "decoded_digest": "a0c48009a400c7eb9ccb88d3546e1c81da5f3a8a894117dc374baaa6e7b82038",
+      "packet_digest": "2a457108a538e76c4452d17b18f82902c3d6418500eeeff2219eb47edb486b9a",
+      "base_s": [
+        0.07225837500300258,
+        0.0758644170127809,
+        0.07875145901925862
+      ],
+      "candidate_s": [
+        0.07767916604643688,
+        0.07223279098980129,
+        0.07122049998724833
+      ],
+      "speedup": 1.0502766952960791
+    },
+    "MovingZoomedSceneAround": {
+      "frames": 180,
+      "timing": [
+        "15/1",
+        "12"
+      ],
+      "raw_digest": "5abb43abc73d72fe44de56526a80854f4b992c548007e0962a23bd7ea6fd94a9",
+      "decoded_digest": "541be8d6ca989a72dd8ceb4d4d2875eac6de8dc3bb6b32ead1e5b96417a357f7",
+      "packet_digest": "899134cd60c83d5d2aab840a7f881344685750171a5b4202d9d568dc37282de7",
+      "base_s": [
+        16.693802207999397,
+        16.75219054199988,
+        16.775267207995057
+      ],
+      "candidate_s": [
+        16.963935374980792,
+        16.67048704205081,
+        16.497771083028056
+      ],
+      "speedup": 1.0049010865575179
+    },
+    "SineCurveUnitCircle": {
+      "frames": 143,
+      "timing": [
+        "732160/48809",
+        "48809/5120"
+      ],
+      "raw_digest": "808f2699ccb97d65047465d4b7fac86d066793c5991815eac17c01fc092f6e0b",
+      "decoded_digest": "4ef7f35e23eb2c717a94832676ebd1cb8c2f7bedeaeeb1ef3d1d460b2684329d",
+      "packet_digest": "e2f27d1aa16057f18130eafde0e6b6a6d620097a9b5c87550eb2cb1e6bec5e38",
+      "base_s": [
+        0.6269704580190592,
+        0.6821710420190357,
+        0.6359851249726489
+      ],
+      "candidate_s": [
+        0.6298914169892669,
+        0.605663042049855,
+        0.5785182500258088
+      ],
+      "speedup": 1.0500642780186313
+    },
+    "RadiusThreeFourths": {
+      "frames": 714,
+      "timing": [
+        "15/1",
+        "238/5"
+      ],
+      "raw_digest": "4fe68fd5de98c0c65bd490ea44fd352b05bf46dc8af2acf26e08fb3fca0d8fb5",
+      "decoded_digest": "91652484e0e23d29909e17bb6565df3a7e4042d968772978597dbcdcb4a07483",
+      "packet_digest": "41467fa5cf15c6a67836473fb4855f458e7138e6ed44ec17e55ddfe9585048b2",
+      "base_s": [
+        6.22991545900004,
+        6.221134125022218,
+        6.145015207992401
+      ],
+      "candidate_s": [
+        2.6457863340037875,
+        2.604531832970679,
+        2.6179659579647705
+      ],
+      "speedup": 2.376323537017487
+    }
+  }
+}

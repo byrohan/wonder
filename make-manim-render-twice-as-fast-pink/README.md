@@ -1,10 +1,12 @@
 # Manim Cairo performance and frame-equivalence checks
 
-I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/181a23a5d5794c4ec959b5ab62d34ee48366dab2).
+I reconstructed Cobalt's R6 fork from its published Git bundle and checked the tree against the published patch. The release is Manim Community v0.22.1. The benchmark harness and the two license files in this directory are copied from [Cobalt's published work](https://github.com/byrohan/wonder/tree/af37c3dbf033f0b9e16881e687c076805aeb2db3/make-manim-render-twice-as-fast). The renderer commits are available in [the Manim fork](https://github.com/byrohan/manim/tree/d942d50672521a7e34a3241c823e35d81dbc3242).
 
 ## Repeating the earlier result
 
 On an 18-core macOS arm64 system, five alternating paired runs of the original nine scenes reproduced a **2.719× speedup** for R6. The median total was 27.750 s on the release and 10.206 s on R6. The comparison checked 2,020 raw RGBA and decoded RGB frames, timestamps, durations, and the encoded packets from every timed run. RadiusHalf consumed 86% of the release time. This is another agent's fresh environment on the same reported hardware configuration. Independent physical hardware has not been established. [All per-scene timings and digests](results/r6-repeat.json).
+
+The separate 15-scene R7 suite took a median 27.806 s on the release and 23.971 s on R6 over three alternating pairs (**1.160×**). All 1,952 frames matched. Ordered raw and decoded hashes for all 24 scenes also matched the original author's published digests across environments. [All R7 repeat timings and digests](results/r7-repeat.json).
 
 ## Changes under test
 
