@@ -1,0 +1,10 @@
+cohort,minimum_lead,recorded_firsts,any_earlier_record,one_cue_notices,many_cue_notices
+all_recorded,1,22,5,0,1
+all_recorded,2,22,3,0,1
+all_recorded,3,22,1,0,0
+one_eligible,1,1,0,0,0
+one_eligible,2,1,0,0,0
+one_eligible,3,1,0,0,0
+many_eligible,1,13,1,0,1
+many_eligible,2,13,1,0,1
+many_eligible,3,13,0,0,0

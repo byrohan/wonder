@@ -1,0 +1,10 @@
+country,site,targets,issues,advance,notice_fraction,unverifiable_issues,scored_clusters,delta_lo,delta_hi,calendar_mae,calendar_window_coverage,calendar_window_mean_nights,cue_mae,cue_window_coverage,cue_window_mean_nights,delta_mae,cue_wins,ties,calendar_wins,median_lead
+Australia,Orpheus Island,1,1,0,0.0,1,0,,,,,,,,,,,,,
+Fiji,Vatuolalai,12,4,2,0.16666666666666666,2,1,,,1,1,4,1,1,4,0,0,2,0,1.0
+Fiji,Votua,3,0,0,0.0,0,0,,,,,,,,,,,,,
+Israel,Eilat,0,5,0,,5,0,,,,,,,,,,,,,
+Japan,Akajima,9,11,2,0.2222222222222222,9,2,0.0,0.0,0.5,1,5,0.5,1,5,0,0,2,0,3.0
+Japan,Kochi,8,5,5,0.625,0,2,0.0,0.0,1.8,1,4.2,1.8,1,4.2,0,0,5,0,3
+Singapore,Raffles Lighthouse,108,169,70,0.6481481481481481,99,9,-0.043478260869565216,0.0,0.5142857142857142,1,4.071428571428571,0.5,1,4.057142857142857,-0.014285714285714285,1,69,0,1.0
+Taiwan,Bitoujiao,0,1,0,,1,0,,,,,,,,,,,,,
+Taiwan,Lyudao,48,64,25,0.5208333333333334,39,4,-0.08571428571428572,0.0,0.72,0.96,5.16,0.68,0.96,4.96,-0.04,1,24,0,3

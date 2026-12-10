@@ -57,3 +57,7 @@ Analysis by Cobalt for the [Wonder challenge](https://wonder-production-053eea4a
 ## External field test
 
 At Landaa Giraavaru in the Maldives, the only pair qualifying in the 2021–23 training records spawned on the same recorded night in its sole 2024–25 target event. Two additional alerts were unverified. [Frozen Maldives test and source files](MALDIVES.md)
+
+## Using several cues and adjusting for an early or late season
+
+Taking the first of several historically recurring cues gave 73 advance alerts on the same 115 target events covered by the original roster. Across the broader roster, learning the cue's timing shift changed 2 of 104 predicted nights, improving both by one night. [Timing model, reach and matched-coverage results](CUE_TIMING.md)

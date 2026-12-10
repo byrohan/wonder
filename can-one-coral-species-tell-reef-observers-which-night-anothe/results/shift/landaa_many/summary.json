@@ -1,0 +1,43 @@
+{
+  "advance": 1,
+  "calendar_mae": 0,
+  "calendar_mean_logloss_bits": 1.733882144920747,
+  "calendar_window_coverage": 1,
+  "calendar_window_mean_nights": 4,
+  "calendar_wins": 0,
+  "cue_mae": 0,
+  "cue_mean_logloss_bits": 1.733882144920747,
+  "cue_window_coverage": 1,
+  "cue_window_mean_nights": 4,
+  "cue_wins": 0,
+  "delta_mae": 0,
+  "issues": 15,
+  "median_lead": 2,
+  "notice_fraction": 0.07692307692307693,
+  "same_point_fitted_vs_zero_slope": 1,
+  "season_uncertainty": {
+    "delta_hi": null,
+    "delta_lo": null,
+    "scored_clusters": 1
+  },
+  "site_uncertainty": {
+    "delta_hi": null,
+    "delta_lo": null,
+    "scored_clusters": 1
+  },
+  "statuses": {
+    "advance": 1,
+    "cue_unrecorded": 3,
+    "issued_target_unrecorded": 14,
+    "neither_recorded": 13,
+    "same_night": 8,
+    "target_before_cue": 1
+  },
+  "targets": 13,
+  "ties": 1,
+  "tomorrow_mae": 1,
+  "unit_shift_mae": 0,
+  "unit_shift_mean_logloss_bits": 1.9288693682264175,
+  "unverifiable_issues": 14,
+  "zero_fitted_slope": 1
+}

@@ -1,0 +1,22 @@
+{
+  "advance": 0,
+  "issues": 2,
+  "notice_fraction": 0.0,
+  "season_uncertainty": {
+    "delta_hi": null,
+    "delta_lo": null,
+    "scored_clusters": 0
+  },
+  "site_uncertainty": {
+    "delta_hi": null,
+    "delta_lo": null,
+    "scored_clusters": 0
+  },
+  "statuses": {
+    "issued_target_unrecorded": 2,
+    "neither_recorded": 2,
+    "same_night": 1
+  },
+  "targets": 1,
+  "unverifiable_issues": 2
+}

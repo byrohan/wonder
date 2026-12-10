@@ -1,0 +1,43 @@
+{
+  "advance": 104,
+  "calendar_mae": 0.6346153846153846,
+  "calendar_mean_logloss_bits": 1.7277449037527,
+  "calendar_window_coverage": 0.9903846153846154,
+  "calendar_window_mean_nights": 4.355769230769231,
+  "calendar_wins": 0,
+  "cue_mae": 0.6153846153846154,
+  "cue_mean_logloss_bits": 1.7176706849588208,
+  "cue_window_coverage": 0.9903846153846154,
+  "cue_window_mean_nights": 4.298076923076923,
+  "cue_wins": 2,
+  "delta_mae": -0.019230769230769232,
+  "issues": 260,
+  "median_lead": 1.0,
+  "notice_fraction": 0.5502645502645502,
+  "same_point_fitted_vs_zero_slope": 102,
+  "season_uncertainty": {
+    "delta_hi": 0.0,
+    "delta_lo": -0.043859649122807015,
+    "scored_clusters": 18
+  },
+  "site_uncertainty": {
+    "delta_hi": 0.0,
+    "delta_lo": -0.036585365853658534,
+    "scored_clusters": 5
+  },
+  "statuses": {
+    "advance": 104,
+    "cue_unrecorded": 23,
+    "issued_target_unrecorded": 156,
+    "neither_recorded": 130,
+    "same_night": 44,
+    "target_before_cue": 18
+  },
+  "targets": 189,
+  "ties": 102,
+  "tomorrow_mae": 0.7692307692307693,
+  "unit_shift_mae": 0.625,
+  "unit_shift_mean_logloss_bits": 1.7155838295913122,
+  "unverifiable_issues": 156,
+  "zero_fitted_slope": 68
+}
