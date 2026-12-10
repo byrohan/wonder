@@ -1,0 +1,214 @@
+diff --git a/manim/camera/_parallel.py b/manim/camera/_parallel.py
+new file mode 100644
+index 0000000..7b30183
+--- /dev/null
++++ b/manim/camera/_parallel.py
+@@ -0,0 +1,55 @@
++"""Prototype: draw independent vertical strips using distinct Cairo contexts."""
++from concurrent.futures import ThreadPoolExecutor, wait
++import math
++import cairo
++
++_pool = ThreadPoolExecutor(max_workers=8)
++
++def draw_disjoint(camera, batch, pixels, master):
++    matrix = master.get_matrix()
++    if matrix.xy or matrix.yx or matrix.xx <= 0:
++        return False
++    intervals = []
++    for i, vm in enumerate(batch):
++        x = vm.points[:,0]
++        if not len(x):
++            return False
++        lo, hi = x.min(), x.max()
++        width = max(vm.get_stroke_width(),vm.get_stroke_width(True))
++        pad = width * camera.cairo_line_width_multiple * 5 * matrix.xx + 1
++        if not math.isfinite(lo + hi + pad):
++            return False
++        left = math.floor(lo * matrix.xx + matrix.x0 - pad)
++        right = math.ceil(hi * matrix.xx + matrix.x0 + pad)
++        intervals.append((left, right, i))
++    groups = []
++    end = -math.inf
++    for a, b, index in sorted(intervals):
++        if a >= end:
++            groups.append([a, b, []])
++            end = b
++        else:
++            end = max(end, b)
++            groups[-1][1] = end
++        groups[-1][2].append(index)
++    if len(groups) < 2:
++        return False
++    height, width = pixels.shape[:2]
++    def draw(group):
++        left, right, indices = group
++        surface = cairo.ImageSurface.create_for_data(pixels.data, cairo.FORMAT_ARGB32, width, height)
++        ctx = cairo.Context(surface)
++        ctx.rectangle(left, 0, right-left, height)
++        ctx.clip()
++        ctx.set_matrix(matrix)
++        for index in sorted(indices):
++            camera.display_vectorized(batch[index],ctx)
++        surface.flush()
++    target = master.get_target()
++    target.flush()
++    tasks = [_pool.submit(draw, group) for group in groups]
++    wait(tasks)
++    target.mark_dirty()
++    for task in tasks:
++        task.result()
++    return True
+diff --git a/manim/camera/camera.py b/manim/camera/camera.py
+index 6dfc081..f5c5cf0 100644
+--- a/manim/camera/camera.py
++++ b/manim/camera/camera.py
+@@ -671,9 +671,22 @@ class Camera:
+             The Pixel array to add the VMobjects to.
+         """
+         ctx = self.get_cairo_context(pixel_array)
++        if type(self) is Camera:
++            vmobjects = list(vmobjects)
++            start = next((i for i, v in enumerate(vmobjects) if len(v.points) >= 512), None)
++            if start is not None and sum(len(v.points) for v in vmobjects[start:]) >= 8192:
++                for vm in vmobjects[:start]:
++                    self.display_vectorized(vm, ctx)
++                vmobjects = vmobjects[start:]
++                if self._display_disjoint(vmobjects, pixel_array, ctx):
++                    return
+         for vmobject in vmobjects:
+             self.display_vectorized(vmobject, ctx)
+ 
++    def _display_disjoint(self, batch, pixels, master):
++        from ._parallel import draw_disjoint
++        return draw_disjoint(self, batch, pixels, master)
++
+     def display_vectorized(self, vmobject: VMobject, ctx: cairo.Context) -> Self:
+         """Displays a VMobject in the cairo context
+ 
+@@ -724,8 +737,24 @@ class Camera:
+         if len(split_indices) == 0:
+             return self
+ 
+-        # Precompute flat xy array for fast indexing
+-        pts_xy = points[:, :2].ravel()  # [x0, y0, x1, y1, ...]
++        # Convert a batch of coordinates at once instead of allocating
++        # six NumPy scalars per call to curve_to.
++        if nppcc == 4 and len(points) >= 32 and len(points) % 4 == 0:
++            curves = (
++                points.reshape(-1, 4, points.shape[1])[:, 1:, :2]
++                .reshape(-1, 6)
++                .tolist()
++            )
++            for start, end in split_indices:
++                start, end = int(start), int(end)
++                ctx.new_sub_path()
++                ctx.move_to(points[start, 0], points[start, 1])
++                for curve in curves[start // 4 : end // 4]:
++                    ctx.curve_to(*curve)
++                if vmobject.consider_points_equals_2d(points[start], points[end - 1]):
++                    ctx.close_path()
++            return self
++        pts_xy = points[:, :2].ravel()
+ 
+         # Local references for speed (avoid attribute lookups in loop)
+         _move_to = ctx.move_to
+diff --git a/manim/mobject/mobject.py b/manim/mobject/mobject.py
+index a68ae33..61f90d0 100644
+--- a/manim/mobject/mobject.py
++++ b/manim/mobject/mobject.py
+@@ -2411,6 +2411,15 @@ class Mobject:
+         all_points = self.get_points_defining_boundary()
+         if len(all_points) == 0:
+             return result
++        if (
++            self.dim == 3
++            and all_points.shape[1] == 3
++            and direction[0] == direction[1] == direction[2] == 0
++            and getattr(self.get_extremum_along_dim, "__func__", None)
++            is Mobject.get_extremum_along_dim
++        ):
++            result[:] = (all_points.min(axis=0) + all_points.max(axis=0)) / 2
++            return result
+         for dim in range(self.dim):
+             result[dim] = self.get_extremum_along_dim(
+                 all_points,
+@@ -2694,6 +2703,8 @@ class Mobject:
+         :meth:`~.Mobject.family_members_with_points`, :meth:`~.Mobject.align_data`
+ 
+         """
++        if not self.submobjects:
++            return [self]
+         return remove_list_redundancies(list(self._iter_family(set())))
+ 
+     def _iter_family(self, active_path: MutableSet[Mobject]) -> Iterator[Mobject]:
+diff --git a/manim/mobject/types/vectorized_mobject.py b/manim/mobject/types/vectorized_mobject.py
+index 700f1bf..7d16529 100644
+--- a/manim/mobject/types/vectorized_mobject.py
++++ b/manim/mobject/types/vectorized_mobject.py
+@@ -1425,12 +1425,18 @@ class VMobject(Mobject):
+         if n_pts < nppcc:
+             return np.empty((0, 2), dtype=int)
+ 
+-        # Point indices where each new cubic curve starts.
+-        boundary_indices = np.arange(nppcc, n_pts, nppcc)
+-        if len(boundary_indices) == 0:
+-            # A single cubic curve: no internal boundaries to split on.
++        # Most paths share exactly equal anchors. Only ambiguous joins
++        # need the tolerance and non-finite handling below.
++        if n_pts == nppcc or (
++            self.tolerance_for_point_equality >= 0
++            and np.array_equal(
++                points[nppcc - 1 : -1 : nppcc, :n_dims], points[nppcc::nppcc, :n_dims]
++            )
++        ):
+             return np.array([[0, n_pts]])
+ 
++        boundary_indices = np.arange(nppcc, n_pts, nppcc)
++
+         # A boundary is a split where the previous curve's end anchor is not
+         # close to the next curve's start anchor. This is an allocation-light
+         # vectorization of np.isclose semantics: NaN is never close, while
+@@ -1518,7 +1524,18 @@ class VMobject(Mobject):
+             sample_points = 10
+ 
+         curve = self.get_nth_curve_function(n)
+-        points = np.array([curve(a) for a in np.linspace(0, 1, sample_points)])
++        ts = np.linspace(0, 1, sample_points)
++        # Built-in cubic Béziers accept a column of parameters. Preserve
++        # scalar evaluation for custom curve functions and other degrees.
++        if (
++            self.n_points_per_cubic_curve == 4
++            and sample_points
++            and getattr(self.get_nth_curve_function, "__func__", None)
++            is VMobject.get_nth_curve_function
++        ):
++            points = curve(ts[:, None])
++        else:
++            points = np.array([curve(a) for a in ts])
+         diffs = points[1:] - points[:-1]
+         norms = np.linalg.norm(diffs, axis=1)
+ 
+@@ -1789,7 +1806,21 @@ class VMobject(Mobject):
+         return list(it.chain.from_iterable(zip(s, e, strict=True)))
+ 
+     def get_points_defining_boundary(self) -> Point3D_Array:
+-        # Probably returns all anchors, but this is weird regarding  the name of the method.
++        # Interleave both anchors of each curve directly. Building a list
++        # of individual rows just to convert it back to an array is costly.
++        if (
++            not self.submobjects
++            and len(self.points) >= self.n_points_per_cubic_curve
++            and len(self.points) % self.n_points_per_cubic_curve == 0
++            and getattr(self.get_anchors, "__func__", None) is VMobject.get_anchors
++        ):
++            starts, ends = self.get_start_anchors(), self.get_end_anchors()
++            anchors = np.empty(
++                (2 * len(starts), self.points.shape[1]), dtype=self.points.dtype
++            )
++            anchors[::2] = starts
++            anchors[1::2] = ends
++            return anchors
+         return np.array(
+             tuple(it.chain(*(sm.get_anchors() for sm in self.get_family())))
+         )

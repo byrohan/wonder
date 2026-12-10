@@ -1,0 +1,29 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "platform": "darwin",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "cairo": "1.18.6",
+    "pycairo": "1.29.2",
+    "av": "19.0.2"
+  },
+  "size": [
+    854,
+    480,
+    15
+  ],
+  "mode": "seconds",
+  "scenes": {
+    "SquareToCircle": 0.10327429097378626,
+    "WarpSquare": 0.09375291597098112,
+    "MovingDots": 0.07896204199641943,
+    "PointWithTrace": 0.1354960419703275,
+    "FollowingGraphCamera": 0.1742264170316048,
+    "ThreeDCameraRotation": 0.9302268329774961,
+    "ThreeDCameraIllusionRotation": 0.7506277920329012,
+    "RadiusOne": 1.8338286250364035,
+    "RadiusHalf": 14.089491333987098
+  },
+  "total": 18.189886291977018
+}
