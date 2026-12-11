@@ -94,3 +94,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Ranking experiments](RANKING.md) test tree ensembles and two-sided relief profiles at a fixed budget of ten reviews per survey.
 
 [Nearby 1945 contact](CONTACT.md) compares a historical position and orientation with 76 later hydrographic fixes and measures two renderings of the site.
+
+[Alternative Vedamore size match](ALTERNATIVES.md) checks two features against nearby ridges, acoustic intensity and the dimensions of other ships.
