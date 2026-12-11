@@ -16,7 +16,7 @@ from fetch import ROOT, fetch
 from models import EARLY, SEED, nested_scores, split_rows
 
 
-def main():
+def juvenile_training_frame():
     fetch(manifest_name="juvenile-sha256.json")
     info=metadata()
     contacts={i:membrane_contacts(i) for i in range(1,7)}
@@ -41,6 +41,11 @@ def main():
     areas=f[["area2","area3","area4"]]
     f["any_contact"]=areas.gt(0).sum(axis=1)
     f["large_contact"]=areas.gt(100000).sum(axis=1)
+    return f, extra
+
+
+def main():
+    f, extra = juvenile_training_frame()
     outer=split_rows(f,5,SEED)
     output=f[["pre","post"]].copy()
     for fold,(_,indices) in enumerate(outer):

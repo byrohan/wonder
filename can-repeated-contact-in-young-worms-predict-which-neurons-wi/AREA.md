@@ -9,3 +9,11 @@ Each candidate direction has a contact area in every larval specimen, including 
 Earlier studies established that birth contact predicts later connections and that relative adjacency predicts connectivity between neuron classes. Work across nematode species also examined how consistently adjacency and wiring recur. The contribution here is a held-out comparison of larval recurrence and magnitude for individual directed pairs lacking a birth connection, with both adults required to agree. [Witvliet et al., 2021](https://www.nature.com/articles/s41586-021-03778-8) · [Cook et al., 2023](https://doi.org/10.1016/j.cub.2023.04.071) · [Cook et al., comparative connectomics](https://pmc.ncbi.nlm.nih.gov/articles/PMC12330220/)
 
 Run `.venv/bin/python contact_area.py` to reproduce [every model comparison](results/area-comparisons.csv) and [every held-out score](results/area-predictions.csv.gz). N2U probabilities were copied from fits trained on D7/D8 data and evaluated as rankings. Each test pair and its homologs were excluded from that fit.
+
+## How sensitive is the area result to model fitting?
+
+In 500 family resamples that repeated the entire nested fit and tuning, the early one-site area-over-baseline gain remained positive across the central 95% on D7/D8 (+0.00386 to +0.09108), Cook N2U (+0.02544 to +0.09232) and White/Durbin N2U (+0.00507 to +0.08225). The narrower comparison between area and count had a D7/D8 refitted interval of −0.00036 to +0.07910. The two-site intervals included zero. Run `.venv/bin/python area_refit.py --draws 500 --jobs 2 --out cache/recheck-area.csv`. [All refitted area draws](results/area-refit.csv)
+
+A model using gradient-boosted trees also gained from area with the early baseline. D7/D8 AP was 0.3460 at baseline, 0.3706 with count and 0.4095 with area. With synaptic evidence through L3, its count gain was −0.0025 and its area gain was +0.0029. Each fold had an inner choice of tree size and boosting iterations. Unseen anatomical categories were encoded as missing. Run `.venv/bin/python nonlinear.py`. [All boosted-tree scores](results/boosting-comparisons.csv) · [Held-out predictions](results/boosting-predictions.csv.gz)
+
+In a separate rotation, the early one-site area model also exceeded the count model on each adult when only the other two adults supplied training labels. [Adult holdouts](CROSS_ADULT.md)
