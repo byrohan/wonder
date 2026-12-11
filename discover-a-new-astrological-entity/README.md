@@ -121,3 +121,11 @@ SBDB gives σ(a) = 0.00027 AU for Huya (29-y arc, 927 observations). Clones far 
 | longitude rotated −2°, −0.5°, +0.5°, +2° | 18.9°, 17.0°, 15.7°, 14.0° |
 
 So the tight arc is not a quirk of the nominal orbit.
+
+## Resonance-held figures: the Neptune–Gonggong 7-point fan (`tno_figures.py`, `huya_clones.py Gonggong 7`)
+
+`tno_figures.py` splits each body's Neptune conjunctions into n interleaved tracks (every n-th conjunction) and measures how far each track wanders in 40,000 years (`out/tno_figures.txt`). Gonggong, in the 10:3 resonance, traces a **7-point figure** (period 1645 y = 7 × 235 y). All 7 points are held: each wanders at most **15.0°** in 40,000 years. Because e = 0.50 the points are not evenly spaced. They fan across the region opposite perihelion, at J2000 centres 300.1°, 329.6°, 345.9°, 359.9°, 14.7°, 34.3° and 73.4°. The most recent conjunction was **2013, at 331.7° J2000**. Haumea, Makemake, Quaoar, Eris and Sedna give no held figure for any n ≤ 14.
+
+Robustness: SBDB σ(a) = 0.0021 AU (40-y arc, 574 obs). Clones with Δa = ±0.01, ±0.03 and ±0.10 AU and rotations of ±0.5° and ±2° have a worst-vertex excursion of 11.6–19.5° for |Δa| ≤ 0.03 AU and up to 39.9° at −0.10 AU (`out/gonggong_clones.txt`).
+
+So the resonance-held entities rank as follows. Single points: Neptune–Huya (16°), Neptune–Ixion (45°), Neptune–Orcus (62°), Neptune–Pluto (63°). Multi-point: Neptune–Gonggong 7-point fan (15° per point). The coincidental Jupiter–Neptune 13-gon rotates through every vertex spacing in ~870 years.

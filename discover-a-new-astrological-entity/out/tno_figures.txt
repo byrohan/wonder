@@ -1,0 +1,18 @@
+Pluto     n= 1  worst vertex excursion   63.4 deg =  17.6% of spacing  period     494 y  HELD
+Orcus     n= 1  worst vertex excursion   62.2 deg =  17.3% of spacing  period     494 y  HELD
+Ixion     n= 1  worst vertex excursion   45.0 deg =  12.5% of spacing  period     494 y  HELD
+Huya      n= 1  worst vertex excursion   16.3 deg =   4.5% of spacing  period     494 y  HELD
+Gonggong  n= 7  worst vertex excursion   15.0 deg =  29.2% of spacing  period    1645 y  HELD
+          vertex centres (J2000): 14.7, 34.3, 73.4, 300.1, 329.6, 345.9, 359.9
+          track 1: nearest conjunction    2198 at   16.6 J2000
+          track 6: nearest conjunction    1713 at   37.0 J2000
+          track 4: nearest conjunction    1238 at   80.6 J2000
+          track 2: nearest conjunction    2495 at  305.7 J2000
+          track 0: nearest conjunction    2013 at  331.7 J2000
+          track 5: nearest conjunction    1526 at  347.5 J2000
+          track 3: nearest conjunction    2686 at    1.6 J2000
+Haumea    n= 5  worst vertex excursion  136.2 deg = 189.2% of spacing  period    1980 y  not held
+Makemake  n= 6  worst vertex excursion  273.5 deg = 455.8% of spacing  period    2135 y  not held
+Quaoar    n= 8  worst vertex excursion  187.9 deg = 417.5% of spacing  period    3124 y  not held
+Eris      n= 1  worst vertex excursion  300.3 deg =  83.4% of spacing  period     234 y  not held
+Sedna     n= 1  worst vertex excursion 1111.7 deg = 308.8% of spacing  period     167 y  not held
