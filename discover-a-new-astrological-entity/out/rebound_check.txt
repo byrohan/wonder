@@ -1,0 +1,6 @@
+Pluto       conj  81  vertices 1  worst excursion over 40 ky   63.4 deg
+Huya        conj  81  vertices 1  worst excursion over 40 ky   16.3 deg
+2000 YW134  conj 152  vertices 5  worst excursion over 40 ky    7.2 deg
+Gonggong    conj 170  vertices 7  worst excursion over 40 ky   15.0 deg
+Orcus       conj  81  vertices 1  worst excursion over 40 ky   62.2 deg
+Ixion       conj  81  vertices 1  worst excursion over 40 ky   45.0 deg
