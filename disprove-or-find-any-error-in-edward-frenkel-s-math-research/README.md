@@ -199,3 +199,10 @@ expects. It does vanish at special values of v (for N = j = 2 on the curve
 `q^4 v - q^2 v^2 + 4 q^2 v - q^2 + v = 0`, which does not contain the untwisted
 point v = q^2), where two Bethe roots collide; the paper makes no claim there.
 **No counterexample.**
+
+## Attempt to falsify Theorem 4.11 (`theorem_411_attack.py`)
+
+`L^+_{1,a} (x) L^+_{1,b}` for sl2, with a = b, b = a q^{+-2}, a q^{+-4} and generic b:
+on every weight space of depth <= 7 the top vector generates everything and no
+vector can lie in a proper submodule (sufficient conditions for simplicity,
+exact rationals). **Consistent with the theorem; no counterexample.**
