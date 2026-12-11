@@ -29,6 +29,19 @@ Adding the number of later larvae in which a neuron pair touches raised held-out
 
 The intervals use 4,000 paired draws over 86 neuron families, holding the out-of-fold predictions fixed. The first lower bound is extremely close to zero. The animals at successive stages are different individuals. These data establish the repeatability of measured contacts across specimens and the accuracy of a prediction rule for two specific adults.
 
+### Uncertainty after refitting
+
+The **point improvement is small and its sign is uncertain under refitting**. Resampling the neuron families changes the training examples as well as the test examples. We repeated the full scaling, inner penalty selection, model fitting and scoring for 500 paired family resamples on the prespecified splits. For the early one-site comparison the central 95% of refitted changes ran from **−0.01375 to +0.03381 AP**. All four refitted intervals include zero. Only two adults supply the original outcome, so neither procedure estimates sampling uncertainty across adult animals.
+
+| Baseline | Sites per adult | Fixed predictions, 100,000 draws | Refit and retune, 500 draws |
+|---|---:|---:|---:|
+| Early L1 | 1 | +0.00047 to +0.02498 | −0.01375 to +0.03381 |
+| Early L1 | 2 | −0.00352 to +0.01959 | −0.03033 to +0.03033 |
+| Through L3 | 1 | −0.00211 to +0.00829 | −0.01117 to +0.01043 |
+| Through L3 | 2 | −0.00296 to +0.00315 | −0.02613 to +0.01827 |
+
+Run `.venv/bin/python fixed_uncertainty.py` and `.venv/bin/python refit.py --draws 500 --jobs 2 --out cache/refit-check.csv`. Replicate −1 uses unit weights and checks every probability against the initial fit. The remaining rows use family multiplicities at both endpoints and the same bootstrap draws for both models. Every single-family deletion gave a positive early one-site change with scores fixed (+0.00983 to +0.01268). [Refit draws](results/refit-draws.csv) · [Fixed-score intervals and Monte Carlo uncertainty](results/fixed-uncertainty.csv) · [Family deletions](results/family-deletions.csv)
+
 ![Precision–recall curves for both horizons and both adult thresholds](results/precision-recall.png)
 
 ## Inspect or recheck
