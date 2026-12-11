@@ -1,0 +1,374 @@
+[
+  {
+    "start": 1900,
+    "stop_exclusive": 2000,
+    "orb": 1.0,
+    "sampled_epochs": 10518912,
+    "qualifying": 6949,
+    "mixed": 78,
+    "epochs_with_trine": 6683,
+    "mixed_fraction": 0.011224636638365232,
+    "mean_shape_exposure": 0.023064835928587237,
+    "noon_qualifying": 19,
+    "noon_mixed": 0,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.0,
+    "maximum_daily_phase_fraction": 0.06666666666666667,
+    "episodes": {
+      "count": 151,
+      "noon_caught": 17,
+      "under_1_hour": 2,
+      "duration_p50_hours": 2.75,
+      "duration_max_hours": 58.166666666666664
+    },
+    "mixed_episodes": {
+      "count": 7,
+      "noon_caught": 0,
+      "under_1_hour": 4,
+      "duration_p50_hours": 0.6666666666666666,
+      "duration_max_hours": 2.4166666666666665
+    },
+    "fixed_origin_profile": {
+      "observed": 0.011224636638365232,
+      "mean": 0.023064835928587237,
+      "minimum": 0.0002878111958555188,
+      "q05": 0.0031659231544107066,
+      "median": 0.015541804576198014,
+      "q95": 0.07914807886026766,
+      "maximum": 0.15541804576198015,
+      "origin_fraction_at_or_below": 0.3206764785958409,
+      "origin_fraction_at_or_above": 0.6906469992625678
+    }
+  },
+  {
+    "start": 2000,
+    "stop_exclusive": 2100,
+    "orb": 1.0,
+    "sampled_epochs": 10519200,
+    "qualifying": 8309,
+    "mixed": 34,
+    "epochs_with_trine": 8161,
+    "mixed_fraction": 0.004091948489589601,
+    "mean_shape_exposure": 0.021739956075799774,
+    "noon_qualifying": 28,
+    "noon_mixed": 0,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.0,
+    "maximum_daily_phase_fraction": 0.09090909090909091,
+    "episodes": {
+      "count": 165,
+      "noon_caught": 25,
+      "under_1_hour": 7,
+      "duration_p50_hours": 2.75,
+      "duration_max_hours": 44.25
+    },
+    "mixed_episodes": {
+      "count": 3,
+      "noon_caught": 0,
+      "under_1_hour": 2,
+      "duration_p50_hours": 0.3333333333333333,
+      "duration_max_hours": 2.3333333333333335
+    },
+    "fixed_origin_profile": {
+      "observed": 0.004091948489589601,
+      "mean": 0.021739956075799774,
+      "minimum": 0.0013238656878084005,
+      "q05": 0.004934408472740402,
+      "median": 0.014081116861234805,
+      "q95": 0.07184980142014682,
+      "maximum": 0.17438921651221567,
+      "origin_fraction_at_or_below": 0.035026435159435466,
+      "origin_fraction_at_or_above": 0.9682576987974618
+    },
+    "difference_from_previous_century": {
+      "observed": -0.007132688148775631,
+      "mean": -0.0013248798527874582,
+      "minimum": -0.14940047445376015,
+      "q05": -0.07101387079196278,
+      "median": -0.0015862002758228152,
+      "q95": 0.057576683420552756,
+      "maximum": 0.1548180551940404,
+      "origin_fraction_at_or_below": 0.3631120504724039,
+      "origin_fraction_at_or_above": 0.637140121557347
+    }
+  },
+  {
+    "start": 1900,
+    "stop_exclusive": 2000,
+    "orb": 3.0,
+    "sampled_epochs": 10518912,
+    "qualifying": 75111,
+    "mixed": 3362,
+    "epochs_with_trine": 69982,
+    "mixed_fraction": 0.04476042124322669,
+    "mean_shape_exposure": 0.0682474333689975,
+    "noon_qualifying": 254,
+    "noon_mixed": 11,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.029535864978902954,
+    "maximum_daily_phase_fraction": 0.06746031746031746,
+    "episodes": {
+      "count": 493,
+      "noon_caught": 172,
+      "under_1_hour": 6,
+      "duration_p50_hours": 8.333333333333334,
+      "duration_max_hours": 378.5
+    },
+    "mixed_episodes": {
+      "count": 66,
+      "noon_caught": 11,
+      "under_1_hour": 14,
+      "duration_p50_hours": 2.7083333333333335,
+      "duration_max_hours": 30.583333333333332
+    },
+    "fixed_origin_profile": {
+      "observed": 0.04476042124322669,
+      "mean": 0.0682474333689975,
+      "minimum": 0.026560690178535767,
+      "q05": 0.03509472647148886,
+      "median": 0.06036399462129382,
+      "q95": 0.12731823567786343,
+      "maximum": 0.1776304402817164,
+      "origin_fraction_at_or_below": 0.2038688272415553,
+      "origin_fraction_at_or_above": 0.7963101954250963
+    }
+  },
+  {
+    "start": 2000,
+    "stop_exclusive": 2100,
+    "orb": 3.0,
+    "sampled_epochs": 10519200,
+    "qualifying": 76668,
+    "mixed": 1911,
+    "epochs_with_trine": 71619,
+    "mixed_fraction": 0.02492565346689623,
+    "mean_shape_exposure": 0.06549142353554488,
+    "noon_qualifying": 248,
+    "noon_mixed": 6,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.0035842293906810036,
+    "maximum_daily_phase_fraction": 0.046218487394957986,
+    "episodes": {
+      "count": 473,
+      "noon_caught": 164,
+      "under_1_hour": 5,
+      "duration_p50_hours": 8.583333333333334,
+      "duration_max_hours": 184.83333333333334
+    },
+    "mixed_episodes": {
+      "count": 45,
+      "noon_caught": 6,
+      "under_1_hour": 10,
+      "duration_p50_hours": 2.9166666666666665,
+      "duration_max_hours": 10.083333333333334
+    },
+    "fixed_origin_profile": {
+      "observed": 0.02492565346689623,
+      "mean": 0.06549142353554488,
+      "minimum": 0.023099598267856212,
+      "q05": 0.025277821255282516,
+      "median": 0.05633380289038452,
+      "q95": 0.12057181614232795,
+      "maximum": 0.1733969844002713,
+      "origin_fraction_at_or_below": 0.03811775584605801,
+      "origin_fraction_at_or_above": 0.9620787019856821
+    },
+    "difference_from_previous_century": {
+      "observed": -0.019834767776330465,
+      "mean": -0.002756009833452613,
+      "minimum": -0.1493130006896935,
+      "q05": -0.09727508645372533,
+      "median": 0.0036877070081528986,
+      "q95": 0.07074105531201519,
+      "maximum": 0.1226054891465801,
+      "origin_fraction_at_or_below": 0.32260228849864464,
+      "origin_fraction_at_or_above": 0.677402074350019
+    }
+  },
+  {
+    "start": 1900,
+    "stop_exclusive": 2000,
+    "orb": 6.0,
+    "sampled_epochs": 10518912,
+    "qualifying": 270570,
+    "mixed": 37942,
+    "epochs_with_trine": 234089,
+    "mixed_fraction": 0.14022988505747128,
+    "mean_shape_exposure": 0.1306031912403125,
+    "noon_qualifying": 937,
+    "noon_mixed": 130,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.128068303094984,
+    "maximum_daily_phase_fraction": 0.15217391304347827,
+    "episodes": {
+      "count": 950,
+      "noon_caught": 663,
+      "under_1_hour": 4,
+      "duration_p50_hours": 17.083333333333332,
+      "duration_max_hours": 585.1666666666666
+    },
+    "mixed_episodes": {
+      "count": 298,
+      "noon_caught": 97,
+      "under_1_hour": 30,
+      "duration_p50_hours": 5.291666666666667,
+      "duration_max_hours": 189.33333333333334
+    },
+    "fixed_origin_profile": {
+      "observed": 0.14022988505747128,
+      "mean": 0.1306031912403125,
+      "minimum": 0.10335957423217651,
+      "q05": 0.10944672358354585,
+      "median": 0.12589348412610415,
+      "q95": 0.1746682928632147,
+      "maximum": 0.1956757955427431,
+      "origin_fraction_at_or_below": 0.7905098878166472,
+      "origin_fraction_at_or_above": 0.2095090813059553
+    }
+  },
+  {
+    "start": 2000,
+    "stop_exclusive": 2100,
+    "orb": 6.0,
+    "sampled_epochs": 10519200,
+    "qualifying": 300120,
+    "mixed": 27564,
+    "epochs_with_trine": 256706,
+    "mixed_fraction": 0.09184326269492203,
+    "mean_shape_exposure": 0.13323377663945313,
+    "noon_qualifying": 1026,
+    "noon_mixed": 87,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.08317025440313111,
+    "maximum_daily_phase_fraction": 0.10166177908113393,
+    "episodes": {
+      "count": 954,
+      "noon_caught": 652,
+      "under_1_hour": 4,
+      "duration_p50_hours": 16.916666666666668,
+      "duration_max_hours": 631.25
+    },
+    "mixed_episodes": {
+      "count": 266,
+      "noon_caught": 71,
+      "under_1_hour": 28,
+      "duration_p50_hours": 4.75,
+      "duration_max_hours": 257.5833333333333
+    },
+    "fixed_origin_profile": {
+      "observed": 0.09184326269492203,
+      "mean": 0.13323377663945307,
+      "minimum": 0.08990737038517926,
+      "q05": 0.09201985872317739,
+      "median": 0.13584566173530588,
+      "q95": 0.18042782886845263,
+      "maximum": 0.18970411835265893,
+      "origin_fraction_at_or_below": 0.04175079979196923,
+      "origin_fraction_at_or_above": 0.9584971877471132
+    },
+    "difference_from_previous_century": {
+      "observed": -0.04838662236254923,
+      "mean": 0.0026305853991406163,
+      "minimum": -0.09778313237664611,
+      "q05": -0.06913238437485264,
+      "median": 0.01312111257060542,
+      "q95": 0.06312789590154994,
+      "maximum": 0.07942944417384024,
+      "origin_fraction_at_or_below": 0.16592832096660956,
+      "origin_fraction_at_or_above": 0.834076102521082
+    }
+  },
+  {
+    "start": 1900,
+    "stop_exclusive": 2000,
+    "orb": 8.0,
+    "sampled_epochs": 10518912,
+    "qualifying": 486933,
+    "mixed": 90522,
+    "epochs_with_trine": 401088,
+    "mixed_fraction": 0.18590237260567677,
+    "mean_shape_exposure": 0.17691908185389066,
+    "noon_qualifying": 1713,
+    "noon_mixed": 317,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.17485380116959065,
+    "maximum_daily_phase_fraction": 0.19609004739336494,
+    "episodes": {
+      "count": 1273,
+      "noon_caught": 1111,
+      "under_1_hour": 5,
+      "duration_p50_hours": 22.666666666666668,
+      "duration_max_hours": 702.75
+    },
+    "mixed_episodes": {
+      "count": 537,
+      "noon_caught": 223,
+      "under_1_hour": 35,
+      "duration_p50_hours": 7.333333333333333,
+      "duration_max_hours": 306.3333333333333
+    },
+    "fixed_origin_profile": {
+      "observed": 0.18590237260567677,
+      "mean": 0.17691908185389063,
+      "minimum": 0.14478377928791025,
+      "q05": 0.14881924207231795,
+      "median": 0.17384527234753036,
+      "q95": 0.21388774225612148,
+      "maximum": 0.22063610394037783,
+      "origin_fraction_at_or_below": 0.6776532607060247,
+      "origin_fraction_at_or_above": 0.3223515783454424
+    }
+  },
+  {
+    "start": 2000,
+    "stop_exclusive": 2100,
+    "orb": 8.0,
+    "sampled_epochs": 10519200,
+    "qualifying": 530141,
+    "mixed": 72234,
+    "epochs_with_trine": 428597,
+    "mixed_fraction": 0.13625431724767562,
+    "mean_shape_exposure": 0.17743994886842795,
+    "noon_qualifying": 1850,
+    "noon_mixed": 247,
+    "daily_phases_with_hits": 288,
+    "minimum_daily_phase_fraction": 0.12781130005485464,
+    "maximum_daily_phase_fraction": 0.14430785676109031,
+    "episodes": {
+      "count": 1285,
+      "noon_caught": 1102,
+      "under_1_hour": 8,
+      "duration_p50_hours": 22.416666666666668,
+      "duration_max_hours": 855.25
+    },
+    "mixed_episodes": {
+      "count": 489,
+      "noon_caught": 201,
+      "under_1_hour": 40,
+      "duration_p50_hours": 7.583333333333333,
+      "duration_max_hours": 406.4166666666667
+    },
+    "fixed_origin_profile": {
+      "observed": 0.13625431724767562,
+      "mean": 0.17743994886842795,
+      "minimum": 0.12651162615228778,
+      "q05": 0.12867708779362472,
+      "median": 0.16933419599691402,
+      "q95": 0.23499785906013684,
+      "maximum": 0.24319567813091233,
+      "origin_fraction_at_or_below": 0.10421379472828321,
+      "origin_fraction_at_or_above": 0.8957980785833695
+    },
+    "difference_from_previous_century": {
+      "observed": -0.04964805535800114,
+      "mean": 0.0005208670145372879,
+      "minimum": -0.0763390032809375,
+      "q05": -0.06581095184605673,
+      "median": -0.000956134998506303,
+      "q95": 0.08402856599378253,
+      "maximum": 0.09581942575454795,
+      "origin_fraction_at_or_below": 0.14126097648859873,
+      "origin_fraction_at_or_above": 0.8587397638563438
+    }
+  }
+]

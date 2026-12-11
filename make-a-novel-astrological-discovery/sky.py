@@ -7,7 +7,10 @@ from pathlib import Path
 import numpy as np
 
 NAMES = ('Sun', 'Moon', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn')
-KERNEL_SHA256 = 'c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2'
+KERNEL_SHA256 = {
+    'de440s': 'c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2',
+    'de441': '13757827f5db41b835a24bbd637488636ce79a8ca754062fed17844f7d5b618e',
+}
 
 
 def noon_jd(year):
@@ -29,7 +32,7 @@ def moshier(jds):
 
 
 class JplSky:
-    def __init__(self, kernel):
+    def __init__(self, kernel, engine='de440s'):
         from skyfield.api import load, load_file
 
         path = Path(kernel)
@@ -37,8 +40,8 @@ class JplSky:
             digest = sha256()
             for chunk in iter(lambda: stream.read(1024 * 1024), b''):
                 digest.update(chunk)
-        if digest.hexdigest() != KERNEL_SHA256:
-            raise ValueError('Expected the published DE440s kernel. See the download command.')
+        if digest.hexdigest() != KERNEL_SHA256[engine]:
+            raise ValueError(f'Kernel SHA-256 mismatch for {engine}. See the download command.')
         self.eph = load_file(str(path))
         self.ts = load.timescale(builtin=True)
         self.bodies = ['sun', 'moon', 'mercury', 'venus', 'mars barycenter',

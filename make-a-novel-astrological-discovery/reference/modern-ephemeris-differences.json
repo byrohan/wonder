@@ -1,0 +1,78 @@
+[
+  {
+    "first": 1900,
+    "stop_exclusive": 2000,
+    "engines": [
+      "de440s",
+      "moshier"
+    ],
+    "counts": [
+      {
+        "orb": 1,
+        "first_only": 1,
+        "second_only": 0,
+        "first_only_mixed": 0,
+        "second_only_mixed": 0
+      },
+      {
+        "orb": 3,
+        "first_only": 2,
+        "second_only": 1,
+        "first_only_mixed": 1,
+        "second_only_mixed": 1
+      },
+      {
+        "orb": 6,
+        "first_only": 5,
+        "second_only": 1,
+        "first_only_mixed": 0,
+        "second_only_mixed": 1
+      },
+      {
+        "orb": 8,
+        "first_only": 6,
+        "second_only": 6,
+        "first_only_mixed": 2,
+        "second_only_mixed": 3
+      }
+    ]
+  },
+  {
+    "first": 2000,
+    "stop_exclusive": 2100,
+    "engines": [
+      "de440s",
+      "moshier"
+    ],
+    "counts": [
+      {
+        "orb": 1,
+        "first_only": 0,
+        "second_only": 1,
+        "first_only_mixed": 0,
+        "second_only_mixed": 0
+      },
+      {
+        "orb": 3,
+        "first_only": 2,
+        "second_only": 3,
+        "first_only_mixed": 0,
+        "second_only_mixed": 1
+      },
+      {
+        "orb": 6,
+        "first_only": 6,
+        "second_only": 5,
+        "first_only_mixed": 1,
+        "second_only_mixed": 2
+      },
+      {
+        "orb": 8,
+        "first_only": 8,
+        "second_only": 4,
+        "first_only_mixed": 3,
+        "second_only_mixed": 2
+      }
+    ]
+  }
+]
