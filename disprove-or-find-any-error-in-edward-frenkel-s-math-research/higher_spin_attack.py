@@ -7,6 +7,7 @@ Tested on every weight space of depth d:
   (B) Theorems 5.9/5.11: f^-1 t_{R^+}(z,u) is a polynomial of degree exactly d;
   (E) d = 1: det(B_0 + B_1 w) is proportional to the Bethe polynomial of (5.24),
         v prod_j q^{R_j}(w - b_j q^{-R_j}) - prod_j (w - b_j q^{R_j}),   b_j = c_j q^{-R_j};
+  (P) d = 1: Proposition 5.7, det of f^-1 T_1(z) equals prod_i (1 - z/c_i)  (folded into flag E);
   (Q) one-dimensional spaces: TQ numerator of Example 5.13(i) divisible by Q."""
 import sys
 import sympy as sp
@@ -80,9 +81,12 @@ def run(qv, sites, vv):
         okB = all(b.is_zero_matrix for b in Bb[d + 1:]) and not Bb[d].is_zero_matrix
         extra = True
         if d == 1:
+            # Proposition 5.7: the eigenvalues of f^-1 T_1(z) on depth 1 are (1 - z/c_i), from the l-weights m A_{1,c_i}^-1
+            detJ = sp.expand((Jb[0] + Jb[1] * wv).det())
+            extra = extra and sp.expand(detJ - sp.prod([(1 - wv / sp.Rational(c)) for (_, c) in sites])) == 0
             det = sp.Poly(sp.expand((Bb[0] + Bb[1] * wv).det()), wv)
             bae = sp.Poly(sp.expand(v * sp.prod([q**R * (wv - b * q**-R) for R, b in zip(Rs, bs)]) - sp.prod([(wv - b * q**R) for R, b in zip(Rs, bs)])), wv)
-            extra = sp.cancel(det.as_expr() * bae.LC() - bae.as_expr() * det.LC()) == 0
+            extra = extra and sp.cancel(det.as_expr() * bae.LC() - bae.as_expr() * det.LC()) == 0
         if len(idx) == 1 and d >= 1:
             Qp = sum(Bb[k][0, 0] * wv**k for k in range(d + 1))
             num = sp.prod([(wv - b * q**-R) for R, b in zip(Rs, bs)]) * Qp.subs(wv, wv / q**2) + \
