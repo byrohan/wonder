@@ -102,3 +102,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Coastal search](COASTAL.md) extends the detector and ranking tests to 58 nominal 2 m surveys, including a geographic-grid correction.
 
 [Multiple and qualified survey credits](CREDITS.md) checks the impact of exact record matching and duplicate survey credits across the first 75 legs.
+
+[Additional Keary and Mallet surveys and complete totals](SHELF.md) reconciles 172 separate survey products and checks the public aggregate tables.

@@ -22,6 +22,8 @@ from grids import archive, members, open_member, projection, change
 from inventories import gsi, nms, ukho, nearest
 import scan
 
+CORRECTED={"KRY15_01","KRY15_03","KRY15_04","KRY15_05"}
+
 
 def cohort(legs):
     keys = [s for s,meta in legs.items()
@@ -90,6 +92,11 @@ def process(s,dbs,extract=True):
 
 def run(keys=None,keep=False,suffix='regional'):
     legs=catalog()
+    # Some nominal 5 m links returned 404. These specific surveys have a
+    # 2 m TIFF on the same GSI server. Preserve selection by catalogue ID.
+    for s in CORRECTED:
+        if s in legs and '_5m_' in legs[s]['GRID_URL']:
+            legs[s]['GRID_URL']=legs[s]['GRID_URL'].replace('_5m_', '_2m_')
     get('gsi.zip',WRECK)
     get('nms.json', NMS, dict(QUERY,orderByFields="OBJECTID",resultRecordCount=4000))
     get('wrecks.raw',UKHO)
