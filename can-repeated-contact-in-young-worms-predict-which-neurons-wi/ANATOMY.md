@@ -33,10 +33,21 @@ Physical area is the same when a neuron pair’s direction is reversed. Among th
 
 We also matched 3,036 eligible directions to their anatomical mirror directions using the authors’ contralateral mapping. In 165 matches, only one side connected in both adults. The adult-connected side touched in more larvae in 18 matches and fewer larvae in 13, with **134 ties**. Counting ties as half-correct, concordance was 0.515 (family interval 0.465 to 0.569). Mean larval area gave 90 wins, 73 losses and two ties (concordance 0.552, interval 0.431 to 0.672). Neither measurement reliably separated the two sides in this sample. [Matched anatomical comparisons](results/paired-anatomy.csv) · [Unordered partner comparisons](results/undirected-partners.csv)
 
+## Resolution of the contact-count score
+
+There are six possible values of the post-hatch contact count. We enumerated all 4,683 deterministic orderings of these levels, allowing ties. Even with access to the D7/D8 outcomes to choose the ordering, the highest possible one-site AP from the count *alone* on these specimens was 0.09916. Ranking five touches first and zero last attains it. The multivariable models also use cell identity, birth area and synapse measurements. [Exact count-only ceiling](results/count-only-limit.csv)
+
+Giving each stage its own coefficient changed early one-site AP by −0.0001 versus the simple count, and adding the length of the latest run changed it by +0.0005. Using all observed five-stage binary patterns as categories gave −0.0138. Every fixed-score interval included zero. Within the 4,701 directions that touched in every larva, the continuous mean-area increment over baseline was +0.0391 (−0.0002 to +0.0744). [All binary-history comparisons](results/contact-pattern-comparisons.csv) · [Constant-frequency subsets](results/contact-pattern-strata.csv)
+
+As a directional check, we normalized larval area separately by each endpoint’s total measured surface contact with the shared neuron roster. Adding the signed difference between the two endpoint shares to the symmetric normalized-area model changed early D7/D8 one-site AP by +0.0044 (−0.0081 to +0.0185). On 393 discordant opposite directions the corresponding change in directional accuracy was +0.0051 (−0.0295 to +0.0391). [Endpoint-share models](results/endpoint-share-comparisons.csv) · [Direction-specific tests](results/endpoint-share-direction.csv)
+
 ## Reproduce
 
 ```sh
 .venv/bin/python screening.py
 .venv/bin/python adult_geometry.py
 .venv/bin/python paired_anatomy.py
+.venv/bin/python count_limit.py
+.venv/bin/python contact_patterns.py
+.venv/bin/python directional_area.py
 ```
