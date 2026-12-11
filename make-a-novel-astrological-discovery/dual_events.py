@@ -1,6 +1,7 @@
 """Search for 6° grand trines mixed in both the tropical and Lahiri sign grids."""
 
 import argparse
+from itertools import combinations
 from datetime import datetime, timedelta
 import json
 import os
@@ -8,7 +9,7 @@ from pathlib import Path
 
 import numpy as np
 
-from census import TRIPLES, errors_by_pairs, mixed_labels
+from census import errors_by_pairs, mixed_labels
 from dual_zodiac import lahiri
 from sky import JplSky, NAMES, moshier, noon_jd
 
@@ -33,7 +34,7 @@ def possible(lon, offsets, hours):
     )
 
 
-def search_year(year, compute):
+def search_year(year, compute, names=NAMES):
     start = noon_jd(year) - 0.5
     origin = datetime(year, 1, 1)
     hours = np.arange(24 * (noon_jd(year + 1) - noon_jd(year)))
@@ -45,7 +46,7 @@ def search_year(year, compute):
         return result
     hours, offsets = hours[valid], offsets[valid]
     hourly = compute(start + hours / 24)
-    for ids in TRIPLES:
+    for ids in combinations(range(len(names)), 3):
         hs = hours[possible(hourly[:, ids], offsets, 1)]
         if not len(hs):
             continue
@@ -82,7 +83,7 @@ def search_year(year, compute):
 
             result["events"].append(
                 dict(
-                    bodies=[NAMES[j] for j in ids],
+                    bodies=[names[j] for j in ids],
                     first_tt=stamp(first),
                     last_tt=stamp(last),
                     seconds=last - first + 1,

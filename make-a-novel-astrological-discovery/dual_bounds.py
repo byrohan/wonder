@@ -1,13 +1,13 @@
 """Bound continuous dual-grid events by adaptive subdivision under explicit speed limits."""
 
 import argparse
+from itertools import combinations
 import json
 import os
 from pathlib import Path
 
 import numpy as np
 
-from census import TRIPLES
 from dual_events import BODY_PAD_PER_HOUR, GRID_PAD_PER_HOUR, W, may_cut
 from dual_zodiac import lahiri
 from sky import JplSky, NAMES, moshier, noon_jd
@@ -15,7 +15,7 @@ from sky import JplSky, NAMES, moshier, noon_jd
 EPS = 1e-7  # degree padding for floating-point decisions
 
 
-def classify(lon, offsets, width):
+def classify(lon, offsets, width, orb=W):
     """Possible anywhere in the interval, and guaranteed throughout it."""
     p = BODY_PAD_PER_HOUR * width / 7200 + EPS
     q = GRID_PAD_PER_HOUR * width / 7200 + EPS
@@ -24,13 +24,13 @@ def classify(lon, offsets, width):
     spread = hi - lo
     d = np.abs((offsets + 15) % 30 - 15)
     possible = (
-        (spread <= W + 2 * p)
-        & (d <= W + q)
+        (spread <= orb + 2 * p)
+        & (d <= orb + q)
         & may_cut(lo, hi, 0, p)
         & may_cut(lo, hi, offsets, p + q)
     )
     certain = (
-        (spread < W - 2 * p)
+        (spread < orb - 2 * p)
         & (spread > 2 * (p + q))
         & may_cut(lo, hi, 0, -p)
         & may_cut(lo, hi, offsets, -(p + q))
@@ -50,12 +50,12 @@ def merge(intervals):
     return merged
 
 
-def enclose(ids, starts, lon, offsets, jd0, compute, resolution):
+def enclose(ids, starts, lon, offsets, jd0, compute, resolution, orb=W):
     width = 3600.0
     certain_intervals, unresolved = [], []
     evaluated = 0
     while len(starts):
-        possible, certain = classify(lon, offsets, width)
+        possible, certain = classify(lon, offsets, width, orb)
         evaluated += len(starts)
         certain_intervals.extend(zip(starts[certain], starts[certain] + width))
         maybe = starts[possible & ~certain]
@@ -76,30 +76,30 @@ def enclose(ids, starts, lon, offsets, jd0, compute, resolution):
     return clusters, evaluated
 
 
-def one_year(year, compute, resolution):
+def one_year(year, compute, resolution, names=NAMES, orb=W):
     jd0 = noon_jd(year) - 0.5
     days = np.arange(noon_jd(year + 1) - noon_jd(year))
     day_shift = lahiri(jd0 + days + 0.5)
     d = np.abs((day_shift + 15) % 30 - 15)
-    days = days[d <= W + GRID_PAD_PER_HOUR * 12 + EPS]
+    days = days[d <= orb + GRID_PAD_PER_HOUR * 12 + EPS]
     output = dict(year=year, allowed_days=len(days), evaluated_triple_intervals=0, clusters=[])
     if not len(days):
         return output
     hours = (days[:, None] * 24 + np.arange(24)).ravel()
     jd = jd0 + (hours + 0.5) / 24
     offsets = lahiri(jd)
-    keep = np.abs((offsets + 15) % 30 - 15) <= W + GRID_PAD_PER_HOUR * 0.5 + EPS
+    keep = np.abs((offsets + 15) % 30 - 15) <= orb + GRID_PAD_PER_HOUR * 0.5 + EPS
     hours, jd, offsets = hours[keep], jd[keep], offsets[keep]
     if not len(jd):
         return output
     lon = compute(jd)
-    for ids in TRIPLES:
+    for ids in combinations(range(len(names)), 3):
         clusters, n = enclose(
-            ids, hours.astype(float) * 3600, lon[:, ids], offsets, jd0, compute, resolution
+            ids, hours.astype(float) * 3600, lon[:, ids], offsets, jd0, compute, resolution, orb
         )
         output["evaluated_triple_intervals"] += n
         for row in clusters:
-            row["bodies"] = [NAMES[b] for b in ids]
+            row["bodies"] = [names[b] for b in ids]
             output["clusters"].append(row)
     return output
 

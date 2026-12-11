@@ -28,7 +28,7 @@ def iid_joint(orb, separation):
     return orb / 45 * (1 - r) ** 2 * (1 + r / 2)
 
 
-def year_result(catalog, year, engine, orb):
+def classifications(catalog, year, engine, orb):
     raw = np.load(record_path(catalog, engine, year), allow_pickle=False)
     errors = errors_by_pairs(raw["lon"])
     ok = errors <= orb
@@ -42,6 +42,12 @@ def year_result(catalog, year, engine, orb):
     joint = tropical & sidereal
     if np.any(joint & (errors[ok] <= d)):
         raise AssertionError("Mixed in both although the boundary sets are too far apart.")
+    return rows, errors[ok], d, tropical, sidereal
+
+
+def year_result(catalog, year, engine, orb):
+    rows, errors, d, tropical, sidereal = classifications(catalog, year, engine, orb)
+    joint = tropical & sidereal
     hits = rows[joint]
     examples = []
     if len(hits):
@@ -61,8 +67,8 @@ def year_result(catalog, year, engine, orb):
         tropical_mixed=int(tropical.sum()),
         lahiri_mixed=int(sidereal.sum()),
         both_mixed=int(joint.sum()),
-        eligible_by_shape=int((errors[ok] > d).sum()),
-        joint_rotation_expected_count=float(joint_fraction(errors[ok], d).sum()),
+        eligible_by_shape=int((errors > d).sum()),
+        joint_rotation_expected_count=float(joint_fraction(errors, d).sum()),
         iid_shape_expected_count_at_these_times=float(iid_joint(orb, d).sum()),
         first_last=examples,
     )
@@ -74,7 +80,7 @@ def main():
     p.add_argument("first", type=int)
     p.add_argument("stop", type=int)
     p.add_argument("--orb", type=float, default=6)
-    p.add_argument("--engine", choices=["de441", "de440s", "moshier"], required=True)
+    p.add_argument("--engine", choices=["de441", "de440s", "de441p2", "moshier"], required=True)
     a = p.parse_args()
     if not 0 < a.orb <= 8:
         p.error("Use an orb in (0,8] for this catalog.")
