@@ -1,0 +1,20 @@
+A_1: printed d(q) clears C(q)^-1: True ; and is minimal: True
+A_2: printed d(q) clears C(q)^-1: True ; and is minimal: True
+A_3: printed d(q) clears C(q)^-1: True ; and is minimal: True
+A_4: printed d(q) clears C(q)^-1: True ; and is minimal: True
+A_5: printed d(q) clears C(q)^-1: True ; and is minimal: True
+A_6: printed d(q) clears C(q)^-1: True ; and is minimal: True
+B_2: printed d(q) clears C(q)^-1: False ; and is minimal: False
+B_3: printed d(q) clears C(q)^-1: False ; and is minimal: False
+B_4: printed d(q) clears C(q)^-1: False ; and is minimal: False
+B_5: printed d(q) clears C(q)^-1: False ; and is minimal: False
+C_2: printed d(q) clears C(q)^-1: True ; and is minimal: True
+C_3: printed d(q) clears C(q)^-1: True ; and is minimal: True
+C_4: printed d(q) clears C(q)^-1: True ; and is minimal: True
+C_5: printed d(q) clears C(q)^-1: True ; and is minimal: True
+D_4: printed d(q) clears C(q)^-1: True ; and is minimal: False
+D_5: printed d(q) clears C(q)^-1: True ; and is minimal: True
+D_6: printed d(q) clears C(q)^-1: True ; and is minimal: False
+F_4: printed d(q) clears C(q)^-1: True ; and is minimal: False
+G_2: printed d(q) clears C(q)^-1: True ; and is minimal: False
+only the B_l line fails: True

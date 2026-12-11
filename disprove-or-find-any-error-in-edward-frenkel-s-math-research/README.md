@@ -323,6 +323,11 @@ agrees with its recursion (re-run of R25 by the internal-consistency route). Not
 det C(q) = q^{2l-1} + q^{-(2l-1)} clears the inverse; the arithmetic-sum denominator R37 reports as printed does not.
 I did not read that paper's page myself, so what is printed there is unverified by me.
 
+`fm_lemma11_all.py` checks every listed denominator except the E types in small rank, after reading the TeX
+source (the B_l line is printed as R37 says). Only B_l fails to clear the inverse. For D_4, D_6, F_4, G_2 the
+printed d(q) clears it but a proper divisor already does (e.g. G_2: q^4 - 1 + q^-4 divides q^6 + q^-6); that is
+not an error by itself, since the lemma also asks for non-negative coefficients, which I did not test.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
