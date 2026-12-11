@@ -17,7 +17,9 @@ Nothing is taken from memory:
 import sys
 import numpy as np
 
-q = 1.3; N = 4
+# usage: python3 trig_c2_chain.py [q t1 t2]   (defaults 1.3 1.7 0.6)
+ARGS = [float(x) for x in sys.argv[1:4]] if len(sys.argv) >= 4 else [1.3, 1.7, 0.6]
+q = ARGS[0]; N = 4
 E = lambda i, j: np.outer(np.eye(N)[i - 1], np.eye(N)[j - 1])
 hs = np.diag([1., -1, 1, -1]); hl = np.diag([0., 1, -1, 0]); h0 = np.diag([-1., 0, 0, 1])
 
@@ -58,7 +60,7 @@ e12 = lambda T: np.kron(m(T), np.eye(N)); e23 = lambda T: np.kron(np.eye(N), m(T
 e13 = lambda T: np.einsum("acdf,be->abcdef", T, np.eye(N)).reshape(N**3, N**3)
 ybe = np.abs(e12(Rm(a_, b_)) @ e13(Rm(a_, c_)) @ e23(Rm(b_, c_)) - e23(Rm(b_, c_)) @ e13(Rm(a_, c_)) @ e12(Rm(a_, b_))).max() < 1e-9
 print("unique intertwiner found; Yang-Baxter equation:", ybe)
-D = np.array([1.7, 0.6, 1 / 0.6, 1 / 1.7])
+D = np.array([ARGS[1], ARGS[2], 1 / ARGS[2], 1 / ARGS[1]])
 EPS = [(1, 0), (0, 1), (0, -1), (-1, 0)]
 
 
