@@ -1,7 +1,7 @@
 """Re-derive the held Neptune conjunction points with REBOUND (WHFast symplectic
 integrator, Rein & Tamayo 2015), an N-body code independent of nbody.py.
 Same physical model and initial states (data/nbody_init.json, data/tno_states.json),
-20-day step, +-20,000 y, heliocentric longitudes sampled every 40 days."""
+20-day step, +-20,000 y by default (argv[1] = years each way), heliocentric longitudes sampled every 40 days."""
 import json, os, sys
 import numpy as np
 import rebound
@@ -33,7 +33,8 @@ def run(years):
     return times, lon
 
 
-tf, lf = run(20000); tb, lb = run(-20000)
+YEARS = float(sys.argv[1]) if len(sys.argv) > 1 else 20000
+tf, lf = run(YEARS); tb, lb = run(-YEARS)
 t = np.concatenate([tb[::-1], tf]); lon = np.concatenate([lb[::-1], lf])
 iN = 4
 for j, (k, name) in enumerate(TP.items(), start=5):
@@ -43,4 +44,4 @@ for j, (k, name) in enumerate(TP.items(), start=5):
     L = (lon[i, j] + f * nbody.wrap(lon[i + 1, j] - lon[i, j])) % 360
     nv = NV.get(name, 1)
     exc = max(np.ptp(np.degrees(np.unwrap(np.radians(L[q::nv])))) for q in range(nv))
-    print(f"{name:11s} conj {len(L):3d}  vertices {nv}  worst excursion over 40 ky {exc:6.1f} deg")
+    print(f"{name:11s} conj {len(L):3d}  vertices {nv}  worst excursion over {2 * YEARS / 1000:.0f} ky {exc:6.1f} deg")

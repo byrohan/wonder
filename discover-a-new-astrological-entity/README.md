@@ -161,3 +161,7 @@ Each dot is one Neptune conjunction over 40,000 years. The Huya point (red) stay
 The same initial states and model, integrated with REBOUND's WHFast symplectic integrator instead of `nbody.py`, give identical worst excursions over 40,000 y: Huya 16.3°, 2000 YW134 (5 points) 7.2°, Gonggong (7 points) 15.0°, Ixion 45.0°, Orcus 62.2°, Pluto 63.4° (`out/rebound_check.txt`).
 
 **Correction to the survey table.** The row "134340 Pluto" in `out/tno_survey.csv` (331.8°, "not held") is wrong. It uses Horizons' state for Pluto's *body centre*, whose velocity includes Pluto's ~0.2 km/s orbit about the Pluto–Charon barycentre. Treated as a heliocentric orbit, that knocks it out of resonance. The barycentre (Horizons "9") result, held within 63°, is the correct one.
+
+### 200,000 years (`rebound_check.py 100000`)
+
+The same REBOUND run extended to ±100,000 y (`out/rebound_200ky.txt`). Every point stays held: 2000 YW134 (5 points) **10.1°**, Gonggong (7 points) 15.9°, Huya 26.8°, Ixion 64.9°, Pluto 75.0°, Orcus 79.7°. Over this longer span the 2000 YW134 figure is the most tightly held entity. Huya's band widens slowly; its 16° arc over 40 ky reflects the current phase of a longer modulation.

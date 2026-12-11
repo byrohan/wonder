@@ -1,0 +1,6 @@
+Pluto       conj 405  vertices 1  worst excursion over 200 ky   75.0 deg
+Huya        conj 405  vertices 1  worst excursion over 200 ky   26.8 deg
+2000 YW134  conj 758  vertices 5  worst excursion over 200 ky   10.1 deg
+Gonggong    conj 849  vertices 7  worst excursion over 200 ky   15.9 deg
+Orcus       conj 404  vertices 1  worst excursion over 200 ky   79.7 deg
+Ixion       conj 405  vertices 1  worst excursion over 200 ky   64.9 deg
