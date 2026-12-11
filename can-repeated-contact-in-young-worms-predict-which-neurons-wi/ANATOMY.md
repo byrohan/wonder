@@ -43,6 +43,12 @@ Giving each stage its own coefficient changed early one-site AP by −0.0001 ver
 
 As a directional check, we normalized larval area separately by each endpoint’s total measured surface contact with the shared neuron roster. Adding the signed difference between the two endpoint shares to the symmetric normalized-area model changed early D7/D8 one-site AP by +0.0044 (−0.0081 to +0.0185). On 393 discordant opposite directions the corresponding change in directional accuracy was +0.0051 (−0.0295 to +0.0391). [Endpoint-share models](results/endpoint-share-comparisons.csv) · [Direction-specific tests](results/endpoint-share-direction.csv)
 
+## How well does each neuron rank its own partners?
+
+We computed one AP per presynaptic neuron over its eligible destinations and averaged them equally. Among the 129 presynaptic neurons with at least one confirmed adult output, early one-site AP averaged 0.4745 at baseline, 0.4800 with contact count and 0.5106 with mean area. For each postsynaptic neuron we instead ranked its candidate sources. Across the 148 recipients with at least one positive input, the corresponding means were 0.4506, 0.4561 and 0.4835. Area ranked partners better than the count for 77 of 129 sources and 87 of 148 recipients. Some neurons worsened and others tied.
+
+Two thousand paired endpoint-family draws gave a central 95% range of −0.0163 to +0.0675 for the source-level area-over-count gain and −0.0197 to +0.0754 for the recipient-level gain. Each resample averages over neurons with a remaining positive, accounting for the number of copies of their families. Individual-neuron AP calculations were also matched against a separate library routine. [Every neuron](results/within-neuron-scores.csv) · [Summary and family intervals](results/within-neuron-summary.csv)
+
 ## Reproduce
 
 ```sh
@@ -53,4 +59,5 @@ As a directional check, we normalized larval area separately by each endpoint’
 .venv/bin/python contact_patterns.py
 .venv/bin/python directional_area.py
 .venv/bin/python shortlist.py
+.venv/bin/python within_neuron.py
 ```
