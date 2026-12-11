@@ -1,4 +1,8 @@
-# How often does a grand trine cross zodiac elements?
+# Grand trines and zodiac sign boundaries
+
+A search of the seven traditional bodies found a **22-second mixed-element overlap** between the tropical and Lahiri zodiacs on 3 August 2012. The preceding modeled occurrence was in 697 CE. [Event, geometric explanation and rerun commands](TWO-ZODIACS.md)
+
+## How often does a grand trine cross elements?
 
 A grand trine here consists of three ecliptic longitudes with all three shorter pairwise angles within a common tolerance (the **orb** w) of 120°. Tropical signs are twelve consecutive 30° divisions. Their element repeats every four signs. We count a triple as **mixed** if it spans elements. Angles and tolerances are in degrees. The results concern chart geometry.
 

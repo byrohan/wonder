@@ -1,0 +1,17 @@
+{
+  "first": 675,
+  "stop_exclusive": 2050,
+  "hourly_epochs": 12053016,
+  "maximum_sampled_body_speed_deg_per_hour": {
+    "Sun": 0.042534304734628214,
+    "Moon": 0.6416182047321702,
+    "Mercury": 0.09177166360216753,
+    "Venus": 0.052606695294282795,
+    "Mars": 0.03297270921603428,
+    "Jupiter": 0.01010351900283368,
+    "Saturn": 0.005596778875044928
+  },
+  "max_one_hour_grid_displacement_deg": 4.445683742915207e-06,
+  "assumed_body_bound_deg_per_hour": 2.0,
+  "assumed_grid_bound_deg_per_hour": 0.001
+}

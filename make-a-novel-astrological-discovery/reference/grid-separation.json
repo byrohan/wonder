@@ -1,0 +1,15 @@
+{
+  "exact_shape_offset_cases": 3937,
+  "detected_cutoffs": [
+    {
+      "jd_tt": 1983437.9845089484,
+      "approximate_tt": "0718-05-15T11:37:41",
+      "exclusion_begins": true
+    },
+    {
+      "jd_tt": 2455171.3987539103,
+      "approximate_tt": "2009-12-05T21:34:12",
+      "exclusion_begins": false
+    }
+  ]
+}

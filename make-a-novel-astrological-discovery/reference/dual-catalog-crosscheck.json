@@ -1,0 +1,156 @@
+[
+  {
+    "first": 675,
+    "stop_exclusive": 721,
+    "engine": "de441",
+    "candidate_triple_seconds": 1413600,
+    "events": [
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Jupiter"
+        ],
+        "first_tt": "0675-03-24T09:46:18",
+        "last_tt": "0675-03-24T10:35:18",
+        "seconds": 2941
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "first_tt": "0675-04-03T00:01:16",
+        "last_tt": "0675-04-03T12:22:38",
+        "seconds": 44483
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Mars"
+        ],
+        "first_tt": "0677-05-21T16:32:53",
+        "last_tt": "0677-05-21T17:14:35",
+        "seconds": 2503
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Saturn"
+        ],
+        "first_tt": "0696-05-21T04:50:11",
+        "last_tt": "0696-05-21T04:53:41",
+        "seconds": 211
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars",
+          "Saturn"
+        ],
+        "first_tt": "0697-09-14T13:32:32",
+        "last_tt": "0697-09-14T13:54:02",
+        "seconds": 1291
+      }
+    ]
+  },
+  {
+    "first": 2008,
+    "stop_exclusive": 2033,
+    "engine": "de440s",
+    "candidate_triple_seconds": 480300,
+    "events": [
+      {
+        "bodies": [
+          "Moon",
+          "Venus",
+          "Saturn"
+        ],
+        "first_tt": "2012-08-03T13:59:07",
+        "last_tt": "2012-08-03T13:59:28",
+        "seconds": 22
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Venus",
+          "Mars"
+        ],
+        "first_tt": "2031-10-02T10:30:00",
+        "last_tt": "2031-10-02T11:00:05",
+        "seconds": 1806
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "first_tt": "2032-10-21T04:25:40",
+        "last_tt": "2032-10-21T04:31:41",
+        "seconds": 362
+      }
+    ]
+  },
+  {
+    "first": 675,
+    "stop_exclusive": 721,
+    "engine": "moshier",
+    "candidate_triple_seconds": 1413300,
+    "events": [
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Jupiter"
+        ],
+        "first_tt": "0675-03-24T09:45:34",
+        "last_tt": "0675-03-24T10:34:39",
+        "seconds": 2946
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "first_tt": "0675-04-03T00:00:29",
+        "last_tt": "0675-04-03T12:21:58",
+        "seconds": 44490
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Mars"
+        ],
+        "first_tt": "0677-05-21T16:32:13",
+        "last_tt": "0677-05-21T17:13:52",
+        "seconds": 2500
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Moon",
+          "Saturn"
+        ],
+        "first_tt": "0696-05-21T04:49:32",
+        "last_tt": "0696-05-21T04:52:59",
+        "seconds": 208
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mars",
+          "Saturn"
+        ],
+        "first_tt": "0697-09-14T13:31:53",
+        "last_tt": "0697-09-14T13:53:24",
+        "seconds": 1292
+      }
+    ]
+  }
+]
