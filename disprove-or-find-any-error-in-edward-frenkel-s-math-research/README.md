@@ -247,6 +247,19 @@ by a function of the roots whenever `l` is long (15 ordered pairs in B2, B3, C3,
 Exact witness in B2 (q = 2): calibrating the twist so the pole cancels at one neighbour root
 and moving that root, the printed equation leaves residue 32/11, the `q^{B_li}` form leaves 0.
 
+## The same question on a real B2 model (`so5_chain.py`)
+
+    python3 so5_chain.py                # numpy, ~1 min
+
+Twisted, inhomogeneous so(5) rational vertex model (R-matrix checked against the Yang-Baxter
+equation, transfer matrices checked to commute). True eigenvalues on 1 and 2 sites are fitted by
+the q-character of the 5-dimensional module under the substitution (5.20) (rational form) and
+agree at 12 points not used in the fit to 1e-14. At the fitted roots the Bethe equation of the
+short node holds to 1e-15 with the neighbour shift `B_12 = (alpha_1, alpha_2)` and is off by 0.23
+with the printed `C_12`. Three eigenvalues with roots of both kinds were tested; one sector
+(one long, two short roots) was skipped because the root search did not converge.
+Limit: this is the Yangian (rational) degeneration, not the trigonometric model itself.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for

@@ -1,0 +1,9 @@
+Yang-Baxter equation for R(u) = 1 + P/u - K/(u+3/2): True
+L=1: transfer matrices commute: True
+   L=1 (m1,m2)=(1,0) eta=+0.25: ansatz = true eigenvalue at 12 unused points (err 6.0e-15)
+   L=1 (m1,m2)=(1,1) eta=+0.25: ansatz = true eigenvalue at 12 unused points (err 8.1e-16) ; node-2 Bethe |LHS/RHS-1|: B_12 shift 4.6e-16 , printed C_12 shift 2.3e-01
+   L=1 (m1,m2)=(1,2): no fit found (skipped)
+L=2: transfer matrices commute: True
+   L=2 (m1,m2)=(1,1) eta=+0.25: ansatz = true eigenvalue at 12 unused points (err 2.9e-15) ; node-2 Bethe |LHS/RHS-1|: B_12 shift 8.0e-16 , printed C_12 shift 2.3e-01
+   L=2 (m1,m2)=(1,1) eta=+0.25: ansatz = true eigenvalue at 12 unused points (err 7.8e-16) ; node-2 Bethe |LHS/RHS-1|: B_12 shift 4.5e-16 , printed C_12 shift 2.3e-01
+eigenvalues fitted: 4 ; with roots of both kinds: 3 ; B_li form holds and printed C_li form fails on all of them: True
