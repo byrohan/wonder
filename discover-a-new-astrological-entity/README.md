@@ -191,3 +191,16 @@ The same initial states and model, integrated with REBOUND's WHFast symplectic i
 ### 200,000 years (`rebound_check.py 100000`)
 
 The same REBOUND run extended to ±100,000 y (`out/rebound_200ky.txt`). Every point stays held: 2000 YW134 (5 points) **10.1°**, Gonggong (7 points) 15.9°, Huya 26.8°, Ixion 64.9°, Pluto 75.0°, Orcus 79.7°. Over this longer span the 2000 YW134 figure is the most tightly held entity. Huya's band widens slowly; its 16° arc over 40 ky reflects the current phase of a longer modulation.
+
+## Ephemeris in the tropical zodiac (`entity_ephemeris.py`)
+
+`out/entity_ephemeris.csv` lists every Neptune conjunction with Huya, 2000 YW134, Gonggong and Pluto from 1000 BCE to 3000 CE: date, heliocentric J2000 longitude, and tropical longitude of date. Heliocentric; geocentric dates and degrees differ slightly at 30–40 AU. In the tropical zodiac precession carries each held point forward about one sign per 2,150 years. Around the present:
+
+| entity | conjunctions (tropical, heliocentric) |
+|---|---|
+| Neptune–Huya point | 1883 17°10′ Taurus · 2377 23°48′ Taurus |
+| Neptune–Pluto point | 1892 8°02′ Gemini · 2385 12°10′ Gemini |
+| 2000 YW134 five-point figure | 1609 15°06′ Virgo · 1834 28°11′ Capricorn · 2131 22°08′ Scorpio · 2354 1°13′ Aries · 2642 5°34′ Capricorn |
+| Gonggong seven-point fan | 1526 10°51′ Pisces · 1713 3°02′ Taurus · **2013 1°51′ Pisces** · 2198 19°21′ Aries · 2495 12°37′ Aquarius · 2686 11°11′ Aries |
+
+Prior-art note: 2000 YW134's 3:8 resonance with Neptune is in the astronomical literature (it is also a binary). Huya's 3:2 resonance is well known. We found no astrological source that uses either body's Neptune conjunction point.
