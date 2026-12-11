@@ -64,3 +64,10 @@ These are automated pipeline outputs in the release, not reports:
   from Alcor's Hipparcos value by 7.2 mas/yr: Alcor A's short-baseline Gaia
   motion includes its orbit around Alcor B; see the bound-orbit row of the
   README table.
+
+## Covered afterwards
+
+The sources this search did not reach were checked later and are recorded in
+`ads_full_text_search.md`: ADS full text, the June 2026 Multiple Star Catalog,
+a fresh arXiv listing read in full (`recent_arxiv_fulltext_scan.csv`), and
+further web searches. None shows a prior report.

@@ -6,6 +6,7 @@
 4. UltracoolSheet: nearest entry.
 5. arXiv API: papers mentioning Alcor together with companion / brown dwarf.
 6. SIMPLE database of substellar objects (SQLite file from its GitHub repository): nearest entry and name search.
+7. Multiple Star Catalog (Tokovinin), release of 19 June 2026: every component and subsystem of WDS 13239+5456.
 Writes out/alcor_c_novelty_checks.json.
 """
 import os, re, io, json, sys, datetime
@@ -90,6 +91,23 @@ def simple_db():
     return dict(n_sources=len(rows), nearest_entry=name, nearest_sep_arcmin=float(sep), names_matching_alcor_mizar_or_source_id=[n[0] for n in named])
 
 
+def msc():
+    """Tokovinin's Multiple Star Catalog, latest tarball: subsystems and components recorded for the Mizar-Alcor system."""
+    import tarfile
+    d = D("data", "ref", "msc"); tgz = os.path.join(d, "newmsc-20260619.tar.gz")
+    if not os.path.exists(tgz):
+        os.makedirs(d, exist_ok=True)
+        open(tgz, "wb").write(requests.get("http://www.ctio.noirlab.edu/~atokovin/stars/newmsc-20260619.tar.gz", headers=H, timeout=600).content)
+    out = {}
+    with tarfile.open(tgz) as t:
+        for name in ("sys.tsv", "comp.tsv", "notes.tsv"):
+            lines = t.extractfile(name).read().decode("latin-1").splitlines()
+            out[name] = [re.sub(r"\s+", " ", ln).strip() for ln in lines if ln.startswith("13239+5456")]
+    seps = [float(ln.split("|")[7]) for ln in out["sys.tsv"] if ln.split("|")[8].strip() == '"']
+    return dict(release="2026-06-19", n_subsystems=len(out["sys.tsv"]), subsystems=out["sys.tsv"], components=out["comp.tsv"], notes=out["notes.tsv"],
+                subsystem_separations_arcsec=seps, any_subsystem_between_25_and_45_arcsec=bool([x for x in seps if 25 < x < 45]))
+
+
 def arxiv():
     out = {}
     for q in ('all:Alcor AND all:"brown dwarf"', 'all:Alcor AND all:companion', 'all:"80 UMa"', 'all:Mizar AND all:Alcor'):
@@ -101,7 +119,7 @@ def arxiv():
 if __name__ == "__main__":
     res = dict(checked_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), position_j2000=(RA2000, DEC2000))
     for name, f in (("vizier_all_catalogues", vizier), ("simbad_20arcsec", lambda: simbad(20)), ("simbad_60arcsec", lambda: simbad(60)),
-                    ("wds", wds), ("ultracoolsheet", ucs), ("simple_database", simple_db), ("arxiv", arxiv)):
+                    ("wds", wds), ("ultracoolsheet", ucs), ("simple_database", simple_db), ("multiple_star_catalog", msc), ("arxiv", arxiv)):
         try: res[name] = f()
         except Exception as e: res[name] = dict(error=repr(e)[:200])
     json.dump(res, open(D("out", "alcor_c_novelty_checks.json"), "w"), indent=1, default=str)
@@ -109,4 +127,5 @@ if __name__ == "__main__":
     print("VizieR:", v.get("n_catalogues_returned"), "catalogues answered;", len(v.get("tables_with_a_row", [])), "tables have a row;", "non-survey hits:", v.get("non_survey_hits"))
     print("SIMBAD 20\":", res["simbad_20arcsec"]); print("SIMBAD 60\":", res["simbad_60arcsec"])
     print("WDS:", res["wds"].get("n_entries"), "entries; Alcor pairs at 25-45\":", res["wds"].get("alcor_pairs_between_25_and_45_arcsec"))
-    print("UCS:", res["ultracoolsheet"]); print("SIMPLE:", res["simple_database"]); print("arXiv:", json.dumps(res["arxiv"])[:900])
+    print("UCS:", res["ultracoolsheet"]); print("SIMPLE:", res["simple_database"])
+    print("MSC:", {k: res["multiple_star_catalog"].get(k) for k in ("n_subsystems", "subsystem_separations_arcsec", "any_subsystem_between_25_and_45_arcsec")}); print("arXiv:", json.dumps(res["arxiv"])[:900])

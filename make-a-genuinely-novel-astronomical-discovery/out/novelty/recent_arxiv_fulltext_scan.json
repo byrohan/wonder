@@ -1,0 +1,12 @@
+{
+ "since": "2026-11-25",
+ "newest_submission": "2026-12-10",
+ "papers_matching_queries": 145,
+ "papers_scanned_in_full": 113,
+ "papers_mentioning_alcor_mizar_or_identifiers": [],
+ "unreadable": [],
+ "listed_but_not_scanned": [
+  "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+  "LITE: Look at the Image and Trust the Expert"
+ ]
+}

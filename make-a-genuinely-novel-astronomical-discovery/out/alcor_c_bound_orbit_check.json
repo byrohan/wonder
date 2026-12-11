@@ -1,0 +1,72 @@
+{
+ "total_mass_msun": 2.16,
+ "projected_separation_au": 807.3,
+ "observed_relative_tangential_speed_kms": {
+  "Tycho-2 (century baseline)": 0.9368039906308415,
+  "Hipparcos 2007 (1991.25)": 0.8378174045602107,
+  "Hipparcos->Gaia DR4 positions (26 yr)": 1.352266968245767
+ },
+ "escape_speed_at_projected_sep_kms": 2.178801307816558,
+ "circular_speed_at_projected_sep_kms": 1.5406451796152068,
+ "bound_orbit_prediction": {
+  "thermal": {
+   "n_orbits_at_this_separation": 35097,
+   "tangential_speed_percentiles_kms": {
+    "p5": 0.2291641471117972,
+    "p16": 0.42323372578665946,
+    "p50": 0.8462950457514878,
+    "p84": 1.3287971192406092,
+    "p95": 1.6023177622057276
+   },
+   "percentile_of_observed_low": 49.44867082656637,
+   "percentile_of_observed_high": 85.27509473744195,
+   "radial_speed_abs_percentiles_kms": {
+    "p50": 0.4782220322940842,
+    "p84": 0.9835486285663882,
+    "p95": 1.312769211773821,
+    "p99": 1.608337102335148
+   },
+   "semi_major_axis_au_percentiles": {
+    "p16": 546.7958133422353,
+    "p50": 827.9982089948204,
+    "p84": 1658.1585121404453
+   },
+   "period_yr_median": 16211.276772930527
+  },
+  "uniform": {
+   "n_orbits_at_this_separation": 34994,
+   "tangential_speed_percentiles_kms": {
+    "p5": 0.31200110524048796,
+    "p16": 0.5368200460720445,
+    "p50": 0.9446856394128071,
+    "p84": 1.3373489864315775,
+    "p95": 1.5475767507418057
+   },
+   "percentile_of_observed_low": 39.58964393896097,
+   "percentile_of_observed_high": 84.93456021032178,
+   "radial_speed_abs_percentiles_kms": {
+    "p50": 0.5567094632952297,
+    "p84": 1.1013445762962488,
+    "p95": 1.3955014214177932,
+    "p99": 1.6187257794393857
+   },
+   "semi_major_axis_au_percentiles": {
+    "p16": 615.557805794247,
+    "p50": 897.9632577603261,
+    "p84": 1625.2896300375207
+   },
+   "period_yr_median": 18308.846126632678
+  }
+ },
+ "unbound_alternative": {
+  "comoving_gaia_sources_within_10deg": 9,
+  "selection": "parallax 38.0-43.5 mas, proper motion within 20 mas/yr (2.3 km/s) of Alcor's",
+  "expected_unbound_comovers_within_33arcsec": 6.65314135802469e-06,
+  "crossing_time_yr_at_1kms": 7653.490494296578,
+  "fraction_of_system_age_spent_this_close_by_a_passing_object": 1.8486692015209126e-05
+ },
+ "max_radial_velocity_difference_for_a_bound_orbit_kms": {
+  "if_v_tan_is_low": 2.01127748845333,
+  "if_v_tan_is_high": 1.70837618384668
+ }
+}

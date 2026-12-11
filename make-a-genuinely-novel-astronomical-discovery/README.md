@@ -14,13 +14,18 @@ of it, compared with 72 known dwarfs, gives spectral type **L2 ± 1**. An object
 that cool at the age of the Ursa Major group (414 ± 23 Myr) is below the
 hydrogen-burning limit: three sets of evolutionary models put it at 0.05–0.06 M☉
 (50–60 Jupiter masses), which makes it a brown dwarf. I call it **Alcor C** here
-(Alcor B is the known M dwarf at 1″). If its orbit is bound, as its low relative
-velocity suggests, the Mizar–Alcor system has seven members, not six.
+(Alcor B is the known M dwarf at 1″). The catalogues list six stars in the
+Mizar–Alcor system; this is a seventh object.
 
 What is claimed as a discovery is the object and its association with Alcor: a
 previously unreported L dwarf at Alcor's distance, moving with it, 807 au away.
-Those rest on measurements. Its mass, and whether its orbit is bound, are
-interpretation, and the table below keeps them apart.
+Those rest on measurements, and they are the same evidence on which wide
+companions are accepted in the literature: shared parallax, shared proper
+motion, a negligible chance of coincidence and a spectral type. Its mass comes
+from evolutionary models and the system's age, as it does for every brown dwarf
+that is not in a close binary. That its orbit is bound is a statistical
+conclusion, not a measured orbit, because one revolution takes about 16,000
+years. The table below keeps these apart.
 
 ![Pan-STARRS1 wide view](figures/alcor_c_wide.png)
 
@@ -35,8 +40,8 @@ interpretation, and the table below keeps them apart.
 | It is an L dwarf | **Confirmed** (spectrum) | Gaia DR4 RP spectrum (640–1040 nm, S/N ≈ 18 per 4 nm) fitted with the Gaia spectra of 72 dwarfs of published optical type M6–L6: best match L2, χ² = 72 for 76 samples; type at the χ² minimum L1.8. Every template of type M9 or earlier is rejected (χ² ≥ 401). Classifying each template with the others recovers its published type with an rms of 0.65 subtype, so **L2 ± 1**. Five other wavelength windows and a stricter template cut give L1.5–L1.8, always with an L2 as best match. Photometry agrees: M_G = 17.15, M_J = 11.99, M_H = 11.25, M_Ks = 10.84 correspond to L1–L2, and Gaia's own estimate is T_eff = 2011 ± 87 K. |
 | It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.050–0.062 M☉ (COND03) from four separate measurements: T_eff, M_J, M_H and M_Ks. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
 | It is physically associated with Alcor | **Confirmed** | Same distance, same motion, 33″ apart, chance alignment ≈ 7 × 10⁻⁶ (rows above). |
-| It is on a bound orbit | **Likely, unproven** | Tangential velocity relative to Alcor is 0.8–1.4 km/s (depending on which long-baseline proper motion of Alcor is used), below the 2.1 km/s escape velocity at the projected 807 au. There is no radial velocity, and Alcor's barycentric motion is uncertain by a few mas/yr because of Alcor B. |
-| It has not been reported before | **No prior report in any registry or literature database searched** | Absent from every VizieR catalogue except raw survey detection lists, and from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog, the UltracoolSheet, the SIMPLE brown-dwarf database, arXiv and ADS (full text). A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
+| It is on a bound orbit | **Established statistically; no measured orbit** | An unbound object sharing Alcor's distance and motion (other Ursa Major group members included) is expected within 33″ with probability 7 × 10⁻⁶. Its sky-plane speed relative to Alcor, 0.8–1.4 km/s, is below the 2.2 km/s escape speed and falls at the 40th–85th percentile of what random bound orbits give at this separation. There is no radial velocity; a bound orbit requires it to differ from Alcor's by less than 1.7–2.0 km/s, which is a test anyone with a spectrograph can make. |
+| It has not been reported before | **No prior report in any registry or literature database searched** | Absent from every VizieR catalogue except raw survey detection lists, and from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog (June 2026 release), the UltracoolSheet, the SIMPLE brown-dwarf database and ADS (full text). None of the 113 relevant arXiv papers posted since 25 November 2026, which include every Gaia DR4 collaboration paper, mentions Alcor or Mizar anywhere in its text. A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
 
 ## The object
 
@@ -150,10 +155,28 @@ on 2026-12-10/11 and are scripted in `src/novelty_checks.py`
   "brown dwarf" together are a spectroscopic-binary paper, a review, and a
   thesis on wide multiples that I downloaded and read: it uses Alcor only as a
   historical example.
+  Nor does any paper contain its TESS or Pan-STARRS identifier, and the five
+  papers since 2011 whose text has both "Alcor" and "ultracool" are a telescope
+  description, two reviews and two theses that mention Alcor in passing.
+- **Multiple Star Catalog** (release of 19 June 2026): five subsystems and six
+  stars for Mizar–Alcor, at 706.9″, 14.4″, 1.11″ and two spectroscopic pairs.
+  Nothing near 33″ from Alcor.
 - **arXiv API**: the only papers on companions of Alcor are the two 2010 papers
   on Alcor B.
-- **Gaia DR4 collaboration papers** (arXiv:2612.03434, 2612.03619, 2612.03650,
-  2612.06171, 2612.06191): none mentions Alcor, Mizar or this source.
+- **Everything recent, read in full** (`src/recent_literature_scan.py`). A
+  competing report would be days old and not yet indexed anywhere, so I listed
+  every arXiv paper submitted since 25 November 2026 that mentions Gaia DR4,
+  Alcor, Mizar, the Ursa Major group, or ultracool and brown-dwarf companions
+  (145 papers, the newest from 10 December), downloaded the 113 whose subject
+  could bear on this object, and searched every page for Alcor, Mizar and their
+  catalogue names. None mentions them. The list includes all Gaia DR4
+  collaboration papers, among them "The bottom of the main sequence",
+  "High-accuracy dynamics of the nearest stars", "Star clusters", "Astrometric
+  processing of resolved pairs" and "The multiplicity of massive and
+  intermediate-mass stars" (`out/novelty/recent_arxiv_fulltext_scan.csv`).
+- **Open web**: four searches on Alcor with brown dwarf, L dwarf, ultracool
+  companion and Gaia DR4, and on the bare source id, return only the 2010
+  Alcor B papers. ESA's Gaia DR4 page on low-mass stars does not mention Alcor.
 
 ### An independent second search
 
@@ -172,7 +195,8 @@ already known. It found nothing
   which lists six components for Mizar–Alcor.
 
 It could not reach VizieR that day and did not search ADS, which I then did
-myself (above). Google Scholar and ATels were not searched.
+myself (above). Google Scholar and ATels were not searched; an L dwarf
+companion is not the kind of event ATels carry.
 
 ### Why every earlier route to this object was closed
 
@@ -230,15 +254,44 @@ have not vetted them; the full table is `out/bright_star_ucd_companions.csv`.
    `ap_xp` gives the 2011 K temperature, automated outputs of the kind produced
    for millions of sources. So "an ultracool dwarf exists here" is in the
    release; that it belongs to Alcor, its spectral type and its mass are not.
-3. DR4 had been public for eight days. An unpublished or not-yet-indexed report
-   by someone else cannot be excluded.
-4. CDS Strasbourg (SIMBAD, VizieR) was offline, so the Harvard SIMBAD mirror and
-   the CfA VizieR mirror were used. Mirrors can lag; the CfA copy includes 2026
-   catalogues.
+3. DR4 had been public for nine days. Everything posted to arXiv in that time
+   has been read (above), so what remains possible is a report that exists but
+   has not been posted anywhere public. No search can exclude that; publication
+   is what settles priority.
+4. CDS Strasbourg (SIMBAD, VizieR) was offline on all three days I tried, so the
+   Harvard SIMBAD mirror and the CfA VizieR mirror were used. Mirrors can lag;
+   the CfA copy includes 2026 catalogues. A new object is added to SIMBAD only
+   after a paper reports it, and no such paper exists in ADS or on arXiv.
+
+## Is it bound?
+
+`src/bound_orbit_check.py` asks this two ways, neither of which needs a radial
+velocity.
+
+**What an unbound object would require.** Nine Gaia DR4 sources within 10° share
+Alcor's parallax and proper motion to within 2.3 km/s; four are the system
+itself and five are other stars moving with it, as members of the Ursa Major
+group do. At that surface
+density the expected number of unrelated co-movers inside a 33″ circle is
+7 × 10⁻⁶. An object merely passing Alcor at 1 km/s stays within 807 au for about
+8,000 years, 2 × 10⁻⁵ of the system's age. Either way, finding an unbound object
+there now is a few-in-a-million coincidence.
+
+**What a bound orbit predicts.** For four million random orbits about a 2.16 M☉
+pair (any size, eccentricity and orientation), those seen at a projected 807 au
+have a sky-plane relative speed of 0.4–1.3 km/s (16th–84th percentile, median
+0.85–0.94). The measured value is 0.84–1.35 km/s, depending on which
+long-baseline proper motion of Alcor is used: the 40th to 85th percentile. The
+typical period is 16,000–18,000 years.
+
+What this does not give is a measured orbit. The relative motion over 20 years
+is a straight line, and nothing will show curvature for centuries. The one
+available dynamical test is a radial velocity: bound orbits put it within
+1.7–2.0 km/s of Alcor's, and 84 % of them within 1.1 km/s.
 
 ## What is still worth measuring
 
-- A radial velocity, to test whether the orbit is bound.
+- A radial velocity, the one dynamical test of the bound orbit (prediction above).
 - A higher-resolution red-optical or near-infrared spectrum, for surface gravity.
 - Lithium. In the BHAC15 models at 400 Myr a 0.06 M☉ object has burned its
   lithium and a 0.05 M☉ object has not, so this object sits at the lithium
@@ -275,7 +328,7 @@ have not vetted them; the full table is `out/bright_star_ucd_companions.csv`.
 ## Reproduce
 
 ```bash
-python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matplotlib requests pyvo pyarrow fsspec aiohttp certifi gaiaxpy
+python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matplotlib requests pyvo pyarrow fsspec aiohttp certifi gaiaxpy pypdf
 ```
 
 ```bash
@@ -291,11 +344,11 @@ python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matp
 ```
 
 ```bash
-./.venv/bin/python src/novelty_checks.py && ./.venv/bin/python src/bright_star_ucd_companions.py
+./.venv/bin/python src/novelty_checks.py && ./.venv/bin/python src/bright_star_ucd_companions.py && ./.venv/bin/python src/recent_literature_scan.py
 ```
 
 ```bash
-./.venv/bin/python src/xp_spectrum.py && ./.venv/bin/python src/mass_model_check.py
+./.venv/bin/python src/xp_spectrum.py && ./.venv/bin/python src/mass_model_check.py && ./.venv/bin/python src/bound_orbit_check.py
 ```
 
 Inputs that have to be fetched by hand first (all into the git-ignored `data/`):
