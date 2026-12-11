@@ -48,6 +48,8 @@ Run `.venv/bin/python fixed_uncertainty.py` and `.venv/bin/python refit.py --dra
 
 ## Inspect or recheck
 
+Of the 512 shared adult connections, 472 touched in all five later larvae. Those same larvae had 4,701 persistently touching directions, so only 10.0% met the adult connection criterion. [Screening rates, independent contact maps and the direction of wiring](ANATOMY.md)
+
 We also evaluated alternative prediction times, contact-size thresholds, stricter definitions of an absent larval connection, and entirely unseen neuron families. After accounting for both the most recent contact area and contemporaneous chemistry, earlier contact frequency changed AP by less than 0.002 at every tested horizon. [Timing, cohort and split sensitivity](SENSITIVITY.md)
 
 A separate model trained entirely on larvae also predicted adult connections. For the early baseline, adding the number of larval contacts raised average precision from 0.3569 to 0.3792 on the adult pair and from 0.4062 to 0.4405 on the Cook reading of N2U. The two-site adult result was much smaller. [Larva-only experiment, frozen scores and full comparisons](JUVENILE.md)

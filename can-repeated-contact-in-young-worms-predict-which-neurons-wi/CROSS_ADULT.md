@@ -1,0 +1,5 @@
+# Holding out each adult in turn
+
+To test variation across the three adult specimens, use a rotating holdout. Train the label on two adults, requiring a chemical connection in both. Score the omitted animal’s connection status. Repeat with D7, D8 and N2U omitted in turn. Score both the Cook and White/Durbin readings of N2U as a sensitivity check. The two readings represent one specimen throughout. This is an exploratory design following the earlier N2U transfer results.
+
+Every prediction also excludes its endpoint-family-pair group from training and tuning. Determine splits from the two training adults’ labels only. Predictors come only from larval contact and chemistry, with the same two information horizons and one- and two-site cutoffs as the primary analysis. Compare baseline, count and mean larval area without selecting a winner across adults. Report each held-out adult separately because its outcome prevalence and recorded anatomical extent can differ. Compute paired endpoint-family intervals for the frozen rankings within each test adult. Three rotation results cannot establish uncertainty for new animals in a larger population.
