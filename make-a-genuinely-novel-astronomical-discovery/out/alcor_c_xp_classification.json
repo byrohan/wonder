@@ -265,6 +265,78 @@
   },
   "sptnum_at_chi2_minimum": 12.202069837627162
  },
+ "robustness": {
+  "700-1000 nm, template S/N > 15": {
+   "n_templates": 72,
+   "type_at_minimum": "L1.8",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 71.76419773749365,
+   "best_M_type_chi2": 401.17281086060916
+  },
+  "700-1000 nm, template S/N > 30": {
+   "n_templates": 58,
+   "type_at_minimum": "L1.7",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 71.76419773749365,
+   "best_M_type_chi2": 401.17281086060916
+  },
+  "750-1000 nm, template S/N > 15": {
+   "n_templates": 72,
+   "type_at_minimum": "L1.6",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 53.23207622676134,
+   "best_M_type_chi2": 306.4625049046514
+  },
+  "750-1000 nm, template S/N > 30": {
+   "n_templates": 58,
+   "type_at_minimum": "L1.5",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 56.464765635570544,
+   "best_M_type_chi2": 306.4625049046514
+  },
+  "700-950 nm, template S/N > 15": {
+   "n_templates": 72,
+   "type_at_minimum": "L1.8",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 60.92287955240939,
+   "best_M_type_chi2": 373.356274762491
+  },
+  "700-950 nm, template S/N > 30": {
+   "n_templates": 58,
+   "type_at_minimum": "L1.7",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 60.92287955240939,
+   "best_M_type_chi2": 373.356274762491
+  },
+  "780-980 nm, template S/N > 15": {
+   "n_templates": 72,
+   "type_at_minimum": "L1.8",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 15.704894790824925,
+   "best_M_type_chi2": 273.5890472731538
+  },
+  "780-980 nm, template S/N > 30": {
+   "n_templates": 58,
+   "type_at_minimum": "L1.7",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 21.532478027535976,
+   "best_M_type_chi2": 273.5890472731538
+  },
+  "660-1020 nm, template S/N > 15": {
+   "n_templates": 72,
+   "type_at_minimum": "L1.8",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 105.13254780870413,
+   "best_M_type_chi2": 452.0027453733894
+  },
+  "660-1020 nm, template S/N > 30": {
+   "n_templates": 58,
+   "type_at_minimum": "L1.7",
+   "best_template_sptnum": 12.0,
+   "chi2_min": 118.6176446576887,
+   "best_M_type_chi2": 452.0027453733894
+  }
+ },
  "leave_one_out": {
   "n": 72,
   "rms_subtypes_all": 0.6987940957978389,

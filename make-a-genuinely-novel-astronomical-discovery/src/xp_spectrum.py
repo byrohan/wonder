@@ -219,6 +219,18 @@ def main():
         print(key, "| best:", [(x["name"], x["spt_opt"], round(x["chi2"])) for x in out[key]["best_templates"][:6]])
         print("   min chi2 by type:", {k: round(v) for k, v in out[key]["min_chi2_by_type"].items()})
         print("   median chi2 by type:", {k: round(v) for k, v in out[key]["median_chi2_by_type"].items()}, "| type at chi2 minimum: L%.1f" % (est - 10))
+    out["robustness"] = {}                        # does the type survive other wavelength windows and a stricter template S/N cut?
+    for lo, hi in ((700, 1000), (750, 1000), (700, 950), (780, 980), (660, 1020)):
+        for snr in (15, 30):
+            rows = []
+            for r in tpl.itertuples():
+                f, e = spec[r.source_id]; sn = np.nanmedian((f / e)[(WAVE > 800) & (WAVE < 950)])
+                if np.isfinite(sn) and sn >= snr: rows.append(dict(spt=r.spt, chi2=fit(tf, te, f, False, lo, hi)[0]))
+            d = pd.DataFrame(rows); best = d.sort_values("chi2").iloc[0]
+            out["robustness"][f"{lo}-{hi} nm, template S/N > {snr}"] = dict(
+                n_templates=int(len(d)), type_at_minimum=f"L{type_from_chi2(d) - 10:.1f}", best_template_sptnum=float(best.spt),
+                chi2_min=float(best.chi2), best_M_type_chi2=float(d[d.spt < 10].chi2.min()))
+    print("robustness:", sorted({v["type_at_minimum"] for v in out["robustness"].values()}))
     loo = leave_one_out(tpl, spec); loo["err"] = loo.estimated - loo.true
     near = loo[loo.true.between(9, 14)]
     out["leave_one_out"] = dict(n=int(len(loo)), rms_subtypes_all=float(np.sqrt(np.mean(loo.err ** 2))), median_offset_all=float(loo.err.median()),
