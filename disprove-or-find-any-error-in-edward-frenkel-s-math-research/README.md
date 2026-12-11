@@ -206,3 +206,16 @@ point v = q^2), where two Bethe roots collide; the paper makes no claim there.
 on every weight space of depth <= 7 the top vector generates everything and no
 vector can lie in a proper submodule (sufficient conditions for simplicity,
 exact rationals). **Consistent with the theorem; no counterexample.**
+
+## Same attacks on higher-spin and mixed-spin chains (`higher_spin_attack.py`)
+
+Sites are KR modules of spin 1/2, 1, 3/2 in 9 chains (mixed spins, equal and
+resonant parameters). On every weight space: Theorem 5.17 and Baxter
+polynomiality hold with exact degree, one-magnon roots are exactly the solutions
+of (5.24) with the `q^{R_j}` factors, and the TQ numerator is divisible by Q on
+the one-dimensional spaces. **No counterexample.**
+
+## Bottom line
+
+No theorem or conjecture of the paper is contradicted by anything here. What
+fails are printed formulas (signs, an index, a range, two constants), listed above.
