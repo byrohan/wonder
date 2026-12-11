@@ -1,0 +1,12 @@
+heliocentric a(15875) at J2000 = 39.891 AU
+15875 da=-0.10       conj  81  worst vertex excursion (1 vertices)   35.5 deg  mean lon  211.8
+15875 da=-0.03       conj  81  worst vertex excursion (1 vertices)   14.6 deg  mean lon  211.9
+15875 da=-0.01       conj  81  worst vertex excursion (1 vertices)    8.4 deg  mean lon  211.9
+15875 da=+0.00       conj  81  worst vertex excursion (1 vertices)    5.3 deg  mean lon  211.9
+15875 da=+0.01       conj  81  worst vertex excursion (1 vertices)    4.2 deg  mean lon  211.9
+15875 da=+0.03       conj  81  worst vertex excursion (1 vertices)    8.8 deg  mean lon  211.9
+15875 da=+0.10       conj  81  worst vertex excursion (1 vertices)   30.1 deg  mean lon  211.8
+15875 rot=-2.0       conj  81  worst vertex excursion (1 vertices)    6.8 deg  mean lon  210.0
+15875 rot=-0.5       conj  81  worst vertex excursion (1 vertices)    5.4 deg  mean lon  211.4
+15875 rot=+0.5       conj  81  worst vertex excursion (1 vertices)    5.2 deg  mean lon  212.4
+15875 rot=+2.0       conj  81  worst vertex excursion (1 vertices)    4.8 deg  mean lon  213.9

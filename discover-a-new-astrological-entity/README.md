@@ -204,3 +204,26 @@ The same REBOUND run extended to ±100,000 y (`out/rebound_200ky.txt`). Every po
 | Gonggong seven-point fan | 1526 10°51′ Pisces · 1713 3°02′ Taurus · **2013 1°51′ Pisces** · 2198 19°21′ Aries · 2495 12°37′ Aquarius · 2686 11°11′ Aries |
 
 Prior-art note: 2000 YW134's 3:8 resonance with Neptune is in the astronomical literature (it is also a binary). Huya's 3:2 resonance is well known. We found no astrological source that uses either body's Neptune conjunction point.
+
+## Full survey: 1,577 well-observed TNOs (`survey_all.py`, REBOUND)
+
+One SBDB query gives osculating elements for every TNO with condition code ≤ 3 (1,608; 1,577 share the epoch JD 2461200.5 and complete ≥ 5 orbits in 40 ky). Planets at that epoch come from local DE440. Everything is integrated with REBOUND WHFast for ±20,000 y, with Neptune conjunctions detected on the fly. The run takes about 2 min. Consistency: Huya comes out at 16.3° again, from a different epoch and initial-state source. **478 of 1,561 bodies have held points or figures** (`out/survey_all.csv`). The tightest are low-libration plutinos (3:2), together with a few 2:1, 5:2 and 5:3 objects:
+
+| body | resonance | worst excursion, 40 ky | 200 ky (REBOUND) | orbit clones (±0.01 AU ≈ 7σ) | J2000 centre |
+|---|---|---|---|---|---|
+| **(15875) 1996 TP66** | 3:2 | 4.5° (5.3° from the Horizons state) | **6.3°** | 4.2–8.4° | 211.9° |
+| **(689790) 2013 MR18** | 3:2 | 4.0° | **6.5°** | 4.0–7.5° | 109.8° |
+| (2013 VF24) | 3:2 | 4.0° | – | – | – |
+| (2015 VH166) | 2:1 | 6.8° | – | – | – |
+| (149349) 2002 VA131 | 5:3, 2 points | 5.9° | – | – | – |
+| (2008 UA332) | 3 points | 5.0° | – | – | – |
+| Huya (for reference) | 3:2 | 16.3° | 26.8° | 16–18° | 57.1° |
+
+**Best entity found: the Neptune–(15875) 1996 TP66 conjunction point.** For 200,000 years every Neptune–1996 TP66 conjunction (~494 y apart) falls within 6.3° of the same star-fixed longitude, about 210–212° J2000. Over 1000 BCE–3000 CE it varies by only 1.2°. This holds in two integrators and under orbit offsets of ~7σ. Tropical dates: 1627 24°13′ Libra, **2121 1°38′ Scorpio**, 2616 9°15′ Scorpio; in the tropical zodiac precession alone moves it. 1996 TP66 is a numbered plutino (24-y arc, 155 obs, σ(a) = 0.0014 AU). The 2013 MR18 point (≈109.8° J2000; 1910 16°42′ Cancer, next 2404 23°48′ Cancer) is just as tight. These rankings measure resonance libration amplitude. That this is small for some plutinos is known in dynamics, but we found no description of these bodies' conjunction points as zodiac entities.
+
+```sh
+.venv/bin/python survey_all.py 20000                    # ~2 min
+.venv/bin/python huya_clones.py 15875 1                 # clones (state from Horizons, cached)
+.venv/bin/python rebound_check.py 100000 15875 689790 38628
+.venv/bin/python entity_ephemeris.py
+```

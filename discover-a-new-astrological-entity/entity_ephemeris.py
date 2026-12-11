@@ -1,6 +1,6 @@
 """Ephemeris of the resonance-held entities in astrologers' terms.
 
-Integrates (nbody.py model) Neptune with Huya, (82075) 2000 YW134, Gonggong
+Integrates (nbody.py model) Neptune with 1996 TP66, 2013 MR18, Huya, (82075) 2000 YW134, Gonggong
 and Pluto from -1000 to 3000 and lists every Neptune conjunction with its
 date, J2000 heliocentric longitude and tropical longitude of date (IAU 2006
 general precession), in sign/degree notation. Heliocentric; the geocentric
@@ -13,7 +13,7 @@ import numpy as np
 import nbody
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-B = {"38628": "Neptune-Huya point", "82075": "2000 YW134 five-point figure", "225088": "Gonggong seven-point fan",
+B = {"15875": "Neptune-1996 TP66 point", "689790": "Neptune-2013 MR18 point", "38628": "Neptune-Huya point", "82075": "2000 YW134 five-point figure", "225088": "Gonggong seven-point fan",
      "Pluto": "Neptune-Pluto point"}
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn",
          "Aquarius", "Pisces"]

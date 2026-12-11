@@ -34,6 +34,8 @@ def run(years):
 
 
 YEARS = float(sys.argv[1]) if len(sys.argv) > 1 else 20000
+if len(sys.argv) > 2:  # optional list of body keys (SBDB numbers) instead of the default set
+    TP = {k: k for k in sys.argv[2:]}
 tf, lf = run(YEARS); tb, lb = run(-YEARS)
 t = np.concatenate([tb[::-1], tf]); lon = np.concatenate([lb[::-1], lf])
 iN = 4
