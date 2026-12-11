@@ -8,6 +8,7 @@ Tested on every weight space of depth d:
   (E) d = 1: det(B_0 + B_1 w) is proportional to the Bethe polynomial of (5.24),
         v prod_j q^{R_j}(w - b_j q^{-R_j}) - prod_j (w - b_j q^{R_j}),   b_j = c_j q^{-R_j};
   (P) d = 1: Proposition 5.7, det of f^-1 T_1(z) equals prod_i (1 - z/c_i)  (folded into flag E);
+  (C) Theorem 5.3: the coefficients of t_{R^+}(z,u) commute with each other; those of T_1(z) too;
   (Q) one-dimensional spaces: TQ numerator of Example 5.13(i) divisible by Q."""
 import sys
 import sympy as sp
@@ -72,6 +73,13 @@ def run(qv, sites, vv):
         left, right = f1**r, A**r * G
         for k in range(ORDER + 1 - r):
             S[k + r] += pref * left * Tn[k] * right
+    # Theorem 5.3 [com]: twisted transfer matrices commute; tested for t_{R^+}(z,u) with itself at different z
+    # (okC) and for T_1(z) with itself (okTT).  okCT (t against T_1) is printed for information only:
+    # the paper does NOT claim it, and it is false on chains with 2 or more sites, as expected
+    # (Drinfeld's Cartan elements are not in the Bethe subalgebra).
+    okC = all((S[i] * S[j] - S[j] * S[i]).is_zero_matrix for i in range(ORDER + 1) for j in range(i))
+    okCT = all((S[i] * Tn[j] - Tn[j] * S[i]).is_zero_matrix for i in range(ORDER + 1) for j in range(ORDER + 1))
+    okTT = all((Tn[i] * Tn[j] - Tn[j] * Tn[i]).is_zero_matrix for i in range(ORDER + 1) for j in range(i))
     Rs = [R for (R, _) in sites]; bs = [sp.Rational(c) * q**(-R) for (R, c) in sites]
     wv = sp.symbols("w"); ok = True; rep = []
     for d in range(0, min(dmax, ORDER - 1) + 1):
@@ -94,7 +102,8 @@ def run(qv, sites, vv):
             extra = extra and sp.rem(sp.Poly(sp.expand(num), wv), sp.Poly(sp.expand(Qp), wv)).as_expr() == 0
         ok = ok and okJ and okB and extra
         rep.append("d=%d(dim %d):%s%s%s" % (d, len(idx), "J" if okJ else "j!", "B" if okB else "b!", "E" if extra else "e!"))
-    print("   q=%s sites(R,c)=%s v=%s : %s  %s" % (qv, sites, vv, "ALL HOLD" if ok else "FAILURE", " ".join(rep)))
+    ok = ok and okC and okTT
+    print("   q=%s sites(R,c)=%s v=%s : %s  t-t commute:%s T-T commute:%s t-T commute (not claimed):%s  %s" % (qv, sites, vv, "ALL HOLD" if ok else "FAILURE", okC, okTT, okCT, " ".join(rep)))
     return ok
 
 

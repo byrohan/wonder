@@ -1,10 +1,10 @@
-   q=2 sites(R,c)=[(2, '1')] v=1/5 : ALL HOLD  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE
-   q=2 sites(R,c)=[(3, '1')] v=1/7 : ALL HOLD  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
-   q=2 sites(R,c)=[(2, '1'), (1, '1')] v=1/5 : ALL HOLD  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
-   q=2 sites(R,c)=[(1, '1'), (2, '4')] v=1/3 : ALL HOLD  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
-   q=3 sites(R,c)=[(2, '1'), (2, '9')] v=2/7 : ALL HOLD  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
-   q=2 sites(R,c)=[(2, '1'), (2, '1')] v=1/5 : ALL HOLD  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
-   q=2 sites(R,c)=[(3, '1'), (1, '1/4')] v=1/9 : ALL HOLD  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 2):JBE d=4(dim 1):JBE
-   q=3/2 sites(R,c)=[(2, '2'), (1, '5'), (1, '5')] v=1/4 : ALL HOLD  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
-   q=2 sites(R,c)=[(1, '1'), (2, '4'), (1, '16')] v=1/5 : ALL HOLD  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
+   q=2 sites(R,c)=[(2, '1')] v=1/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE
+   q=2 sites(R,c)=[(3, '1')] v=1/7 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
+   q=2 sites(R,c)=[(2, '1'), (1, '1')] v=1/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
+   q=2 sites(R,c)=[(1, '1'), (2, '4')] v=1/3 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
+   q=3 sites(R,c)=[(2, '1'), (2, '9')] v=2/7 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
+   q=2 sites(R,c)=[(2, '1'), (2, '1')] v=1/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
+   q=2 sites(R,c)=[(3, '1'), (1, '1/4')] v=1/9 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 2):JBE d=4(dim 1):JBE
+   q=3/2 sites(R,c)=[(2, '2'), (1, '5'), (1, '5')] v=1/4 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
+   q=2 sites(R,c)=[(1, '1'), (2, '4'), (1, '16')] v=1/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
 Theorems 5.9/5.11/5.17 and the Bethe equations hold in every higher-spin case tested: True
