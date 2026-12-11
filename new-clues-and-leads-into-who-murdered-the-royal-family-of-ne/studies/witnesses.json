@@ -1,0 +1,122 @@
+[
+  {
+    "id": "W01",
+    "source": "nt48",
+    "person": "Queen Komal",
+    "page": 4,
+    "class": "injury observed",
+    "observation": "Saw the injured king before being wounded herself.",
+    "words": 10,
+    "digest": "3b853c371a520ce1b4469820c7f25b9ab03e6608d30e575904cccaf49c1cac93"
+  },
+  {
+    "id": "W02",
+    "source": "nt48",
+    "person": "Helen Shah",
+    "page": 4,
+    "class": "relayed identity",
+    "observation": "Names Paras as the source of the identification she heard.",
+    "words": 9,
+    "digest": "acbacacadcc7b1fedd8b43d8de81e41269f0c5a4b24ba48b4bc16755f2fed20b"
+  },
+  {
+    "id": "W03",
+    "source": "nt48",
+    "person": "Shoba Shahi",
+    "page": 4,
+    "class": "explicit shooting",
+    "observation": "Describes Dipendra shooting her relatives.",
+    "words": 8,
+    "digest": "b265b8988a57b475612e35a8b6a82e5a353daeaf977adeaa5e19373a7edee11e"
+  },
+  {
+    "id": "W04",
+    "source": "nt48",
+    "person": "Paras",
+    "page": 4,
+    "class": "explicit shooting",
+    "observation": "Says he saw the Crown Prince shoot at the king.",
+    "words": 12,
+    "digest": "e47629f3b534caf90225c7b6d085b8b65e2301ec13e3fd4e1bcb6215980b03c5"
+  },
+  {
+    "id": "W05",
+    "source": "nt48",
+    "person": "Prerana",
+    "page": 5,
+    "class": "explicit shooting",
+    "observation": "Identifies Dipendra shooting King Birendra.",
+    "words": 12,
+    "digest": "8955a322c6f076c66a4d4d53d3f832d3bd04f711851e50cde660d9beb26ef8f8"
+  },
+  {
+    "id": "W06",
+    "source": "nt48",
+    "person": "Sitashma",
+    "page": 5,
+    "class": "person and sounds",
+    "observation": "Saw Dipendra, heard firing, and saw her father fall.",
+    "words": 8,
+    "digest": "05deef225cd9e045f84499d556078935a9d4f6485fc238e4f274f81f2068c06d"
+  },
+  {
+    "id": "W07",
+    "source": "nt48",
+    "person": "Dilasha",
+    "page": 5,
+    "class": "injury observed",
+    "observation": "Saw the king fall wounded.",
+    "words": 9,
+    "digest": "e90d113ba4e34fb636e793f758ef07dacb5b5d2bc0f416789cccf66bc73bbb9b"
+  },
+  {
+    "id": "W08",
+    "source": "nt48",
+    "person": "Kumar Gorakh",
+    "page": 5,
+    "class": "explicit shooting",
+    "observation": "Describes Dipendra shooting people inside, including his wife.",
+    "words": 10,
+    "digest": "019ea41500caf22d0897150ce7668f96e9d1f030133e3aef215b7cece78239f5"
+  },
+  {
+    "id": "W09",
+    "source": "nt48",
+    "person": "Rabi Sumshere Rana",
+    "page": 5,
+    "class": "person and sounds",
+    "observation": "Recognized the prince. Describes hearing shots and seeing the wounded king.",
+    "words": 11,
+    "digest": "ccd2e7b764c3a4bf895dc5a2c771486fb2dd1bde3fa455fcbcb7321560241013"
+  },
+  {
+    "id": "W10",
+    "source": "nt48",
+    "person": "Maheswor Kumar Singh",
+    "page": 5,
+    "class": "person and sounds",
+    "observation": "Saw the armed prince and heard shots.",
+    "words": 10,
+    "digest": "c0e176cd38fadb7a2661abe40078008dd6625a3f4b7478f24f08926fab775db9"
+  },
+  {
+    "id": "W11",
+    "source": "nt48",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "person and sounds",
+    "observation": "Saw the prince and wounded king. Infers what happened to the queen.",
+    "words": 6,
+    "digest": "657975350cca12b28d6b78d67e867504fee5439c1088d0dd14df8c304c206f96"
+  },
+  {
+    "id": "W12",
+    "source": "nt48",
+    "person": "Rajiv Shahi",
+    "page": 5,
+    "class": "person and sounds",
+    "observation": "Attended the king. Places the prince at the later shooting of Dhirendra.",
+    "words": 14,
+    "digest": "93102a6a6625217690c1c23c7624c5c9259745af74543cb1a080d3206d209d51"
+  }
+]

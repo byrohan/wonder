@@ -1,0 +1,76 @@
+[
+  {
+    "id": "B01",
+    "source": "cnn",
+    "person": "CNN",
+    "class": "broadcast date",
+    "observation": "Air date on the broadcaster’s copy.",
+    "words": 7,
+    "digest": "8da3e5f09eba7d61a7dee9a4b81dba08a0c5454405239da46b345e0fd96b55c9"
+  },
+  {
+    "id": "B02",
+    "source": "abc",
+    "person": "ABC AM",
+    "class": "broadcast date",
+    "observation": "Air date on the broadcaster’s copy.",
+    "words": 8,
+    "digest": "34f7e11d6a7250a5f0cd2d5631fdd500be365b347706e9d7030dfb3f0f0124f1"
+  },
+  {
+    "id": "B03",
+    "source": "cnn",
+    "person": "Rajiv Shahi",
+    "class": "shared wording",
+    "observation": "The doctor attributes the murder to Dipendra on tape.",
+    "words": 13,
+    "digest": "613206eb5f49b4d4596356af70e87daa1bb2474c1afc30c0f1a0d3be4e15b69e"
+  },
+  {
+    "id": "B04",
+    "source": "abc",
+    "person": "Rajiv Shahi",
+    "class": "shared wording",
+    "observation": "The same speaker and wording appear in the Australian broadcast.",
+    "words": 13,
+    "digest": "613206eb5f49b4d4596356af70e87daa1bb2474c1afc30c0f1a0d3be4e15b69e"
+  },
+  {
+    "id": "B05",
+    "source": "cnn",
+    "person": "Rajiv Shahi",
+    "class": "limit on observation",
+    "observation": "In his own words, he heard others say the king had been shot.",
+    "words": 13,
+    "digest": "c4906a6c236f5369609c1cfe3339c88678839d77e013805cc81a2e3a4b6265a6"
+  },
+  {
+    "id": "B06",
+    "source": "abc",
+    "person": "Rajiv Shahi",
+    "class": "limit on observation",
+    "observation": "The broadcast preserves the same wording about learning of the king’s injury.",
+    "words": 13,
+    "digest": "c4906a6c236f5369609c1cfe3339c88678839d77e013805cc81a2e3a4b6265a6"
+  },
+  {
+    "id": "B07",
+    "source": "nt48",
+    "person": "Rajiv Shahi",
+    "page": 5,
+    "class": "inquiry excerpt",
+    "observation": "The later translated testimony distinguishes tending the king from subsequently seeing the prince.",
+    "words": 14,
+    "digest": "93102a6a6625217690c1c23c7624c5c9259745af74543cb1a080d3206d209d51"
+  },
+  {
+    "id": "B08",
+    "source": "nt48",
+    "person": "Nepali Times",
+    "page": 4,
+    "class": "translation source",
+    "observation": "The paper identifies these passages as its selected translations from the inquiry.",
+    "words": 11,
+    "digest": "377b11cd416ebf96e553e99dcab7e017a796a4e2a213080201496849b5b3e672"
+  }
+]

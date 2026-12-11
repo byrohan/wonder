@@ -1,0 +1,28 @@
+{
+  "nt48": {
+    "title": "Nepali Times, no. 48",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_048.pdf",
+    "format": "pdf",
+    "issued": "2001-06-22/2001-06-28",
+    "sha256": "0ea480223344ac4083f41a81b6764a0d6d5439771424518342590eaaa24ac891"
+  },
+  "nt47": {
+    "title": "Nepali Times, no. 47",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_047.pdf",
+    "format": "pdf",
+    "issued": "2001-06-15/2001-06-21",
+    "sha256": "cfc4911cc3fd7e852708487b440819694a8c0a62642a221688a55d9d3c3c865a"
+  },
+  "cnn": {
+    "title": "CNN Live Today, rush transcript, 14:22 ET",
+    "url": "https://transcripts.cnn.com/show/lt/date/2001-06-07/segment/15",
+    "format": "html",
+    "issued": "2001-06-07"
+  },
+  "abc": {
+    "title": "Australian Broadcasting Corporation, AM, Jonathan Harley",
+    "url": "https://www.abc.net.au/am/archive/articles/2001/06/08/s309965.htm",
+    "format": "html",
+    "issued": "2001-06-08"
+  }
+}
