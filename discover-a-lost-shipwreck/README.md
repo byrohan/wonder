@@ -92,3 +92,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Cross-year repeats](REPEATS.md) checks a 17-year repeat in two surveys and tests positional recurrence across the first 75 surveys.
 
 [Ranking experiments](RANKING.md) test tree ensembles and two-sided relief profiles at a fixed budget of ten reviews per survey.
+
+[Nearby 1945 contact](CONTACT.md) compares a historical position and orientation with 76 later hydrographic fixes and measures two renderings of the site.
