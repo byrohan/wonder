@@ -179,3 +179,14 @@ modules from the Chevalley generators and the paper's coproduct alone, forms
 `ht(omega-lambda)` vanish exactly and the top one does not, in all 8 parameter
 choices (equal, resonant and generic spectral parameters; off-diagonal Jordan
 parts are present). **The theorem holds in every case tested; no counterexample.**
+
+## Attempt to falsify the main theorem: Baxter polynomiality (`theorem_59_attack.py`)
+
+    python3 theorem_59_attack.py        # sympy, exact rationals, ~1 s
+
+Evaluates the paper's operator formula for the twisted transfer matrix of
+`R^+_{1,1}` on chains of 1 to 4 two-dimensional sites (exact rational q, c_i, v).
+On every weight space `f(z)^-1 t_V(z,u)` is a polynomial in z of degree exactly
+`ht`, and on the one-magnon spaces the roots of `det(B_0 + B_1 w)` are exactly
+the solutions of the Bethe equation (5.24) with N sites.
+**Theorem 5.9 / 5.11 hold in all 8 cases; no counterexample.**
