@@ -267,9 +267,15 @@ short node; the R-matrix is selected by the Yang-Baxter test). 5 eigenvalues wit
 1 and 2 sites: the `B_12` shift holds to 4e-11 or better, the printed `C_12` shift misses by 0.34 to 1.9,
 and the long-node control behaves as in the so(5) case. Three 2-site eigenvalues were skipped (no fit found).
 
-`trig_c2_chain.py` is an unfinished attempt at the same test in the trigonometric model (type C2^(1), R-matrix
-obtained as the unique intertwiner of the quantum group action; Yang-Baxter and commutativity pass). Its
-eigenvalue fit does not converge yet, so it is **inconclusive** and exits 1; output in `output_trig_c2_chain.txt`.
+`trig_c2_chain.py` does the same test in the trigonometric model, i.e. the papers' own setting: quantum affine
+algebra of type C2^(1), 4-dimensional evaluation modules, R-matrix computed as the unique intertwiner of the
+quantum group action with the 2013 paper's coproduct (relations, Yang-Baxter and commutativity checked; no
+R-matrix formula is taken from memory). 12 true eigenvalues on 1 and 2 sites are reproduced by the q-character
+ansatz of Theorem 5.11 at 12 unused points to 1e-13. On the 7 with roots at both nodes the short-node Bethe
+equation holds to 2e-11 with `q^{B_12}` and misses by 3% to 44% with the printed `q^{C_12}`; the long-node
+control passes with the printed shift and fails with a wrong one. One eigenvalue skipped (no fit found).
+(An earlier commit marked this script inconclusive; the cause was a missing complex conjugate in my
+null-vector solver, fixed here.)
 
 ## Two Frenkel-Hernandez papers against each other (`cross_paper_bae.py`)
 

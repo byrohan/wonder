@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""STATUS: INCONCLUSIVE.  The model part works (relations, unique intertwiner, Yang-Baxter, commuting transfer
-matrices), but the eigenvalue ansatz below does not fit any eigenvalue yet (the script exits 1 with "no fit found").
-On one site the diagonal entries are Moebius functions with zeros/poles at z = 1, q^-2, q^-4, q^-6, but they do not
-match my guess for the vacuum factors of the 2nd and 4th terms.  Nothing can be concluded from this file about (5.23).
-
-The trigonometric model itself (not its rational limit): quantum affine algebra of type C2^(1) = B2 in the
+"""The trigonometric model itself (not its rational limit): quantum affine algebra of type C2^(1) = B2 in the
 paper's labelling (node 1 long, node 2 short), auxiliary and quantum spaces the 4-dimensional evaluation module.
 
 Nothing is taken from memory:
@@ -52,7 +47,8 @@ def Rm(z1, z2):
             rows.append(np.kron(np.eye(N * N), d.T) - np.kron(dop, np.eye(N * N)))
     M = np.vstack(rows); u, s, vt = np.linalg.svd(M)
     assert s[-1] < 1e-9 * s[0] and s[-2] > 1e-6 * s[0], "intertwiner must be unique"
-    R = vt[-1].reshape(N * N, N * N)
+    R = vt[-1].conj().reshape(N * N, N * N)     # null vector of M is the conjugate of the last row of V^H (matters for complex z)
+    assert np.abs(M @ R.reshape(-1)).max() < 1e-9 * s[0]
     return (R / R[0, 0]).reshape(N, N, N, N)                    # [a,i,b,j]
 
 

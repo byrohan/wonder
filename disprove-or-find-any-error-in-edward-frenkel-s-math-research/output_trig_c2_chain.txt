@@ -1,16 +1,17 @@
 [e_i, f_j] relations on V(z): True
 unique intertwiner found; Yang-Baxter equation: True
 L=1: transfer matrices commute: True
-   L=1 (m1,m2)=(0,1): no fit found (skipped)
-   L=1 (m1,m2)=(1,1): no fit found (skipped)
-   L=1 (m1,m2)=(1,2): no fit found (skipped)
+   scan on the first sector fixes p = q^1, sigma = 1
+   L=1 (m1,m2)=(0,1): ansatz = true eigenvalue at 12 unused points (err 1.0e-13)
+   L=1 (m1,m2)=(1,1): ansatz = true eigenvalue at 12 unused points (err 3.3e-15) ; short node: q^{B_12} 2.0e-14 , printed q^{C_12} 3.1e-01 ; long-node control: printed 2.2e-14 , wrong 5.5e-01
+   L=1 (m1,m2)=(1,2): ansatz = true eigenvalue at 12 unused points (err 5.0e-14) ; short node: q^{B_12} 2.4e-12 , printed q^{C_12} 4.4e-01 ; long-node control: printed 2.1e-12 , wrong 6.6e-01
 L=2: transfer matrices commute: True
-   L=2 (m1,m2)=(0,1): no fit found (skipped)
-   L=2 (m1,m2)=(0,1): no fit found (skipped)
-   L=2 (m1,m2)=(1,1): no fit found (skipped)
-   L=2 (m1,m2)=(1,1): no fit found (skipped)
+   L=2 (m1,m2)=(0,1): ansatz = true eigenvalue at 12 unused points (err 3.2e-14)
+   L=2 (m1,m2)=(0,1): ansatz = true eigenvalue at 12 unused points (err 1.5e-14)
+   L=2 (m1,m2)=(1,1): ansatz = true eigenvalue at 12 unused points (err 1.7e-14) ; short node: q^{B_12} 8.8e-14 , printed q^{C_12} 3.1e-01 ; long-node control: printed 6.0e-15 , wrong 5.5e-01
+   L=2 (m1,m2)=(1,1): ansatz = true eigenvalue at 12 unused points (err 8.4e-15) ; short node: q^{B_12} 1.6e-14 , printed q^{C_12} 3.1e-01 ; long-node control: printed 2.2e-14 , wrong 5.5e-01
    L=2 (m1,m2)=(1,2): no fit found (skipped)
-   L=2 (m1,m2)=(1,2): no fit found (skipped)
-   L=2 (m1,m2)=(1,2): no fit found (skipped)
-   L=2 (m1,m2)=(1,2): no fit found (skipped)
-eigenvalues with roots of both kinds: 0 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: False
+   L=2 (m1,m2)=(1,2): ansatz = true eigenvalue at 12 unused points (err 5.8e-14) ; short node: q^{B_12} 3.6e-14 , printed q^{C_12} 3.2e-01 ; long-node control: printed 3.3e-14 , wrong 6.5e-01
+   L=2 (m1,m2)=(1,2): ansatz = true eigenvalue at 12 unused points (err 5.7e-14) ; short node: q^{B_12} 1.5e-11 , printed q^{C_12} 7.9e-02 ; long-node control: printed 4.6e-12 , wrong 6.5e-01
+   L=2 (m1,m2)=(1,2): ansatz = true eigenvalue at 12 unused points (err 6.7e-15) ; short node: q^{B_12} 4.3e-14 , printed q^{C_12} 2.9e-02 ; long-node control: printed 2.5e-14 , wrong 6.4e-01
+eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
