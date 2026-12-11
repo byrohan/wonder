@@ -7,6 +7,13 @@ version formatted for submission to Research Notes of the AAS (LaTeX, one figure
 about 1,300 words) is in [submission/](submission/alcor_companion_note.tex); it has not
 been compiled here, and it has not been submitted or reviewed.
 
+![One-page summary: where the companion is, an illustration of it, and the measurements](figures/alcor_c_discovery_plate.png)
+
+*A one-page summary for sharing, drawn by `src/discovery_plate.py`. Panels A and C to F
+show measurements and published models. Panel B is an illustration: its colour is
+computed from the Gaia spectra of 12 known L2 dwarfs and its size from the BHAC15
+models, but the cloud bands are assumed, because nothing has resolved the surface.*
+
 ## Result in one paragraph
 
 Gaia DR4 source **1565090038328509696** is a faint (G = 19.1), extremely red point
@@ -394,6 +401,10 @@ python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matp
 
 ```bash
 ./.venv/bin/python src/xp_spectrum.py && ./.venv/bin/python src/mass_model_check.py && ./.venv/bin/python src/bound_orbit_check.py && ./.venv/bin/python src/note_figure.py
+```
+
+```bash
+./.venv/bin/python src/discovery_plate.py
 ```
 
 Inputs that have to be fetched by hand first (all into the git-ignored `data/`):
