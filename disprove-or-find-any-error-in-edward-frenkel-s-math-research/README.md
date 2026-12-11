@@ -280,6 +280,11 @@ the roots exactly at the nodes with a long neighbour. So the later paper has the
 the claimed equivalence fails as printed for every non-simply-laced type.
 Not verified: that the journal's (5.8) is the arXiv's (5.23) character for character.
 
+`sign_remark.py` tests the 2016 paper's side remark that "an overall minus sign is missing" in the 2013
+formula: on the explicit eigenvalues of Section 5.7 (N <= 4, up to 3 roots, 40 digits) the 2013 sl2 equations
+(5.24) hold with the printed sign and fail with an extra minus sign. The -1 of the 2016 form is exactly the
+s = k factor that the 2013 form leaves out. Caveat: checked against arXiv v4, not the journal's (5.8).
+
 ## The same formula in Frenkel-Reshetikhin 1998 (`fr_bae_general.py`)
 
     python3 fr_bae_general.py           # sympy, ~15 s

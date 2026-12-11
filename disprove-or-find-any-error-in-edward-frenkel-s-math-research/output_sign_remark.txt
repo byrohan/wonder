@@ -1,0 +1,11 @@
+N=1 j=1: 1 roots ; (5.24) as printed: |LHS/RHS - 1| = 2.30e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=2 j=1: 1 roots ; (5.24) as printed: |LHS/RHS - 1| = 3.44e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=2 j=2: 2 roots ; (5.24) as printed: |LHS/RHS - 1| = 6.89e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=3 j=1: 1 roots ; (5.24) as printed: |LHS/RHS - 1| = 0 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=3 j=2: 2 roots ; (5.24) as printed: |LHS/RHS - 1| = 1.58e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=3 j=3: 3 roots ; (5.24) as printed: |LHS/RHS - 1| = 3.19e-40 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=4 j=1: 1 roots ; (5.24) as printed: |LHS/RHS - 1| = 0 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=4 j=2: 2 roots ; (5.24) as printed: |LHS/RHS - 1| = 2.32e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+N=4 j=3: 3 roots ; (5.24) as printed: |LHS/RHS - 1| = 1.96e-41 ; with an extra overall minus sign: |LHS/RHS + 1| = 2.00
+Q(w q^2)/Q(w q^-2) with the s = k factor  =  (-q^2) * prod_{s != k} q^4 (w - w_s/q^2)/(w - w_s q^2): True
+(5.24) holds with the printed sign on all cases and fails with an extra minus sign: True
