@@ -1,0 +1,59 @@
+"""Reproducible geocentric ecliptic longitudes for Gregorian calendar dates in TT."""
+
+from datetime import date
+from hashlib import sha256
+from pathlib import Path
+
+import numpy as np
+
+NAMES = ('Sun', 'Moon', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn')
+KERNEL_SHA256 = 'c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2'
+
+
+def noon_jd(year):
+    return date(year, 1, 1).toordinal() + 1721425
+
+
+def moshier(jds):
+    import swisseph as swe
+
+    ids = (swe.SUN, swe.MOON, swe.MERCURY, swe.VENUS, swe.MARS, swe.JUPITER, swe.SATURN)
+    longitude = np.empty((len(jds), len(ids)))
+    for row, jd in enumerate(jds):
+        for col, body in enumerate(ids):
+            position, flags = swe.calc(float(jd), body, swe.FLG_MOSEPH)
+            if flags & swe.FLG_MOSEPH == 0:
+                raise ValueError(f'Ephemeris flag {flags} for body {body} at {jd}.')
+            longitude[row, col] = position[0]
+    return longitude
+
+
+class JplSky:
+    def __init__(self, kernel):
+        from skyfield.api import load, load_file
+
+        path = Path(kernel)
+        with path.open('rb') as stream:
+            digest = sha256()
+            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(chunk)
+        if digest.hexdigest() != KERNEL_SHA256:
+            raise ValueError('Expected the published DE440s kernel. See the download command.')
+        self.eph = load_file(str(path))
+        self.ts = load.timescale(builtin=True)
+        self.bodies = ['sun', 'moon', 'mercury', 'venus', 'mars barycenter',
+                       'jupiter barycenter', 'saturn barycenter']
+
+    def positions(self, jds):
+        from skyfield.framelib import ecliptic_frame
+
+        positions = np.empty((len(jds), len(self.bodies)))
+        # Bound working-set size during the apparent-coordinate transformation.
+        for i in range(0, len(jds), 256):
+            time = self.ts.tt_jd(jds[i:i + 256])
+            earth = self.eph['earth'].at(time)
+            for b, name in enumerate(self.bodies):
+                apparent = earth.observe(self.eph[name]).apparent()
+                _, lon, _ = apparent.frame_latlon(ecliptic_frame)
+                positions[i:i + len(jds[i:i + 256]), b] = lon.degrees
+        return positions

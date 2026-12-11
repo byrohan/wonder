@@ -1,0 +1,2 @@
+numpy==2.5.5
+pyswisseph==2.10.3.2

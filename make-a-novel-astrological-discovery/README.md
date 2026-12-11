@@ -29,3 +29,38 @@ python3 geometry.py
 The program fixes one point at zero, tries every pair of integer longitudes for the two others (360² possibilities), measures all shorter angles directly and checks the element labels in each of 30 open one-degree origin intervals. Every boundary for these integer shapes is at an integer origin, so this integration is exact for each shape. The discrete baseline differs from the continuous baseline because an inclusive integer grid puts positive mass exactly at the orb. A radius-k hexagon shell has 6k lattice points in either orientation for k > 0. The code separately checks the closed-form count and mixed-origin sum.
 
 Grand trines and out-of-sign cases are familiar. The contribution here is the derivation, verification and reproducible measurement of their boundary exposure. Priority for this mathematical observation is unestablished. Existing empirical work includes [Natal Junction's census](https://www.nataljunction.com/birth-chart/patterns/grand-trine) and [Numyra's aspect-pattern study](https://mynumyra.com/blog/astrology-aspect-patterns/). Their body sets, counting units and date samples matter when comparing rates.
+
+## Daily-noon census, 1900–2099
+
+We counted every unordered triple among Sun, Moon, Mercury, Venus, Mars, Jupiter and Saturn at 12:00 Terrestrial Time on each Gregorian date (73,049 epochs, 35 triples per epoch). A body can enter several triples in one chart. A slow alignment can qualify on consecutive dates. The percentages below weight each qualifying triple and epoch once. They describe this ephemeris grid, and successive observations are correlated.
+
+| Years | Orb | Qualifying triple-times | Mixed | Mixed fraction | Mean over grid origins | Charts with ≥1 grand trine |
+|---|---:|---:|---:|---:|---:|---:|
+| 1900–1999 | 1° | 19 | 0 | 0.00% | 2.61% | 18 |
+| | 3° | 254 | 11 | 4.33% | 6.95% | 236 |
+| | **6°** | **937** | **130** | **13.87%** | **13.18%** | **810** |
+| | 8° | 1,713 | 317 | 18.51% | 17.88% | 1,401 |
+| 2000–2099 | 1° | 28 | 0 | 0.00% | 2.06% | 26 |
+| | 3° | 248 | 6 | 2.42% | 6.45% | 236 |
+| | **6°** | **1,026** | **87** | **8.48%** | **13.38%** | **875** |
+| | 8° | 1,850 | 247 | 13.35% | 17.92% | 1,503 |
+
+“Mean over grid origins” preserves each observed triangle's shape and averages M/30 across qualifying triple-times. At 6° both centuries give a shape-conditioned mean close to the 13⅓% uniform-longitude baseline, even though the fraction at the fixed tropical origin differs. This compares centuries selected in advance. No random-sample significance test was used.
+
+Install the pinned dependencies in a virtual environment. We used Python 3.13. One command reproduces the Moshier census.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python census.py
+```
+
+For the second calculation, fetch JPL's 31 MB DE440s kernel. The program verifies SHA-256 before use. This independently recomputes coordinates and identifies triangles via sorted cyclic gaps. Across all 2,556,715 triple-times at each orb, the two ephemerides agreed on every grand-trine and mixed-grand-trine membership. The largest longitude difference was 3.38 arcseconds (Moon). JPL positions for Mars, Jupiter and Saturn use their system barycenters. Full counts, epoch denominators and coordinate discrepancies are in [census-reference.json](census-reference.json).
+
+```sh
+.venv/bin/python -m pip install -r requirements-jpl.txt
+curl -fL https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp -o de440s.bsp
+.venv/bin/python census.py --jpl de440s.bsp
+```
+
+Sources for the apparent geocentric ecliptic longitudes of date are [Swiss Ephemeris 2](https://www.astro.com/swisseph/swephprg.htm), [JPL's planetary kernels](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/) and [Skyfield's reference frames](https://rhodesmill.org/skyfield/api-framelib.html).

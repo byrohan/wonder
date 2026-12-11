@@ -1,0 +1,152 @@
+[
+  {
+    "first_year": 1900,
+    "last_year": 1999,
+    "rows": [
+      {
+        "triples": 19,
+        "mixed": 0,
+        "jpl_triples": 19,
+        "jpl_mixed": 0,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 1,
+        "charts": 36524,
+        "charts_with_trine": 18,
+        "charts_with_mixed": 0,
+        "mixed_fraction": 0.0,
+        "rotation_mean_fraction": 0.02609767419646158,
+        "iid_baseline": 0.022222222222222223
+      },
+      {
+        "triples": 254,
+        "mixed": 11,
+        "jpl_triples": 254,
+        "jpl_mixed": 11,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 3,
+        "charts": 36524,
+        "charts_with_trine": 236,
+        "charts_with_mixed": 11,
+        "mixed_fraction": 0.04330708661417323,
+        "rotation_mean_fraction": 0.0694922747040558,
+        "iid_baseline": 0.06666666666666667
+      },
+      {
+        "triples": 937,
+        "mixed": 130,
+        "jpl_triples": 937,
+        "jpl_mixed": 130,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 6,
+        "charts": 36524,
+        "charts_with_trine": 810,
+        "charts_with_mixed": 118,
+        "mixed_fraction": 0.13874066168623267,
+        "rotation_mean_fraction": 0.1317521070399431,
+        "iid_baseline": 0.13333333333333333
+      },
+      {
+        "triples": 1713,
+        "mixed": 317,
+        "jpl_triples": 1713,
+        "jpl_mixed": 317,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 8,
+        "charts": 36524,
+        "charts_with_trine": 1401,
+        "charts_with_mixed": 276,
+        "mixed_fraction": 0.18505545826036193,
+        "rotation_mean_fraction": 0.17875021918704165,
+        "iid_baseline": 0.17777777777777778
+      }
+    ],
+    "max_difference_arcsec_by_body": {
+      "Sun": 0.09364437637486844,
+      "Moon": 2.9958441586813933,
+      "Mercury": 0.6888422366273517,
+      "Venus": 0.5634765593640623,
+      "Mars": 1.523269400740901,
+      "Jupiter": 0.7933533267646453,
+      "Saturn": 0.5488986238333382
+    }
+  },
+  {
+    "first_year": 2000,
+    "last_year": 2099,
+    "rows": [
+      {
+        "triples": 28,
+        "mixed": 0,
+        "jpl_triples": 28,
+        "jpl_mixed": 0,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 1,
+        "charts": 36525,
+        "charts_with_trine": 26,
+        "charts_with_mixed": 0,
+        "mixed_fraction": 0.0,
+        "rotation_mean_fraction": 0.020610027307363832,
+        "iid_baseline": 0.022222222222222223
+      },
+      {
+        "triples": 248,
+        "mixed": 6,
+        "jpl_triples": 248,
+        "jpl_mixed": 6,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 3,
+        "charts": 36525,
+        "charts_with_trine": 236,
+        "charts_with_mixed": 6,
+        "mixed_fraction": 0.024193548387096774,
+        "rotation_mean_fraction": 0.0645455186046098,
+        "iid_baseline": 0.06666666666666667
+      },
+      {
+        "triples": 1026,
+        "mixed": 87,
+        "jpl_triples": 1026,
+        "jpl_mixed": 87,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 6,
+        "charts": 36525,
+        "charts_with_trine": 875,
+        "charts_with_mixed": 83,
+        "mixed_fraction": 0.0847953216374269,
+        "rotation_mean_fraction": 0.13383637527637046,
+        "iid_baseline": 0.13333333333333333
+      },
+      {
+        "triples": 1850,
+        "mixed": 247,
+        "jpl_triples": 1850,
+        "jpl_mixed": 247,
+        "membership_disagreements": 0,
+        "mixed_membership_disagreements": 0,
+        "orb": 8,
+        "charts": 36525,
+        "charts_with_trine": 1503,
+        "charts_with_mixed": 223,
+        "mixed_fraction": 0.1335135135135135,
+        "rotation_mean_fraction": 0.1791574251226426,
+        "iid_baseline": 0.17777777777777778
+      }
+    ],
+    "max_difference_arcsec_by_body": {
+      "Sun": 0.10517827745388786,
+      "Moon": 3.376353517614916,
+      "Mercury": 0.28546798102979665,
+      "Venus": 0.45844027505381746,
+      "Mars": 0.9931809915542544,
+      "Jupiter": 1.27605253933325,
+      "Saturn": 0.7692220709486719
+    }
+  }
+]

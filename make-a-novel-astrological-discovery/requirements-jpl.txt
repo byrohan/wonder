@@ -1,0 +1,4 @@
+-r requirements.txt
+skyfield==1.55
+jplephem==2.24
+sgp4==2.27
