@@ -66,3 +66,5 @@ curl -fL https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.b
 Sources for the apparent geocentric ecliptic longitudes of date are [Swiss Ephemeris 2](https://www.astro.com/swisseph/swephprg.htm), [JPL's planetary kernels](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/) and [Skyfield's reference frames](https://rhodesmill.org/skyfield/api-framelib.html).
 
 The [five-minute census and episode analysis](CADENCE.md) checks every daily sampling phase, compares individual memberships across ephemerides and integrates a common rotation of the sign grid.
+
+A [fixed-pair calculation](PAIR-COMPLETION.md) finds that the chance of completing a mixed grand trine is constant across the starting pair's orb under uniform orientation. The same result separates pair and three-body contributions to the observed counts.
