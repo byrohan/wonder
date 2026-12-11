@@ -38,6 +38,12 @@ Nepali Times reporter Alok Tumbahangphey described a local web report of one dea
 
 The record to look for is the State Department Executive Secretariat **Operation Center Watch Log**, RG 59, former disposition authority **NC1-059-81-06, item 5**. The original schedule describes a daily, chronological log and marks it permanent. The NARA crosswalk preserves its series name and old item number. June 1 at about 22:00 Kathmandu was about **12:15 p.m. EDT, 16:15 UTC**. Examine the Washington log for June 1 from around midday onward, with the adjacent day for carryover or filing conventions. Search both *Kathmandu* and *Katmandu*. An entry could test when Washington was notified, how certain the attribution was, and what source the caller cited. This study located the records schedule. The actual 2001 entry, its wording and its present availability remain unverified. [NARA original schedule, item 5 on p. 3](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-state/rg-0059/nc1-059-81-06_sf115.pdf#page=3) · [NARA crosswalk, p. 8](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-state/rg-0059/daa-0059-2020-0020_sf115.pdf#page=8)
 
+## How one survivor described different events
+
+Ketaki Chester’s June 2001 inquiry excerpt identifies Dipendra and describes her stepping forward and seeing the wounded king falling. She described hearing what followed outside and expressed uncertainty about the queen. The short excerpt had therefore been coded as recognition plus injury or sound in the twelve-account study. [Nepali Times no. 48, p. 5](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_048.pdf#page=5)
+
+In a film transcript printed in 2002, Chester explicitly said she watched Dipendra kill Princess Sharada. In the same transcript, Chester described the later events outside through what she heard. Her 2011 account, as told to Kunda Dixit, includes her own recollection of the king being shot. When reconstructing the subsequent deaths outside, she used language of inference and attributed a reported remark of the queen to someone else. These differences matter when citing this witness about a specified victim. The three publications preserve different selections of one survivor’s account. [2002 film transcript, printed pp. 8–9, PDF p. 5](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_096.pdf#page=5) · [2011 account, pp. 12–13](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_555.pdf#page=12)
+
 ## Reproduce the locator checks
 
 From this directory, with Python 3.11+ and curl installed, run
@@ -50,6 +56,7 @@ python3 -m venv .venv
 .venv/bin/python audit.py before_inquiry
 .venv/bin/python audit.py holdings
 .venv/bin/python audit.py diplomatic_lead
+.venv/bin/python audit.py chester
 .venv/bin/python report_times.py
 .venv/bin/python compare_editions.py --sensitivity
 ```

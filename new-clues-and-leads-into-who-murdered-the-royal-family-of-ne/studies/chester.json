@@ -1,0 +1,102 @@
+[
+  {
+    "id": "K1",
+    "source": "nt48",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "identified person",
+    "observation": "The early excerpt says she recognized Dipendra as he entered.",
+    "words": 10,
+    "digest": "d6c2a95a59a498a83748b8a0abfec32ebd692def7a72f804abc31beafa33202e"
+  },
+  {
+    "id": "K2",
+    "source": "nt48",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "observed aftermath",
+    "observation": "She described approaching and seeing the injured king falling.",
+    "words": 11,
+    "digest": "0082a0fef9373df2b024ecca525cf5ff31c450acaa05f7c8b5770fae756f1423"
+  },
+  {
+    "id": "K3",
+    "source": "nt48",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "expressed uncertainty",
+    "observation": "She reported an inference about the queen after hearing sounds outside.",
+    "words": 6,
+    "digest": "657975350cca12b28d6b78d67e867504fee5439c1088d0dd14df8c304c206f96"
+  },
+  {
+    "id": "K4",
+    "source": "nt96",
+    "person": "Nepali Times",
+    "page": 5,
+    "class": "editorial provenance",
+    "observation": "The double-page spread describes itself as an abridged film transcript.",
+    "words": 10,
+    "digest": "3da7856f9083f05a580f63d2e5dec2d6707e8ea3cd0e98c6b0e927c38c3c8cf3"
+  },
+  {
+    "id": "K5",
+    "source": "nt96",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "explicit eyewitness attribution",
+    "observation": "In the film transcript she explicitly describes watching Dipendra kill Princess Sharada.",
+    "words": 6,
+    "digest": "a31c023e4ea9cd9d09f764a27047de91d6e6a8ab74b8c18a1dfe2baf534a58ac"
+  },
+  {
+    "id": "K6",
+    "source": "nt96",
+    "person": "Ketaki Chester",
+    "page": 5,
+    "class": "heard outside",
+    "observation": "For the subsequent events outside, she reports sounds.",
+    "words": 5,
+    "digest": "f0ffb2745dba1a6609f4617426cc0d52ce5062436472cb4fcb276e964ce3c801"
+  },
+  {
+    "id": "K7",
+    "source": "nt555",
+    "person": "Ketaki Chester",
+    "page": 12,
+    "class": "later recollection",
+    "observation": "She narrates the king being struck after Dipendra fired.",
+    "words": 7,
+    "digest": "ceb4d1329cb25d57aa11984d64c849ddb48eaa344322716ee73884389a2acd02"
+  },
+  {
+    "id": "K8",
+    "source": "nt555",
+    "person": "Ketaki Chester",
+    "page": 12,
+    "class": "inferred event",
+    "observation": "Her 2011 reconstruction uses a modal expression for what Dipendra saw outside.",
+    "words": 6,
+    "digest": "8fc86f533423c7d78b70e30f8b84446c7644722a3a2bfcfedb99433b32b9ece5"
+  },
+  {
+    "id": "K9",
+    "source": "nt555",
+    "person": "Ketaki Chester",
+    "page": 12,
+    "class": "relayed speech",
+    "observation": "She assigns the hearing of a remark attributed to the queen to someone else.",
+    "words": 8,
+    "digest": "71e4ed047684e078314b781389f3113425619aff1158184dfa2e3821a4b98102"
+  },
+  {
+    "id": "K10",
+    "source": "nt555",
+    "person": "Kunda Dixit",
+    "page": 13,
+    "class": "editorial provenance",
+    "observation": "The 2011 account ends with an as-told-to credit.",
+    "words": 5,
+    "digest": "35d203d2fd988c05d09e2a6525347af73fd4ddd0e52be1ce28f7d39a6b50c066"
+  }
+]

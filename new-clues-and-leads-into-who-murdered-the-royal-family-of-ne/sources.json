@@ -85,5 +85,19 @@
     "format": "pdf",
     "issued": "2020",
     "sha256": "61ff6370d8409430e66be4d4a4f93a3738b783162af59821bdd3e2f980a8e810"
+  },
+  "nt96": {
+    "title": "Nepali Times no. 96, abridged transcript of BBC documentary Murder Most Royal",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_096.pdf",
+    "format": "pdf",
+    "issued": "2002-05-31 through 2002-06-06",
+    "sha256": "3e5eac0a89608b96ef3bbc9cfa24645dc2242b00c5b1b69ca6cdc36f62aef823"
+  },
+  "nt555": {
+    "title": "Nepali Times no. 555, Ketaki Chester as told to Kunda Dixit",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_555.pdf",
+    "format": "pdf",
+    "issued": "2011-05-27 through 2011-06-02",
+    "sha256": "ce5a81e9c8b82272d4ba389642e5d21ec599fae0342323ce0f25c65eb8437f38"
   }
 }
