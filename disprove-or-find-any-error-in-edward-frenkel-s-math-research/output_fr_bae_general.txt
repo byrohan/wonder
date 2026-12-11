@@ -1,0 +1,34 @@
+type node | printed = residue condition up to a root-free factor | with B_li
+  A2   1   | True  | True 
+  A2   2   | True  | True 
+  A3   1   | True  | True 
+  A3   2   | True  | True 
+  A3   3   | True  | True 
+  D4   1   | True  | True 
+  D4   2   | True  | True 
+  D4   3   | True  | True 
+  D4   4   | True  | True 
+  B2   1   | True  | True 
+  B2   2   | False | True 
+  B3   1   | False | True 
+  B3   2   | False | True 
+  B3   3   | False | True 
+  C3   1   | True  | True 
+  C3   2   | False | True 
+  C3   3   | True  | True 
+  B4   1   | False | True 
+  B4   2   | False | True 
+  B4   3   | False | True 
+  B4   4   | False | True 
+  C4   1   | True  | True 
+  C4   2   | True  | True 
+  C4   3   | False | True 
+  C4   4   | True  | True 
+  F4   1   | False | True 
+  F4   2   | False | True 
+  F4   3   | False | True 
+  F4   4   | True  | True 
+  G2   1   | True  | True 
+  G2   2   | False | True 
+nodes where the printed Frenkel-Reshetikhin equation differs by a function of the roots: 14
+printed form fails exactly at nodes with a long neighbour, B_li form holds at every node: True

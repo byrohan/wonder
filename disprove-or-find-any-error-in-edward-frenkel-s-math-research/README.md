@@ -275,6 +275,16 @@ the roots exactly at the nodes with a long neighbour. So the later paper has the
 the claimed equivalence fails as printed for every non-simply-laced type.
 Not verified: that the journal's (5.8) is the arXiv's (5.23) character for character.
 
+## The same formula in Frenkel-Reshetikhin 1998 (`fr_bae_general.py`)
+
+    python3 fr_bae_general.py           # sympy, ~15 s
+
+math/9810055v5, Section 6.3 "General case" (TeX label `bae gen`) prints the neighbour factor
+`(w - y q^{-C_li})/(w - y q^{C_li})`. Re-deriving the residue condition from that paper's own
+`A_{i,a}` (eq. `express`) and Analytic Bethe Ansatz hypothesis (eq. `hyp`) gives `B_li` in place of `C_li`:
+the printed form differs by a function of the roots at the 14 nodes (of 31 tested) that have a long
+neighbour. So the 2013 formula (5.23) inherits the slip from the 1998 paper.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
