@@ -21,6 +21,7 @@ D = lambda *p: os.path.join(HERE, "..", *p)
 PLX, PLX_E = 40.664, 0.168                       # Gaia DR4 (mas); own epoch fit gives 40.61 +/- 0.18
 G, RP, BP = 19.105, 17.360, 20.394               # Gaia DR4
 J, H, JH_E = 13.94, 13.20, 0.15                  # this work, 2MASS Atlas images (see twomass_alcor_c.py)
+KS, KS_E = 12.79, 0.10                           # this work, mirror subtraction of Alcor's spike (twomass_mirror_photometry.py); same method gives H = 13.28
 TEFF, TEFF_E = 2011.0, 87.0                      # Gaia DR4 ap_xp.teff_espucd
 PM = (114.554, -11.606)                          # Gaia DR4 (mas/yr)
 SEP_ARCSEC = 32.83
@@ -31,8 +32,8 @@ M_SYSTEM = 2.1                                   # Alcor A (~1.8 Msun) + Alcor B
 
 DM = 5 * np.log10(1000.0 / PLX) - 5
 dist = 1000.0 / PLX
-ABS = dict(M_G=G - DM, M_RP=RP - DM, M_J=J - DM, M_H=H - DM)
-COL = dict(G_RP=G - RP, G_J=G - J, J_H=J - H)
+ABS = dict(M_G=G - DM, M_RP=RP - DM, M_J=J - DM, M_H=H - DM, M_Ks=KS - DM)
+COL = dict(G_RP=G - RP, G_J=G - J, J_H=J - H, J_Ks=J - KS)
 
 
 def ucs_sequence():
@@ -40,13 +41,13 @@ def ucs_sequence():
     num = lambda c: pd.to_numeric(d[c], errors="coerce")
     t = pd.DataFrame(dict(name=d["name"], ra=num("ra_j2000_formula"), dec=num("dec_j2000_formula"), spt=num("sptnum_formula"),
                           plx=num("plx_formula"), eplx=num("plxerr_formula"), G=num("G_Gaia"), RP=num("RP_Gaia"),
-                          J=num("J_2MASS"), H=num("H_2MASS"), unres=d["multiplesystem_unresolved_in_this_table"].astype(str),
+                          J=num("J_2MASS"), H=num("H_2MASS"), K=num("Ks_2MASS"), unres=d["multiplesystem_unresolved_in_this_table"].astype(str),
                           age=d["age_category"].astype(str)))
     near = t[np.hypot((t.ra - 201.3079) * np.cos(np.deg2rad(55.0)), t.dec - 54.9969) < 0.1]
     ok = (t.plx / t.eplx > 10) & (t.plx > 5) & ~t.unres.str.upper().str.startswith("Y")
     t = t[ok].copy(); dm = 5 * np.log10(1000 / t.plx) - 5
-    t["M_G"], t["M_J"], t["M_H"] = t.G - dm, t.J - dm, t.H - dm
-    t["G_RP"], t["G_J"], t["J_H"] = t.G - t.RP, t.G - t.J, t.J - t.H
+    t["M_G"], t["M_J"], t["M_H"], t["M_Ks"] = t.G - dm, t.J - dm, t.H - dm, t.K - dm
+    t["G_RP"], t["G_J"], t["J_H"], t["J_Ks"] = t.G - t.RP, t.G - t.J, t.J - t.H, t.J - t.K
     return t, near, len(d)
 
 
@@ -92,9 +93,14 @@ def main():
     t, near, n_ucs = ucs_sequence()
     out["ultracoolsheet"] = dict(n_rows=n_ucs, entries_within_6arcmin=near[["name", "ra", "dec", "spt"]].to_dict("records"))
     spt = {}
-    for key, val in (("M_G", ABS["M_G"]), ("M_J", ABS["M_J"]), ("M_H", ABS["M_H"]), ("G_RP", COL["G_RP"]), ("G_J", COL["G_J"])):
+    for key, val in (("M_G", ABS["M_G"]), ("M_J", ABS["M_J"]), ("M_H", ABS["M_H"]), ("M_Ks", ABS["M_Ks"]), ("G_RP", COL["G_RP"]), ("G_J", COL["G_J"])):
         spt[key], _ = spt_from(t, key, val)
     out["spt_numeric_by_indicator"] = spt
+    # near-infrared colour and Ks absolute magnitude of field dwarfs by type, for comparison with the 2MASS Ks detections
+    g = t[(t.spt >= 8) & (t.spt < 15)].dropna(subset=["J_Ks", "M_Ks"])
+    out["field_sequence_by_type"] = {("M%d" % k if k < 10 else "L%d" % (k - 10)): dict(n=int(len(v)), J_Ks_median=float(v.J_Ks.median()), J_Ks_std=float(v.J_Ks.std()),
+                                                                                         M_Ks_median=float(v.M_Ks.median()), M_Ks_std=float(v.M_Ks.std()))
+                                     for k, v in g.groupby(np.floor(g.spt).astype(int))}
     vals = np.array([spt[k] for k in ("M_G", "M_J", "M_H")]); out["spt_adopted_numeric"] = float(np.mean(vals))
     name = lambda s: ("M%.1f" % s) if s < 10 else ("L%.1f" % (s - 10)); out["spt_adopted"] = name(np.mean(vals))
     out["spt_range"] = (name(min(spt.values())), name(max(spt.values())))
@@ -104,7 +110,8 @@ def main():
     rng = np.random.default_rng(3); n = 4000
     ages = np.clip(rng.normal(AGE, AGE_E, n), 0.25, 0.9)
     draws = dict(Teff=(tm, 1, rng.normal(TEFF, TEFF_E, n)), M_J=(tm, 5, rng.normal(ABS["M_J"], JH_E, n)),
-                 M_H=(tm, 6, rng.normal(ABS["M_H"], JH_E, n)), M_G=(gaia, 5, rng.normal(ABS["M_G"], 0.05, n)))
+                 M_H=(tm, 6, rng.normal(ABS["M_H"], JH_E, n)), M_G=(gaia, 5, rng.normal(ABS["M_G"], 0.05, n)),
+                 M_Ks=(tm, 7, rng.normal(ABS["M_Ks"], KS_E, n)))
     mass = {}
     for k, (iso, col, v) in draws.items():
         m = np.array([model_mass(iso, col, vi, ai) for vi, ai in zip(v, ages)])

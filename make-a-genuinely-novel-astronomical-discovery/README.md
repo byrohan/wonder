@@ -8,7 +8,7 @@ Everything here uses free, public data and runs on a laptop.
 Gaia DR4 source **1565090038328509696** is a faint (G = 19.1), extremely red point
 source 32.8″ north of **Alcor** (80 UMa, the naked-eye companion of Mizar in the
 handle of the Big Dipper). It has the same parallax and the same proper motion as
-Alcor, and it is detected independently by 2MASS (1999), SDSS (2002), Pan-STARRS1
+Alcor, and it is detected independently by 2MASS (1999–2000), SDSS (2002), Pan-STARRS1
 (2010–2014) and the Legacy Surveys (≈2016–17). Gaia's own low-resolution spectrum
 of it, compared with 72 known dwarfs, gives spectral type **L2 ± 1**. An object
 that cool at the age of the Ursa Major group (414 ± 23 Myr) is below the
@@ -17,21 +17,26 @@ hydrogen-burning limit: three sets of evolutionary models put it at 0.05–0.06 
 (Alcor B is the known M dwarf at 1″). If its orbit is bound, as its low relative
 velocity suggests, the Mizar–Alcor system has seven members, not six.
 
+What is claimed as a discovery is the object and its association with Alcor: a
+previously unreported L dwarf at Alcor's distance, moving with it, 807 au away.
+Those rest on measurements. Its mass, and whether its orbit is bound, are
+interpretation, and the table below keeps them apart.
+
 ![Pan-STARRS1 wide view](figures/alcor_c_wide.png)
 
 ## What is established, and what is not
 
 | Claim | Status | Evidence |
 |---|---|---|
-| A real astrophysical source exists at this position | **Confirmed** | Point source in five independent surveys over 20 years: 2MASS J/H/Ks images (1999), SDSS (2002), 23 Pan-STARRS1 detections in i/z/y (2010–2014), Legacy Surveys z (≈2016–17), Gaia (2014–2020). Invisible in g and r. |
+| A real astrophysical source exists at this position | **Confirmed** | Point source in five independent surveys over 20 years: 2MASS J/H/Ks images (1999) and the 2MASS pipeline's own Ks detections on three separate nights (April 1999, May and June 2000), SDSS (2002), 23 Pan-STARRS1 detections in i/z/y (2010–2014), Legacy Surveys z (≈2016–17), Gaia (2014–2020). Invisible in g and r. |
 | It is at Alcor's distance | **Confirmed** | Gaia DR4 parallax 40.66 ± 0.17 mas; my own fit to the 596 epoch measurements gives 40.61 ± 0.18 mas (bootstrap ± 0.22), and the same value from each half of the mission and from each scan direction. Alcor: 40.59 ± 0.06 mas. |
-| It moves with Alcor | **Confirmed** | Gaia DR4: (114.55, −11.61) mas/yr. From non-Gaia data only (2MASS + SDSS + Pan-STARRS1): (115 ± 9, −15 ± 9) mas/yr; zero motion is rejected at 13σ. The 2002 SDSS position lies 0.15″ from the Gaia ephemeris. Alcor (Tycho-2, century baseline): (119.0, −18.3) mas/yr. |
+| It moves with Alcor | **Confirmed** | Gaia DR4: (114.55, −11.61) mas/yr. From non-Gaia data only (2MASS + SDSS + Pan-STARRS1): (115 ± 9, −15 ± 9) mas/yr; zero motion is rejected at 13σ (16σ if the three 2MASS pipeline positions of 1999–2000 are added). The 2002 SDSS position lies 0.15″ from the Gaia ephemeris. Alcor (Tycho-2, century baseline): (119.0, −18.3) mas/yr. |
 | The pairing is not a chance alignment | **Confirmed (statistically)** | 9 co-moving DR4 sources within 10° (four of them are the system itself) give ≈ 7 × 10⁻⁶ expected interlopers within 33″. |
-| It is an L dwarf | **Confirmed** (spectrum) | Gaia DR4 RP spectrum (640–1040 nm, S/N ≈ 18 per 4 nm) fitted with the Gaia spectra of 72 dwarfs of published optical type M6–L6: best match L2, χ² = 72 for 76 samples; type at the χ² minimum L1.8. Every template of type M9 or earlier is rejected (χ² ≥ 401). Classifying each template with the others recovers its published type with an rms of 0.65 subtype, so **L2 ± 1**. Five other wavelength windows and a stricter template cut give L1.5–L1.8, always with an L2 as best match. Photometry agrees: M_G = 17.15, M_J = 11.99, M_H = 11.25 correspond to L1–L2, and Gaia's own estimate is T_eff = 2011 ± 87 K. |
-| It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.050–0.058 M☉ (COND03) from T_eff, M_J and M_H. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
+| It is an L dwarf | **Confirmed** (spectrum) | Gaia DR4 RP spectrum (640–1040 nm, S/N ≈ 18 per 4 nm) fitted with the Gaia spectra of 72 dwarfs of published optical type M6–L6: best match L2, χ² = 72 for 76 samples; type at the χ² minimum L1.8. Every template of type M9 or earlier is rejected (χ² ≥ 401). Classifying each template with the others recovers its published type with an rms of 0.65 subtype, so **L2 ± 1**. Five other wavelength windows and a stricter template cut give L1.5–L1.8, always with an L2 as best match. Photometry agrees: M_G = 17.15, M_J = 11.99, M_H = 11.25, M_Ks = 10.84 correspond to L1–L2, and Gaia's own estimate is T_eff = 2011 ± 87 K. |
+| It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.050–0.062 M☉ (COND03) from four separate measurements: T_eff, M_J, M_H and M_Ks. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
 | It is physically associated with Alcor | **Confirmed** | Same distance, same motion, 33″ apart, chance alignment ≈ 7 × 10⁻⁶ (rows above). |
 | It is on a bound orbit | **Likely, unproven** | Tangential velocity relative to Alcor is 0.8–1.4 km/s (depending on which long-baseline proper motion of Alcor is used), below the 2.1 km/s escape velocity at the projected 807 au. There is no radial velocity, and Alcor's barycentric motion is uncertain by a few mas/yr because of Alcor B. |
-| It has not been reported before | **No prior report found by two independent searches** | Absent from every VizieR catalogue except raw survey detection lists, from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog, the UltracoolSheet, arXiv and Alcor's literature since 2009. A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
+| It has not been reported before | **No prior report in any registry or literature database searched** | Absent from every VizieR catalogue except raw survey detection lists, and from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog, the UltracoolSheet, the SIMPLE brown-dwarf database, arXiv and ADS (full text). A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
 
 ## The object
 
@@ -45,13 +50,14 @@ velocity suggests, the Mizar–Alcor system has seven members, not six.
 | RUWE, visibility periods | 1.07, 43 | Gaia DR4 |
 | G, BP, RP | 19.105, 20.39 (S/N 5), 17.36 (contaminated by Alcor) | Gaia DR4 |
 | J, H | 13.94 ± 0.15, 13.20 ± 0.15 | this work, 2MASS images |
-| Ks | ≈ 12.4, unreliable (± 0.7) | this work |
+| Ks | 12.79 ± 0.10 | this work, 2MASS image, mirror subtraction (below) |
 | i, z, y (AB) | 17.67, 16.63, 15.37, scatter 0.2–0.3 mag | Pan-STARRS1 DR2 detections |
-| M_G, M_J, M_H | 17.15, 11.99, 11.25 | |
+| M_G, M_J, M_H, M_Ks | 17.15, 11.99, 11.25, 10.84 | |
+| J − Ks | 1.15 ± 0.2 | bluer than the median field L2 (1.47, scatter 0.22); nearer L0–L1 (1.23–1.33) |
 | Spectral type | L2 ± 1 (L1.8 at the χ² minimum) | this work, Gaia DR4 RP spectrum |
 | Photometric spectral type | L1–L2 | this work |
 | T_eff | 2011 ± 87 K | Gaia DR4 `ap_xp.teff_espucd` |
-| Mass at 414 ± 23 Myr | 0.050–0.059 M☉ ≈ 52–62 M_Jup (0.044–0.068 M☉ for 300–625 Myr) | BHAC15, DUSTY00, COND03 |
+| Mass at 414 ± 23 Myr | 0.050–0.062 M☉ ≈ 52–65 M_Jup (0.044–0.071 M☉ for 300–625 Myr) | BHAC15, DUSTY00, COND03 |
 | Ursa Major group membership | 99.98 % | BANYAN Σ, in Gaia DR4 `gbms` |
 | Variability | none: G scatter 0.019 mag over 72 transits, equal to the errors | Gaia DR4 epoch photometry |
 
@@ -63,7 +69,12 @@ the first release in which its parallax and motion can be compared with Alcor's.
 
 It is 15 magnitudes fainter than Alcor in G and sits on the bright streak that
 Alcor leaves in survey images, so it is absent from the 2MASS Point Source
-Catalog and its WISE measurements are swamped by Alcor's halo (the AllWISE entry
+Catalog. The 2MASS pipeline did extract it, in Ks, on all three nights it scanned
+the field (3 April 1999, 17 May and 13 June 2000), but flagged each detection as
+diffraction-spike confusion and left it in the survey's reject table
+(`out/alcor_c_2mass_reject_table.csv`). Those three positions lie 2.2–2.4″ west of
+where the object was in 2017, as its proper motion requires, and within 0.3″ of
+the Gaia ephemeris. Its WISE measurements are swamped by Alcor's halo (the AllWISE entry
 4″ away has W1 = 10.2, two magnitudes brighter than an L dwarf at this distance
 could be, and is flagged as an artefact). The 2009–2010 adaptive-optics observations
 that found Alcor B were narrow-field images centred on Alcor.
@@ -94,6 +105,20 @@ not gravity, lithium or a radial velocity. And Gaia flags the object's
 RP photometry as contaminated by Alcor; allowing a smooth additive component in
 the fit puts it at about 10 % of the flux at 850 nm and leaves the best type at L2.
 
+### Near-infrared brightness, measured two ways
+
+In the 2MASS images the object sits exactly on Alcor's northern diffraction
+spike. I removed the spike in two independent ways: a polynomial fitted along
+each image column (`src/twomass_alcor_c.py`), and subtracting the image rotated
+180° about Alcor, scaled by one factor for the north–south asymmetry of the
+spike (`src/twomass_mirror_photometry.py`). In H they agree: 13.20 and 13.28.
+In Ks the mirror method gives 12.79 with the centroid 0.01″ from the predicted
+position; the column fit is unstable there (12.4 ± 0.7) and is not used. In J
+the mirror method fails, because the spike is 25–30 % brighter south of Alcor
+than north and one scale factor does not describe it, so J rests on the column
+fit alone and is the least certain of the three. The 2MASS pipeline's own Ks
+values (12.39–12.52) do not remove the spike and are too bright.
+
 ![Archival detections](figures/alcor_c_archival_zoom.png)
 ![2MASS 1999](figures/alcor_c_2mass.png)
 ![Colour–magnitude diagram](figures/alcor_c_cmd.png)
@@ -117,6 +142,14 @@ on 2026-12-10/11 and are scripted in `src/novelty_checks.py`
   25″ and 45″.
 - **UltracoolSheet** v2.1.0 (3,890 objects, including the 25 pc volume-limited
   sample): nearest entry is 1.8° away.
+- **SIMPLE database** of substellar objects (3,632 sources): nearest entry is
+  1.8° away; no name containing Alcor or Mizar.
+- **ADS full-text search** (`out/novelty/ads_full_text_search.md`): no paper
+  contains the Gaia source id. Since 2011 no abstract links Alcor with a
+  companion. The three 2024–2026 papers whose text mentions Alcor, Mizar and
+  "brown dwarf" together are a spectroscopic-binary paper, a review, and a
+  thesis on wide multiples that I downloaded and read: it uses Alcor only as a
+  historical example.
 - **arXiv API**: the only papers on companions of Alcor are the two 2010 papers
   on Alcor B.
 - **Gaia DR4 collaboration papers** (arXiv:2612.03434, 2612.03619, 2612.03650,
@@ -138,8 +171,20 @@ already known. It found nothing
 - Wikipedia, the Washington Double Star notes and the Multiple Star Catalog,
   which lists six components for Mizar–Alcor.
 
-It could not reach VizieR that day, and did not search ADS full text, Google
-Scholar, AAS abstracts or ATels.
+It could not reach VizieR that day and did not search ADS, which I then did
+myself (above). Google Scholar and ATels were not searched.
+
+### Why every earlier route to this object was closed
+
+This is the structural reason to expect no prior report. Before DR4 the object
+had no parallax and no proper motion in any catalogue: Gaia DR2 and DR3 give it
+a position only. It has no entry in the 2MASS Point Source Catalog (only in the
+survey's reject table, which searches do not use) and no clean WISE
+measurement, because it sits on Alcor's diffraction spike. The published
+searches for ultracool dwarfs and wide companions that I know of start from at
+least one of those: a Gaia parallax or proper motion, 2MASS, or WISE. The census above shows
+the consequence: all eight other L-type companions of bright stars had DR3
+parallaxes and were already known; this one had none and was not.
 
 ### A census that puts the claim in context
 
@@ -199,7 +244,7 @@ have not vetted them; the full table is `out/bright_star_ucd_companions.csv`.
   lithium and a 0.05 M☉ object has not, so this object sits at the lithium
   boundary of the Ursa Major group. That is a model expectation, not a measurement.
 - Clean J/H/K photometry (coronagraphic or PSF-subtracted); my 2MASS values carry
-  0.15 mag systematics and Ks is unusable.
+  0.10–0.15 mag systematics and J comes from one method only.
 
 ## How it was found
 
@@ -238,7 +283,7 @@ python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matp
 ```
 
 ```bash
-./.venv/bin/python src/fetch_alcor_images.py && ./.venv/bin/python src/twomass_alcor_c.py && ./.venv/bin/python src/plot_alcor_images.py
+./.venv/bin/python src/fetch_alcor_images.py && ./.venv/bin/python src/twomass_alcor_c.py && ./.venv/bin/python src/twomass_mirror_photometry.py && ./.venv/bin/python src/plot_alcor_images.py
 ```
 
 ```bash

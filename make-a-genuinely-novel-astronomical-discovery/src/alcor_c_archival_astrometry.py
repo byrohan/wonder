@@ -27,6 +27,23 @@ def ps1_detections():
     return d.sort_values("obsTime")
 
 
+def twomass_reject_ks():
+    """Ks-only detections in the 2MASS Survey Point Source Reject Table near the predicted position.
+
+    The object is not in the 2MASS Point Source Catalog (it sits on Alcor's diffraction spike), but the survey
+    pipeline did extract it, in Ks, on each of the three nights the field was scanned.  Rows are cached in out/.
+    """
+    import io, requests
+    path = D("out", "alcor_c_2mass_reject_table.csv")
+    if not os.path.exists(path):
+        q = "SELECT * FROM pt_src_rej WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 201.306912, 54.997006, 0.0038889)) = 1"
+        open(path, "w").write(requests.get("https://irsa.ipac.caltech.edu/TAP/sync", params={"QUERY": q, "FORMAT": "CSV"}, timeout=180).text)
+    d = pd.read_csv(path)
+    d = d[(d.rd_flg == 2) & (d.k_snr > 50)].copy()                    # Ks-only, high S/N: the three detections of the object
+    d["epoch"] = 2000.0 + (d.jdate - 2451545.0) / 365.25
+    return d.sort_values("jdate")
+
+
 def linfit(t, y, e):
     A = np.vstack([np.ones_like(t), t]).T / e[:, None]; cov = np.linalg.inv(A.T @ A); p = cov @ A.T @ (y / e)
     return p, np.sqrt(np.diag(cov))
@@ -60,8 +77,23 @@ def main():
     out["non_gaia_proper_motion"] = dict(pmra=(float(px2[1]), float(epx2[1])), pmdec=(float(py2[1]), float(epy2[1])), baseline_yr=float(T.max() - T.min()),
                                          gaia_dr4=(GAIA["pmra"], GAIA["pmdec"]))
     out["zero_motion_rejected_sigma"] = float(np.hypot(px2[1] / epx2[1], py2[1] / epy2[1]))
-    # position residuals of every archival epoch with respect to the Gaia DR4 ephemeris
     pred = lambda yr: ((yr - GAIA["epoch"]) * GAIA["pmra"], (yr - GAIA["epoch"]) * GAIA["pmdec"])
+    # 2MASS pipeline detections (reject table, Ks): three nights, used here as an independent check and a sensitivity test
+    k = twomass_reject_ks()
+    kx = (k.ra.values - GAIA["ra"]) * COSD * 3600e3; ky = (k.dec.values - GAIA["dec"]) * 3600e3; kt = k.epoch.values - 2012.0
+    kpx, kpy = pred(k.epoch.values)
+    EK = 300.0                                                         # catalogue error is ~110 mas; allow for the pull of the spike
+    T3 = np.concatenate([T, kt])
+    px3, epx3 = linfit(T3, np.concatenate([x[keep], tx, [sx], kx]), np.concatenate([ex[keep], [E2, E2], [SDSS["err_mas"]], [EK] * len(k)]))
+    py3, epy3 = linfit(T3, np.concatenate([y[keep], ty, [sy], ky]), np.concatenate([ey[keep], [E2, E2], [SDSS["err_mas"]], [EK] * len(k)]))
+    out["twomass_reject_table_ks"] = dict(
+        n_nights=int(len(k)), dates=k.xdate.tolist(), ks_mag=[float(v) for v in k.k_m], ks_err=[float(v) for v in k.k_msigcom], ks_snr=[float(v) for v in k.k_snr],
+        ks_mean=float(k.k_m.mean()), ks_scatter=float(k.k_m.std()), cc_flg=k.cc_flg.astype(str).tolist(),
+        residual_vs_gaia_ephemeris_mas=[(float(a - b), float(c - e)) for a, b, c, e in zip(kx, kpx, ky, kpy)],
+        offset_from_2017p5_position_mas=[(float(a), float(c)) for a, c in zip(kx, ky)],
+        non_gaia_proper_motion_including_these=dict(pmra=(float(px3[1]), float(epx3[1])), pmdec=(float(py3[1]), float(epy3[1])),
+                                                    zero_motion_rejected_sigma=float(np.hypot(px3[1] / epx3[1], py3[1] / epy3[1]))))
+    # position residuals of every archival epoch with respect to the Gaia DR4 ephemeris
     rx = x - pred(d.year.values)[0]; ry = y - pred(d.year.values)[1]
     out["ps1_residual_vs_gaia_ephemeris_mas"] = dict(median=(float(np.median(rx)), float(np.median(ry))), rms=(float(rx.std()), float(ry.std())))
     try:

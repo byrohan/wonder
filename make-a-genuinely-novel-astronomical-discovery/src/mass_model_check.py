@@ -8,8 +8,8 @@ import os, re, json
 import numpy as np
 
 D = lambda *p: os.path.join(os.path.dirname(__file__), "..", *p)
-OBS = dict(Mj=11.99, Mh=11.25, Teff=2011.0)
-ERR = dict(Mj=0.15, Mh=0.15, Teff=87.0)
+OBS = dict(Mj=11.99, Mh=11.25, Mk=10.84, Teff=2011.0)       # Mk from Ks = 12.79 (twomass_mirror_photometry.py)
+ERR = dict(Mj=0.15, Mh=0.15, Mk=0.10, Teff=87.0)
 AGES = (0.3, 0.414, 0.5, 0.625, 1.0)
 HBMM = 0.072
 
@@ -52,7 +52,7 @@ def mass_for(iso, age, key, value):
 if __name__ == "__main__":
     res = dict(observables=OBS, errors=ERR, hydrogen_burning_limit_msun=HBMM)
     for name, f in (("DUSTY00", "DUSTY00_models.txt"), ("COND03", "COND03_models.txt")):
-        iso = read(D("data", "ref", "dusty00", f)); key = dict(Mj="mj", Mh="mh", Teff="teff")
+        iso = read(D("data", "ref", "dusty00", f)); key = dict(Mj="mj", Mh="mh", Mk="mk", Teff="teff")
         res[name] = {}
         for age in AGES:
             row = {}

@@ -1,26 +1,26 @@
 {
- "checked_utc": "2026-12-11T07:30:53+00:00",
+ "checked_utc": "2026-12-11T08:59:07+00:00",
  "position_j2000": [
   201.306951,
   54.997003
  ],
  "vizier_all_catalogues": {
   "radius_arcsec": 6,
-  "source": "saved response of 2026-12-10 (same query, centre 201.30695 +54.99700); live query was truncated by the mirror",
+  "source": "live query",
   "n_catalogues_returned": 172,
   "tables_with_a_row": [
    {
     "catalogue": "I/355",
     "title": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
     "n_rows": 1,
-    "min_sep_arcsec": 1.847,
+    "min_sep_arcsec": 1.846,
     "survey_source_list": true
    },
    {
     "catalogue": "II/328",
     "title": "AllWISE Data Release (Cutri+ 2013)",
     "n_rows": 1,
-    "min_sep_arcsec": 3.097,
+    "min_sep_arcsec": 3.108,
     "survey_source_list": true
    },
    {
@@ -34,21 +34,21 @@
     "catalogue": "II/389",
     "title": "The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)",
     "n_rows": 1,
-    "min_sep_arcsec": 1.393,
+    "min_sep_arcsec": 1.394,
     "survey_source_list": true
    },
    {
     "catalogue": "IV/39",
     "title": "TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)",
     "n_rows": 1,
-    "min_sep_arcsec": 1.806,
+    "min_sep_arcsec": 1.805,
     "survey_source_list": true
    },
    {
     "catalogue": "V/154",
     "title": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)",
     "n_rows": 3,
-    "min_sep_arcsec": 0.387,
+    "min_sep_arcsec": 0.389,
     "survey_source_list": true
    },
    {
@@ -62,7 +62,7 @@
     "catalogue": "VII/292",
     "title": "DESI Legacy Imaging Surveys DR8 photometric redshifts (Duncan, 2022)",
     "n_rows": 1,
-    "min_sep_arcsec": 1.806,
+    "min_sep_arcsec": 1.805,
     "survey_source_list": true
    }
   ],
@@ -163,6 +163,12 @@
   "n_rows": 3890,
   "nearest_entry": "SDSS J132926.03+531733.9",
   "nearest_sep_arcmin": 108.45781292357317
+ },
+ "simple_database": {
+  "n_sources": 3632,
+  "nearest_entry": "SDSS J132926.03+531733.9",
+  "nearest_sep_arcmin": 108.45781292357317,
+  "names_matching_alcor_mizar_or_source_id": []
  },
  "arxiv": {
   "all:Alcor AND all:\"brown dwarf\"": [],

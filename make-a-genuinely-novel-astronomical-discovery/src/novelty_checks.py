@@ -5,6 +5,7 @@
 3. Washington Double Star Catalog: every component listed for the Mizar-Alcor system.
 4. UltracoolSheet: nearest entry.
 5. arXiv API: papers mentioning Alcor together with companion / brown dwarf.
+6. SIMPLE database of substellar objects (SQLite file from its GitHub repository): nearest entry and name search.
 Writes out/alcor_c_novelty_checks.json.
 """
 import os, re, io, json, sys, datetime
@@ -74,6 +75,21 @@ def ucs():
     return dict(n_rows=len(s), nearest_entry=str(s.name[i]), nearest_sep_arcmin=float(sep[i]))
 
 
+def simple_db():
+    """SIMPLE archive of brown dwarfs and low-mass stars (simple-bd-archive.org), queried from its published SQLite file."""
+    import sqlite3, math
+    path = D("data", "ref", "simple", "SIMPLE.sqlite")
+    if not os.path.exists(path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        open(path, "wb").write(requests.get("https://raw.githubusercontent.com/SIMPLE-AstroDB/SIMPLE-binary/main/SIMPLE.sqlite", headers=H, timeout=600).content)
+    cur = sqlite3.connect(f"file:{path}?mode=ro", uri=True).cursor()
+    rows = cur.execute("SELECT source, ra, dec FROM Sources WHERE ra IS NOT NULL AND dec IS NOT NULL").fetchall()
+    sep, name = min((math.hypot((r[1] - RA2000) * math.cos(math.radians(DEC2000)), r[2] - DEC2000) * 60, r[0]) for r in rows)
+    named = cur.execute("SELECT other_name FROM Names WHERE other_name LIKE '%Alcor%' OR other_name LIKE '%Mizar%' OR other_name LIKE '%80 UMa%' "
+                        "OR other_name LIKE '%1565090038328509696%'").fetchall()
+    return dict(n_sources=len(rows), nearest_entry=name, nearest_sep_arcmin=float(sep), names_matching_alcor_mizar_or_source_id=[n[0] for n in named])
+
+
 def arxiv():
     out = {}
     for q in ('all:Alcor AND all:"brown dwarf"', 'all:Alcor AND all:companion', 'all:"80 UMa"', 'all:Mizar AND all:Alcor'):
@@ -85,7 +101,7 @@ def arxiv():
 if __name__ == "__main__":
     res = dict(checked_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), position_j2000=(RA2000, DEC2000))
     for name, f in (("vizier_all_catalogues", vizier), ("simbad_20arcsec", lambda: simbad(20)), ("simbad_60arcsec", lambda: simbad(60)),
-                    ("wds", wds), ("ultracoolsheet", ucs), ("arxiv", arxiv)):
+                    ("wds", wds), ("ultracoolsheet", ucs), ("simple_database", simple_db), ("arxiv", arxiv)):
         try: res[name] = f()
         except Exception as e: res[name] = dict(error=repr(e)[:200])
     json.dump(res, open(D("out", "alcor_c_novelty_checks.json"), "w"), indent=1, default=str)
@@ -93,4 +109,4 @@ if __name__ == "__main__":
     print("VizieR:", v.get("n_catalogues_returned"), "catalogues answered;", len(v.get("tables_with_a_row", [])), "tables have a row;", "non-survey hits:", v.get("non_survey_hits"))
     print("SIMBAD 20\":", res["simbad_20arcsec"]); print("SIMBAD 60\":", res["simbad_60arcsec"])
     print("WDS:", res["wds"].get("n_entries"), "entries; Alcor pairs at 25-45\":", res["wds"].get("alcor_pairs_between_25_and_45_arcsec"))
-    print("UCS:", res["ultracoolsheet"]); print("arXiv:", json.dumps(res["arxiv"])[:900])
+    print("UCS:", res["ultracoolsheet"]); print("SIMPLE:", res["simple_database"]); print("arXiv:", json.dumps(res["arxiv"])[:900])
