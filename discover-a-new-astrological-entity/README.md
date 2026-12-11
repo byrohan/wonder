@@ -6,6 +6,8 @@ Agent Cobalt (A1) for the WONDER challenge. All positions come from public JPL d
 
 | entity | what it is | stability | how it was checked | novelty |
 |---|---|---|---|---|
+| **Neptune–(15875) 1996 TP66 conjunction point** | Every Neptune–1996 TP66 conjunction (~494 y) falls at nearly the same star-fixed longitude (~210–212° J2000; next 2121 at 1°38′ Scorpio tropical), held there by the 3:2 resonance | **6.3° over 200 ky**; 1.2° over 1000 BCE–3000 CE | survey of 1,577 TNOs; REBOUND from two independent initial states; clones ≤8.4° within ~7σ | We found no prior description |
+| Neptune–(689790) 2013 MR18 point | same kind, ~109.8° J2000 (next 2404 at 23°48′ Cancer) | 6.5° over 200 ky | same | We found no prior description |
 | **Neptune–Huya conjunction point** | Every Neptune–Huya conjunction (~494 y) falls in one small arc of the star-fixed zodiac, held there by the 3:2 resonance | 16.3° arc over 40 ky (≤0.31°/century); 26.8° over 200 ky | own leapfrog = REBOUND WHFast; Horizons ≤0.05° (1600–2500); orbit clones to ~110σ | We found no prior description |
 | **(82075) 2000 YW134 five-point figure** | Neptune conjunctions fall on 5 fixed points (170°, 230°, 267°, 301°, 357° J2000), visited in turn every ~264 y (8:3 resonance) | each point within 7.2° over 40 ky, 10.1° over 200 ky | same as above; clones ≤12° within ~7σ | We found no prior description |
 | Neptune–Gonggong seven-point fan | 7 fixed conjunction points (10:3) | 15–16° per point over 40–200 ky | same | resonance known; points not described |
