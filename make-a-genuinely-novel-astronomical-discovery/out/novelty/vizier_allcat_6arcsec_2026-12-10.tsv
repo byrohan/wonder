@@ -1,0 +1,3131 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-11T07:09:37 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-11T07:09:37	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=201.30695%2B54.99700&-c.rs=6&-out.max=3&-out.add=_r&-out.meta=	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=326	
+#  326 catalogues with potential matches were examined.
+#
+#INFO	-c=201.306950+54.997000,rs=6.	
+#Constraint -out.meta=
+
+#RESOURCE=yCat_1034
+#Name: I/34
+#Title: Second Greenwich Catalog of Stars for 1925.0 (London 1935)
+#INFO	ivoid=ivo://cds.vizier/i/34	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/34	    IVOID of underlying data collection
+#INFO	creator=Royal Greenwich Obs.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/34	    Dataset landing page
+#INFO	publication_date=2013-02-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1925_1925.000:	eq_FK4 B1925
+#Coosys	B1925:	eq_FK4 B1925
+#Table	I_34_greenw2a:
+#Name: I/34/greenw2a
+#Title: Part I. Fundamental Stars reduced with proper motion to the epoch 1925.0
+#Table	I_34_greenw2b:
+#Name: I/34/greenw2b
+#Title: Part II. Catalogue of Stars reduced without proper motions to the epoch 1925.0
+
+#RESOURCE=yCat_1045
+#Name: I/45
+#Title: Catalogue de Zimmerman (Zimmerman 1948)
+#INFO	ivoid=ivo://cds.vizier/i/45	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/45	    IVOID of underlying data collection
+#INFO	creator=Zimmerman N.V.	    First author or institution
+#INFO	cites=bibcode:1948TrPul..61....5Z	    Article or Data origin sources
+#INFO	journal=TrPu	    Journal name
+#INFO	original_date=1948	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/45	    Dataset landing page
+#INFO	publication_date=2017-10-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950:	eq_FK4 B1950
+#Table	I_45_catalog:
+#Name: I/45/catalog
+#Title: KGZ (Zimmerman) Catalogue
+
+#RESOURCE=yCat_1061
+#Name: I/61B
+#Title: AGK3 Catalogue (Dieckvoss, Heckmann 1975)
+#INFO	ivoid=ivo://cds.vizier/i/61b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/61b	    IVOID of underlying data collection
+#INFO	creator=Dieckvoss W.	    First author or institution
+#INFO	cites=1975AGK3..C......0H	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/61B	    Dataset landing page
+#INFO	publication_date=2023-11-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_61B_agk3:
+#Name: I/61B/agk3
+#Title: Catalog Data
+
+#RESOURCE=yCat_1100
+#Name: I/100A
+#Title: Results of obs with the 6-inch transit circle (Hammond+ 1927-1982)
+#INFO	ivoid=ivo://cds.vizier/i/100a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/100a	    IVOID of underlying data collection
+#INFO	creator=Hammond J. C.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/100A	    Dataset landing page
+#INFO	publication_date=2013-02-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1910:	eq_FK4 B1910
+#Table	I_100A_w10:
+#Name: I/100A/w10
+#Title: W210
+#Table	I_100A_w25:
+#Name: I/100A/w25
+#Title: W025
+#Table	I_100A_w50:
+#Name: I/100A/w50
+#Title: W150, W250, W350, W450, and W550
+
+#RESOURCE=yCat_1113
+#Name: I/113A
+#Title: General Catalogue of 33342 stars (GC) (Boss 1937)
+#INFO	ivoid=ivo://cds.vizier/i/113a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/113a	    IVOID of underlying data collection
+#INFO	creator=BOSS B.	    First author or institution
+#INFO	cites=1937GC....C......0B	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/113A	    Dataset landing page
+#INFO	publication_date=2017-12-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950_1950.000:	eq_FK4 B1950
+#Table	I_113A_catalog:
+#Name: I/113A/catalog
+#Title: The General Catalogue
+
+#RESOURCE=yCat_1131
+#Name: I/131A
+#Title: SAO Star Catalog J2000 (SAO Staff 1966; USNO, ADC 1990)
+#INFO	ivoid=ivo://cds.vizier/i/131a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/131a	    IVOID of underlying data collection
+#INFO	creator=SAO Staff	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/131A	    Dataset landing page
+#INFO	publication_date=2012-11-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_131A_sao:
+#Name: I/131A/sao
+#Title: The SAO J2000.0 catalogue
+
+#RESOURCE=yCat_1146
+#Name: I/146
+#Title: Positions and Proper Motions - North (Roeser+, 1988)
+#INFO	ivoid=ivo://cds.vizier/i/146	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/146	    IVOID of underlying data collection
+#INFO	creator=Roeser S.	    First author or institution
+#INFO	cites=bibcode:1988A&AS...74..449R	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1988	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/146	    Dataset landing page
+#INFO	publication_date=2004-06-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	I_146_ppm1:
+#Name: I/146/ppm1
+#Title: Catalogue PPM-North
+
+#RESOURCE=yCat_1171
+#Name: I/171
+#Title: Astrographic Catalog Reference Stars (ACRS) (Corbin+ 1991)
+#INFO	ivoid=ivo://cds.vizier/i/171	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/171	    IVOID of underlying data collection
+#INFO	creator=Corbin T.E.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/171	    Dataset landing page
+#INFO	publication_date=2018-01-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_171_acrs1:
+#Name: I/171/acrs1
+#Title: Part 1: more reliable stars
+
+#RESOURCE=yCat_1182
+#Name: I/182
+#Title: Fourth Preliminary Catalogue of Stars (PACP4; Lu 1992)
+#INFO	ivoid=ivo://cds.vizier/i/182	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/182	    IVOID of underlying data collection
+#INFO	creator=Lu L.	    First author or institution
+#INFO	cites=bibcode:1991PBeiO..17...59L	    Article or Data origin sources
+#INFO	journal=PBei	    Journal name
+#INFO	original_date=1991	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/182	    Dataset landing page
+#INFO	publication_date=1999-07-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_182_pacp4:
+#Name: I/182/pacp4
+#Title: Fourth Preliminary Catalogue of Stars Data
+
+#RESOURCE=yCat_1196
+#Name: I/196
+#Title: Hipparcos Input Catalogue, Version 2 (Turon+ 1993)
+#INFO	ivoid=ivo://cds.vizier/i/196	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/196	    IVOID of underlying data collection
+#INFO	creator=Turon C.	    First author or institution
+#INFO	cites=bibcode:1993BICDS..43....5T	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1993	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/196	    Dataset landing page
+#INFO	publication_date=2017-09-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_196_main:
+#Name: I/196/main
+#Title: Main Catalogue
+#Table	I_196_annex1:
+#Name: I/196/annex1
+#Title: Double and Multiple System Components
+
+#RESOURCE=yCat_1197
+#Name: I/197A
+#Title: Tycho Input Catalogue, Revised version (Egret+ 1992)
+#INFO	ivoid=ivo://cds.vizier/i/197a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/197a	    IVOID of underlying data collection
+#INFO	creator=Egret D.	    First author or institution
+#INFO	cites=bibcode:1992A&A...258..217E	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=1992	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/197A	    Dataset landing page
+#INFO	publication_date=2004-06-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_1990.000:	eq_FK5 J2000
+#Table	I_197A_tic:
+#Name: I/197A/tic
+#Title: The catalogue, zones 0/37.5deg
+
+#RESOURCE=yCat_1238
+#Name: I/238A
+#Title: Yale Trigonometric Parallaxes, Fourth Edition (van Altena+ 1995)
+#INFO	ivoid=ivo://cds.vizier/i/238a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/238a	    IVOID of underlying data collection
+#INFO	creator=Van Altena W.F.	    First author or institution
+#INFO	cites=1995GCTP..C......0V	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/238A	    Dataset landing page
+#INFO	publication_date=2021-02-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1900:	eq_FK4 B1900
+#Table	I_238A_picat:
+#Name: I/238A/picat
+#Title: The data file
+
+#RESOURCE=yCat_1239
+#Name: I/239
+#Title: The Hipparcos and Tycho Catalogues (ESA 1997)
+#INFO	ivoid=ivo://cds.vizier/i/239	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/239	    IVOID of underlying data collection
+#INFO	creator=ESA 1997	    First author or institution
+#INFO	cites=1997HIP...C......0E	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239	    Dataset landing page
+#INFO	publication_date=2021-11-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_1991.250:	ICRS
+#Coosys	H:	ICRS
+#Table	I_239_hip_main:
+#Name: I/239/hip_main
+#Title: The Hipparcos Main Catalogue
+#Table	I_239_h_dm_com:
+#Name: I/239/h_dm_com
+#Title: Double and Multiples: Component solutions -COMP
+#Table	I_239_solar_ha:
+#Name: I/239/solar_ha
+#Title: Solar System Annex: Astrometric catalogue
+#Table	I_239_solar_t:
+#Name: I/239/solar_t
+#Title: Solar System Annex: Tycho astrometry/photometry
+#Table	I_239_tyc_main:
+#Name: I/239/tyc_main
+#Title: The main part of Tycho Catalogue
+
+#RESOURCE=yCat_1243
+#Name: I/243
+#Title: The PMM USNO-A1.0 Catalogue (Monet 1997)
+#INFO	ivoid=ivo://cds.vizier/i/243	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/243	    IVOID of underlying data collection
+#INFO	creator=Monet D.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/243	    Dataset landing page
+#INFO	publication_date=2024-08-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_243_out:
+#Name: I/243/out
+#Title: * output (out of 526,280,881 stars)
+
+#RESOURCE=yCat_1246
+#Name: I/246
+#Title: The ACT Reference Catalog (Urban+ 1997)
+#INFO	ivoid=ivo://cds.vizier/i/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/246	    IVOID of underlying data collection
+#INFO	creator=Urban S.E.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/246	    Dataset landing page
+#INFO	publication_date=1998-06-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_246_act:
+#Name: I/246/act
+#Title:     Full ACT catalog, originally split into 48 files, each 30min wide
+
+#RESOURCE=yCat_1250
+#Name: I/250
+#Title: The Tycho Reference Catalogue (Hog+ 1998)
+#INFO	ivoid=ivo://cds.vizier/i/250	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/250	    IVOID of underlying data collection
+#INFO	creator=Hog E.	    First author or institution
+#INFO	cites=1998A&A.(in press)	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/250	    Dataset landing page
+#INFO	publication_date=1998-06-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_250_catalog:
+#Name: I/250/catalog
+#Title: The TRC catalogue
+
+#RESOURCE=yCat_1252
+#Name: I/252
+#Title: The USNO-A2.0 Catalogue (Monet+ 1998)
+#INFO	ivoid=ivo://cds.vizier/i/252	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/252	    IVOID of underlying data collection
+#INFO	creator=Monet D. Bird A.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/252	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_252_out:
+#Name: I/252/out
+#Title: * output (out of 526,280,881 stars)
+
+#RESOURCE=yCat_1254
+#Name: I/254
+#Title: The HST Guide Star Catalog, Version 1.2 (Lasker+ 1996)
+#INFO	ivoid=ivo://cds.vizier/i/254	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/254	    IVOID of underlying data collection
+#INFO	creator=Morrison J.E.	    First author or institution
+#INFO	cites=bibcode:2001AJ....121.1752M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/254	    Dataset landing page
+#INFO	publication_date=2025-10-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_254_out:
+#Name: I/254/out
+#Title: output (out of 25,258,765 positions)
+
+#RESOURCE=yCat_1255
+#Name: I/255
+#Title: The HST Guide Star Catalog, Version GSC-ACT (Lasker+ 1996-99)
+#INFO	ivoid=ivo://cds.vizier/i/255	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/255	    IVOID of underlying data collection
+#INFO	creator=Lasker B.M.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/255	    Dataset landing page
+#INFO	publication_date=2026-04-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_255_out:
+#Name: I/255/out
+#Title: output (out of 25,258,765 positions)
+
+#RESOURCE=yCat_1256
+#Name: I/256
+#Title: Carlsberg Meridian Catalogs (CMC, 1999)
+#INFO	ivoid=ivo://cds.vizier/i/256	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/256	    IVOID of underlying data collection
+#INFO	creator=Copenhagen University Obs.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/256	    Dataset landing page
+#INFO	publication_date=2001-09-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_256_stars:
+#Name: I/256/stars
+#Title: Star catalogue
+#Table	I_256_fk5u:
+#Name: I/256/fk5u
+#Title: Observation of FK5 stars, upper culmination
+#Table	I_256_fk5l:
+#Name: I/256/fk5l
+#Title: Observation of FK5 stars, lower culmination
+#Table	I_256_nltt:
+#Name: I/256/nltt
+#Title: Stars with {mu}>0.18"/yr (mainly NLTT)
+#Table	I_256_varpos:
+#Name: I/256/varpos
+#Title: Variable star positions
+#Table	I_256_novapos:
+#Name: I/256/novapos
+#Title: Positions of novae and supernovae
+#Table	I_256_veronc81:
+#Name: I/256/veronc81
+#Title: Reference stars within 20' of Quasars
+#Table	I_256_veronc82:
+#Name: I/256/veronc82
+#Title: Reference stars within 20' of BL Lac objects
+#Table	I_256_veronc83:
+#Name: I/256/veronc83
+#Title: Reference stars within 20' of AGNs
+
+#RESOURCE=yCat_1259
+#Name: I/259
+#Title: The Tycho-2 Catalogue (Hog+ 2000)
+#INFO	ivoid=ivo://cds.vizier/i/259	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/259	    IVOID of underlying data collection
+#INFO	creator=Hog E.	    First author or institution
+#INFO	cites=bibcode:2000A&A...355L..27H	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/259	    Dataset landing page
+#INFO	publication_date=2000-02-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_1991.250:	eq_FK5 J2000
+#Table	I_259_tyc2:
+#Name: I/259/tyc2
+#Title: *The Tycho-2 main catalogue
+#Table	I_259_suppl_1:
+#Name: I/259/suppl_1
+#Title: The Tycho-2 supplement-1
+#Table	I_259_suppl_2:
+#Name: I/259/suppl_2
+#Title: The Tycho-2 supplement-2
+
+#RESOURCE=yCat_1260
+#Name: I/260
+#Title: Visual Double Stars in Hipparcos (Dommanget+, 2000)
+#INFO	ivoid=ivo://cds.vizier/i/260	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/260	    IVOID of underlying data collection
+#INFO	creator=Dommanget J.	    First author or institution
+#INFO	cites=bibcode:2000A&A...363..991D	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/260	    Dataset landing page
+#INFO	publication_date=2000-12-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_260_ccdmhipn:
+#Name: I/260/ccdmhipn
+#Title: The Catalogue
+
+#RESOURCE=yCat_1261
+#Name: I/261
+#Title: The FON Astrographic Catalogue (FONAC) (Kislyuk+ 1999)
+#INFO	ivoid=ivo://cds.vizier/i/261	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/261	    IVOID of underlying data collection
+#INFO	creator=Kislyuk V.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/261	    Dataset landing page
+#INFO	publication_date=2000-04-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_261_fonac:
+#Name: I/261/fonac
+#Title: The FONAC Catalogue
+
+#RESOURCE=yCat_1267
+#Name: I/267
+#Title: The APM-North Catalogue (McMahon+, 2000)
+#INFO	ivoid=ivo://cds.vizier/i/267	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/267	    IVOID of underlying data collection
+#INFO	creator=McMahon R.G.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/267	    Dataset landing page
+#INFO	publication_date=2024-08-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_267_out:
+#Name: I/267/out
+#Title: Output
+
+#RESOURCE=yCat_1270
+#Name: I/270
+#Title: Catalog of Positions of IR Stellar Sources (CPIRSS) (Hindsley+ 1994)
+#INFO	ivoid=ivo://cds.vizier/i/270	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/270	    IVOID of underlying data collection
+#INFO	creator=Hindsley R.	    First author or institution
+#INFO	cites=bibcode:1994AJ....107..280H	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=1994	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/270	    Dataset landing page
+#INFO	publication_date=2001-05-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_270_cpirss01:
+#Name: I/270/cpirss01
+#Title: The CPIRSS (2001) catalog
+
+#RESOURCE=yCat_1274
+#Name: I/274
+#Title: CCDM (Catalog of Components of Double & Multiple stars (Dommanget+ 2002)
+#INFO	ivoid=ivo://cds.vizier/i/274	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/274	    IVOID of underlying data collection
+#INFO	creator=Dommanget J.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/274	    Dataset landing page
+#INFO	publication_date=2007-05-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_274_ccdm:
+#Name: I/274/ccdm
+#Title: The Catalogue of Components of Double and Multiple
+
+#RESOURCE=yCat_1275
+#Name: I/275
+#Title: The AC 2000.2 Catalogue (Urban+ 2001)
+#INFO	ivoid=ivo://cds.vizier/i/275	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/275	    IVOID of underlying data collection
+#INFO	creator=Urban S.E.	    First author or institution
+#INFO	cites=bibcode:1998AJ....115.1212U	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=1998	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/275	    Dataset landing page
+#INFO	publication_date=2017-08-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_275_ac2002:
+#Name: I/275/ac2002
+#Title: Combined table from original tables
+
+#RESOURCE=yCat_1276
+#Name: I/276
+#Title: Tycho Double Star Catalogue (TDSC) (Fabricius+ 2002)
+#INFO	ivoid=ivo://cds.vizier/i/276	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/276	    IVOID of underlying data collection
+#INFO	creator=Fabricius C.	    First author or institution
+#INFO	cites=bibcode:2002A&A...384..180F	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2002	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/276	    Dataset landing page
+#INFO	publication_date=2013-04-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_276_catalog:
+#Name: I/276/catalog
+#Title: *Main TDSC catalogue
+#Table	I_276_supplem:
+#Name: I/276/supplem
+#Title: *TDSC supplement
+
+#RESOURCE=yCat_1280
+#Name: I/280B
+#Title: All-sky Compiled Catalogue of 2.5 million stars (Kharchenko+ 2009)
+#INFO	ivoid=ivo://cds.vizier/i/280b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/280b	    IVOID of underlying data collection
+#INFO	creator=Kharchenko N.V.	    First author or institution
+#INFO	cites=bibcode:2001KFNT...17e.409K	    Article or Data origin sources
+#INFO	journal=KFNT	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/280B	    Dataset landing page
+#INFO	publication_date=2018-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_280B_ascc:
+#Name: I/280B/ascc
+#Title: ASCC-2.5 V3: All-sky Compiled Catalogue of 2.5 million stars, 3rd version
+
+#RESOURCE=yCat_1284
+#Name: I/284
+#Title: The USNO-B1.0 Catalog (Monet+ 2003)
+#INFO	ivoid=ivo://cds.vizier/i/284	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/284	    IVOID of underlying data collection
+#INFO	creator=Monet D.G.	    First author or institution
+#INFO	cites=bibcode:2003AJ....125..984M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/284	    Dataset landing page
+#INFO	publication_date=2024-08-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_284_out:
+#Name: I/284/out
+#Title: data (around 0+0)
+
+#RESOURCE=yCat_1294
+#Name: I/294A
+#Title: The UCAC2 Bright Star Supplement (Urban+, 2006)
+#INFO	ivoid=ivo://cds.vizier/i/294a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/294a	    IVOID of underlying data collection
+#INFO	creator=Urban S.E.	    First author or institution
+#INFO	cites=bibcode:2009yCat.1294....0U	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/294A	    Dataset landing page
+#INFO	publication_date=2021-04-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_294A_ucac2bss:
+#Name: I/294A/ucac2bss
+#Title: UCAC Bright Star Supplement
+
+#RESOURCE=yCat_1297
+#Name: I/297
+#Title: NOMAD Catalog (Zacharias+ 2005)
+#INFO	ivoid=ivo://cds.vizier/i/297	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/297	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2004AAS...205.4815Z	    Article or Data origin sources
+#INFO	journal=AAS	    Journal name
+#INFO	original_date=2004	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/297	    Dataset landing page
+#INFO	publication_date=2024-09-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_297_out:
+#Name: I/297/out
+#Title: Example of the an output of NOMAD-1
+
+#RESOURCE=yCat_1305
+#Name: I/305
+#Title: The Guide Star Catalog, Version 2.3.2 (GSC2.3) (STScI, 2006)
+#INFO	ivoid=ivo://cds.vizier/i/305	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/305	    IVOID of underlying data collection
+#INFO	creator=Lasker B.	    First author or institution
+#INFO	cites=bibcode:2008AJ....136..735L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/305	    Dataset landing page
+#INFO	publication_date=2025-10-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_305_out:
+#Name: I/305/out
+#Title: records of GSC2.3.2 (near 0+0)
+
+#RESOURCE=yCat_1306
+#Name: I/306A
+#Title: Catalogue of stars with high-proper motions. V2. (Ivanov, 2008)
+#INFO	ivoid=ivo://cds.vizier/i/306a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/306a	    IVOID of underlying data collection
+#INFO	creator=Ivanov G.A.	    First author or institution
+#INFO	cites=bibcode:2008KFNT...24..480I	    Article or Data origin sources
+#INFO	journal=KFNT	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/306A	    Dataset landing page
+#INFO	publication_date=2018-01-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_306A_stars:
+#Name: I/306A/stars
+#Title: Stars with FONAK1, AC2000, UCAC2, GSC numbers
+
+#RESOURCE=yCat_1311
+#Name: I/311
+#Title: Hipparcos, the New Reduction (van Leeuwen, 2007)
+#INFO	ivoid=ivo://cds.vizier/i/311	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/311	    IVOID of underlying data collection
+#INFO	creator=van Leeuwen F.	    First author or institution
+#INFO	cites=bibcode:2007A&A...474..653V	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2007	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/311	    Dataset landing page
+#INFO	publication_date=2017-12-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_311_hip2:
+#Name: I/311/hip2
+#Title: The Astrometric Catalogue
+
+#RESOURCE=yCat_1312
+#Name: I/312
+#Title: PPMX Catalog of positions and proper motions (Roeser+ 2008)
+#INFO	ivoid=ivo://cds.vizier/i/312	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/312	    IVOID of underlying data collection
+#INFO	creator=Roeser S.	    First author or institution
+#INFO	cites=bibcode:2008A&A...488..401R	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/312	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_312_sample:
+#Name: I/312/sample
+#Title: PPMX Sample
+
+#RESOURCE=yCat_1317
+#Name: I/317
+#Title: The PPMXL Catalog (Roeser+ 2010)
+#INFO	ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	creator=Roeeser S.	    First author or institution
+#INFO	cites=bibcode:2010AJ....139.2440R	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/317	    Dataset landing page
+#INFO	publication_date=2024-10-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_317_sample:
+#Name: I/317/sample
+#Title: Example of formatted output
+
+#RESOURCE=yCat_1319
+#Name: I/319
+#Title: XPM Catalog of positions and proper motions (Fedorov+ 2011)
+#INFO	ivoid=ivo://cds.vizier/i/319	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/319	    IVOID of underlying data collection
+#INFO	creator=Fedorov P.	    First author or institution
+#INFO	cites=bibcode:2011MNRAS.416..403F	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2011	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/319	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2000.000:	ICRS
+#Table	I_319_xpm:
+#Name: I/319/xpm
+#Title: formatted catalog (on a total of 313,610,083 sources)
+
+#RESOURCE=yCat_1322
+#Name: I/322A
+#Title: UCAC4 Catalogue (Zacharias+, 2012)
+#INFO	ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2013AJ....145...44Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2013	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/322A	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_322A_out:
+#Name: I/322A/out
+#Title: UCAC4 output (out of 113780093 stars)
+
+#RESOURCE=yCat_1324
+#Name: I/324
+#Title: The Initial Gaia Source List (IGSL) (Smart, 2013)
+#INFO	ivoid=ivo://cds.vizier/i/324	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/324	    IVOID of underlying data collection
+#INFO	creator=Smart R.L.	    First author or institution
+#INFO	cites=bibcode:2014A&A...570A..87S	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/324	    Dataset landing page
+#INFO	publication_date=2025-10-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_324_igsl3:
+#Name: I/324/igsl3
+#Title: the IGSL3 data release
+
+#RESOURCE=yCat_1329
+#Name: I/329
+#Title: URAT1 Catalog (Zacharias+ 2015)
+#INFO	ivoid=ivo://cds.vizier/i/329	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/329	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2015AJ....150..101Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/329	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_329_urat1:
+#Name: I/329/urat1
+#Title: URAT1 catalog
+
+#RESOURCE=yCat_1331
+#Name: I/331
+#Title: Absolute Proper motions Outside the Plane (APOP) (Qi+, 2015)
+#INFO	ivoid=ivo://cds.vizier/i/331	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/331	    IVOID of underlying data collection
+#INFO	creator=Qi Z.X.	    First author or institution
+#INFO	cites=bibcode:2015AJ....150..137Q	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/331	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_331_apop:
+#Name: I/331/apop
+#Title: Absolute Proper motions Outside the Plane
+
+#RESOURCE=yCat_1333
+#Name: I/333
+#Title: URAT Parallax Catalog (UPC) (Finch+, 2016)
+#INFO	ivoid=ivo://cds.vizier/i/333	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/333	    IVOID of underlying data collection
+#INFO	creator=Finch C.T.	    First author or institution
+#INFO	cites=bibcode:2016yCat.1333....0F	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/333	    Dataset landing page
+#INFO	publication_date=2017-12-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2014.000:	eq_FK5 J2000
+#Table	I_333_upc:
+#Name: I/333/upc
+#Title: URAT Parallax Catalog
+
+#RESOURCE=yCat_1337
+#Name: I/337
+#Title: Gaia DR1 (Gaia Collaboration, 2016)
+#INFO	ivoid=ivo://cds.vizier/i/337	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/337	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2016A&A...595A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/337	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1337	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.000:	ICRS
+#Table	I_337_gaia:
+#Name: I/337/gaia
+#Title: GaiaSource data
+#Table	I_337_tgas:
+#Name: I/337/tgas
+#Title: TGAS: Subset of GaiaSource comprising those stars in the Hipparcos and Tycho-2 Catalogues for which a full 5-parameter astrometric solution has been possible in Gaia Data Release (TgasSource)
+#Table	I_337_tgasptyc:
+#Name: I/337/tgasptyc
+#Title: TGAS supplement with BT and VT magnitudes
+#Table	I_337_cepheid:
+#Name: I/337/cepheid
+#Title: Cepheid stars identified in table VariableSummary as classification="CEP"
+#Table	I_337_rrlyrae:
+#Name: I/337/rrlyrae
+#Title: RRLyrae stars identified in table VariableSummary as classification="RRLYR" (Rrlyrae)
+#Table	I_337_qso:
+#Name: I/337/qso
+#Title: *Auxilliary Quasar Solution for the QSOs that were matched to ICRF2 sources (qso_icrf2)
+
+#RESOURCE=yCat_1339
+#Name: I/339
+#Title: Hot Stuff for One Year (HSOY) (Altmann+, 2017)
+#INFO	ivoid=ivo://cds.vizier/i/339	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/339	    IVOID of underlying data collection
+#INFO	creator=Altmann M.	    First author or institution
+#INFO	cites=bibcode:2017A&A...600L...4A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/339	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_339_hsoy:
+#Name: I/339/hsoy
+#Title: The HSOY catalogue (583001653 sources)
+
+#RESOURCE=yCat_1340
+#Name: I/340
+#Title: UCAC5 Catalogue (Zacharias+ 2017)
+#INFO	ivoid=ivo://cds.vizier/i/340	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/340	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2017AJ....153..166Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/340	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_340_ucac5:
+#Name: I/340/ucac5
+#Title: UCAC5 catalog (107,758,513 sources)
+
+#RESOURCE=yCat_1342
+#Name: I/342
+#Title: FON Astrographic Catalogue, Version 3.0 (Andruk+, 2016)
+#INFO	ivoid=ivo://cds.vizier/i/342	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/342	    IVOID of underlying data collection
+#INFO	creator=Andruk V.M.	    First author or institution
+#INFO	cites=bibcode:2016KPCB...32..260A	    Article or Data origin sources
+#INFO	journal=KPCB	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/342	    Dataset landing page
+#INFO	publication_date=2018-04-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_342_f3:
+#Name: I/342/f3
+#Title: Star data file
+
+#RESOURCE=yCat_1345
+#Name: I/345
+#Title: Gaia DR2 (Gaia Collaboration, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2018A&A...616A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/345	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1345	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	I_345_gaia2:
+#Name: I/345/gaia2
+#Title: GaiaSource DR2 data
+#Table	I_345_rvstdcat:
+#Name: I/345/rvstdcat
+#Title: Mean radial velocities on absolute scale
+#Table	I_345_cepheid:
+#Name: I/345/cepheid
+#Title: Cepheid stars (vari_cepheid)
+#Table	I_345_rrlyrae:
+#Name: I/345/rrlyrae
+#Title: RR Lyrae stars (vari_rrlyrae)
+#Table	I_345_lpv:
+#Name: I/345/lpv
+#Title: Long Period Variable stars (vari\_long\_period_variable)
+#Table	I_345_varres:
+#Name: I/345/varres
+#Title: Variability classification results of all classifiers, identified by the classifierName column (vari\_classifier_result)
+#Table	I_345_ssoobs:
+#Name: I/345/ssoobs
+#Title: *Solar System object observations (sso_observation)
+
+#RESOURCE=yCat_1347
+#Name: I/347
+#Title: Distances to 1.33 billion stars in Gaia DR2 (Bailer-Jones+, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/347	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/347	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2018AJ....156...58B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/347	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_347_gaia2dis:
+#Name: I/347/gaia2dis
+#Title: Estimating distances from parallaxes (1331909727 sources)
+
+#RESOURCE=yCat_1349
+#Name: I/349
+#Title: StarHorse, Gaia DR2 photo-astrometric distances (Anders+, 2019)
+#INFO	ivoid=ivo://cds.vizier/i/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/349	    IVOID of underlying data collection
+#INFO	creator=Anders F.	    First author or institution
+#INFO	cites=bibcode:2019A&A...628A..94A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/349	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_349_starhorse:
+#Name: I/349/starhorse
+#Title: Starhorse catalog
+
+#RESOURCE=yCat_1350
+#Name: I/350
+#Title: Gaia EDR3 (Gaia Collaboration, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/350	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/350	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2021A&A...649A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/350	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1350	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-02-23	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Coosys	H_1990.000:	ICRS
+#Table	I_350_gaiaedr3:
+#Name: I/350/gaiaedr3
+#Title: GaiaSource EDR3 data
+#Table	I_350_tyc2tdsc:
+#Name: I/350/tyc2tdsc
+#Title: Tycho-2 merged with the TDSC catalog and TDSC supplement
+#Table	I_350_comscanl:
+#Name: I/350/comscanl
+#Title: *Representation of the Gaia scanning law over the 34 month time period covered by the Gaia Data Release 3
+
+#RESOURCE=yCat_1351
+#Name: I/351
+#Title: The extended Gaia-PS1-SDSS (GPS1+) proper motion catalog (Tian+, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/351	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/351	    IVOID of underlying data collection
+#INFO	creator=Tian H.-J.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..248...28T	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/351	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2010.000:	ICRS
+#Table	I_351_gps1_p:
+#Name: I/351/gps1_p
+#Title: The extended Gaia-PS1-SDSS (GPS1+) proper motion catalog, output (on a total of 390,405,023 sources)
+
+#RESOURCE=yCat_1352
+#Name: I/352
+#Title: Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)
+#INFO	ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2021AJ....161..147B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/352	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_352_gedr3dis:
+#Name: I/352/gedr3dis
+#Title: Estimating distances from parallaxes (1467744818 sources)
+
+#RESOURCE=yCat_1353
+#Name: I/353
+#Title: The Guide Star Catalog, Version 2.4.2 (GSC2.4.2) (STScI, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/353	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/353	    IVOID of underlying data collection
+#INFO	creator=Lasker B.	    First author or institution
+#INFO	cites=bibcode:2008AJ....136..735L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/353	    Dataset landing page
+#INFO	publication_date=2024-09-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_353_gsc242:
+#Name: I/353/gsc242
+#Title: records of GSC 2.4.2
+
+#RESOURCE=yCat_1354
+#Name: I/354
+#Title: StarHorse2, Gaia EDR3 photo-astrometric distances (Anders+, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/354	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/354	    IVOID of underlying data collection
+#INFO	creator=Anders F.	    First author or institution
+#INFO	cites=bibcode:2022A&A...658A..91A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/354	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_354_starhorse2021:
+#Name: I/354/starhorse2021
+#Title: First 1000 lines as an example, Starhorse 2021
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+-----	---------------	---------------	-------------------	-------	-------	---------	-------	---------	---------	------	---------	------	-------	----------------	-----------	---------	-----------	-----------	---------	-----------	-----------	---------	---------	-------	-----	--------	---------	-	-	-	-	-	-	-	-	-	-	-	-------	-------	-------	----------	-------	------	------------------	-------------------	---------	------------	---------------	-------------------	--------	----------	----------------	-----------------	---------------------	---------------	---------------
+1.847	201.30784051304	+54.99695138346	1565090038328509696	 1.1549	 1.5038	         	       	         	         	      	         	      	       	       416.90490	 3.1215e+00	19.137274	 1.7661e+02	 4.4838e+01	19.720984	 7.7238e+02	 5.0542e+01	17.528318	 2.192665	       	     	        	         	0	0	0	0	0	0	0	0	0	0	0	       	       	       	          	       	      	                  	                   	         	            	               	                   	        	          	                	                 	                     	201.30784051304	 54.99695138346
+
+#Table	I_355_paramp:
+#Name: I/355/paramp
+#Title: 1D astrophysical parameters produced by the Apsis processing chain developed in Gaia DPAC CU8 (1590932717 sources) (astrophysical_parameters)
+#Table	I_355_paramsup:
+#Name: I/355/paramsup
+#Title: Additional parameters from the Apsis processing chain, compared to the main table astrophysical parameters, from modules that produce more than one result for a parameter (473020612 sources) (astrophysical_parameters_supp)
+#Table	I_355_epphot:
+#Name: I/355/epphot
+#Title: Light curves for a given object in bands G, BP and RP (555868797 rows) (epoch_photometry)
+#Table	I_355_rvsmean:
+#Name: I/355/rvsmean
+#Title: RVS mean sampled spectrum table (2400147645 lines) (rvs_mean_spectrum)
+#Table	I_355_xpsummary:
+#Name: I/355/xpsummary
+#Title: Auxiliary information about the mean BP/RP spectrum (219197643 sources) (xp_summary)
+#Table	I_355_xpsample:
+#Name: I/355/xpsample
+#Title: BP/RP externally calibrated sampled mean spectrum (11822651939 rows) (xp_sampled_mean_spectrum)
+#Table	I_355_xpcont:
+#Name: I/355/xpcont
+#Title: Mean BP and RP spectra based on the continuous representation in basis functions (219197643 rows) (gaia_dr3_xpcont)
+#Table	I_355_spectra:
+#Name: I/355/spectra
+#Title: Gaia DR3 spectra view (34468373 sources)
+
+#RESOURCE=yCat_1356
+#Name: I/356
+#Title: Gaia DR3 Part 2. Extra-galactic (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/356	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/356	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1356....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/356	    Dataset landing page
+#INFO	publication_date=2022-10-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_356_galcand:
+#Name: I/356/galcand
+#Title: Parameters derived from various modules dedicated to the classification and characterisation of sources considered as galaxy candidates (Galaxy_candidates)
+#Table	I_356_qsocand:
+#Name: I/356/qsocand
+#Title: Parameters derived from various modules dedicated to the classification and characterisation of sources considered as QSO candidates (QSO_candidates)
+
+#RESOURCE=yCat_1360
+#Name: I/360
+#Title: Gaia DR3 Part 6. Performance verification (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/360	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/360	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1360....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/360	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1360	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_360_binmass:
+#Name: I/360/binmass
+#Title: Masses derived from the non-single stars (NSS) solutions with orbital parameters in tables for nss_two_body_orbit (binary_masses)
+#Table	I_360_goldc:
+#Name: I/360/goldc
+#Title: Gaia DR3 source IDs for carbon stars (gold_sample_carbon_stars)
+#Table	I_360_goldf:
+#Name: I/360/goldf
+#Title: Stellar astrophysical parameters of the golden F, G, K, and M stars (gold_sample_fgkm_stars)
+#Table	I_360_goldoba:
+#Name: I/360/goldoba
+#Title: Gaia DR3 source IDs of O, B, and A-type stars having an effective temperature estimate greater than 7500K (gold_sample_oba_stars)
+#Table	I_360_goldsa:
+#Name: I/360/goldsa
+#Title: Gaia DR3 source IDs of candidates for solar analogues (gold_sample_solar_analogues)
+#Table	I_360_goldsp:
+#Name: I/360/goldsp
+#Title: Recommended parameters for the Gaia Spectro-Photometric Standard stars (Pancino et al., 2021MNRAS.503.3660P) (gold_sample_spss)
+#Table	I_360_goldu:
+#Name: I/360/goldu
+#Title: Bolometric luminosities and radii for a subset of ultracool dwarfs from the Gaia DR3 catalogue (gold_sample_ucd)
+#Table	I_360_syntphot:
+#Name: I/360/syntphot
+#Title: Synthetic photometry generated from the Gaia BP/RP mean spectra (218936915 sources) (synthetic_photometry_gspc)
+
+#RESOURCE=yCat_1361
+#Name: I/361
+#Title: Gaia Focused Product Release (Gaia FPR) (Gaia Collaboration, 2023)
+#INFO	ivoid=ivo://cds.vizier/i/361	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/361	    IVOID of underlying data collection
+#INFO	creator=Gala collaboration	    First author or institution
+#INFO	cites=bibcode:2023yCat.1361....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/361	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1361	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2017.500:	ICRS
+#Coosys	G:	galactic
+#Table	I_361_cfs:
+#Name: I/361/cfs
+#Title: Sources based on Service Interface Function (SIF) images of very dense regions of Omega Centauri (NGC 5139) (crowded\_field_source)
+#Table	I_361_vlpv:
+#Name: I/361/vlpv
+#Title: Long Period Variable stars (vari\_long\_period_variable)
+#Table	I_361_verv:
+#Name: I/361/verv
+#Title: Epoch radial velocity data points for a subset of variable stars (vari\_epoch\_radial_velocity)
+#Table	I_361_vrvstat:
+#Name: I/361/vrvstat
+#Title: Statistical parameters of radial velocity time series using only transits retained and not rejected (vari\_rad\_vel_statistics)
+#Table	I_361_ssoobs:
+#Name: I/361/ssoobs
+#Title: Solar System object observations (sso_observation)
+#Table	I_361_ismparam:
+#Name: I/361/ismparam
+#Title: Diffuse Interstellar Band (DIB) parameters from DIB-Spec, derived from spectra binned in galactic latitude, longitude and distance (interstellar\_medium_params)
+#Table	I_361_ismspect:
+#Name: I/361/ismspect
+#Title: Stacked interstellar medium spectra (interstellar\_medium_spectra)
+#Table	I_361_lenscand:
+#Name: I/361/lenscand
+#Title: Sources identified as possible gravitational lens candidates (lens_candidates)
+#Table	I_361_lenscatn:
+#Name: I/361/lenscatn
+#Title: Lens catalogue names (lens\_catalogue_name)
+#Table	I_361_lensobs:
+#Name: I/361/lensobs
+#Title: Observations associated with the components found in the lens candidates table (lens_observation)
+#Table	I_361_lensout:
+#Name: I/361/lensout
+#Title: Individual observations that have been discarded from the analysis of the gravitational lenses tabulated in the lens candidate table (lens_outlier)
+
+#RESOURCE=yCat_1363
+#Name: I/363
+#Title: Cartesian catalog of 30 million Gaia sources (Zhang+, 2025)
+#INFO	ivoid=ivo://cds.vizier/i/363	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/363	    IVOID of underlying data collection
+#INFO	creator=Zhang L.	    First author or institution
+#INFO	cites=bibcode:2025RAA....25e5010Z	    Article or Data origin sources
+#INFO	journal=RAA	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/363	    Dataset landing page
+#INFO	publication_date=2025-06-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_363_gaia_rv_dr3:
+#Name: I/363/gaia_rv_dr3
+#Title: the catalog, as in VizieR version
+
+#RESOURCE=yCat_2005
+#Name: II/5A
+#Title: UBV Photometry of Bright Stars (Johnson+ 1966)
+#INFO	ivoid=ivo://cds.vizier/ii/5a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/5a	    IVOID of underlying data collection
+#INFO	creator=Johnson H.L.	    First author or institution
+#INFO	cites=bibcode:1966CoLPL...4...99J	    Article or Data origin sources
+#INFO	journal=CoLP	    Journal name
+#INFO	original_date=1966	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/5A	    Dataset landing page
+#INFO	publication_date=2017-11-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_5A_data:
+#Name: II/5A/data
+#Title: Data (table 9 of paper)
+#Table	II_5A_table10:
+#Name: II/5A/table10
+#Title: Additional stars observed in UBV
+
+#RESOURCE=yCat_2006
+#Name: II/6
+#Title: Celescope Catalogue of UV magnitudes (Davis+ 1973)
+#INFO	ivoid=ivo://cds.vizier/ii/6	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/6	    IVOID of underlying data collection
+#INFO	creator=Davis J.R.	    First author or institution
+#INFO	cites=bibcode:1973SAOSR.350....1D	    Article or Data origin sources
+#INFO	journal=SAOS	    Journal name
+#INFO	original_date=1973	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/6	    Dataset landing page
+#INFO	publication_date=2017-06-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_6_catalog:
+#Name: II/6/catalog
+#Title: The Celescope catalogue
+
+#RESOURCE=yCat_2007
+#Name: II/7A
+#Title: UBVRIJKLMNH Photoelectric Catalogue (Morel+ 1978)
+#INFO	ivoid=ivo://cds.vizier/ii/7a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/7a	    IVOID of underlying data collection
+#INFO	creator=Morel M. and Magnenat P.	    First author or institution
+#INFO	cites=bibcode:1978A&AS...34..477M	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1978	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/7A	    Dataset landing page
+#INFO	publication_date=2018-01-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_7A_catalog:
+#Name: II/7A/catalog
+#Title: Catalog Data
+
+#RESOURCE=yCat_2008
+#Name: II/8
+#Title: Catalogue of UVBGRI measurements (Nicollier 1975)
+#INFO	ivoid=ivo://cds.vizier/ii/8	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/8	    IVOID of underlying data collection
+#INFO	creator=Nicollier C.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/8	    Dataset landing page
+#INFO	publication_date=2017-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_8_mean:
+#Name: II/8/mean
+#Title: Mean photometric colours
+
+#RESOURCE=yCat_2038
+#Name: II/38
+#Title: Miniphote Catalogue (Magnenat, 1975)
+#INFO	ivoid=ivo://cds.vizier/ii/38	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/38	    IVOID of underlying data collection
+#INFO	creator=Magnenat P.	    First author or institution
+#INFO	cites=bibcode:2016yCat.2038....0M	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/38	    Dataset landing page
+#INFO	publication_date=2017-06-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_38_ph07:
+#Name: II/38/ph07
+#Title: Photometry in Kruszewski's uvBy system
+#Table	II_38_ph10:
+#Name: II/38/ph10
+#Title: Photometry in Argue r r8 r9 i system
+#Table	II_38_ph18:
+#Name: II/38/ph18
+#Title: Photometry in Mitchell & Johnson 13-color system
+#Table	II_38_ph20:
+#Name: II/38/ph20
+#Title: Photometry in Dickow et al. (gnkmfu)
+#Table	II_38_ph22:
+#Name: II/38/ph22
+#Title: Photometry in Wood system
+#Table	II_38_ph24:
+#Name: II/38/ph24
+#Title: Photometry in Bahng's ubygri system
+#Table	II_38_ph25:
+#Name: II/38/ph25
+#Title: Photometry in Bahng's jhk infrared system
+#Table	II_38_ph27:
+#Name: II/38/ph27
+#Title: Photometry in DAO system
+#Table	II_38_ph28:
+#Name: II/38/ph28
+#Title: Photometry in Willstrop yb_1_b_2_b_3_ system
+#Table	II_38_ph29:
+#Name: II/38/ph29
+#Title: Photometry in Tifft's UV BG R system
+#Table	II_38_ph31:
+#Name: II/38/ph31
+#Title: Photometry in Eggen's P V system
+#Table	II_38_ph33:
+#Name: II/38/ph33
+#Title: Photometry in Miner's g n m bv photometric system
+#Table	II_38_ph34:
+#Name: II/38/ph34
+#Title: Photometry in Faber's 10-color photometric system
+
+#RESOURCE=yCat_2040
+#Name: II/40
+#Title: Hydrogen-Line Absorption in Early-Type Stars (Bappu+ 1962)
+#INFO	ivoid=ivo://cds.vizier/ii/40	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/40	    IVOID of underlying data collection
+#INFO	creator=Bappu M.K.V.	    First author or institution
+#INFO	cites=bibcode:1962MNRAS.123..521B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=1962	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/40	    Dataset landing page
+#INFO	publication_date=2018-01-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_40_data:
+#Name: II/40/data
+#Title: {Gamma} values (from table II of paper)
+
+#RESOURCE=yCat_2042
+#Name: II/42
+#Title: K-Line Photometry of A Stars (Henry, 1969)
+#INFO	ivoid=ivo://cds.vizier/ii/42	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/42	    IVOID of underlying data collection
+#INFO	creator=Henry R.C.	    First author or institution
+#INFO	cites=bibcode:1969ApJS...18...47H	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=1969	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/42	    Dataset landing page
+#INFO	publication_date=2017-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_42_data:
+#Name: II/42/data
+#Title: Results (table 1 of paper)
+
+#RESOURCE=yCat_2043
+#Name: II/43
+#Title: K-line photometry of Southern A stars (Henry+ 1971)
+#INFO	ivoid=ivo://cds.vizier/ii/43	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/43	    IVOID of underlying data collection
+#INFO	creator=Henry R.C. Hesser J.E.	    First author or institution
+#INFO	cites=bibcode:1971ApJS...23..421H	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=1971	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/43	    Dataset landing page
+#INFO	publication_date=2017-10-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_43_data:
+#Name: II/43/data
+#Title: Data from table 1
+
+#RESOURCE=yCat_2059
+#Name: II/59B
+#Title: Catalogue of stellar UV fluxes (TD1) (Thompson+ 1978)
+#INFO	ivoid=ivo://cds.vizier/ii/59b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/59b	    IVOID of underlying data collection
+#INFO	creator=Thompson G.I.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/59B	    Dataset landing page
+#INFO	publication_date=2017-12-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_59B_catalog:
+#Name: II/59B/catalog
+#Title: The Catalog of Stellar UV Fluxes
+
+#RESOURCE=yCat_2062
+#Name: II/62
+#Title: Catalogue of Extinction Data (Neckel+, 1980)
+#INFO	ivoid=ivo://cds.vizier/ii/62	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/62	    IVOID of underlying data collection
+#INFO	creator=Neckel Th.	    First author or institution
+#INFO	cites=bibcode:1980BICDS..19...61N	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1980	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/62	    Dataset landing page
+#INFO	publication_date=2012-11-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_62_catalog:
+#Name: II/62/catalog
+#Title: The catalogue
+
+#RESOURCE=yCat_2063
+#Name: II/63A
+#Title: Balmer Lines Photometric Data (Mermilliod+ 1980)
+#INFO	ivoid=ivo://cds.vizier/ii/63a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/63a	    IVOID of underlying data collection
+#INFO	creator=Mermilliod J.C.	    First author or institution
+#INFO	cites=bibcode:1980BICDS..19...65M	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1980	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/63A	    Dataset landing page
+#INFO	publication_date=2001-04-28	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_63A_phot42:
+#Name: II/63A/phot42
+#Title: *Tebbe (alpha, beta) photometry
+#Table	II_63A_phot43:
+#Name: II/63A/phot43
+#Title: *Sinnerstad (beta, gamma) photometry
+#Table	II_63A_phot44:
+#Name: II/63A/phot44
+#Title: *Cester (alpha) photometry
+#Table	II_63A_phot55:
+#Name: II/63A/phot55
+#Title: *Dachs (alpha) photometry
+#Table	II_63A_phot56:
+#Name: II/63A/phot56
+#Title: *Abt-Golson (alpha, beta, gamma, delta) photometry
+#Table	II_63A_phot57:
+#Name: II/63A/phot57
+#Title: *Peton (alpha, beta) photometry
+#Table	II_63A_phot58:
+#Name: II/63A/phot58
+#Title: *Feinstein (alpha, beta, gamma) photometry
+#Table	II_63A_phot59:
+#Name: II/63A/phot59
+#Title: *Villanova (alpha, beta) alpha photometry
+#Table	II_63A_phot60:
+#Name: II/63A/phot60
+#Title: *Bappu (gamma) photometry
+#Table	II_63A_phot61:
+#Name: II/63A/phot61
+#Title: *Peat Ralpha photometry
+#Table	II_63A_phot62:
+#Name: II/63A/phot62
+#Title: *Beer Rgamma photometry
+
+#RESOURCE=yCat_2084
+#Name: II/84
+#Title: 13-color photometry of 1380 bright stars (Johnson+ 1975)
+#INFO	ivoid=ivo://cds.vizier/ii/84	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/84	    IVOID of underlying data collection
+#INFO	creator=Johnson H.L.	    First author or institution
+#INFO	cites=bibcode:1975RMxAA...1..299J	    Article or Data origin sources
+#INFO	journal=RMxA	    Journal name
+#INFO	original_date=1975	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/84	    Dataset landing page
+#INFO	publication_date=2017-12-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_84_catalog:
+#Name: II/84/catalog
+#Title: The 13-color photometry (Table 7)
+
+#RESOURCE=yCat_2097
+#Name: II/97
+#Title: ANS UV Catalogue of Point Sources (Wesselius+ 1982)
+#INFO	ivoid=ivo://cds.vizier/ii/97	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/97	    IVOID of underlying data collection
+#INFO	creator=Wesselius P.R.	    First author or institution
+#INFO	cites=bibcode:1982A&AS...49..427W	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1982	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/97	    Dataset landing page
+#INFO	publication_date=2012-11-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_97_ans:
+#Name: II/97/ans
+#Title: The Catalog of ANS Point Sources
+
+#RESOURCE=yCat_2122
+#Name: II/122B
+#Title: UBV Photoelectric Catalog: data 1953-1985 (Mermilliod 1987)
+#INFO	ivoid=ivo://cds.vizier/ii/122b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/122b	    IVOID of underlying data collection
+#INFO	creator=Mermilliod J.C.	    First author or institution
+#INFO	cites=bibcode:1987A&AS...71..413M	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1987	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/122B	    Dataset landing page
+#INFO	publication_date=2018-01-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_122B_merged:
+#Name: II/122B/merged
+#Title: Merged data from ubv and ubva
+
+#RESOURCE=yCat_2125
+#Name: II/125
+#Title: IRAS catalogue of Point Sources, Version 2.0 (IPAC 1986)
+#INFO	ivoid=ivo://cds.vizier/ii/125	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/125	    IVOID of underlying data collection
+#INFO	creator=Joint IRAS Science W.G.	    First author or institution
+#INFO	cites=1988IRASP.C......0J	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/125	    Dataset landing page
+#INFO	publication_date=2018-02-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950_1983.500:	eq_FK4 B1950
+#Table	II_125_main:
+#Name: II/125/main
+#Title: IRAS Point Sources
+
+#RESOURCE=yCat_2156
+#Name: II/156A
+#Title: IRAS Faint Source Catalog, |b| > 10, Version 2.0 (Moshir+ 1989)
+#INFO	ivoid=ivo://cds.vizier/ii/156a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/156a	    IVOID of underlying data collection
+#INFO	creator=Moshir	    First author or institution
+#INFO	cites=1990IRASF.C......0M	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/156A	    Dataset landing page
+#INFO	publication_date=2017-06-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_156A_main:
+#Name: II/156A/main
+#Title: IRAS Faint Sources
+
+#RESOURCE=yCat_2157
+#Name: II/157A
+#Title: Photoelectric Photometry in Vilnius system (Straizys+ 1989)
+#INFO	ivoid=ivo://cds.vizier/ii/157a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/157a	    IVOID of underlying data collection
+#INFO	creator=Straizys V.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/157A	    Dataset landing page
+#INFO	publication_date=2018-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_157A_catalog:
+#Name: II/157A/catalog
+#Title: The catalogue of Vilnius Photometry
+
+#RESOURCE=yCat_2167
+#Name: II/167
+#Title: General Catalogue of Photometric Data (Hauck+ 1990)
+#INFO	ivoid=ivo://cds.vizier/ii/167	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/167	    IVOID of underlying data collection
+#INFO	creator=Hauck B.	    First author or institution
+#INFO	cites=bibcode:1990A&AS...85..989H	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1990	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/167	    Dataset landing page
+#INFO	publication_date=2018-01-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_167_catalog:
+#Name: II/167/catalog
+#Title: Main file. Version: April 1990
+
+#RESOURCE=yCat_2168
+#Name: II/168
+#Title: Homogeneous Means in the UBV System (Mermilliod 1991)
+#INFO	ivoid=ivo://cds.vizier/ii/168	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/168	    IVOID of underlying data collection
+#INFO	creator=Mermilliod J.C.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/168	    Dataset landing page
+#INFO	publication_date=2017-09-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_168_ubvmeans:
+#Name: II/168/ubvmeans
+#Title: Catalog Data
+
+#RESOURCE=yCat_2182
+#Name: II/182
+#Title: UBV Photometry of Stars with Accurate Positions (Oja 1984-1993)
+#INFO	ivoid=ivo://cds.vizier/ii/182	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/182	    IVOID of underlying data collection
+#INFO	creator=Oja T.	    First author or institution
+#INFO	cites=bibcode:1984A&AS...57..357O	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1984	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/182	    Dataset landing page
+#INFO	publication_date=2017-10-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_182_ubv:
+#Name: II/182/ubv
+#Title: Catalog Data
+
+#RESOURCE=yCat_2215
+#Name: II/215
+#Title: uvby-beta Catalogue (Hauck+ 1997)
+#INFO	ivoid=ivo://cds.vizier/ii/215	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/215	    IVOID of underlying data collection
+#INFO	creator=Hauck B.	    First author or institution
+#INFO	cites=bibcode:1998A&AS..129..431H	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1998	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/215	    Dataset landing page
+#INFO	publication_date=2018-01-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_215_catalog:
+#Name: II/215/catalog
+#Title: Catalogue (Table 1)
+
+#RESOURCE=yCat_2224
+#Name: II/224
+#Title: Catalogue of Stellar Diameters (CADARS) (Pasinetti-Fracassini+ 2001)
+#INFO	ivoid=ivo://cds.vizier/ii/224	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/224	    IVOID of underlying data collection
+#INFO	creator=Pasinetti-Fracassini L.E.	    First author or institution
+#INFO	cites=bibcode:2001A&A...367..521P	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/224	    Dataset landing page
+#INFO	publication_date=2018-01-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_224_cadars:
+#Name: II/224/cadars
+#Title: The Catalogue
+
+#RESOURCE=yCat_2225
+#Name: II/225
+#Title: Catalog of Infrared Observations, Edition 5 (Gezari+ 1999)
+#INFO	ivoid=ivo://cds.vizier/ii/225	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/225	    IVOID of underlying data collection
+#INFO	creator=Gezari D.Y.	    First author or institution
+#INFO	cites=1993cio..book.....G	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/225	    Dataset landing page
+#INFO	publication_date=2012-11-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_225_catalog:
+#Name: II/225/catalog
+#Title: *CIO main catalog
+#Table	II_225_names:
+#Name: II/225/names
+#Title: *Appendix D: Index of IR source positions ordered by name
+#Table	II_225_psc:
+#Name: II/225/psc
+#Title: *IRAS PSC V2 data for CIO sources
+
+#RESOURCE=yCat_2226
+#Name: II/226
+#Title: Stellar polarization catalogs agglomeration (Heiles, 2000)
+#INFO	ivoid=ivo://cds.vizier/ii/226	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/226	    IVOID of underlying data collection
+#INFO	creator=Heiles C.	    First author or institution
+#INFO	cites=bibcode:2000AJ....119..923H	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/226	    Dataset landing page
+#INFO	publication_date=2023-07-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_226_catalog:
+#Name: II/226/catalog
+#Title: Agglomeration of stellar polarization catalogs
+
+#RESOURCE=yCat_2237
+#Name: II/237
+#Title: Stellar Photometry in Johnson's 11-color system (Ducati, 2002)
+#INFO	ivoid=ivo://cds.vizier/ii/237	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/237	    IVOID of underlying data collection
+#INFO	creator=Ducati J.R.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/237	    Dataset landing page
+#INFO	publication_date=2017-12-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J1950:	eq_FK5 J1950
+#Table	II_237_colors:
+#Name: II/237/colors
+#Title: Photometric data in the UBVRIJHKLMN colors
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+
+#RESOURCE=yCat_2294
+#Name: II/294
+#Title: The SDSS Photometric Catalog, Release 7 (Adelman-McCarthy+, 2009)
+#INFO	ivoid=ivo://cds.vizier/ii/294	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/294	    IVOID of underlying data collection
+#INFO	creator=Adelman-McCarthy J.K. et al.	    First author or institution
+#INFO	cites=bibcode:2009ApJS..182..543A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/294	    Dataset landing page
+#INFO	publication_date=2025-09-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_294_sdss7:
+#Name: II/294/sdss7
+#Title: * output of the SDSS photometric catalog
+
+#RESOURCE=yCat_2297
+#Name: II/297
+#Title: AKARI/IRC mid-IR all-sky Survey (ISAS/JAXA, 2010)
+#INFO	ivoid=ivo://cds.vizier/ii/297	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/297	    IVOID of underlying data collection
+#INFO	creator=Ishihara D.	    First author or institution
+#INFO	cites=bibcode:2010A&A...514A...1I	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/297	    Dataset landing page
+#INFO	publication_date=2017-06-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_297_irc:
+#Name: II/297/irc
+#Title: AKARI/IRC All-Sky Survey Point Source Catalogue (Version 1.0)
+
+#RESOURCE=yCat_2311
+#Name: II/311
+#Title: WISE All-Sky Data Release (Cutri+ 2012)
+#INFO	ivoid=ivo://cds.vizier/ii/311	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/311	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=2012wise.rept....1C	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/311	    Dataset landing page
+#INFO	publication_date=2024-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_311_wise:
+#Name: II/311/wise
+#Title: the WISE All-Sky release (among 563,921,584 sources)
+
+#RESOURCE=yCat_2328
+#Name: II/328
+#Title: AllWISE Data Release (Cutri+ 2013)
+#INFO	ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2014yCat.2328....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/328	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_328_allwise:
+#Name: II/328/allwise
+#Title: *the AllWISE data release (among 747,634,026 sources) (updated version, 16-Feb-2021)
+-----	-------------------	-----------	-----------	--	------	------	------	------	------	------	------	------	------	------	------	------	------	------	----	-	----	-------	-------	-------	-------	----	------	--
+3.097	J132513.56+545946.2	201.3065379	+54.9961729	Im	10.184	 0.020	10.082	 0.019	10.082	 0.060	 8.325	 0.211	      	      	      	      	      	      	ddHd	1	nnnn	   1364	     30	   -709	     32	AAAB	      	2M
+
+
+#RESOURCE=yCat_2336
+#Name: II/336
+#Title: AAVSO Photometric All Sky Survey (APASS) DR9 (Henden+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/336	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/336	    IVOID of underlying data collection
+#INFO	creator=Henden A.A.	    First author or institution
+#INFO	cites=bibcode:2015AAS...22533616H	    Article or Data origin sources
+#INFO	journal=AAS	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/336	    Dataset landing page
+#INFO	publication_date=2024-10-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_336_apass9:
+#Name: II/336/apass9
+#Title: The APASS catalog, output (on a total of 62 million sources)
+
+#RESOURCE=yCat_2338
+#Name: II/338
+#Title: IRAS PSC/FSC Combined Catalogue (Abrahamyan+ 2015)
+#INFO	ivoid=ivo://cds.vizier/ii/338	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/338	    IVOID of underlying data collection
+#INFO	creator=Abrahamyan H.V.	    First author or institution
+#INFO	cites=bibcode:2015A&C....10...99A	    Article or Data origin sources
+#INFO	journal=A&C	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/338	    Dataset landing page
+#INFO	publication_date=2018-02-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_338_catalog:
+#Name: II/338/catalog
+#Title: The IRAS PSC/FSC Combined Catalogue
+
+#RESOURCE=yCat_2345
+#Name: II/345
+#Title: JMDC : JMMC Measured Stellar Diameters Catalogue (Duvert, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/345	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/345	    IVOID of underlying data collection
+#INFO	creator=Duvert G.	    First author or institution
+#INFO	cites=bibcode:2016yCat.2345....0D	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/345	    Dataset landing page
+#INFO	publication_date=2021-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_345_jmdc:
+#Name: II/345/jmdc
+#Title: JMMC Measured stellar Diameters Catalog (as part of Chelli et al., 2016A&A...589A.112C)
+
+#RESOURCE=yCat_2346
+#Name: II/346
+#Title: JMMC Stellar Diameters Catalogue - JSDC. Version 2 (Bourges+, 2017)
+#INFO	ivoid=ivo://cds.vizier/ii/346	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/346	    IVOID of underlying data collection
+#INFO	creator=Bourges L.	    First author or institution
+#INFO	cites=bibcode:2014ASPC..485..223B	    Article or Data origin sources
+#INFO	journal=ASPC	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/346	    Dataset landing page
+#INFO	publication_date=2026-04-21	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_346_jsdc_v2:
+#Name: II/346/jsdc_v2
+#Title: Stellar diameters catalogue, version 2
+#Table	II_346_jsdc_dis:
+#Name: II/346/jsdc_dis
+#Title: Data for stars having more than 2 sigma difference between JSDC 1 and 2
+
+#RESOURCE=yCat_2349
+#Name: II/349
+#Title: The Pan-STARRS release 1 (PS1) Survey - DR1 (Chambers+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	creator=Chambers K.C. et al.	    First author or institution
+#INFO	cites=bibcode:2016arXiv161205560C	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/349	    Dataset landing page
+#INFO	publication_date=2024-06-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_349_ps1:
+#Name: II/349/ps1
+#Title: Pan-STARRS DR1 catalogue, output (on a total of 1,919,106,885 sources)
+
+#RESOURCE=yCat_2354
+#Name: II/354
+#Title: HIP and TGAS stars reddening and extinction (Gontcharov+ 2018)
+#INFO	ivoid=ivo://cds.vizier/ii/354	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/354	    IVOID of underlying data collection
+#INFO	creator=Gontcharov G.A.	    First author or institution
+#INFO	cites=bibcode:2018yCat.2354....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/354	    Dataset landing page
+#INFO	publication_date=2018-02-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_354_tgasext:
+#Name: II/354/tgasext
+#Title: E(J-Ks), E(B-V), Rv and Av for Gaia DR1 TGAS stars
+#Table	II_354_hipext:
+#Name: II/354/hipext
+#Title: E(J-Ks), E(B-V), Rv and Av for Hipparcos stars, not in Gaia DR1 TGAS
+
+#RESOURCE=yCat_2355
+#Name: II/355
+#Title: Sloan magnitudes for the brightest stars, V2 (Mallama, 2018)
+#INFO	ivoid=ivo://cds.vizier/ii/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/355	    IVOID of underlying data collection
+#INFO	creator=Mallama A.	    First author or institution
+#INFO	cites=bibcode:2018arXiv180509324M	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/355	    Dataset landing page
+#INFO	publication_date=2018-05-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_355_ugriz-2:
+#Name: II/355/ugriz-2
+#Title: A catalog of Sloan magnitudes for the brightest stars - version 2
+
+#RESOURCE=yCat_2361
+#Name: II/361
+#Title: MDFC Version 10 (Cruzalebes+, 2019)
+#INFO	ivoid=ivo://cds.vizier/ii/361	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/361	    IVOID of underlying data collection
+#INFO	creator=Cruzalebes P.	    First author or institution
+#INFO	cites=bibcode:2019MNRAS.490.3158C	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/361	    Dataset landing page
+#INFO	publication_date=2019-10-31	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_361_mdfc-v10:
+#Name: II/361/mdfc-v10
+#Title: Mid-infrared stellar Diameters and Fluxes compilation Catalogue (MDF), version 10
+
+#RESOURCE=yCat_2363
+#Name: II/363
+#Title: The band-merged unWISE Catalog (Schlafly+, 2019)
+#INFO	ivoid=ivo://cds.vizier/ii/363	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/363	    IVOID of underlying data collection
+#INFO	creator=Schlafly E.F.	    First author or institution
+#INFO	cites=bibcode:2019ApJS..240...30S	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/363	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_363_unwise:
+#Name: II/363/unwise
+#Title: the band-merged unWISE catalog (among 2,214,734,224 sources)
+
+#RESOURCE=yCat_2365
+#Name: II/365
+#Title: The CatWISE2020 catalog (updated version 28-Jan-2021) (Marocco+, 2021)
+#INFO	ivoid=ivo://cds.vizier/ii/365	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/365	    IVOID of underlying data collection
+#INFO	creator=Marocco F.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..253....8M	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/365	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_365_catwise:
+#Name: II/365/catwise
+#Title: the CatWISE2020 catalog (among 1,890,715,640 sources)
+
+#RESOURCE=yCat_2366
+#Name: II/366
+#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+#INFO	ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	creator=Jayasinghe T.	    First author or institution
+#INFO	cites=bibcode:2018MNRAS.477.3145J	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/366	    Dataset landing page
+#INFO	publication_date=2024-09-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_366_catv2021:
+#Name: II/366/catv2021
+#Title: ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version)
+
+#RESOURCE=yCat_2368
+#Name: II/368
+#Title: The Spitzer (SEIP) source list (SSTSL2) (Spitzer Science Center, 2021)
+#INFO	ivoid=ivo://cds.vizier/ii/368	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/368	    IVOID of underlying data collection
+#INFO	creator=Spitzer Science Center (SSC)	    First author or institution
+#INFO	cites=bibcode:2021yCat.2368....0S	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/368	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_368_sstsl2:
+#Name: II/368/sstsl2
+#Title: Bandmerged list of photometry for high-reliability compact sources (excerpt of 1000 sources among 42,089,764) -- March 2021
+
+#RESOURCE=yCat_2374
+#Name: II/374
+#Title: RGB photometric calibration of 213 million Gaia stars (Carrasco+, 2023)
+#INFO	ivoid=ivo://cds.vizier/ii/374	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/374	    IVOID of underlying data collection
+#INFO	creator=Carrasco J.M.	    First author or institution
+#INFO	cites=https://doi.org/10.	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/374	    Dataset landing page
+#INFO	publication_date=2026-10-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_374_table2:
+#Name: II/374/table2
+#Title: Catalogue with RGB magnitudes for Gaia DR3 objects
+
+#RESOURCE=yCat_2381
+#Name: II/381
+#Title: PS1-PSC, Point Source Catalog (Miller+, 2021)
+#INFO	ivoid=ivo://cds.vizier/ii/381	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/381	    IVOID of underlying data collection
+#INFO	creator=Miller A.A.	    First author or institution
+#INFO	cites=bibcode:2021PASP..133e4502M	    Article or Data origin sources
+#INFO	journal=PASP	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/381	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_381_hlsp_ps1_mh:
+#Name: II/381/hlsp_ps1_mh
+#Title: Update to the Probabilistic Classifications of Unresolved Point Sources in PanSTARRS1 from Miller & Hall, 2021PASP..133e4502M (144870754 sources)
+#Table	II_381_hlsp_ps1_tm:
+#Name: II/381/hlsp_ps1_tm
+#Title: Probabilistic Classifications of Unresolved Point Sources in PanSTARRS1 from Tachibana & Miller, 2018PASP..130l8001T (1467097937 sources)
+-----	------------------	------------	------------	--------------
+1.390	173992013075297044	201.30760902	+54.99692168	 0.48641070000
+
+
+#RESOURCE=yCat_2383
+#Name: II/383
+#Title: The ESO KiDS-DR5 multi-band source catalog (Wright+ 2024)
+#INFO	ivoid=ivo://cds.vizier/ii/383	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/383	    IVOID of underlying data collection
+#INFO	creator=Wright A.H.	    First author or institution
+#INFO	cites=bibcode:2024A&A...686A.170W	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/383	    Dataset landing page
+#INFO	publication_date=2025-06-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_383_kids_dr5:
+#Name: II/383/kids_dr5
+#Title: *KiDS-ESO-DR5 multi-band source catalog
+
+#RESOURCE=yCat_2386
+#Name: II/386
+#Title: VPHAS+ DR3 survey (Drew+, 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/386	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/386	    IVOID of underlying data collection
+#INFO	creator=Drew J.E.	    First author or institution
+#INFO	cites=bibcode:2014MNRAS.440.2036D	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/386	    Dataset landing page
+#INFO	publication_date=2025-06-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_386_vphasplus32:
+#Name: II/386/vphasplus32
+#Title: VPHAS+ DR3.2 catalog
+
+#RESOURCE=yCat_2387
+#Name: II/387
+#Title: VVV Infrared Astrometric Catalogue v2 release (VIRAC2) (Smith+, 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/387	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/387	    IVOID of underlying data collection
+#INFO	creator=Smith L.C.	    First author or institution
+#INFO	cites=bibcode:2025MNRAS.536.3707S	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/387	    Dataset landing page
+#INFO	publication_date=2025-09-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_387_virac2:
+#Name: II/387/virac2
+#Title: *VIRAC2 source catalog (VVVX DR3); the complete catalog containing 545,346,533 sources
+
+#RESOURCE=yCat_2388
+#Name: II/388
+#Title: Euclid final merged catalog. Q1 data release (Euclid Coll., 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/388	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/388	    IVOID of underlying data collection
+#INFO	creator=Euclid Collaboration	    First author or institution
+#INFO	cites=bibcode:2025A&A...697A...1E	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/388	    Dataset landing page
+#INFO	publication_date=2025-07-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_388_mer1:
+#Name: II/388/mer1
+#Title: Euclid final merged catalog
+
+#RESOURCE=yCat_2389
+#Name: II/389
+#Title: The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/389	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/389	    IVOID of underlying data collection
+#INFO	creator=Magnier E.A.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..251....6M	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/389	    Dataset landing page
+#INFO	publication_date=2025-10-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_389_ps1_dr2:
+#Name: II/389/ps1_dr2
+#Title: Pan-STARRS DR2 catalog, output (on a total of 1,868,236,315 sources)
+-----	------------------	---------------	---------------	----------	---	-------------------	------------------	---------------	--	---	--------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------	-------	-------	-------	-------	--------
+1.393	173992013075297044	201.30761029000	+54.99692022000	 444915712	 53	      0.03446999937	     0.07275000215	56009.977962960	 3	 23	        	       	       	       	   16416	       	       	       	       	   16416	17.5812	 0.0672	12.8506	 0.0093	16892216	16.3989	 0.0406	15.1075	 0.0001	  115000	15.3808	 0.0197	       	       	16892216
+
+
+#RESOURCE=yCat_2390
+#Name: II/390
+#Title: EROS light curve data base (EROS coll., 2025)
+#INFO	ivoid=ivo://cds.vizier/ii/390	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/390	    IVOID of underlying data collection
+#INFO	creator=EROS collaboration	    First author or institution
+#INFO	cites=bibcode:2026A&A...706A.189A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/390	    Dataset landing page
+#INFO	publication_date=2026-09-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_390_xcat:
+#Name: II/390/xcat
+#Title: Static sky catalogue (85287091 sources)
+#Table	II_390_xtime:
+#Name: II/390/xtime
+#Title: Individual light curves (37654139855 rows)
+
+#RESOURCE=yCat_2391
+#Name: II/391
+#Title: KMTNet Synoptic Survey of Southern Sky (KS4) DR1 (Chang+, 2026)
+#INFO	ivoid=ivo://cds.vizier/ii/391	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/391	    IVOID of underlying data collection
+#INFO	creator=Chang S.-W.	    First author or institution
+#INFO	cites=bibcode:2026JKAS...59..179C	    Article or Data origin sources
+#INFO	journal=JKAS	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/391	    Dataset landing page
+#INFO	publication_date=2026-05-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_391_ks4dr1:
+#Name: II/391/ks4dr1
+#Title: *the band-merged single_master catalog (1000 among 279,909,360 sources)
+
+#RESOURCE=yCat_3021
+#Name: III/21
+#Title: General Catalogue of Stellar Radial Velocities (Wilson, 1953)
+#INFO	ivoid=ivo://cds.vizier/iii/21	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/21	    IVOID of underlying data collection
+#INFO	creator=Wilson R.E.	    First author or institution
+#INFO	cites=1953GCRV..C......0W	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/21	    Dataset landing page
+#INFO	publication_date=2017-12-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_21_gcrv:
+#Name: III/21/gcrv
+#Title: The General Catalogue of Stellar Radial Velocity
+
+#RESOURCE=yCat_3048
+#Name: III/48B
+#Title: Spectrophotometric Scans (Breger 1976)
+#INFO	ivoid=ivo://cds.vizier/iii/48b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/48b	    IVOID of underlying data collection
+#INFO	creator=Breger M.	    First author or institution
+#INFO	cites=bibcode:1976ApJS...32....7B	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=1976	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/48B	    Dataset landing page
+#INFO	publication_date=2017-12-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_48B_catalog:
+#Name: III/48B/catalog
+#Title: Catalog Data (table 2 of paper)
+
+#RESOURCE=yCat_3053
+#Name: III/53
+#Title: Stars classified from S2/68 UV line features (Cucchiaro+ 1979)
+#INFO	ivoid=ivo://cds.vizier/iii/53	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/53	    IVOID of underlying data collection
+#INFO	creator=Cucchiaro A.	    First author or institution
+#INFO	cites=bibcode:1979BICDS..17...94C	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1979	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/53	    Dataset landing page
+#INFO	publication_date=2017-12-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_53_catalog:
+#Name: III/53/catalog
+#Title: MK and UV spectral classification data
+
+#RESOURCE=yCat_3078
+#Name: III/78
+#Title: MK Classification Extension (Kennedy, 1983)
+#INFO	ivoid=ivo://cds.vizier/iii/78	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/78	    IVOID of underlying data collection
+#INFO	creator=Kennedy P.M.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/78	    Dataset landing page
+#INFO	publication_date=2016-03-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B2000:	eq_FK4 B2000
+#Table	III_78_mkext:
+#Name: III/78/mkext
+#Title: The Catalogue
+
+#RESOURCE=yCat_3083
+#Name: III/83
+#Title: IUE Low-Dispersion Reference Atlas I, Normal Stars (Heck+ 1984)
+#INFO	ivoid=ivo://cds.vizier/iii/83	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/83	    IVOID of underlying data collection
+#INFO	creator=Heck A.	    First author or institution
+#INFO	cites=bibcode:1984A&AS...57..213H	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1984	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/83	    Dataset landing page
+#INFO	publication_date=2017-06-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_83_sources:
+#Name: III/83/sources
+#Title: List of sources
+
+#RESOURCE=yCat_3089
+#Name: III/89
+#Title: Stellar Spectrophotometry (Adelman+ 1989)
+#INFO	ivoid=ivo://cds.vizier/iii/89	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/89	    IVOID of underlying data collection
+#INFO	creator=Adelman S.J.	    First author or institution
+#INFO	cites=bibcode:1989A&AS...81..221A	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1989	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/89	    Dataset landing page
+#INFO	publication_date=2016-03-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_89_stars:
+#Name: III/89/stars
+#Title: List of all observations
+
+#RESOURCE=yCat_3126
+#Name: III/126
+#Title: Spectrophotometry of 1588 stars (Burnashev 1985)
+#INFO	ivoid=ivo://cds.vizier/iii/126	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/126	    IVOID of underlying data collection
+#INFO	creator=Burnashev V.I.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/126	    Dataset landing page
+#INFO	publication_date=2017-10-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_126_stars:
+#Name: III/126/stars
+#Title: *List of stars observed
+#Table	III_126_part1:
+#Name: III/126/part1
+#Title: Spectrophotometry by Kharitonov, Glushneva, Willstrop
+#Table	III_126_part2:
+#Name: III/126/part2
+#Title: Chilean Catalogue by Alekseev et al.
+#Table	III_126_part3:
+#Name: III/126/part3
+#Title: Spectrophotometry reduced to "Chilean System"
+
+#RESOURCE=yCat_3149
+#Name: III/149
+#Title: MK Standard Stars (Garcia 1989)
+#INFO	ivoid=ivo://cds.vizier/iii/149	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/149	    IVOID of underlying data collection
+#INFO	creator=Garcia B.	    First author or institution
+#INFO	cites=bibcode:1989BICDS..36...27G	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1989	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/149	    Dataset landing page
+#INFO	publication_date=2013-02-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_149_catalog:
+#Name: III/149/catalog
+#Title: The catalogue
+
+#RESOURCE=yCat_3184
+#Name: III/184
+#Title: 3rd Bibliog. Cat. of Stellar Radial Vel. (Barbier-Brossat+, 1994)
+#INFO	ivoid=ivo://cds.vizier/iii/184	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/184	    IVOID of underlying data collection
+#INFO	creator=Barbier-Brossat M.	    First author or institution
+#INFO	cites=bibcode:1994A&AS..108..603B	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1994	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/184	    Dataset landing page
+#INFO	publication_date=2012-09-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_184_catalog:
+#Name: III/184/catalog
+#Title: Third bibliographic catalogue of stellar radial velocities
+
+#RESOURCE=yCat_3190
+#Name: III/190B
+#Title: WEB Catalog of Radial Velocities (Duflot+ 1995)
+#INFO	ivoid=ivo://cds.vizier/iii/190b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/190b	    IVOID of underlying data collection
+#INFO	creator=Duflot M.	    First author or institution
+#INFO	cites=bibcode:1995A&AS..114..269D	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1995	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/190B	    Dataset landing page
+#INFO	publication_date=2018-01-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_190B_web:
+#Name: III/190B/web
+#Title: Catalogue WEB (version 2, February 1996)
+
+#RESOURCE=yCat_3202
+#Name: III/202
+#Title: Spectrophotometric Catalogue of Stars (Kharitonov+, 1988)
+#INFO	ivoid=ivo://cds.vizier/iii/202	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/202	    IVOID of underlying data collection
+#INFO	creator=Kharitonov A.V.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/202	    Dataset landing page
+#INFO	publication_date=2013-03-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_202_catalog:
+#Name: III/202/catalog
+#Title: Energy distribution (W/(m2.m))
+
+#RESOURCE=yCat_3208
+#Name: III/208
+#Title: Sternberg Spectrophotometric Catalog (Glushneva+ 1998)
+#INFO	ivoid=ivo://cds.vizier/iii/208	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/208	    IVOID of underlying data collection
+#INFO	creator=Glushneva I.N.	    First author or institution
+#INFO	cites=bibcode:1983TrSht..53...50G	    Article or Data origin sources
+#INFO	journal=TrSh	    Journal name
+#INFO	original_date=1983	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/208	    Dataset landing page
+#INFO	publication_date=2018-01-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_208_catalog:
+#Name: III/208/catalog
+#Title: Energy distribution of 866 stars in the range 3225-7625{AA} in erg/(cm2.s.cm*10-6)
+
+#RESOURCE=yCat_3217
+#Name: III/217
+#Title: Atlas of 840-880nm spectral region (Andrillat+ 1995-1997)
+#INFO	ivoid=ivo://cds.vizier/iii/217	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/217	    IVOID of underlying data collection
+#INFO	creator=Andrillat Y.	    First author or institution
+#INFO	cites=bibcode:1995A&AS..112..475A	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1995	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/217	    Dataset landing page
+#INFO	publication_date=2017-06-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_217_stars:
+#Name: III/217/stars
+#Title: List of Stars in the Atlas
+
+#RESOURCE=yCat_3231
+#Name: III/231
+#Title: The Tycho-2 Spectral Type Catalog (Wright+, 2003)
+#INFO	ivoid=ivo://cds.vizier/iii/231	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/231	    IVOID of underlying data collection
+#INFO	creator=Wright C.O.	    First author or institution
+#INFO	cites=bibcode:2003AJ....125..359W	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/231	    Dataset landing page
+#INFO	publication_date=2018-01-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_231_catalog:
+#Name: III/231/catalog
+#Title: Main Catalog
+
+#RESOURCE=yCat_3232
+#Name: III/232
+#Title: STELIB: A library of stellar spectra at R~2000 (Le Borgne+, 2003)
+#INFO	ivoid=ivo://cds.vizier/iii/232	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/232	    IVOID of underlying data collection
+#INFO	creator=Le Borgne J.-F.	    First author or institution
+#INFO	cites=bibcode:2003A&A...402..433L	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/232	    Dataset landing page
+#INFO	publication_date=2023-07-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_232_table:
+#Name: III/232/table
+#Title: Star list sorted by equatorial coordinates and access to individual spectra
+
+#RESOURCE=yCat_3244
+#Name: III/244
+#Title: Catalog of Stellar Rotational Velocities (Glebocki+ 2005)
+#INFO	ivoid=ivo://cds.vizier/iii/244	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/244	    IVOID of underlying data collection
+#INFO	creator=Glebocki R.	    First author or institution
+#INFO	cites=bibcode:2005csss...13..571G	    Article or Data origin sources
+#INFO	journal=csss	    Journal name
+#INFO	original_date=2005	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/244	    Dataset landing page
+#INFO	publication_date=2024-09-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_244_catalog:
+#Name: III/244/catalog
+#Title: Catalog of rotational velocities
+
+#RESOURCE=yCat_3252
+#Name: III/252
+#Title: Pulkovo radial velocities for 35493 HIP stars (Gontcharov, 2006)
+#INFO	ivoid=ivo://cds.vizier/iii/252	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/252	    IVOID of underlying data collection
+#INFO	creator=Gontcharov G.A.	    First author or institution
+#INFO	cites=bibcode:2006PAZh...32..844G	    Article or Data origin sources
+#INFO	journal=PAZh	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/252	    Dataset landing page
+#INFO	publication_date=2017-10-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_252_table1:
+#Name: III/252/table1
+#Title: IAU standard stars used to make the PCRV
+#Table	III_252_table4:
+#Name: III/252/table4
+#Title: Work list of secondary standards used
+#Table	III_252_table8:
+#Name: III/252/table8
+#Title: Main catalogue data
+
+#RESOURCE=yCat_3254
+#Name: III/254
+#Title: 2nd Cat. of Radial Velocities with Astrometric Data (Kharchenko+, 2007)
+#INFO	ivoid=ivo://cds.vizier/iii/254	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iii/254	    IVOID of underlying data collection
+#INFO	creator=Kharchenko N.V.	    First author or institution
+#INFO	cites=bibcode:2007AN....328..889K	    Article or Data origin sources
+#INFO	journal=AN	    Journal name
+#INFO	original_date=2007	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/III/254	    Dataset landing page
+#INFO	publication_date=2017-12-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	III_254_crvad2:
+#Name: III/254/crvad2
+#Title: The catalogue of radial velocities of galactic stars with high precision astrometric data, the 2nd version (CRVAD-2)
+
+#RESOURCE=yCat_4025
+#Name: IV/25
+#Title: HD identifications for Tycho-2 stars (Fabricius+, 2002)
+#INFO	ivoid=ivo://cds.vizier/iv/25	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/25	    IVOID of underlying data collection
+#INFO	creator=Fabricius C	    First author or institution
+#INFO	cites=bibcode:2002A&A...386..709F	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2002	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/25	    Dataset landing page
+#INFO	publication_date=2017-10-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IV_25_tyc2_hd:
+#Name: IV/25/tyc2_hd
+#Title: Catalog
+
+#RESOURCE=yCat_4027
+#Name: IV/27A
+#Title: HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index (Kostjuk, 2002)
+#INFO	ivoid=ivo://cds.vizier/iv/27a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/27a	    IVOID of underlying data collection
+#INFO	creator=Kostjuk N.D.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/27A	    Dataset landing page
+#INFO	publication_date=2020-07-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IV_27A_catalog:
+#Name: IV/27A/catalog
+#Title: HD-DM-GC-HR-HIP-Bayer-Flamsteed Cross Index
+
+#RESOURCE=yCat_4030
+#Name: IV/30
+#Title: Cross-id. of stars with high-proper motions. V2. (Ivanov, 2008)
+#INFO	ivoid=ivo://cds.vizier/iv/30	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/30	    IVOID of underlying data collection
+#INFO	creator=Ivanov G.A.	    First author or institution
+#INFO	cites=bibcode:2008KFNT...24..165I	    Article or Data origin sources
+#INFO	journal=KFNT	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/30	    Dataset landing page
+#INFO	publication_date=2018-01-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IV_30_stars:
+#Name: IV/30/stars
+#Title: Stars with Cross-identifications
+
+#RESOURCE=yCat_4038
+#Name: IV/38
+#Title: TESS Input Catalog - v8.0 (TIC-8) (Stassun+, 2019)
+#INFO	ivoid=ivo://cds.vizier/iv/38	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/38	    IVOID of underlying data collection
+#INFO	creator=Stassun K.G.	    First author or institution
+#INFO	cites=bibcode:2019AJ....158..138S	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/38	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IV_38_tic:
+#Name: IV/38/tic
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.0 (TIC-8), outpout (on a total of 1,727,987,580 sources)
+
+#RESOURCE=yCat_4039
+#Name: IV/39
+#Title: TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)
+#INFO	ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	creator=Paegert M.	    First author or institution
+#INFO	cites=bibcode:2021arXiv210804778P	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/39	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IV_39_tic82:
+#Name: IV/39/tic82
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)
+-----	-----------	---------------	---------------	------------	----------	-----------------	-------------------	--------	-----------	---------	-------	---------	------	------	-------	-------	-------	-------	-------	-------	--------	------	------	------	--------	------------	------------	-----	----------	------	------	------	------	-------	-------	----------	--------------	------	------	------	------	-------------	-------------	---------------	---------------	-------------	-------------	-----
+1.806	 1001232861	201.30782234445	+54.99696255233	            	          	                 	1565090038328509696	STAR    	gaia2      	         	       	         	      	      	       	       	       	       	       	       	        	      	      	      	        	            	            	     	          	      	      	      	      	       	       	          	              	      	      	      	      	     6.278367	     9.679737	201.30782234445	 54.99696255233	     6.278367	     9.679737	Sloan
+
+
+#RESOURCE=yCat_5014
+#Name: V/14
+#Title: Estimated astrophysical parameters from uvby (Philip+ 1980)
+#INFO	ivoid=ivo://cds.vizier/v/14	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/14	    IVOID of underlying data collection
+#INFO	creator=Philip A.G.D.	    First author or institution
+#INFO	cites=bibcode:1980A&AS...40..199P	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1980	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/14	    Dataset landing page
+#INFO	publication_date=2018-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_14_catalog:
+#Name: V/14/catalog
+#Title: Estimated astrophysical parameter data
+
+#RESOURCE=yCat_5015
+#Name: V/15
+#Title: SAO and Supplementary Data (Ochsenbein 1980)
+#INFO	ivoid=ivo://cds.vizier/v/15	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/15	    IVOID of underlying data collection
+#INFO	creator=Ochsenbein F.	    First author or institution
+#INFO	cites=bibcode:1980BICDS..19...74O	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1980	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/15	    Dataset landing page
+#INFO	publication_date=2018-02-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_15_catalog:
+#Name: V/15/catalog
+#Title: The catalog
+
+#RESOURCE=yCat_5030
+#Name: V/30
+#Title: Velocity Vectors of B and A stars (Palous, 1982)
+#INFO	ivoid=ivo://cds.vizier/v/30	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/30	    IVOID of underlying data collection
+#INFO	creator=Palous J.	    First author or institution
+#INFO	cites=bibcode:1982BICDS..23...96P	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1982	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/30	    Dataset landing page
+#INFO	publication_date=2012-11-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_30_catalog:
+#Name: V/30/catalog
+#Title: The Catalogue of spatial velocities
+
+#RESOURCE=yCat_5050
+#Name: V/50
+#Title: Bright Star Catalogue, 5th Revised Ed. (Hoffleit+, 1991)
+#INFO	ivoid=ivo://cds.vizier/v/50	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/50	    IVOID of underlying data collection
+#INFO	creator=Hoffleit D.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50	    Dataset landing page
+#INFO	publication_date=1997-12-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_50_catalog:
+#Name: V/50/catalog
+#Title: The main part of the Catalogue
+
+#RESOURCE=yCat_5051
+#Name: V/51
+#Title: Data Inventory of Space-Based Obs, Ver 1.1 (Brotzman+ 1987)
+#INFO	ivoid=ivo://cds.vizier/v/51	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/51	    IVOID of underlying data collection
+#INFO	creator=Brotzman L.E.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/51	    Dataset landing page
+#INFO	publication_date=2012-11-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_51_disco:
+#Name: V/51/disco
+#Title: Catalog Data
+
+#RESOURCE=yCat_5053
+#Name: V/53A
+#Title: Catalogue of the Brightest Stars (Ochsenbein+ 1988)
+#INFO	ivoid=ivo://cds.vizier/v/53a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/53a	    IVOID of underlying data collection
+#INFO	creator=Ochsenbein F.	    First author or institution
+#INFO	cites=bibcode:1987BICDS..32...83O	    Article or Data origin sources
+#INFO	journal=BICD	    Journal name
+#INFO	original_date=1987	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/53A	    Dataset landing page
+#INFO	publication_date=2017-10-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_53A_catalog:
+#Name: V/53A/catalog
+#Title: The Catalogue
+
+#RESOURCE=yCat_5070
+#Name: V/70A
+#Title: Nearby Stars, Preliminary 3rd Version (Gliese+ 1991)
+#INFO	ivoid=ivo://cds.vizier/v/70a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/70a	    IVOID of underlying data collection
+#INFO	creator=GLIESE W.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/70A	    Dataset landing page
+#INFO	publication_date=2012-09-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_70A_catalog:
+#Name: V/70A/catalog
+#Title: The Catalogue
+
+#RESOURCE=yCat_5098
+#Name: V/98
+#Title: MSX Infrared Astrometric Catalog (Egan+ 1996)
+#INFO	ivoid=ivo://cds.vizier/v/98	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/98	    IVOID of underlying data collection
+#INFO	creator=Egan M.P.	    First author or institution
+#INFO	cites=bibcode:1996AJ....112.2862E	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=1996	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/98	    Dataset landing page
+#INFO	publication_date=2009-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_98_msx:
+#Name: V/98/msx
+#Title: MSX Infrared Astrometric Catalog
+
+#RESOURCE=yCat_5136
+#Name: V/136
+#Title: Teff and metallicities for Tycho-2 stars (Ammons+, 2006)
+#INFO	ivoid=ivo://cds.vizier/v/136	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/136	    IVOID of underlying data collection
+#INFO	creator=Ammons S.M.	    First author or institution
+#INFO	cites=bibcode:2006ApJ...638.1004A	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/136	    Dataset landing page
+#INFO	publication_date=2017-12-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_136_tycall:
+#Name: V/136/tycall
+#Title: Photometry and derived parameters for all Tycho 2 stars, including giants
+#Table	V_136_tycdwarf:
+#Name: V/136/tycdwarf
+#Title: Photometry and derived parameters for dwarfs
+
+#RESOURCE=yCat_5137
+#Name: V/137D
+#Title: Extended Hipparcos Compilation (XHIP) (Anderson+, 2012)
+#INFO	ivoid=ivo://cds.vizier/v/137d	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/137d	    IVOID of underlying data collection
+#INFO	creator=Anderson E.	    First author or institution
+#INFO	cites=bibcode:2012AstL...38..331A	    Article or Data origin sources
+#INFO	journal=AstL	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/137D	    Dataset landing page
+#INFO	publication_date=2017-10-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_137D_XHIP:
+#Name: V/137D/XHIP
+#Title: XHIP catalog: astrometry, spectrography, space motions, exoplanets, photometry, and references
+#Table	V_137D_groups:
+#Name: V/137D/groups
+#Title: Statistics on open clusters and stellar associations
+
+#RESOURCE=yCat_5139
+#Name: V/139
+#Title: The SDSS Photometric Catalog, Release 9 (Adelman-McCarthy+, 2012)
+#INFO	ivoid=ivo://cds.vizier/v/139	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/139	    IVOID of underlying data collection
+#INFO	creator=Ahn C.P. et al.	    First author or institution
+#INFO	cites=bibcode:2012ApJS..203...21A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/139	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_139_sdss9:
+#Name: V/139/sdss9
+#Title: * output of the SDSS photometric catalog
+
+#RESOURCE=yCat_5145
+#Name: V/145
+#Title: SKY2000 Master Catalog, Version 5 (Myers+ 2006)
+#INFO	ivoid=ivo://cds.vizier/v/145	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/145	    IVOID of underlying data collection
+#INFO	creator=Myers J.R.	    First author or institution
+#INFO	cites=bibcode:2015yCat.5145....0M	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/145	    Dataset landing page
+#INFO	publication_date=2018-06-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_145_sky2kv5:
+#Name: V/145/sky2kv5
+#Title: The SkyMap 2000 Version 5 Catalog
+
+#RESOURCE=yCat_5147
+#Name: V/147
+#Title: The SDSS Photometric Catalogue, Release 12 (Alam+, 2015)
+#INFO	ivoid=ivo://cds.vizier/v/147	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/147	    IVOID of underlying data collection
+#INFO	creator=Alam S. et al.	    First author or institution
+#INFO	cites=bibcode:2015ApJS..219...12A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/147	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_0.000:	ICRS
+#Table	V_147_sdss12:
+#Name: V/147/sdss12
+#Title: * output of the SDSS photometric catalog
+
+#RESOURCE=yCat_5153
+#Name: V/153
+#Title: LAMOST DR4 catalogs (Luo+, 2018)
+#INFO	ivoid=ivo://cds.vizier/v/153	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/153	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=bibcode:2018yCat.5153....0L	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/153	    Dataset landing page
+#INFO	publication_date=2019-11-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_153_dr4:
+#Name: V/153/dr4
+#Title: LAMOST DR4 catalog (09/08/2018 version)
+#Table	V_153_stellar4:
+#Name: V/153/stellar4
+#Title: A, F, G and K type stars catalog
+#Table	V_153_astars4:
+#Name: V/153/astars4
+#Title: A type stars catalog
+#Table	V_153_mstars4:
+#Name: V/153/mstars4
+#Title: M type stars catalog
+#Table	V_153_dr4_plan:
+#Name: V/153/dr4_plan
+#Title: Observed plate information catalog
+
+#RESOURCE=yCat_5154
+#Name: V/154
+#Title: Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)
+#INFO	ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	creator=Ahumada R.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249....3A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/154	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_154_sdss16:
+#Name: V/154/sdss16
+#Title: * output of the SDSS photometric catalog
+-----	-------------------	----------	----------	-	-	-	---------	---------	------	------	------	------	------	--------	--------	-------	-------	--------	--------	-----------	---	-------	-------	-------	-	------------------------	----------------	----------
+2.162	1237658919070859314	201.306219	+54.997430	4	3	0	    0.007	    0.007	23.598	18.938	19.345	19.300	22.178	   4.649	   0.023	  0.031	  0.047	   0.960	        	           	   	       	       	       	3	SDSS J132513.49+545950.7	                	52379.2105
+5.334	1237659133814767642	201.306303	+54.995566	4	6	0	    0.008	    0.008	24.626	18.867	19.666	23.944	22.260	   7.234	   0.026	  0.047	  2.848	   1.025	        	           	   	       	       	       	3	SDSS J132513.51+545944.0	                	52402.3403
+0.387	1237659133814767646	201.307124	+54.996960	4	3	0	    1.587	    1.586	15.243	23.101	20.856	21.330	17.631	   0.009	   3.876	  0.512	  1.565	   0.081	        	           	   	       	       	       	3	SDSS J132513.70+545949.0	                	52402.3403
+
+
+#RESOURCE=yCat_5155
+#Name: V/155
+#Title: GDR2AP. Gaia DR2, 2MASS, AllWISE astrophys. param. (Fouesneau+, 2022)
+#INFO	ivoid=ivo://cds.vizier/v/155	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/155	    IVOID of underlying data collection
+#INFO	creator=Fouesneau M.	    First author or institution
+#INFO	cites=bibcode:2022A&A...662A.125F	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/155	    Dataset landing page
+#INFO	publication_date=2024-06-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_155_gdr2ap:
+#Name: V/155/gdr2ap
+#Title: records of GDR2AP
+
+#RESOURCE=yCat_5156
+#Name: V/156
+#Title: LAMOST DR7 catalogs (Luo+, 2019)
+#INFO	ivoid=ivo://cds.vizier/v/156	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/156	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=2019RAA..in.prep..L	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/156	    Dataset landing page
+#INFO	publication_date=2024-09-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_156_dr7lrs:
+#Name: V/156/dr7lrs
+#Title: LAMOST LRS General Catalog
+#Table	V_156_dr7slrs:
+#Name: V/156/dr7slrs
+#Title: LAMOST LRS A, F, G and K Star Catalog
+#Table	V_156_dr7aslrs:
+#Name: V/156/dr7aslrs
+#Title: LAMOST LRS A Star Catalog
+#Table	V_156_dr7mslrs:
+#Name: V/156/dr7mslrs
+#Title: LAMOST LRS M Star Catalog
+#Table	V_156_dr7melrs:
+#Name: V/156/dr7melrs
+#Title: LAMOST LRS Multiple Epoch Catalog
+#Table	V_156_dr7plrs:
+#Name: V/156/dr7plrs
+#Title: LAMOST LRS Observed Plate Information Catalog
+#Table	V_156_dr7mrs:
+#Name: V/156/dr7mrs
+#Title: LAMOST MRS General Catalog
+#Table	V_156_dr7smrs:
+#Name: V/156/dr7smrs
+#Title: LAMOST MRS A Star Catalog
+#Table	V_156_dr7pmrs:
+#Name: V/156/dr7pmrs
+#Title: LAMOST MRS Observed Plate Information Catalog
+
+#RESOURCE=yCat_5158
+#Name: V/158
+#Title: Millions of Optical Radio/X-ray Associations (MORX) v2 (Flesch, 2023)
+#INFO	ivoid=ivo://cds.vizier/v/158	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/158	    IVOID of underlying data collection
+#INFO	creator=Flesch E.W.	    First author or institution
+#INFO	cites=bibcode:2024OJAp....7E...6F	    Article or Data origin sources
+#INFO	journal=OJAp	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/158	    Dataset landing page
+#INFO	publication_date=2025-01-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_158_morxv2:
+#Name: V/158/morxv2
+#Title: The catalogue
+
+#RESOURCE=yCat_5160
+#Name: V/160
+#Title: SHBoost 2024 (Khalatyan+, 2024)
+#INFO	ivoid=ivo://cds.vizier/v/160	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/160	    IVOID of underlying data collection
+#INFO	creator=Khalatyan A.	    First author or institution
+#INFO	cites=bibcode:2024A&A...691A..98K	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/160	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_160_shboost:
+#Name: V/160/shboost
+#Title: Data model of the Gaia DR3 SHBoost catalogue
+
+#RESOURCE=yCat_5161
+#Name: V/161
+#Title: DESI DR1 redshift catalog (DESI Col.+ 2025)
+#INFO	ivoid=ivo://cds.vizier/v/161	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/161	    IVOID of underlying data collection
+#INFO	creator=DESI Collaboration et al.	    First author or institution
+#INFO	cites=bibcode:2026AJ....171..285D	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/161	    Dataset landing page
+#INFO	publication_date=2026-09-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_161_zcatdr1:
+#Name: V/161/zcatdr1
+#Title: DESI DR1 redshift catalog (ZCATALOG), sample output (on a total of 28,425,963 sources)
+
+#RESOURCE=yCat_5162
+#Name: V/162
+#Title: LAMOST DR11 catalogs (Luo+, 2026)
+#INFO	ivoid=ivo://cds.vizier/v/162	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/162	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=2026RAA..in.prep..L	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/162	    Dataset landing page
+#INFO	publication_date=2026-07-28	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_162_dr11l:
+#Name: V/162/dr11l
+#Title: LAMOST LRS General Catalog
+#Table	V_162_dr11sl:
+#Name: V/162/dr11sl
+#Title: LAMOST LRS A, F, G and K Star Catalog
+#Table	V_162_dr11al:
+#Name: V/162/dr11al
+#Title: LAMOST LRS Line-Index Catalog of A Type Stars
+#Table	V_162_dr11ml:
+#Name: V/162/dr11ml
+#Title: LAMOST LRS Catalog of gM, dM, and sdM Stars
+#Table	V_162_dr11cvl:
+#Name: V/162/dr11cvl
+#Title: LAMOST LRS Catalog of Cataclysmic Variable Stars
+#Table	V_162_dr11wdl:
+#Name: V/162/dr11wdl
+#Title: LAMOST LRS Catalog of White Dwarf Stars
+#Table	V_162_dr11qsol:
+#Name: V/162/dr11qsol
+#Title: LAMOST LRS Catalog of Emission Line Features of QSOs
+#Table	V_162_dr11mel:
+#Name: V/162/dr11mel
+#Title: LAMOST LRS Multiple Epoch Catalog
+#Table	V_162_dr11pl:
+#Name: V/162/dr11pl
+#Title: LAMOST LRS Observed Plate Information Catalog
+#Table	V_162_dr11il:
+#Name: V/162/dr11il
+#Title: LAMOST LRS Input Catalog
+#Table	V_162_dr11m:
+#Name: V/162/dr11m
+#Title: LAMOST MRS General Catalog
+#Table	V_162_dr11sm:
+#Name: V/162/dr11sm
+#Title: LAMOST MRS Parameter Catalogue
+#Table	V_162_dr11mem:
+#Name: V/162/dr11mem
+#Title: LAMOST MRS Multiple Epoch Catalog
+#Table	V_162_dr11pm:
+#Name: V/162/dr11pm
+#Title: LAMOST MRS Observed Plate Information Catalog
+#Table	V_162_dr11im:
+#Name: V/162/dr11im
+#Title: LAMOST MRS Input Catalog
+
+#RESOURCE=yCat_5164
+#Name: V/164
+#Title: LAMOST DR5 catalogs (Luo+, 2019)
+#INFO	ivoid=ivo://cds.vizier/v/164	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/164	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=bibcode:2019yCat.5164....0L	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/164	    Dataset landing page
+#INFO	publication_date=2020-04-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_164_dr5:
+#Name: V/164/dr5
+#Title: LAMOST DR5 catalog (04/07/2019 version)
+#Table	V_164_stellar5:
+#Name: V/164/stellar5
+#Title: A, F, G and K type stars catalog
+#Table	V_164_astars5:
+#Name: V/164/astars5
+#Title: A type stars catalog
+#Table	V_164_mstars5:
+#Name: V/164/mstars5
+#Title: M type stars catalog
+#Table	V_164_dr5_plan:
+#Name: V/164/dr5_plan
+#Title: Observed plate information catalog
+
+#RESOURCE=yCat_6042
+#Name: VI/42
+#Title: Identification of a Constellation From Position (Roman 1987)
+#INFO	ivoid=ivo://cds.vizier/vi/42	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vi/42	    IVOID of underlying data collection
+#INFO	creator=Roman N. G.	    First author or institution
+#INFO	cites=bibcode:1987PASP...99..695R	    Article or Data origin sources
+#INFO	journal=PASP	    Journal name
+#INFO	original_date=1987	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/42	    Dataset landing page
+#INFO	publication_date=2026-06-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1875:	eq_FK4 B1875
+#Table	VI_42_out:
+#Name: VI/42/out
+#Title: Compute constellation name from position
+---	--------	--------	---
+0.2	200.0615	+55.6482	UMa
+
+
+#RESOURCE=yCat_6110
+#Name: VI/110
+#Title: Final Merged Log of IUE Observations (NASA-ESA, 2000)
+#INFO	ivoid=ivo://cds.vizier/vi/110	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vi/110	    IVOID of underlying data collection
+#INFO	creator=NASA / ESA / SERC	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/110	    Dataset landing page
+#INFO	publication_date=2017-07-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VI_110_inescat:
+#Name: VI/110/inescat
+#Title: The INES (IUE Newly Extracted Spectra)
+
+#RESOURCE=yCat_6111
+#Name: VI/111
+#Title: ISO Observation Log (ISO Data Centre, 2004)
+#INFO	ivoid=ivo://cds.vizier/vi/111	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vi/111	    IVOID of underlying data collection
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/111	    Dataset landing page
+#INFO	publication_date=2021-01-28	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VI_111_isolog:
+#Name: VI/111/isolog
+#Title: *The ISO Observation Log
+
+#RESOURCE=yCat_6135
+#Name: VI/135
+#Title: All-sky spectrally matched Tycho2 stars (Pickles+, 2010)
+#INFO	ivoid=ivo://cds.vizier/vi/135	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vi/135	    IVOID of underlying data collection
+#INFO	creator=Pickles A.	    First author or institution
+#INFO	cites=bibcode:2010PASP..122.1437P	    Article or Data origin sources
+#INFO	journal=PASP	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/135	    Dataset landing page
+#INFO	publication_date=2017-07-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VI_135_table7:
+#Name: VI/135/table7
+#Title: [LandoltCat] Landolt catalog fits with 8 L2M filter bands (Landolt's UBVRI and 2MASS JHKs) for 594 stars
+#Table	VI_135_table8:
+#Name: VI/135/table8
+#Title: [LandoltFit] UBVRI Photometric Standard Stars Around The Celestial Equator
+#Table	VI_135_table9:
+#Name: VI/135/table9
+#Title: [SloanCat] The u'g'r'i'z' standard star network: calibrated magnitudes and colors (Table 8 of Smith et al.  2002AJ....123.2121S)
+#Table	VI_135_table10:
+#Name: VI/135/table10
+#Title: [SloanFit] Sloan Catalog fits with 8 S2M filter bands (SDSS ugriz and 2MASS JHKs)
+#Table	VI_135_table11:
+#Name: VI/135/table11
+#Title: [LanSloCat] Landolt/Sloan stars with UKIRT ZvYv, JHKmko, 2MASS JHK2, Tycho2 BtVt, PM & Rn
+#Table	VI_135_table13:
+#Name: VI/135/table13
+#Title: [SDSSPTFit.dat] SDSS-PT (USNO Photometric telescope) catalog fit
+#Table	VI_135_table14:
+#Name: VI/135/table14
+#Title: [SDSSSouthFit] The u'g'r'i'z' Southern Hemisphere Standard Star Network, Smith et al., 2005, BAAS, 37, 1379
+#Table	VI_135_table15:
+#Name: VI/135/table15
+#Title: [Tycho2Fit.dat] Tycho2 catalog fit
+#Table	VI_135_table16:
+#Name: VI/135/table16
+#Title: [DR7Fit.dat] DR7 stars to g<16 from http://www.sdss.org/dr7/
+
+#RESOURCE=yCat_6137
+#Name: VI/137
+#Title: GaiaSimu Universe Model Snapshot (Robin+, 2012)
+#INFO	ivoid=ivo://cds.vizier/vi/137	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vi/137	    IVOID of underlying data collection
+#INFO	creator=Robin A.C.	    First author or institution
+#INFO	cites=bibcode:2012A&A...543A.100R	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/137	    Dataset landing page
+#INFO	publication_date=2024-03-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VI_137_gum_mw:
+#Name: VI/137/gum_mw
+#Title: Gaia Universe Model Snapshot (GUMS): Milky Way stars (among 2,143,475,885 stars)
+#Table	VI_137_gum_lmc:
+#Name: VI/137/gum_lmc
+#Title: Gaia Universe Model Snapshot (GUMS): LMC stars (among 7,559,826 stars)
+#Table	VI_137_gum_smc:
+#Name: VI/137/gum_smc
+#Title: Gaia Universe Model Snapshot (GUMS): SMC stars (among 1,250,384 stars)
+#Table	VI_137_gum_gal:
+#Name: VI/137/gum_gal
+#Title: Gaia Universe Model Snapshot (GUMS) (galaxies) (among 37,831,197 sources)
+#Table	VI_137_gum_qso:
+#Name: VI/137/gum_qso
+#Title: Gaia Universe Model Snapshot (GUMS) (quasars)
+#Table	VI_137_gum_sn:
+#Name: VI/137/gum_sn
+#Title: Gaia Universe Model Snapshot (GUMS (supernovae)
+
+#RESOURCE=yCat_7285
+#Name: VII/285
+#Title: Gaia DR2 quasar and galaxy classification (Bailer-Jones+, 2019)
+#INFO	ivoid=ivo://cds.vizier/vii/285	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/285	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2019MNRAS.490.5615B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/285	    Dataset landing page
+#INFO	publication_date=2020-04-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_285_gdr2ext:
+#Name: VII/285/gdr2ext
+#Title: GDR2 extragalactic catalogue
+
+#RESOURCE=yCat_7291
+#Name: VII/291
+#Title: GLADE+ (Galaxy List for the Advanced Detector Era) (Dalya+, 2022)
+#INFO	ivoid=ivo://cds.vizier/vii/291	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/291	    IVOID of underlying data collection
+#INFO	creator=Dalya G.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.514.1403D	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/291	    Dataset landing page
+#INFO	publication_date=2022-11-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_291_gladep:
+#Name: VII/291/gladep
+#Title: GLADE+ catalog (updated version, 31/10/2022)
+
+#RESOURCE=yCat_7292
+#Name: VII/292
+#Title: DESI Legacy Imaging Surveys DR8 photometric redshifts (Duncan, 2022)
+#INFO	ivoid=ivo://cds.vizier/vii/292	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/292	    IVOID of underlying data collection
+#INFO	creator=Duncan K.J.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.512.3662D	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/292	    Dataset landing page
+#INFO	publication_date=2025-06-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_292_north:
+#Name: VII/292/north
+#Title: Legacy Surveys DR8 North Photometric Redshifts catalog (323 213 867 sources)
+-----	----------------	----------------	----------------	----	------	-----	----	------	--	------	------	-	-
+1.806	8001602000001989	201.307822344449	+54.996962552328	8001	602000	 1989	PSF 	 0.003	P4	 0.137	 0.670	0	0
+
+#Table	VII_292_south:
+#Name: VII/292/south
+#Title: Legacy Surveys DR8 South Photometric Redshifts catalog (1 252 523 992 sources)
+
+#RESOURCE=yCat_7299
+#Name: VII/299
+#Title: HELP DR1 photometry of extragalactic field sources (Shirley+, 2021)
+#INFO	ivoid=ivo://cds.vizier/vii/299	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/299	    IVOID of underlying data collection
+#INFO	creator=Shirley R.	    First author or institution
+#INFO	cites=bibcode:2021MNRAS.507..129S	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/299	    Dataset landing page
+#INFO	publication_date=2026-09-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_299_help:
+#Name: VII/299/help
+#Title: Herschel Extragalactic Legacy Project HELP photometric catalogue of extragalactic field sources
+
+#RESOURCE=yCat_8099
+#Name: VIII/99
+#Title: Catalogue of Radio Stars (Wendker, 2001)
+#INFO	ivoid=ivo://cds.vizier/viii/99	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/viii/99	    IVOID of underlying data collection
+#INFO	creator=Wendker H.J.	    First author or institution
+#INFO	cites=bibcode:1995A&AS..109..177W	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1995	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VIII/99	    Dataset landing page
+#INFO	publication_date=2023-02-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VIII_99_stars:
+#Name: VIII/99/stars
+#Title: Positions and designations of the stars
+
+#RESOURCE=yCat_9029
+#Name: IX/29
+#Title: ROSAT All-Sky Survey Faint Source Catalog (Voges+ 2000)
+#INFO	ivoid=ivo://cds.vizier/ix/29	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/29	    IVOID of underlying data collection
+#INFO	creator=Voges W.	    First author or institution
+#INFO	cites=bibcode:2000IAUC.7432R...1V	    Article or Data origin sources
+#INFO	journal=IAUC	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/29	    Dataset landing page
+#INFO	publication_date=2008-07-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IX_29_rass_fsc:
+#Name: IX/29/rass_fsc
+#Title: The ROSAT All Sky Survey Faint Source Catalog
+
+#RESOURCE=yCat_9030
+#Name: IX/30
+#Title: Second ROSAT PSPC Catalog (ROSAT, 2000)
+#INFO	ivoid=ivo://cds.vizier/ix/30	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/30	    IVOID of underlying data collection
+#INFO	creator=ROSAT Consortium	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/30	    Dataset landing page
+#INFO	publication_date=2001-09-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IX_30_2rxp:
+#Name: IX/30/2rxp
+#Title: The 2RXP Catalog
+#Table	IX_30_seqp:
+#Name: IX/30/seqp
+#Title: The sequences of observations
+
+#RESOURCE=yCat_9031
+#Name: IX/31
+#Title: The WGACAT version of ROSAT sources (White+ 2000)
+#INFO	ivoid=ivo://cds.vizier/ix/31	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/31	    IVOID of underlying data collection
+#INFO	creator=White N.E.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/31	    Dataset landing page
+#INFO	publication_date=2006-05-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IX_31_wgacat:
+#Name: IX/31/wgacat
+#Title: The full catalogue
+
+#RESOURCE=yCat_102002
+#Name: B/denis
+#Title: The DENIS database (DENIS Consortium, 2005)
+#INFO	ivoid=ivo://cds.vizier/b/denis	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/denis	    IVOID of underlying data collection
+#INFO	creator=DENIS consortium	    First author or institution
+#INFO	cites=bibcode:2005yCat.2263....0D	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2005	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/denis	    Dataset landing page
+#INFO	publication_date=2026-03-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_denis_denis:
+#Name: B/denis/denis
+#Title: DENIS output
+
+#RESOURCE=yCat_102004
+#Name: B/hst
+#Title: HST Archived Exposures Catalog (STScI, 2007)
+#INFO	ivoid=ivo://cds.vizier/b/hst	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/hst	    IVOID of underlying data collection
+#INFO	creator=STScI Team	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/hst	    Dataset landing page
+#INFO	publication_date=2024-03-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_hst_obscore:
+#Name: B/hst/obscore
+#Title: HST observation logs (sample)
+#Table	B_hst_hstlog:
+#Name: B/hst/hstlog
+#Title: Merged log of HST Observations
+#Table	B_hst_wfpc2:
+#Name: B/hst/wfpc2
+#Title: *HST WFPC2 associations, Version 1.
+
+#RESOURCE=yCat_102005
+#Name: B/cfht
+#Title: Log of CFHT Exposures (CADC, 1979-)
+#INFO	ivoid=ivo://cds.vizier/b/cfht	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/cfht	    IVOID of underlying data collection
+#INFO	creator=National Research Council	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/cfht	    Dataset landing page
+#INFO	publication_date=2024-03-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Ta

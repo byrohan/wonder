@@ -264,14 +264,6 @@
  "gbms_multiples": [
   {
    "source_id1": "1565090038328509696",
-   "source_id2": "1563590579347125632",
-   "group_id": "3794230",
-   "multiplicity": "4",
-   "r_ratio": "0.34628028",
-   "binding_energy": NaN
-  },
-  {
-   "source_id1": "1565090038328509696",
    "source_id2": "1563590510627624064",
    "group_id": "3794230",
    "multiplicity": "4",
@@ -284,6 +276,14 @@
    "group_id": "3794230",
    "multiplicity": "4",
    "r_ratio": "9.814868e-07",
+   "binding_energy": NaN
+  },
+  {
+   "source_id1": "1565090038328509696",
+   "source_id2": "1563590579347125632",
+   "group_id": "3794230",
+   "multiplicity": "4",
+   "r_ratio": "0.34628028",
    "binding_energy": NaN
   }
  ],

@@ -1,4 +1,4 @@
-"""Proper motion of the Alcor companion from NON-Gaia data only (2MASS 1999 + Pan-STARRS1 2010-2014).
+"""Proper motion of the Alcor companion from NON-Gaia data only (2MASS 1999 + SDSS 2002 + Pan-STARRS1 2010-2014).
 
 Pan-STARRS1 DR2 single-epoch detections come from the MAST catalogue API; the 2MASS position is the one
 measured by twomass_alcor_c.py.  Also dumps the Gaia DR4 table rows that describe the source.
@@ -12,6 +12,7 @@ SRC, ALCOR = 1565090038328509696, 1565090003967879424
 PS1_OBJID = 173992013075297044
 GAIA = dict(ra=201.307924, dec=54.996947, pmra=114.554, pmdec=-11.606, epoch=2017.5)
 COSD = np.cos(np.deg2rad(GAIA["dec"]))
+SDSS = dict(ra=201.30712355204, dec=54.9969596057432, epoch=2000.0 + (52402 - 51544.5) / 365.25, err_mas=150.0)
 
 
 def ps1_detections():
@@ -48,9 +49,14 @@ def main():
                       mag_scatter={b: float(g.mag_ab.std()) for b, g in d.groupby("band") if len(g) > 1})
     tm = json.load(open(D("out", "alcor_c_2mass.json")))
     tx = np.array([(tm["bands"][b]["ra"] - GAIA["ra"]) * COSD * 3600e3 for b in "jh"]); ty = np.array([(tm["bands"][b]["dec"] - GAIA["dec"]) * 3600e3 for b in "jh"])
-    T = np.concatenate([t[keep], [tm["epoch"] - 2012.0] * 2]); E2 = 350.0     # 2MASS centroid error on the streak (mas), from J/H difference and injection tests
-    px2, epx2 = linfit(T, np.concatenate([x[keep], tx]), np.concatenate([ex[keep], [E2, E2]]))
-    py2, epy2 = linfit(T, np.concatenate([y[keep], ty]), np.concatenate([ey[keep], [E2, E2]]))
+    E2 = 350.0     # 2MASS centroid error on the streak (mas), from J/H difference and injection tests
+    # SDSS DR17 PhotoObjAll objID 1237659133814767646 (run 3180, MJD 52402): position only; its photometry is ruined by Alcor's halo
+    sx = (SDSS["ra"] - GAIA["ra"]) * COSD * 3600e3; sy = (SDSS["dec"] - GAIA["dec"]) * 3600e3; ts = SDSS["epoch"] - 2012.0
+    out["sdss"] = dict(SDSS, residual_vs_gaia_ephemeris_mas=(float(sx - (SDSS["epoch"] - GAIA["epoch"]) * GAIA["pmra"]), float(sy - (SDSS["epoch"] - GAIA["epoch"]) * GAIA["pmdec"])),
+                       offset_from_2017p5_position_mas=(float(sx), float(sy)))
+    T = np.concatenate([t[keep], [tm["epoch"] - 2012.0] * 2, [ts]])
+    px2, epx2 = linfit(T, np.concatenate([x[keep], tx, [sx]]), np.concatenate([ex[keep], [E2, E2], [SDSS["err_mas"]]]))
+    py2, epy2 = linfit(T, np.concatenate([y[keep], ty, [sy]]), np.concatenate([ey[keep], [E2, E2], [SDSS["err_mas"]]]))
     out["non_gaia_proper_motion"] = dict(pmra=(float(px2[1]), float(epx2[1])), pmdec=(float(py2[1]), float(epy2[1])), baseline_yr=float(T.max() - T.min()),
                                          gaia_dr4=(GAIA["pmra"], GAIA["pmdec"]))
     out["zero_motion_rejected_sigma"] = float(np.hypot(px2[1] / epx2[1], py2[1] / epy2[1]))

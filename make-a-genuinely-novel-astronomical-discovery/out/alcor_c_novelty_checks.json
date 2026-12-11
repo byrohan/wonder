@@ -1,0 +1,183 @@
+{
+ "checked_utc": "2026-12-11T07:30:53+00:00",
+ "position_j2000": [
+  201.306951,
+  54.997003
+ ],
+ "vizier_all_catalogues": {
+  "radius_arcsec": 6,
+  "source": "saved response of 2026-12-10 (same query, centre 201.30695 +54.99700); live query was truncated by the mirror",
+  "n_catalogues_returned": 172,
+  "tables_with_a_row": [
+   {
+    "catalogue": "I/355",
+    "title": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+    "n_rows": 1,
+    "min_sep_arcsec": 1.847,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "II/328",
+    "title": "AllWISE Data Release (Cutri+ 2013)",
+    "n_rows": 1,
+    "min_sep_arcsec": 3.097,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "II/381",
+    "title": "PS1-PSC, Point Source Catalog (Miller+, 2021)",
+    "n_rows": 1,
+    "min_sep_arcsec": 1.39,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "II/389",
+    "title": "The Pan-STARRS release 1 (PS1) Survey - DR2 (Magnier+, 2025)",
+    "n_rows": 1,
+    "min_sep_arcsec": 1.393,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "IV/39",
+    "title": "TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)",
+    "n_rows": 1,
+    "min_sep_arcsec": 1.806,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "V/154",
+    "title": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)",
+    "n_rows": 3,
+    "min_sep_arcsec": 0.387,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "VI/42",
+    "title": "Identification of a Constellation From Position (Roman 1987)",
+    "n_rows": 1,
+    "min_sep_arcsec": 0.2,
+    "survey_source_list": true
+   },
+   {
+    "catalogue": "VII/292",
+    "title": "DESI Legacy Imaging Surveys DR8 photometric redshifts (Duncan, 2022)",
+    "n_rows": 1,
+    "min_sep_arcsec": 1.806,
+    "survey_source_list": true
+   }
+  ],
+  "non_survey_hits": []
+ },
+ "simbad_20arcsec": [],
+ "simbad_60arcsec": [
+  {
+   "main_id": "* g UMa",
+   "otype": "**",
+   "sep": 32.5753537006021
+  }
+ ],
+ "wds": {
+  "n_entries": 11,
+  "entries": [
+   {
+    "disc": "PEA   1",
+    "comp": "Aa,Ab",
+    "last_obs": "2004",
+    "rho_last_arcsec": "0.0",
+    "mags": "3.0   3.0"
+   },
+   {
+    "disc": "STF1744",
+    "comp": "AB",
+    "last_obs": "2026",
+    "rho_last_arcsec": "14.4",
+    "mags": "2.23  3.88"
+   },
+   {
+    "disc": "STF1744",
+    "comp": "AC",
+    "last_obs": "2020",
+    "rho_last_arcsec": "715.5",
+    "mags": "2.23  4.01"
+   },
+   {
+    "disc": "SMR   4",
+    "comp": "AD",
+    "last_obs": "2020",
+    "rho_last_arcsec": "498.1",
+    "mags": "2.23  7.62"
+   },
+   {
+    "disc": "SHY 247",
+    "comp": "AE",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "2.23  6.88"
+   },
+   {
+    "disc": "SHY 247",
+    "comp": "AF",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "2.23  9.86"
+   },
+   {
+    "disc": "PSF   1",
+    "comp": "Ca,Cb",
+    "last_obs": "2009",
+    "rho_last_arcsec": "1.0",
+    "mags": "4.01  8."
+   },
+   {
+    "disc": "SHY 248",
+    "comp": "CE",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "4.01  6.88"
+   },
+   {
+    "disc": "SHY 248",
+    "comp": "CF",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "4.01  9.86"
+   },
+   {
+    "disc": "SHY 248",
+    "comp": "CG",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "4.01  8.21"
+   },
+   {
+    "disc": "SHY 248",
+    "comp": "CH",
+    "last_obs": "1999",
+    "rho_last_arcsec": "999.9",
+    "mags": "4.01  8.63"
+   }
+  ],
+  "alcor_pairs_between_25_and_45_arcsec": []
+ },
+ "ultracoolsheet": {
+  "n_rows": 3890,
+  "nearest_entry": "SDSS J132926.03+531733.9",
+  "nearest_sep_arcmin": 108.45781292357317
+ },
+ "arxiv": {
+  "all:Alcor AND all:\"brown dwarf\"": [],
+  "all:Alcor AND all:companion": [
+   [
+    "2010-07-02",
+    "Parallactic Motion for Companion Discovery: An M-Dwarf Orbiting Alcor"
+   ]
+  ],
+  "all:\"80 UMa\"": [
+   [
+    "2010-07-02",
+    "Discovery of a Faint Companion to Alcor Using MMT/AO 5 $\u03bc$m Imaging"
+   ]
+  ],
+  "all:Mizar AND all:Alcor": []
+ }
+}
