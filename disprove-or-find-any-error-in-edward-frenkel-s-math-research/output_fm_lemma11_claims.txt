@@ -1,0 +1,23 @@
+A_1: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+A_2: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+A_3: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+A_4: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+A_5: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+A_6: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+B_2: lemma's claims hold with the listed d(q) (B_l corrected): True ; det C(q) differs from d(q): False
+B_3: lemma's claims hold with the listed d(q) (B_l corrected): True ; det C(q) differs from d(q): False
+B_4: lemma's claims hold with the listed d(q) (B_l corrected): True ; det C(q) differs from d(q): False
+B_5: lemma's claims hold with the listed d(q) (B_l corrected): True ; det C(q) differs from d(q): False
+C_2: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+C_3: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+C_4: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+C_5: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+D_4: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+D_5: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+D_6: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): False
+E_6: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): True and would also satisfy them: True
+E_7: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): True and would also satisfy them: False
+E_8: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): True and would also satisfy them: False
+F_4: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): True and would also satisfy them: True
+G_2: lemma's claims hold with the listed d(q): True ; det C(q) differs from d(q): True and would also satisfy them: True
+Lemma 1.1 holds in all cases tested: True

@@ -328,6 +328,13 @@ source (the B_l line is printed as R37 says). Only B_l fails to clear the invers
 printed d(q) clears it but a proper divisor already does (e.g. G_2: q^4 - 1 + q^-4 divides q^6 + q^-6); that is
 not an error by itself, since the lemma also asks for non-negative coefficients, which I did not test.
 
+`fm_lemma11_claims.py` tests the lemma's actual claims (Laurent polynomial, non-negative integer coefficients,
+q -> 1/q symmetry, degree below deg d) for A_1..6, B_2..5 (corrected d), C_2..5, D_4..6, E_6, E_7, E_8, F_4, G_2:
+all hold, so the lemma stands. One remark on the word "minimal": for E_6, F_4 and G_2 the determinant of C(q),
+a proper divisor of the listed d(q) (G_2: q^4 - 1 + q^-4 against q^6 + q^-6), also satisfies every claim of the
+lemma, so the listed d(q) is not the smallest one there unless d(q) itself is required to have non-negative
+coefficients (the lemma as I read it does not say so; not checked against Section 3.2's use).
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
