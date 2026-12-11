@@ -1,0 +1,10 @@
+group,N,true_closer,true_median,mag_median,median_signed,nm_error,statute_error
+all,31,14,19.262,16.473,-11.193,0.914,1.85
+fixed,20,10,18.522,21.108,-6.28,1.201,1.909
+fixed without tentative names,16,7,23.155,21.108,-12.657,1.201,1.968
+fixed firm at least 10 mi,10,4,17.658,21.108,-12.657,1.201,2.277
+cardinal,9,4,27.049,17.642,-20.944,1.391,1.513
+fixed firm cardinal,4,2,33.166,23.799,-12.203,0.811,2.084
+fixed firm date match,14,5,18.522,17.155,-15.088,1.201,1.968
+fixed firm 1917,9,2,19.262,7.639,-16.055,1.017,2.377
+fixed firm date match 1917,8,1,18.522,7.049,-16.919,1.201,2.517
