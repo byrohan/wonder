@@ -1,0 +1,65 @@
+{
+  "epochs": 102272,
+  "charts_with_at_least_one": {
+    "1": 333,
+    "2": 1095,
+    "3": 2148,
+    "5": 5501,
+    "8": 13047
+  },
+  "percent_of_charts": {
+    "1": 0.3256023153942428,
+    "2": 1.070674280350438,
+    "3": 2.1002816020025032,
+    "5": 5.378793804755945,
+    "8": 12.757157384230288
+  },
+  "percent_with_rounded_subthreshold": {
+    "1": 0.3520025031289111,
+    "2": 1.114674593241552,
+    "3": 2.1648153942428037,
+    "5": 5.460927722152691,
+    "8": 12.757157384230288
+  },
+  "eight_degree_triple_times": 19010,
+  "eight_degree_mixed": 3570,
+  "mixed_percent": 18.77958968963703,
+  "multiple_given_any_percent": 33.51728366674331,
+  "decades": [
+    {
+      "start": 1940,
+      "epochs": 14612,
+      "charts_with_trine": 2055
+    },
+    {
+      "start": 1950,
+      "epochs": 14608,
+      "charts_with_trine": 1834
+    },
+    {
+      "start": 1960,
+      "epochs": 14612,
+      "charts_with_trine": 1857
+    },
+    {
+      "start": 1970,
+      "epochs": 14608,
+      "charts_with_trine": 2396
+    },
+    {
+      "start": 1980,
+      "epochs": 14612,
+      "charts_with_trine": 863
+    },
+    {
+      "start": 1990,
+      "epochs": 14608,
+      "charts_with_trine": 1687
+    },
+    {
+      "start": 2000,
+      "epochs": 14612,
+      "charts_with_trine": 2355
+    }
+  ]
+}

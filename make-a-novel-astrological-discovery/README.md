@@ -68,3 +68,15 @@ Sources for the apparent geocentric ecliptic longitudes of date are [Swiss Ephem
 The [five-minute census and episode analysis](CADENCE.md) checks every daily sampling phase, compares individual memberships across ephemerides and integrates a common rotation of the sign grid.
 
 A [fixed-pair calculation](PAIR-COMPLETION.md) finds that the chance of completing a mixed grand trine is constant across the starting pair's orb under uniform orientation. The same result separates pair and three-body contributions to the observed counts.
+
+## Independent reconstruction of an existing ten-body census
+
+Natal Junction reports grand trines in 12.8% of 102,272 six-hour charts over 1940–2009 at an 8° orb, with 18.8% of the qualifying triples spanning elements. Counting the Sun through Pluto at 00, 06, 12 and 18 UT with Moshier gives **13,047/102,272 charts (12.757%)** and **3,570/19,010 mixed triples (18.780%)**. Both headline figures reproduce at the source's precision. This uses ten bodies and an 8° cutoff, whereas our primary two-century experiment uses seven bodies and a 6° cutoff. [Published census](https://www.nataljunction.com/birth-chart/patterns/grand-trine)
+
+Several tighter thresholds differ if applied to full-precision side errors. At 3°, for example, we get 2.100% of charts against the source's 2.2%. A sensitivity check keeps the raw 8° gate and rounds the worst error of each eligible triangle to the nearest tenth before applying a tighter cutoff. That reproduces **all five** displayed percentages, including 2.165% at 3°, which rounds to 2.2%. This identifies one convention consistent with the table. The source's implementation was unavailable to us.
+
+```sh
+.venv/bin/python published_census.py
+```
+
+[Counts, exact-cutoff values and rounding sensitivity](reference/published-census-reconstruction.json)
