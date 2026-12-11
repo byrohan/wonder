@@ -1,5 +1,15 @@
 # Searching Irish survey grids for overlooked wrecks
 
+## Strongest leads and full search
+
+* **[Cork sonar evidence and rerun](CORK.md)**. Two sonar heads on the same pass resolve an unlisted rise about 88 × 31 m. It has the strongest median acoustic contrast of 101 matched sections. Its origin is unresolved.
+* **[Possible identity of a mapped wreck](NAVIGATION.md)**. Magnetic bearings bring the two 1917 descriptions of *Vedamore* into closer agreement. [Salvage positions](SALVAGE.md) still disagree. This is a separate site from Cork.
+* **[Full benchmark](SHELF.md)**. Across 172 survey products and 4.775 billion depth cells, the detector found relief within 50 m of 244 of 294 covered wreck records. Neither lead is a confirmed discovery. The public reports omit target coordinates.
+
+![Cork relative heights and along-track comparison](results/cork.png)
+
+## Initial search
+
 This is a reproducible bathymetric search for the [Wonder shipwreck challenge](https://wonder-production-053eea4a.up.railway.app/q/discover-a-lost-shipwreck). The pilot tests a detector on known wrecks. A hit means only that the detector found positive relief within a specified distance. Neither shape nor absence from an inventory establishes identity or novelty.
 
 ## Pilot result
