@@ -221,7 +221,7 @@ Drinfeld's `T_1(z)` on chains of 2 or more sites; the paper does not claim that.
 
 It also checks the full operator TQ relation on every weight space of dimension > 1
 (`N(w) adj Q(w)` divisible by `det Q(w)`), i.e. the Bethe equations for every eigenvalue
-with up to 3 magnons; a control with the twist factor off by q fails in 7 of 9 chains or more.
+with up to 3 magnons; a control with the twist factor off by q fails in all 7 multi-site chains.
 
 `theorem_411_negative_attack.py` repeats the Theorem 4.11 attack for `L^-_{1,a} (x) L^-_{1,b}`
 (action of L^- derived from the relations and self-checked), including b = a q^{+-2}, a q^{+-4}:
