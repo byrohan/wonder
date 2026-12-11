@@ -1,0 +1,102 @@
+[
+  {
+    "id": "D1",
+    "source": "dinger",
+    "person": "Interview metadata",
+    "page": 1,
+    "class": "provenance",
+    "observation": "The oral history began in March 2014. The document gives a 2018 copyright.",
+    "words": 9,
+    "digest": "194cce5bf8a3bd884cf82c7614445ef8caef9d6d635d99f9e627b86d626a88e5"
+  },
+  {
+    "id": "D2",
+    "source": "dinger",
+    "person": "Larry Dinger",
+    "page": 79,
+    "class": "approximate local time",
+    "observation": "The approximate 10 p.m. time is for a call received in Nepal.",
+    "words": 11,
+    "digest": "09a5b34d3b0c363bfd4494052102af9555a01069e4988f62ee91ce9edd34bbd8"
+  },
+  {
+    "id": "D3",
+    "source": "dinger",
+    "person": "Larry Dinger",
+    "page": 79,
+    "class": "attribution chain",
+    "observation": "A local embassy employee passed on information from a relative at the palace.",
+    "words": 12,
+    "digest": "3295053770cce7f5641777434e2ee3b21609ce391b2a9768a352263aaadff033"
+  },
+  {
+    "id": "D4",
+    "source": "dinger",
+    "person": "Larry Dinger",
+    "page": 79,
+    "class": "content of first relay",
+    "observation": "Dinger remembers a tentative attribution. He was reporting what other people told him.",
+    "words": 12,
+    "digest": "91ff3f3791b856e2c629867a5a5684e7c9b30ee8766ea3afcc28a8cff3bdfa2b"
+  },
+  {
+    "id": "D5",
+    "source": "dinger",
+    "person": "Larry Dinger",
+    "page": 79,
+    "class": "next call",
+    "observation": "Dinger recalls calling the Operations Center after obtaining further confirmation from the source. The time of that second call is unspecified.",
+    "words": 13,
+    "digest": "8e21c773b60c25f28677337474cd0868e6c728a4ad650f5bcefc805168d6ce62"
+  },
+  {
+    "id": "D6",
+    "source": "watch1981",
+    "person": "Executive Secretariat",
+    "page": 3,
+    "class": "series definition",
+    "observation": "The schedule identifies item 5 as a daily Operations Center watch log. The scan marks the series permanent.",
+    "words": 11,
+    "digest": "86fc1f4a22fd44400248f96219f43216e1464ff5aa6ea0ea0429f38f081e3477"
+  },
+  {
+    "id": "D7",
+    "source": "watch2020",
+    "person": "National Archives",
+    "page": 8,
+    "class": "series crosswalk",
+    "observation": "The NARA crosswalk pairs the older authority and item with the title Operation Center Watch Log.",
+    "words": 9,
+    "digest": "8e7ca27b9196c2918861fdd9c700af098b63a9e4500a99aa77de50b96b40783d"
+  },
+  {
+    "id": "D8",
+    "source": "nt47",
+    "person": "Alok Tumbahangphey",
+    "page": 14,
+    "class": "first local report",
+    "observation": "The newspaper dates a report of one death to about 23:00 local on June 1.",
+    "words": 9,
+    "digest": "ab06887f3c25a75b88d3af210d1153a2e70c2b8c46842a7ff18fa6c898ab5905"
+  },
+  {
+    "id": "D9",
+    "source": "nt47",
+    "person": "Alok Tumbahangphey",
+    "page": 14,
+    "class": "first local report",
+    "observation": "A 01:30 update on June 2 mentioned possible additional deaths.",
+    "words": 14,
+    "digest": "f0ab1c6b0656debc180dfa793462aa02ff7578ee9315f2a210de928ca39e6100"
+  },
+  {
+    "id": "D10",
+    "source": "nt47",
+    "person": "Alok Tumbahangphey",
+    "page": 14,
+    "class": "public attribution",
+    "observation": "By 02:30 local on June 2, the account says, the online Nepali Times carried the reported involvement of the crown prince.",
+    "words": 9,
+    "digest": "edd88a1d9547ccf51387593b84b6d429c7e13b315a467526b5c0622a3599bc87"
+  }
+]

@@ -7,10 +7,10 @@
     "sha256": "0ea480223344ac4083f41a81b6764a0d6d5439771424518342590eaaa24ac891"
   },
   "nt47": {
-    "title": "Nepali Times, no. 47",
+    "title": "Nepali Times no. 47, The medium was the message, Alok Tumbahangphey",
     "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_047.pdf",
     "format": "pdf",
-    "issued": "2001-06-15/2001-06-21",
+    "issued": "2001-06-15 through 2001-06-21",
     "sha256": "cfc4911cc3fd7e852708487b440819694a8c0a62642a221688a55d9d3c3c865a"
   },
   "cnn": {
@@ -64,5 +64,26 @@
     "format": "pdf",
     "issued": "2002",
     "sha256": "10a0cdcae3dc2dfe045736832ef0a36aa0034000159ae285243caa37f5dc0f8c"
+  },
+  "dinger": {
+    "title": "ADST, Larry Dinger, Foreign Affairs Oral History Project",
+    "url": "https://adst.org/OH%20TOCs/Dinger-Larry.pdf",
+    "format": "pdf",
+    "issued": "initial interview 2014, copyright 2018",
+    "sha256": "36e61f8298de0d37fb6aa9ec63060e95bf610d91ba499ed2e5706c3a7cd40998"
+  },
+  "watch1981": {
+    "title": "US National Archives, State Department Executive Secretariat schedule NC1-059-81-06",
+    "url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-state/rg-0059/nc1-059-81-06_sf115.pdf",
+    "format": "pdf",
+    "issued": "1981 schedule",
+    "sha256": "d34e0e84d0f34fe64ee7b0d823f4b1230f59ca917cc1e97dc6679051b1a546d8"
+  },
+  "watch2020": {
+    "title": "US National Archives, consolidated Executive Secretariat records schedule crosswalk",
+    "url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-state/rg-0059/daa-0059-2020-0020_sf115.pdf",
+    "format": "pdf",
+    "issued": "2020",
+    "sha256": "61ff6370d8409430e66be4d4a4f93a3738b783162af59821bdd3e2f980a8e810"
   }
 }
