@@ -1,0 +1,102 @@
+[
+  {
+    "id": "F1",
+    "source": "saptahik",
+    "person": "Prerana heading",
+    "page": 7,
+    "class": "speaker refers to husband",
+    "observation": "The same disputed answer mentions her husband and Nirajan assisting the prince.",
+    "words": 6,
+    "digest": "8c04afc96d03f559e42c6349accd65ac3a35aad855b25b5fb480a7493a1a01fd"
+  },
+  {
+    "id": "F2",
+    "source": "durbar",
+    "person": "Puja heading",
+    "page": 22,
+    "class": "speaker refers to husband",
+    "observation": "The corresponding 2016 answer also mentions her husband and Nirajan assisting the prince.",
+    "words": 5,
+    "digest": "ba3ca50d3b04787445589805e03753f1ed8aeddc68160e881123e7fb4a390e05"
+  },
+  {
+    "id": "F3",
+    "source": "saptahik",
+    "person": "Rajiv Shahi",
+    "page": 7,
+    "class": "spouse identified",
+    "observation": "In the next interview on the same page, Rajiv names Puja as his wife.",
+    "words": 6,
+    "digest": "5f26495d581961b52f18c196fce82900d89f6460d87968d14975105aa9d9c3e3"
+  },
+  {
+    "id": "F4",
+    "source": "durbar",
+    "person": "Rajiv Shahi",
+    "page": 31,
+    "class": "spouse identified",
+    "observation": "Rajiv also names his wife Puja in the 2016 compilation.",
+    "words": 5,
+    "digest": "0eb7d371131177d57f7503333668102000cc5a2f5c22fa36c89da42472ac3af4"
+  },
+  {
+    "id": "F5",
+    "source": "saptahik",
+    "person": "Rajiv Shahi",
+    "page": 7,
+    "class": "helper identified",
+    "observation": "Rajiv includes himself and Nirajan in the group who assisted the prince.",
+    "words": 8,
+    "digest": "a013cfb1a15f3929c169387b91bac795880833b7bcf379023e462a06fe8a3d7c"
+  },
+  {
+    "id": "F6",
+    "source": "durbar",
+    "person": "Rajiv Shahi",
+    "page": 31,
+    "class": "helper identified",
+    "observation": "The 2016 version of Rajiv’s account also names himself, Nirajan, Paras and Gorakh.",
+    "words": 50,
+    "digest": "58feda5247bb23b301ace25bf9b0228f6e12be6e03f65fe1be37e6c7a43025db"
+  },
+  {
+    "id": "F7",
+    "source": "nt129",
+    "person": "Prerana",
+    "page": 1,
+    "class": "dated wedding photograph",
+    "observation": "A newspaper photograph caption records her marriage to Raj Bahadur Singh in January 2003.",
+    "words": 9,
+    "digest": "5dbb74eee92b8d1c52d5696eb155e0ccfcf0560d7a31eb28685e16202fe271c1"
+  },
+  {
+    "id": "F8",
+    "source": "bns27",
+    "person": "Britain-Nepal Society",
+    "page": 14,
+    "class": "dated wedding report",
+    "observation": "The Society reports that members attended the wedding of Prearana and Rajbahadur Singh in January 2003.",
+    "words": 8,
+    "digest": "54319dc7032966873d94ed247a79db86b4eebf5fb9b6fd34e6ec8e6315ef0fb2"
+  },
+  {
+    "id": "F9",
+    "source": "nt48",
+    "person": "Prerana heading",
+    "page": 5,
+    "class": "English relative label",
+    "observation": "The 2001 English excerpt identifies the relative Dhirendra as her uncle.",
+    "words": 10,
+    "digest": "ab69c1ee215f1de9f1ef19456d7006eabd9d6513110cb7f5aa5670da0dffc013"
+  },
+  {
+    "id": "F10",
+    "source": "durbar",
+    "person": "Puja heading",
+    "page": 22,
+    "class": "Nepali relative label",
+    "observation": "The 2016 answer calls the second injured relative her father.",
+    "words": 30,
+    "digest": "61e515a746f95feb592aa2013ac7616f044a324f59d416710b1a423f0f44e3c4"
+  }
+]

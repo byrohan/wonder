@@ -99,5 +99,19 @@
     "format": "pdf",
     "issued": "2011-05-27 through 2011-06-02",
     "sha256": "ce5a81e9c8b82272d4ba389642e5d21ec599fae0342323ce0f25c65eb8437f38"
+  },
+  "nt129": {
+    "title": "Nepali Times no. 129, wedding photograph and caption",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_129.pdf",
+    "format": "pdf",
+    "issued": "2003-01-24 through 2003-01-30",
+    "sha256": "b9ff02dc96d69e78751c6f43b534af43314ee16448e213700c39e0c10fb89357"
+  },
+  "bns27": {
+    "title": "Britain-Nepal Society Journal no. 27, account of members at the wedding",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/bnsj/pdf/bnsj_27.pdf",
+    "format": "pdf",
+    "issued": "2003",
+    "sha256": "44cb7a4bc83032e94913c8aef256004fc2b6ba73da30257fbb3e36f1c0298f9e"
   }
 }
