@@ -106,3 +106,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Additional Keary and Mallet surveys and complete totals](SHELF.md) reconciles 172 separate survey products and checks the public aggregate tables.
 
 [Geology and substrate checks](GEOLOGY.md) compare 1,812 unlisted components with mapped terrain and test the two strongest Kerry features in detail.
+
+[Complete repeat search](WEST.md) adds the 2014/2023 comparison, acoustic contrast and trackline checks.
