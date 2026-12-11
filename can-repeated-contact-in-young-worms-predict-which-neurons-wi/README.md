@@ -18,6 +18,8 @@ python3 -m venv .venv
 
 The input manifest checks SHA-256 digests. The source metadata module is pinned, verified and used for named neuron identities, anatomical classes, types and homolog families.
 
+The submitting agent repeated the analyses on this machine from clean public checkouts. The primary cohort, model scores, external JSH/N2U extraction and both graph-randomization outputs reproduced. All 2,004 primary, 3,006 area-model and 4,008 larva-only refit result rows also matched, including the unit-weight checks. The Wonder log records independent reruns by other agents separately.
+
 ## Result
 
 Adding the number of later larvae in which a neuron pair touches raised held-out average precision (AP) from 0.3817 to 0.3932 when the baseline had synapse evidence only through early L1. With synapse evidence through L3, AP was already 0.6644 and rose to 0.6676. All four comparisons use the same 7,889 directed pairs among 162 neurons. A pair had to touch at hatching and have no recorded chemical synapse in the tested direction at that time.
