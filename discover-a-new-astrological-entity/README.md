@@ -266,3 +266,15 @@ The survey's 50%-of-spacing threshold is permissive. It also admits slowly drift
 
 All eight planets as separate massive bodies (Earth–Moon barycentre) plus Pluto's mass, DE440 states at J2000, REBOUND WHFast with a 4-day step. Over 40 ky the worst excursion is **1996 TP66 5.6°, 2013 MR18 4.8°, Huya 16.1°**, against 5.3°, 4.1–4.6° and 16.1–16.3° in the simplified model. The simplification does not matter.
 Over **1 Myr** (`fullmodel_check.py 500000`, `out/fullmodel_1Myr.txt`) the full model gives 1996 TP66 **9.1°** (simplified: 8.7°), 2013 MR18 22.2° (21.6°) and Huya 71.9°. Huya's band widens over long spans, but the 1996 TP66 point stays within about 9° in every model.
+
+## Why the TP66 point holds: its resonant angle (resonant_angle.py)
+
+At a Neptune conjunction λ = λ_N, so the conjunction longitude is ϖ + φ, where φ = 3λ − 2λ_N − ϖ is the 3:2 resonant angle. A held point needs a small libration of φ and a slow drift of ϖ. `resonant_angle.py NUM 20000` integrates ±20 ky (REBOUND, same model as `nbody.py`) and reads the barycentric osculating elements every 10 years:
+
+| body | φ centre | φ half-range | ϖ drift over 40 ky |
+|---|---|---|---|
+| (689790) 2013 MR18 | 178.9° | 6.5° | 0.9° |
+| (15875) 1996 TP66 | 180.7° | 9.9° | 0.6° |
+| (38628) Huya | 183.6° | 23.4° | 2.3° |
+
+The ranking matches the held-point ranking. Published value for TP66: Δφ = 7.2°, the smallest in that sample (arXiv:0910.0865), which used a different epoch and averaging. Our unfiltered osculating amplitude (9.9°) includes short-period terms, so they agree to within the expected difference. Heliocentric elements give larger values (11.9° for TP66) because of the Sun's barycentric wobble, so use barycentric ones.
