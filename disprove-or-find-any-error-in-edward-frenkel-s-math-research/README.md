@@ -168,3 +168,14 @@ pole-cancellation condition between `M` and `M A_{1,q}^{-1}` under Theorem
 5.11's substitution is exactly the printed Bethe equation (5.23) when `a_i`
 uses `alpha_j^vee`, and is not when `a_i` is taken as printed (5 choices of
 highest weight and root numbers, symbolic). So (5.23) itself is right for sl3.
+
+## Attempt to falsify a theorem: Theorem 5.17 (`theorem_517_attack.py`)
+
+    python3 theorem_517_attack.py       # sympy, exact rationals, ~1 s
+
+Builds `h_{1,-m}` (m <= 7) on tensor products of 2, 3 and 4 two-dimensional
+modules from the Chevalley generators and the paper's coproduct alone, forms
+`f(z)^-1 T_1(z)` and tests every weight space: all coefficients above degree
+`ht(omega-lambda)` vanish exactly and the top one does not, in all 8 parameter
+choices (equal, resonant and generic spectral parameters; off-diagonal Jordan
+parts are present). **The theorem holds in every case tested; no counterexample.**

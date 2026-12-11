@@ -1,0 +1,33 @@
+   q=2 c=['1', '1']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '1']  ht=1 dim=2 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1']  ht=2 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '4']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '4']  ht=1 dim=2 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '4']  ht=2 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3 c=['1', '1', '1']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3 c=['1', '1', '1']  ht=1 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3 c=['1', '1', '1']  ht=2 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3 c=['1', '1', '1']  ht=3 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '4', '16']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '4', '16']  ht=1 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '4', '16']  ht=2 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '4', '16']  ht=3 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '1/4', '5']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '1/4', '5']  ht=1 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1/4', '5']  ht=2 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1/4', '5']  ht=3 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3/2 c=['2', '7', '1/3']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3/2 c=['2', '7', '1/3']  ht=1 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3/2 c=['2', '7', '1/3']  ht=2 dim=3 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3/2 c=['2', '7', '1/3']  ht=3 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '1', '4', '4']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=2 c=['1', '1', '4', '4']  ht=1 dim=4 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1', '4', '4']  ht=2 dim=6 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1', '4', '4']  ht=3 dim=4 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=2 c=['1', '1', '4', '4']  ht=4 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3 c=['1', '9', '81', '5']  ht=0 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+   q=3 c=['1', '9', '81', '5']  ht=1 dim=4 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3 c=['1', '9', '81', '5']  ht=2 dim=6 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3 c=['1', '9', '81', '5']  ht=3 dim=4 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: True
+   q=3 c=['1', '9', '81', '5']  ht=4 dim=1 : coefficients above degree vanish: True ; degree exactly ht: True ; off-diagonal part present: False
+Theorem 5.17 holds in every tested case: True
