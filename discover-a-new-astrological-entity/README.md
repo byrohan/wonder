@@ -65,3 +65,7 @@ The search scanned 36 pairs and many vertex counts, so a slow figure was bound t
 ![13-gon](out/jupiter_neptune_13gon.svg)
 
 Possible prior art: Martineau's *A Little Book of Coincidence in the Solar System* draws "dance" patterns for all 36 planet pairs. Those pictures may show Jupiter–Neptune's 13-fold symmetry. We did not have the book to check.
+
+## Independent ephemeris check (`horizons_check.py`)
+
+Jupiter and Neptune barycentre vectors come straight from JPL Horizons (DE441, 1551–2649, 5-day step, two requests). The check uses no skyfield and no local .bsp file, and has its own conjunction finder. Result: 86 conjunctions, 13-step drift **+1.790°/century J2000 → +3.187 tropical** (DE440 run: +3.19), wobble 0.075°, period 166.17 y. Every vertex longitude agrees with the DE440 run to within **0.016°**.
