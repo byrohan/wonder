@@ -37,3 +37,12 @@ python3 -m venv .venv && .venv/bin/pip install skyfield numpy
 ```
 
 Check: `longrun.py` prints the drift line for the 13-gon. Independently, compute Jupiter–Neptune conjunction longitudes with another ephemeris (JPL Horizons, Swiss Ephemeris) and check that vertex i and vertex i+13 differ by about +5.3°.
+
+## P4: small bodies (Ceres, Pallas, Juno, Vesta, Chiron, Pholus, Eris)
+
+`smallbodies.py` fetches one JPL Horizons vector table per body (1700–2400, 5-day step, cached in `data/`). It pairs each body with every planet (DE440) and with the other small bodies, and runs the same figure search with up to 30 vertices. Nothing beats the Jupiter–Neptune 13-gon. The slowest regular small-body figures are a Vesta–Saturn heptagon {7/1} (29.0 y, −18.7°/century tropical, wobble 0.68°), a Venus–Ceres {13/2} (9.2 y, +21.1°/c) and a Juno–Saturn hexagon (30.7 y, +52°/c). Chiron, Pholus and Eris produce no regular figure that passes the filters (wobble < 10% and irregularity < 25% of the vertex spacing). Full table: `out/smallbody_figures.csv`.
+
+```sh
+.venv/bin/pip install certifi   # macOS python.org builds lack a CA bundle
+.venv/bin/python smallbodies.py
+```
