@@ -9,6 +9,7 @@ Tested on every weight space of depth d:
         v prod_j q^{R_j}(w - b_j q^{-R_j}) - prod_j (w - b_j q^{R_j}),   b_j = c_j q^{-R_j};
   (P) d = 1: Proposition 5.7, det of f^-1 T_1(z) equals prod_i (1 - z/c_i)  (folded into flag E);
   (C) Theorem 5.3: the coefficients of t_{R^+}(z,u) commute with each other; those of T_1(z) too;
+  (O) every weight space of dimension > 1: operator TQ relation (Bethe equations for all eigenvalues), in flag E;
   (Q) one-dimensional spaces: TQ numerator of Example 5.13(i) divisible by Q."""
 import sys
 import sympy as sp
@@ -100,6 +101,19 @@ def run(qv, sites, vv):
             num = sp.prod([(wv - b * q**-R) for R, b in zip(Rs, bs)]) * Qp.subs(wv, wv / q**2) + \
                 q**(-sum(Rs) - 2 * d) / v * sp.prod([(wv - b * q**R) for R, b in zip(Rs, bs)]) * Qp.subs(wv, wv * q**2)
             extra = extra and sp.rem(sp.Poly(sp.expand(num), wv), sp.Poly(sp.expand(Qp), wv)).as_expr() == 0
+        if d >= 1 and len(idx) > 1:
+            # operator TQ relation on the whole weight space: with Q(w) = sum_k B_k w^k (commuting matrices),
+            #   N(w) = a(w) Q(w/q^2) + v^-1 q^{-sum R - 2d} d(w) Q(w q^2)  must equal  T(w) Q(w), T polynomial,
+            # i.e. N(w) adj(Q(w)) is divisible by det Q(w) entrywise.  This is the Bethe equation for all eigenvalues.
+            Qm = sp.zeros(len(idx)); Nm = sp.zeros(len(idx))
+            aw = sp.prod([(wv - b * q**-R) for R, b in zip(Rs, bs)]); dw = sp.prod([(wv - b * q**R) for R, b in zip(Rs, bs)])
+            for k in range(d + 1):
+                Qm += Bb[k] * wv**k
+                Nm += Bb[k] * (aw * (wv / q**2)**k + q**(-sum(Rs) - 2 * d) / v * dw * (wv * q**2)**k)
+            dq = sp.Poly(sp.expand(Qm.det()), wv)
+            prod_ = (Nm * Qm.adjugate()).applyfunc(sp.expand)
+            tq = dq.degree() == d * len(idx) and all(sp.rem(sp.Poly(e, wv), dq).as_expr() == 0 for e in prod_)
+            extra = extra and tq
         ok = ok and okJ and okB and extra
         rep.append("d=%d(dim %d):%s%s%s" % (d, len(idx), "J" if okJ else "j!", "B" if okB else "b!", "E" if extra else "e!"))
     ok = ok and okC and okTT
