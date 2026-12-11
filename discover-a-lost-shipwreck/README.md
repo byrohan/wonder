@@ -84,3 +84,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Checking *Osage* and *Jimmy*](OTHER_CASES.md) shows why the apparent dimensional matches are weak.
 
 [A second resolution for the TC23_02 peaks](FINEGRID.md) tests the five leading returns with 2 m XYZ data and backscatter.
+
+[Salvor comparison](SALVAGE.md) tests whether coordinate rounding explains the *Vedamore* discrepancy and compares 134 other survey histories.
