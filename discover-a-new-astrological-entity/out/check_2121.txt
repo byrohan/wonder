@@ -1,0 +1,4 @@
+Horizons heliocentric conjunction: 2121.24  J2000 209.94  tropical 211.64 = 1.64 deg Scorpio
+Horizons geocentric conjunction near 2120-Nov-29 00:00: ecliptic longitude of date 211.99 = 1.99 deg Scorpio
+Horizons geocentric conjunction near 2121-Apr-28 00:00: ecliptic longitude of date 211.61 = 1.61 deg Scorpio
+Horizons geocentric conjunction near 2121-Sep-05 00:00: ecliptic longitude of date 211.15 = 1.15 deg Scorpio

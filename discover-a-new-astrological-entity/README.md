@@ -229,3 +229,11 @@ One SBDB query gives osculating elements for every TNO with condition code ≤ 3
 .venv/bin/python rebound_check.py 100000 15875 689790 38628
 .venv/bin/python entity_ephemeris.py
 ```
+
+### External check of the next Neptune–1996 TP66 conjunction (`check_2121.py`)
+
+Using only JPL Horizons' own small-body integration, not ours: heliocentric conjunction **2121.24 at 1.64° Scorpio** (tropical), against our prediction of 2121.2 at 1°38′ (1.63°) Scorpio. Seen from Earth it is a triple conjunction (retrograde loops): **29 Nov 2120 at 1°59′, 28 Apr 2121 at 1°37′, 5 Sep 2121 at 1°09′ Scorpio** (ecliptic of date). The previous one was 1627 at 24°13′ Libra, so in the tropical zodiac the point moves forward about 7° per 494 years, which is precession alone.
+
+### One million years (`rebound_check.py 500000 15875 689790`)
+
+REBOUND WHFast for ±500,000 y (2,023 conjunctions each; `out/rebound_1Myr.txt`). Neptune–1996 TP66 point: worst excursion **8.7°**. Neptune–2013 MR18: 21.6°. The 1996 TP66 point is the most persistent entity found. Caveats: no GR, no inner planets, and no Galactic tides or stellar encounters (all negligible for a 40 AU orbit over 1 Myr). Chaotic diffusion of real plutinos acts over much longer times.

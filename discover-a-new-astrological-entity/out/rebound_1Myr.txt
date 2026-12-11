@@ -1,0 +1,2 @@
+15875       conj 2023  vertices 1  worst excursion over 1000 ky    8.7 deg
+689790      conj 2023  vertices 1  worst excursion over 1000 ky   21.6 deg
