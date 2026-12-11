@@ -215,6 +215,10 @@ polynomiality hold with exact degree, one-magnon roots are exactly the solutions
 of (5.24) with the `q^{R_j}` factors, and the TQ numerator is divisible by Q on
 the one-dimensional spaces. **No counterexample.**
 
+`theorem_411_negative_attack.py` repeats the Theorem 4.11 attack for `L^-_{1,a} (x) L^-_{1,b}`
+(action of L^- derived from the relations and self-checked), including b = a q^{+-2}, a q^{+-4}:
+again no candidate submodule up to depth 7. **No counterexample.**
+
 ## Bottom line
 
 No theorem or conjecture of the paper is contradicted by anything here. What

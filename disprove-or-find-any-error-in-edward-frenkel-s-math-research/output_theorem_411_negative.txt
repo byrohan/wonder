@@ -1,0 +1,10 @@
+L^- action satisfies the Drinfeld relation: True
+   q=2 a=1 b=1 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=2 a=1 b=4 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=2 a=1 b=1/4 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=2 a=1 b=16 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=2 a=1 b=1/16 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=2 a=1 b=3 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=3 a=2 b=18 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+   q=3/2 a=1 b=9/4 : top vector generates T_d for d<=7: True ; no candidate submodule vector in T_d, d<=7: True
+Theorem 4.11 (negative case) consistent with every test: True
