@@ -24,5 +24,19 @@
     "url": "https://www.abc.net.au/am/archive/articles/2001/06/08/s309965.htm",
     "format": "html",
     "issued": "2001-06-08"
+  },
+  "durbar": {
+    "title": "PahiloPost, Nepali compilation of the high-level inquiry, 139 PDF pages",
+    "url": "https://archive.org/download/DurbarHatyakanda/Durbar%20Hatyakanda.pdf",
+    "format": "pdf",
+    "issued": "2016-06-01",
+    "sha256": "cf6181190cf48bb5ce2bf37029876a2b54d4f2538913089401fb8096ef534b50"
+  },
+  "saptahik": {
+    "title": "Saptahik, vol. 25 no. 3",
+    "url": "https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/saptahik/pdf/Saptahik_25_03.pdf",
+    "format": "pdf",
+    "issued": "2019-05-31",
+    "sha256": "2aa5fec48b3e8ac08b9ceaeffe2a8dc4e0e37a265f40bc16dd14fd8853cd969c"
   }
 }
