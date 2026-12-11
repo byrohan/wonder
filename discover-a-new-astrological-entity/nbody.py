@@ -18,6 +18,7 @@ import csv, json, os, ssl, sys, urllib.parse, urllib.request
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
 K2 = 2.959122082855911e-4  # Gauss constant^2, AU^3 / day^2 per solar mass
 MASSIVE = {"Sun": ("10", 1.0 + 1 / 6023600 + 1 / 408523.7 + 1 / 328900.56 + 1 / 3098708.0),
            "Jupiter": ("5", 1 / 1047.3486), "Saturn": ("6", 1 / 3497.898),

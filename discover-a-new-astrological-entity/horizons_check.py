@@ -18,6 +18,7 @@ import urllib.request
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
 
 
 def ctx():

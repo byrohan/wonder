@@ -14,6 +14,7 @@ import csv, os, ssl, urllib.parse, urllib.request
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
 JD0, JD1 = 2451545.0 - 10000 * 365.25, 2451545.0 + 6000 * 365.25  # about -8000 .. +8000
 
 

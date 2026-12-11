@@ -23,6 +23,7 @@ from skyfield.api import load_file, load
 from skyfield.framelib import ecliptic_J2000_frame
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
 SMALL = {"Ceres": "1;", "Pallas": "2;", "Juno": "3;", "Vesta": "4;", "Chiron": "2060;",
          "Pholus": "5145;", "Eris": "136199;"}
 PLANETS = {"Mercury": "mercury", "Venus": "venus", "Earth": "earth", "Mars": "mars barycenter",
