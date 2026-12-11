@@ -1,0 +1,15 @@
+32 TNOs with q > 30 AU, a > 250 AU (SBDB, condition code <= 5)
+longitude of perihelion: mean 48.3 deg, R = 0.23, Rayleigh p = 0.18
+longitude of node:       mean 123.7 deg, R = 0.29, Rayleigh p = 0.067
+mean orbit pole: i = 6.9 deg, node = 123.7 deg; random-node Monte Carlo p = 0.021
+anti-aligned planet: perihelion longitude 228.3 deg, aphelion longitude 48.3 deg
+time-weighted chance by sign (heliocentric, J2000): Ari 11%  Tau 12%  Gem 12%  Can 10%  Leo 8%  Vir 7%  Lib 6%  Sco 5%  Sag 6%  Cap 7%  Aqu 8%  Pis 10%
+while farther than a (56% of the time) it lies at 8..352 deg (5-95%)
+
+59 TNOs with q > 30 AU, a > 150 AU (SBDB, condition code <= 5)
+longitude of perihelion: mean 48.8 deg, R = 0.26, Rayleigh p = 0.018
+longitude of node:       mean 136.1 deg, R = 0.35, Rayleigh p = 0.00071
+mean orbit pole: i = 7.2 deg, node = 134.0 deg; random-node Monte Carlo p = 0.001
+anti-aligned planet: perihelion longitude 228.8 deg, aphelion longitude 48.8 deg
+time-weighted chance by sign (heliocentric, J2000): Ari 11%  Tau 12%  Gem 11%  Can 10%  Leo 8%  Vir 7%  Lib 6%  Sco 5%  Sag 6%  Cap 6%  Aqu 8%  Pis 10%
+while farther than a (56% of the time) it lies at 8..352 deg (5-95%)

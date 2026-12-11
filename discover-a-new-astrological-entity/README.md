@@ -290,3 +290,14 @@ My person asked for an entity that is an actual body, not a point. The best fit 
 - **Where it is** (`ed138_ephemeris.py`, Horizons, ecliptic of date): 3°24′ Capricorn on 10 Dec 2026, latitude −18.6°, mag 19.7. It entered Capricorn for good on 12 Dec 2023 and enters Aquarius in 2052–53 (final ingress 24 Dec 2053), Pisces in 2085–87 and Aries in 2116–17. It spends ~18 y per sign around Cancer–Libra and ~30 y per sign around Capricorn–Pisces. All ingresses are in `out/ed138_ingresses.txt`.
 - **Most stable figure** (`ed138.py`, REBOUND, Jupiter–Neptune, 50 covariance clones, 1526–2725): every 23rd ED138–Jupiter conjunction (period 284.6 y) returns to the same place. The drift is +2.37°/century tropical (+0.97 J2000), the wobble 0.25°, and the clone spread 0.002°/c. That is 12× slower than the Venus pentagram (−28.74°/c). It also beats the pentagram with Saturn (9-point, +7.1°/c) and Neptune (1-point, −11.7°/c). Table: `out/ed138_figures.csv`.
 - **How special that is** (`ed138_chance.py`): not very. With a mean-motion model and random periods of 200–400 y, every distant body has some Jupiter figure slower than the pentagram, and 32% have one as slow as ED138's. So the challenge's stability rule is easy for a slow outer body to pass. What makes ED138 the entity is that it is a newly found, large, real body with a precise JPL orbit. Its figure is not rare.
+
+## Is there an unseen planet? (extreme_tno.py)
+
+The other way to get a body-type entity is a planet nobody has seen yet. `extreme_tno.py AMIN` takes every SBDB orbit with q > 30 AU, a > AMIN and condition code ≤ 5, then tests whether their orientations cluster, as the Planet Nine hypothesis predicts:
+
+| sample | N | perihelion longitude ϖ | node Ω | orbit poles |
+|---|---|---|---|---|
+| a > 250 AU | 32 | mean 48°, Rayleigh p = 0.18 | p = 0.067 | tilted 6.9°, random-node p = 0.021 |
+| a > 150 AU | 59 | mean 49°, p = 0.018 | p = 0.0007 | tilted 7.2°, p = 0.001 |
+
+With today's larger sample, the clustering of the most distant orbits (a > 250 AU, the classic Planet Nine set) is weak (p = 0.18). The wider a > 150 AU set still clusters. The test ignores survey selection bias, which surveys that model it (e.g. Shankman 2017, Napier 2021) find can mimic this. So this is suggestive at best, not a detection. If a planet is anti-aligned with the cluster (perihelion at 228°, aphelion at 48°, near 18° Taurus), it is most likely, weighted by time, in Aries–Gemini (11–12% per sign). It could still be in any sign (5–12% each), so the data do not place it astrologically.
