@@ -73,3 +73,9 @@ Jupiter and Neptune barycentre vectors come straight from JPL Horizons (DE441, 1
 ## A different entity class that failed: near-stationary planetary lots (`lots_scan.py`)
 
 A lot (Arabic part) is Σ cᵢ·λᵢ with integer coefficients summing to 1, so it is a true zodiac point. We built planet-only lots, the same for everyone with no Ascendant, from the geocentric tropical Sun, Mars–Pluto and the mean node. We used 2–4 bodies with c ∈ {±1, ±2}, giving 2520 lots. The goal was one that stays almost fixed. **None does.** The slowest by mean rate is 2·Neptune − Uranus (+9.6°/century, peak-to-peak wobble 23° from retrograde loops). It is slower than Pluto but not stationary. Next are −Jupiter + 2·Uranus + Neptune − Node (−21.9°/c, wobble 56°) and −Jupiter + 2·Saturn + 2·Uranus − 2·Pluto (−39°/c, wobble 186°). The Jupiter–Neptune 13-gon (+3.19°/c) stays the most stable entity we found.
+
+## P3: prior art and an external historical check
+
+* **Rudhyar (1958, Horoscope Magazine; [khaldea.com](https://khaldea.com/rudhyar/astroarticles/jupiter_neptune.php)).** He describes 13 conjunctions at ~13-year intervals, roughly one per sign, which come back to the same signs after ~166 years. **So the cycle and its sign-return are prior art.** He does not describe a closed polygon or give any drift rate. New here: treating the 13 points as one figure, measuring its rotation (+3.19°/c, so one sign every ~940 y), the 0.07° return wobble, and the ranking against every other planet-pair figure.
+* **External check.** Rudhyar gives the 1958 conjunction as 24 Sept 1958 at 3°18′–3°19′ Scorpio. Our geocentric vertex table (`out/Jupiter-Neptune_geo_vertices.csv`) has **1958-09-24, 213.313° = 3°18.8′ Scorpio**.
+* Martineau's *Little Book of Coincidence* draws pair "dances" but we found no description of a Jupiter–Neptune 13-fold figure. Not checked against the book itself.
