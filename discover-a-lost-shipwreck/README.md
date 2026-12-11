@@ -104,3 +104,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Multiple and qualified survey credits](CREDITS.md) checks the impact of exact record matching and duplicate survey credits across the first 75 legs.
 
 [Additional Keary and Mallet surveys and complete totals](SHELF.md) reconciles 172 separate survey products and checks the public aggregate tables.
+
+[Geology and substrate checks](GEOLOGY.md) compare 1,812 unlisted components with mapped terrain and test the two strongest Kerry features in detail.
