@@ -46,6 +46,8 @@ Run `.venv/bin/python fixed_uncertainty.py` and `.venv/bin/python refit.py --dra
 
 ## Inspect or recheck
 
+A separate model trained entirely on larvae also predicted adult connections. For the early baseline, adding the number of larval contacts raised average precision from 0.3569 to 0.3792 on the adult pair and from 0.4062 to 0.4405 on the Cook reading of N2U. The two-site adult result was much smaller. [Larva-only experiment, frozen scores and full comparisons](JUVENILE.md)
+
 - [Predictions and larval measurements for every pair](results/pairs.csv.gz). Each row names the source neuron, target neuron and held-out fold. The `p_` columns give the probabilities from models that excluded that pair’s entire bilateral group from their training data. `y1` and `y2` indicate the adult outcomes.
 - [Summary scores and intervals](results/summary.csv), [precision–recall coordinates](results/pr-curves.csv.gz), [scores by fold](results/fold-scores.csv) and [inner tuning choices](results/inner-tuning.csv).
 - [Cohort audit](results/cohort-audit.json) and [verification](results/verification.json). A second extraction path reconstructs the entire cohort, all six larval contact areas and all site counts from the authors’ publication workbook and synapse table. A separate rank calculation reproduces the reported AP values to within 0.000000001.
