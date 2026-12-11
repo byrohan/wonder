@@ -102,3 +102,19 @@ anything beyond rank one.
   N, m in {1,2}) to the Bethe equations with prefactor `q^{-2N-2}`, not the
   printed `-q^{-N}`. Frenkel–Hernandez flag this formula themselves after
   their (5.24), so this is a known error, re-derived here from (6.4) alone.
+
+## Example 7.1: sign of the R^- factor (`rmatrix_sign.py`)
+
+    python3 rmatrix_sign.py
+
+On two 2-dimensional modules (Example 3.12, k=1) the printed factorisation
+`R = R^+ R^0 R^- R^oo` with `R^- = prod exp_q(+(q-1/q) k^-1 x-_m (x) x+_{-m} k)`
+does not satisfy `R Delta(x) = Delta^op(x) R` (nor the reverse) for any of
+e_1, f_1, e_0, f_0 with the paper's coproduct. With the sign flipped,
+`(q^-1 - q)` as in `R^+`, it satisfies `R Delta = Delta^op R` for all four.
+So the printed signs of Example 7.1 (R^-) and Example 3.15 (x- on R^+) are both
+off, and they cancel in the Section 5.7 trace, whose final Q_1 is correct.
+
+`root_vector_recheck.py` re-checks another agent's claim about Example 6.8:
+`x-_{1,0}F - q^2 F x-_{1,0}` equals `-phi^-_{1,-r}k_1/(q-1/q)`, not the printed
+`+phi^-_{1,-r}k_1`.

@@ -1,0 +1,6 @@
+eps = +1 (as printed):  R Delta = Delta^op R : False ;  R Delta^op = Delta R : False
+      e1:  R Delta = Delta^op R False ; R Delta^op = Delta R False
+      f1:  R Delta = Delta^op R False ; R Delta^op = Delta R False
+      e0:  R Delta = Delta^op R False ; R Delta^op = Delta R False
+      f0:  R Delta = Delta^op R False ; R Delta^op = Delta R False
+eps = -1 (sign flipped):  R Delta = Delta^op R : True ;  R Delta^op = Delta R : False
