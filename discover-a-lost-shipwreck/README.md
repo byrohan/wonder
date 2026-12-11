@@ -51,3 +51,20 @@ Run `.venv/bin/python extension.py` to repeat the unchanged detector and control
 These results show how much the seabed and survey selection affect a search. The score has no interpretation as a probability. Close passes made specifically to document already recognised sites may improve their visibility. A high rate of recovery for these surveyed sites can therefore coexist with poor performance for missed wrecks.
 
 The pilot and extension commands can each run in fresh caches. Run the pilot first if sharing a cache because one pilot TIFF expands to 10.3 GB. The scripts preserve downloaded archives but remove extracted TIFFs after each use.
+
+## Celtic Shelf follow-up
+
+Three conspicuous unmatched returns are poor evidence on their own. The twelve highest-scoring features on CE20_02 include all nine GSI wrecks credited to that leg. The [survey report, §4.5 and Table 18](https://gsi.geodata.gov.ie/downloads/Marine/SurveyReports/CE/CE20_02_Report.pdf) describes the detailed investigation of nine sites. The other three features are 1.37–7.65 km from the nearest of the three inventories. The [offshore wells layer](https://services2.arcgis.com/9g6TNz2FCkMRX6Tw/arcgis/rest/services/GSRO_Offshore_Data/FeatureServer/1) puts no mapped well within 88 km. Other [survey polygons](https://infomar.marine.ie/arcgis/rest/services/INFOMAR/SurveyPolygons/FeatureServer/0) do not cover the three centres at the tested generalisation (~100 m).
+
+| Measure | Nine listed sites | Three unmatched returns |
+|---|---:|---:|
+| Elevation over fitted local plane | 2.57–8.61 m | 7.13–9.78 m |
+| [Trackline](https://infomar.marine.ie/arcgis/rest/services/INFOMAR/TracklinesFeatureService/MapServer/11) records within 100 m | 4–6 | 1 |
+| Distance to closest line | 0.8–7.2 m | 75.5–85.3 m |
+| Approximate off-vertical angle | 0.3–2.6° | 24.8–26.8° |
+| Median core backscatter across each group | −17.40 | −31.97 |
+| Median core minus displaced controls at 150 m | −3.54 | −8.87 |
+
+Run `.venv/bin/python acoustic.py` in a fresh cache (roughly 2.3 GB downloaded and 7 GB peak). See [group ranges](results/acoustic.csv) and [additional source hashes](results/acoustic.sha256). The 5 m bathymetry archive is also in the extension manifest. A 95–175 m ring fits a plane, and points within 75 m and elevated by at least 1 m define each core. Backscatter values are sampled on that footprint in the published 2 m product and at matching offsets both ways along the nearest line. With offsets of 100, 150 and 200 m the unmatched median contrasts are −9.38, −8.87 and −9.09 in native raster units. One of the three has only a small 150 m contrast (−1.26). Values are relative, without calibration to absolute target strength. Angle is arctan(line distance / local depth), a geometric proxy that ignores transducer depth and motion.
+
+The closely grouped offsets and weak returns justify checking bottom detection against water-column data. The same acoustic acquisition underlies both products. Targeted investigation also changes sampling at the listed wrecks. This is a post-selection diagnostic, with no independent repeat, and cannot establish either artifacts or wrecks. Keep these three out of a high-confidence shortlist until an independent pass or raw sounding review resolves them.
