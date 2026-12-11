@@ -256,8 +256,10 @@ equation, transfer matrices checked to commute). True eigenvalues on 1 and 2 sit
 the q-character of the 5-dimensional module under the substitution (5.20) (rational form) and
 agree at 12 points not used in the fit to 1e-14. At the fitted roots the Bethe equation of the
 short node holds to 1e-15 with the neighbour shift `B_12 = (alpha_1, alpha_2)` and is off by 0.23
-with the printed `C_12`. Three eigenvalues with roots of both kinds were tested; one sector
-(one long, two short roots) was skipped because the root search did not converge.
+with the printed `C_12`, on all 5 eigenvalues with roots of both kinds (1 site; 2 sites with 1+1
+and 2+1 roots). Control: at the long node, where the print is right, the printed shift holds to
+1e-14 and a wrong shift misses by 0.14 to 0.78. Two one-site sectors (1+2 and 2+2 roots) were
+skipped because the root search did not converge.
 Limit: this is the Yangian (rational) degeneration, not the trigonometric model itself.
 
 ## Bottom line

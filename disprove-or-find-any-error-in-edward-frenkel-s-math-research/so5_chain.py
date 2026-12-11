@@ -95,6 +95,17 @@ def bethe_node2(yk, th, w, y, eta, cross):
     return lhs / rhs
 
 
+def bethe_node1(wk, th, w, y, eta, cross):
+    """Control at the long node 1, where the print is right (C_21 = B_21 = -2).  Residues of terms 1 and 2 at
+    Q1(u+2 eta)=0, u = wk-2 eta:  D1 vac1 Q1(u-2eta) + D2 vac2 Q1(u+6eta) Q2(u)/Q2(u+4eta) = 0, neighbour factor
+    Q2(wk-cross*eta)/Q2(wk+cross*eta) with cross = 2 (= -C_21 = -B_21); cross = 1 is a wrong-shift control."""
+    u = wk - 2 * eta; v = vac(u, th)
+    Q1 = lambda x: np.prod([x - r for r in w]); Q2 = lambda x: np.prod([x - r for r in y])
+    lhs = D[0] * v[0] / (D[1] * v[1])
+    rhs = -Q1(u + 6 * eta) / Q1(u - 2 * eta) * Q2(wk - cross * eta) / Q2(wk + cross * eta)
+    return lhs / rhs
+
+
 def newton(f, x0, steps=40):
     x = np.array(x0, dtype=complex)
     for _ in range(steps):
@@ -117,7 +128,7 @@ def newton(f, x0, steps=40):
 
 
 rng = np.random.default_rng(20261211)
-results = []; ok = ybe_ok; fits = 0
+results = []; controls = []; ok = ybe_ok; fits = 0
 PTS = [0.313 + 0.2j, -0.77 + 0.1j, 1.19 - 0.3j, 2.03 + 0.4j, -1.41 - 0.2j, 0.05 + 0.6j]
 EXTRA = [0.9, -0.2 + 0.3j, 1.7, -2.3, 3.1 + 1j, 0.61, -0.93 - 0.5j, 2.6, -3.3, 4.2, 0.17 + 0.9j, 1.05]
 for th in ([0.0], [0.0, 0.45]):
@@ -134,7 +145,7 @@ for th in ([0.0], [0.0, 0.45]):
         big = int(np.argmax(np.abs(vec)))
         idx = [(big // N**(L - 1 - k)) % N for k in range(L)]
         m1 = sum([0, 1, 1, 1, 2][a] for a in idx); m2 = sum([0, 0, 1, 2, 2][a] for a in idx)
-        if m1 + m2 == 0 or m1 + m2 > 3 or (L == 2 and (m1, m2) != (1, 1)):
+        if m1 + m2 == 0 or m1 + m2 > 4 or (L == 2 and (m1, m2) not in ((1, 1), (2, 1))):
             continue
         lam = lambda u: (transfer(u, th) @ vec)[big] / vec[big]
         pts = PTS[:m1 + m2]; target = np.array([lam(p) for p in pts])
@@ -143,7 +154,7 @@ for th in ([0.0], [0.0, 0.45]):
             if found:
                 break
             f = lambda r: np.array([ansatz(p, th, r[:m1], r[m1:], eta) for p in pts]) - target
-            for seed in range(25):
+            for seed in range(400 if L == 1 else 60):
                 x0 = rng.normal(size=m1 + m2) * 1.5 + 1j * rng.normal(size=m1 + m2) * 0.7
                 sol = newton(f, x0)
                 if sol is None:
@@ -162,8 +173,12 @@ for th in ([0.0], [0.0, 0.45]):
             dC = max(abs(bethe_node2(yk, th, w, y, eta, 1) - 1) for yk in y)
             line += " ; node-2 Bethe |LHS/RHS-1|: B_12 shift %.1e , printed C_12 shift %.1e" % (dB, dC)
             results.append((dB, dC))
+            n2 = max(abs(bethe_node1(wk, th, w, y, eta, 2) - 1) for wk in w)
+            n1 = max(abs(bethe_node1(wk, th, w, y, eta, 1) - 1) for wk in w)
+            controls.append((n2, n1))
+            line += " ; node-1 control: printed shift (C_21=B_21) %.1e , wrong shift %.1e" % (n2, n1)
         print(line, flush=True)
 
-good = len(results) >= 2 and all(dB < 1e-6 and dC > 1e-3 for dB, dC in results)
+good = len(results) >= 2 and all(dB < 1e-6 and dC > 1e-3 for dB, dC in results) and all(a < 1e-6 and b > 1e-3 for a, b in controls)
 print("eigenvalues fitted: %d ; with roots of both kinds: %d ; B_li form holds and printed C_li form fails on all of them: %s" % (fits, len(results), good))
 sys.exit(0 if (ok and good) else 1)
