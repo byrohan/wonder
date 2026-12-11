@@ -1,0 +1,4 @@
+loss,penalty,best_rank,worst_rank,all_min,all_ordered,depth_min,depth_ordered
+OSAGE,2.1637,1,1,0.03104,0.03104,0.03687,0.03687
+JIMMY,2.78905,2,2,0.11528,0.0021,0.20357,0.01035
+VEDAMORE,3.07868,3,3,0.16221,0.00016,0.2795,0.00104
