@@ -79,6 +79,22 @@ def type_from(t, key, value):
     return float(np.interp(value, y, b.index.values + 0.25)), b
 
 
+def ground_positions():
+    """Every ground-based position since 1999, as offsets (mas) from the Gaia DR4 position at 2017.5."""
+    off = lambda ra, dec: ((ra - GAIA["ra"]) * COSD * 3.6e6, (dec - GAIA["dec"]) * 3.6e6)
+    pts = []
+    tm = json.load(open(D("out", "alcor_c_2mass.json")))
+    for b in "jh": pts.append(("2MASS image (this work)", tm["epoch"], *off(tm["bands"][b]["ra"], tm["bands"][b]["dec"])))
+    rj = pd.read_csv(D("out", "alcor_c_2mass_reject_table.csv")); rj = rj[(rj.rd_flg == 2) & (rj.k_snr > 50)]
+    for r in rj.itertuples(): pts.append(("2MASS pipeline Ks", 2000 + (r.jdate - 2451545.0) / 365.25, *off(r.ra, r.dec)))
+    pts.append(("SDSS", 2000.0 + (52402 - 51544.5) / 365.25, *off(201.30712355204, 54.9969596057432)))
+    ps = pd.read_csv(D("out", "alcor_c_ps1_detections.csv"))
+    for r in ps.itertuples(): pts.append(("Pan-STARRS1", r.year, *off(r.ra, r.dec)))
+    d = detections()
+    for r in d.itertuples(): pts.append(("UKIRT (J, K, H)", 2000.0 + (r.mjdObs - 51544.5) / 365.25, *off(r.ra, r.dec)))
+    return pd.DataFrame(pts, columns=["survey", "epoch", "dx", "dy"])
+
+
 def main():
     d = detections()
     yr, px, py = gaia_track(d.mjdObs.values)
@@ -123,16 +139,7 @@ def main():
     json.dump(out, open(D("out", "alcor_c_uhs.json"), "w"), indent=1)
     print(json.dumps(out, indent=1))
     # ---- figure: every ground-based position since 1999 against the Gaia track --------------------------------------
-    pts = []
-    tm = json.load(open(D("out", "alcor_c_2mass.json")))
-    for b in "jh": pts.append(("2MASS image (this work)", tm["epoch"], (tm["bands"][b]["ra"] - GAIA["ra"]) * COSD * 3.6e6, (tm["bands"][b]["dec"] - GAIA["dec"]) * 3.6e6))
-    rj = pd.read_csv(D("out", "alcor_c_2mass_reject_table.csv")); rj = rj[(rj.rd_flg == 2) & (rj.k_snr > 50)]
-    for r in rj.itertuples(): pts.append(("2MASS pipeline Ks", 2000 + (r.jdate - 2451545.0) / 365.25, (r.ra - GAIA["ra"]) * COSD * 3.6e6, (r.dec - GAIA["dec"]) * 3.6e6))
-    pts.append(("SDSS", 2000.0 + (52402 - 51544.5) / 365.25, (201.30712355204 - GAIA["ra"]) * COSD * 3.6e6, (54.9969596057432 - GAIA["dec"]) * 3.6e6))
-    ps = pd.read_csv(D("out", "alcor_c_ps1_detections.csv"))
-    for r in ps.itertuples(): pts.append(("Pan-STARRS1", r.year, (r.ra - GAIA["ra"]) * COSD * 3.6e6, (r.dec - GAIA["dec"]) * 3.6e6))
-    for r in d.itertuples(): pts.append(("UKIRT (J, K, H)", r.epoch, r.dx_mas, r.dy_mas))
-    P = pd.DataFrame(pts, columns=["survey", "epoch", "dx", "dy"])
+    P = ground_positions()
     fig, ax = plt.subplots(2, 1, figsize=(8, 6.4), sharex=True)
     tt = np.linspace(1998, 2025, 200)
     col = {"2MASS image (this work)": "tab:brown", "2MASS pipeline Ks": "tab:orange", "SDSS": "tab:green", "Pan-STARRS1": "0.55", "UKIRT (J, K, H)": "tab:red"}

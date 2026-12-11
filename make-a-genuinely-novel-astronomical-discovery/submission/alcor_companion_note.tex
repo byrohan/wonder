@@ -1,0 +1,174 @@
+%% Research Note of the AAS (RNAAS): draft manuscript.
+%%
+%% BEFORE SUBMITTING
+%%  1. Fill in the three lines marked TODO in the author block.
+%%  2. Read, check and edit every section. The journal does not accept text that
+%%     its author has not read and verified, whether or not AI use is disclosed.
+%%  3. Keep the AI disclosure statement at the end accurate, including its last
+%%     sentence, which must be true when you submit.
+%%
+%% RNAAS rules this draft follows: at most 1,500 words including title, headers,
+%% caption, acknowledgments and references; abstract of at most 150 words; one
+%% figure or one table, not both; no line numbers; first person singular for a
+%% single author.
+\documentclass{aastex701}
+
+\begin{document}
+
+\title{A Co-moving L Dwarf 33\arcsec\ from Alcor in Gaia DR4}
+
+\author{AUTHOR NAME}                 %% TODO: your full name; add [orcid=...] if you have one
+\affiliation{Independent researcher} %% TODO: edit if you have an affiliation
+\email[show]{EMAIL}                  %% TODO: your contact email
+
+\begin{abstract}
+Gaia DR4 source 1565090038328509696 ($G=19.1$) lies $32\farcs8$ north of Alcor
+(80 UMa) and has the same parallax and proper motion. Gaia DR2 and DR3 gave it
+a position only. The source is recovered in 2MASS, SDSS, Pan-STARRS1, the
+Legacy Surveys and the UKIRT Hemisphere Survey between 1999 and 2023, and
+those positions alone give a proper motion equal to Alcor's. Its Gaia RP
+spectrum matches spectral type L2 $\pm$ 1, and UKIRT $JHK$ photometry gives
+L1.5--L1.7. At the age of the Ursa Major group, evolutionary models put its
+mass at 0.049--0.063 $M_\odot$. I find no earlier report of the object. If it
+is bound, as its relative velocity allows, it is a brown dwarf at a projected
+807 au from Alcor and a seventh member of the Mizar--Alcor system.
+\end{abstract}
+
+\keywords{Brown dwarfs (185) --- L dwarfs (894) --- Wide binary stars (1801)}
+
+\section{Introduction}
+
+Mizar and Alcor form the best-known naked-eye pair in the sky. Mizar is a
+quadruple, and Alcor (A5\,V, $V=4.0$) has an M-dwarf companion at 1\arcsec\
+\citep{mamajek2010,zimmerman2010}. The six stars belong to the nucleus of the
+Ursa Major group, whose age is $414\pm23$ Myr \citep{jones2015}. Alcor's glare
+and diffraction spikes hide faint sources within about an arcminute in
+wide-field surveys, and the adaptive-optics observations that found Alcor B
+were narrow-field images centred on the star. I report a faint Gaia DR4 source
+that shares Alcor's distance and motion.
+
+\section{Identification and astrometry}
+
+I selected Gaia DR4 sources with parallax above 40 mas, parallax
+signal-to-noise above 8 and reliable astrometry, kept the 111 that had no
+parallax in DR3, and matched them to SIMBAD. Three had no SIMBAD object within
+20\arcsec. One is Gaia DR4 1565090038328509696, at
+$13^{\rm h}25^{\rm m}13\fs90$, $+54\arcdeg59\arcmin49\farcs0$ (ICRS, epoch
+2017.5), $32\farcs83$ from Alcor at position angle 2\arcdeg, with $G=19.1$.
+Its parallax is $40.66\pm0.17$ mas and its proper motion
+$(114.55\pm0.10,\,-11.61\pm0.10)$ mas yr$^{-1}$. Alcor has a Gaia DR4 parallax of
+$40.59\pm0.06$ mas and a Tycho-2 proper motion of $(119.0,\,-18.3)$ mas
+yr$^{-1}$. DR2 and DR3 gave the source a position only. My own fit to its 596
+DR4 epoch measurements gives $40.61\pm0.18$ mas. Nine DR4 sources within
+10\arcdeg\ share this distance and motion, four of them in the system itself,
+so about $7\times10^{-6}$ chance companions are expected within 33\arcsec.
+
+The source lies on Alcor's northern diffraction spike in survey images and is
+absent from the 2MASS Point Source Catalog. It is nevertheless visible in the
+2MASS $J$, $H$ and $K_s$ images (1999), and the 2MASS reject table holds $K_s$
+detections of it from three nights in 1999--2000, flagged as spike confusion.
+It is also detected by SDSS (2002), 23 times by Pan-STARRS1 in $i$, $z$ and
+$y$ (2010--2014), in the Legacy Surveys $z$ band, and by the UKIRT Hemisphere
+Survey \citep{dye2018} in $J$ (2015), $K$ (2019) and $H$ (2023). It is
+undetected in $g$ and $r$. The 2MASS, SDSS and Pan-STARRS1 positions, with no
+Gaia data, give a proper motion of $(115\pm9,\,-15\pm9)$ mas yr$^{-1}$ and
+reject zero motion at $13\sigma$. The three UKIRT positions alone give
+$(120\pm10,\,-12\pm10)$ mas yr$^{-1}$, and the 2023 one, taken 3.3 yr after
+the last DR4 observation, lies $0\farcs10$ from the DR4 track
+(Figure~\ref{fig:1}c, d).
+
+\section{Spectral type}
+
+I compared the source's Gaia DR4 RP spectrum (640--1040 nm) with the Gaia
+spectra of 72 dwarfs of published optical type M6--L6 from the UltracoolSheet
+\citep{best2020}. The best match is an L2 ($\chi^2=72$ for 76 samples), and
+every template of type M9 or earlier is rejected ($\chi^2\geq401$;
+Figure~\ref{fig:1}a, b). Classifying each template against the others
+recovers its published type with an rms of 0.65 subtype, so I adopt L2 $\pm$
+1. A reddened M dwarf does not fit ($\chi^2=399$). The UKIRT magnitudes,
+$J=14.03$, $H=13.38$ and $K=12.73$, give $M_J=12.08$, $M_H=11.43$ and
+$M_K=10.78$, which correspond to L1.6, L1.7 and L1.5 on the sequence of 1039
+UltracoolSheet dwarfs with parallaxes. Gaia's ultracool-dwarf module gives
+$T_{\rm eff}=2011\pm87$ K.
+
+\section{Mass and orbit}
+
+At 414 Myr the models of \citet{baraffe2015}, \citet{chabrier2000} and
+\citet{baraffe2003} give 0.049--0.063 $M_\odot$ from $T_{\rm eff}$ and from
+the $J$, $H$ and $K$ magnitudes, below the 0.072 $M_\odot$ hydrogen-burning
+limit. An object at that limit would be 0.9--1.1 mag brighter in $J$. For ages
+of 300--625 Myr the range is 0.043--0.072 $M_\odot$. The mass is a model
+result, not a dynamical measurement. Gaia DR4 lists the source as an Ursa
+Major group member with 99.98\% probability from BANYAN $\Sigma$
+\citep{gagne2018}.
+
+The projected separation is 807 au. The sky-plane velocity relative to Alcor
+is 0.8--1.4 km s$^{-1}$, below the 2.2 km s$^{-1}$ escape speed for a total
+mass of 2.16 $M_\odot$ and typical of bound orbits at this separation, whose
+periods are 16,000--18,000 yr. The companion has no measured radial velocity.
+A bound orbit requires it to lie within 1.7--2.0 km s$^{-1}$ of Alcor's,
+which a single spectrum can test.
+
+\section{Previous reports}
+
+On 2026 December 10--11 the object was absent from SIMBAD (Harvard mirror),
+from every VizieR catalog other than survey detection lists, from the
+Washington Double Star Catalog, the Multiple Star Catalog (2026 June), the
+UltracoolSheet and the SIMPLE Archive, and from full-text searches of ADS.
+None of the 113 relevant arXiv papers posted after 2026 November 25, the Gaia
+DR4 collaboration papers among them, mentions Alcor or Mizar. The companion
+search of \citet{gratton2025} in the Ursa Major group used DR3 parallaxes,
+which this source lacked.
+
+Two qualifications apply. The main CDS site was offline on those dates, so
+mirrors were used. And Gaia DR4 itself contains the source: its
+ultracool-dwarf module assigns it a temperature, and an auxiliary table lists
+the pair among 666,997 automatically generated candidate pairs
+\citep{gaia2026}. None of the DR4 papers names the primary as Alcor or
+discusses the pair individually. A near-infrared spectrum would refine the
+spectral type and supply the radial velocity.
+
+\begin{figure}
+\plotone{fig1.pdf}
+\caption{(a) Gaia DR4 RP spectrum of the companion (black; gray band
+$\pm1\sigma$) with the best-fitting M8.5, L2 and L5 templates. (b) $\chi^2$ of
+each of the 72 templates against its published optical type. (c, d) Offsets
+of ground-based positions from the Gaia DR4 position at epoch 2017.5. The line
+is the DR4 proper motion and the band the span of the DR4 observations.
+\label{fig:1}}
+\end{figure}
+
+\begin{acknowledgments}
+This work used data from ESA's Gaia mission, 2MASS, SDSS, Pan-STARRS1, the
+DESI Legacy Imaging Surveys, the UKIRT Hemisphere Survey, SIMBAD, VizieR,
+NASA's Astrophysics Data System, the UltracoolSheet and the SIMPLE Archive.
+Code and outputs are at
+\url{https://github.com/byrohan/wonder/tree/dev/make-a-genuinely-novel-astronomical-discovery}.
+\end{acknowledgments}
+
+\section*{AI disclosure statement}
+
+This work was carried out with Claude (Anthropic), a large language model
+working as an agent under my direction. The model chose the search strategy,
+wrote and ran the analysis code, queried the archives and the literature,
+produced the figure with matplotlib from the data described here, and drafted
+the text. I have read, checked and edited the manuscript and take full
+responsibility for its content.
+
+\software{astropy, GaiaXPy, matplotlib, numpy, pandas, scipy}
+
+\begin{thebibliography}{}
+\bibitem[Baraffe et al.(2003)]{baraffe2003} Baraffe, I., Chabrier, G., Barman, T.~S., Allard, F., \& Hauschildt, P.~H. 2003, \aap, 402, 701
+\bibitem[Baraffe et al.(2015)]{baraffe2015} Baraffe, I., Homeier, D., Allard, F., \& Chabrier, G. 2015, \aap, 577, A42
+\bibitem[Best et al.(2020)]{best2020} Best, W.~M.~J., Dupuy, T.~J., Liu, M.~C., Siverd, R.~J., \& Zhang, Z. 2020, The UltracoolSheet, Zenodo, doi:10.5281/zenodo.4169084 (version 2.1.0 used)
+\bibitem[Chabrier et al.(2000)]{chabrier2000} Chabrier, G., Baraffe, I., Allard, F., \& Hauschildt, P. 2000, \apj, 542, 464
+\bibitem[Dye et al.(2018)]{dye2018} Dye, S., Lawrence, A., Read, M.~A., et al. 2018, \mnras, 473, 5113
+\bibitem[Gagn{\'e} et al.(2018)]{gagne2018} Gagn{\'e}, J., Mamajek, E.~E., Malo, L., et al. 2018, \apj, 856, 23
+\bibitem[{Gaia Collaboration} et al.(2026)]{gaia2026} {Gaia Collaboration}, Sarro, L.~M., Smart, R.~L., et al. 2026, arXiv:2612.03434
+\bibitem[Gratton et al.(2025)]{gratton2025} Gratton, R., Bonavita, M., Mesa, D., et al. 2025, \aap, 694, A175
+\bibitem[Jones et al.(2015)]{jones2015} Jones, J., White, R.~J., Boyajian, T., et al. 2015, \apj, 813, 58
+\bibitem[Mamajek et al.(2010)]{mamajek2010} Mamajek, E.~E., Kenworthy, M.~A., Hinz, P.~M., \& Meyer, M.~R. 2010, \aj, 139, 919
+\bibitem[Zimmerman et al.(2010)]{zimmerman2010} Zimmerman, N., Oppenheimer, B.~R., Hinkley, S., et al. 2010, \apj, 709, 733
+\end{thebibliography}
+
+\end{document}

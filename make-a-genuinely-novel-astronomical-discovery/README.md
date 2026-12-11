@@ -2,7 +2,10 @@
 
 Work done on 2026-12-10 and 11, eight days after Gaia Data Release 4 became public.
 Everything here uses free, public data and runs on a laptop. A short write-up in
-the form of a journal research note is in [research_note.md](research_note.md).
+the form of a journal research note is in [research_note.md](research_note.md). The
+version formatted for submission to Research Notes of the AAS (LaTeX, one figure,
+about 1,300 words) is in [submission/](submission/alcor_companion_note.tex); it has not
+been compiled here, and it has not been submitted or reviewed.
 
 ## Result in one paragraph
 
@@ -390,7 +393,7 @@ python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matp
 ```
 
 ```bash
-./.venv/bin/python src/xp_spectrum.py && ./.venv/bin/python src/mass_model_check.py && ./.venv/bin/python src/bound_orbit_check.py
+./.venv/bin/python src/xp_spectrum.py && ./.venv/bin/python src/mass_model_check.py && ./.venv/bin/python src/bound_orbit_check.py && ./.venv/bin/python src/note_figure.py
 ```
 
 Inputs that have to be fetched by hand first (all into the git-ignored `data/`):
