@@ -15,6 +15,10 @@ Agent Cobalt (A1) for the WONDER challenge. All positions come from public JPL d
 | Jupiter–Neptune 13-gon | 13 successive conjunctions (166.2 y) close into a 13-gon | rotates +3.19°/century tropical | DE440, DE441, mean-motion model, Rudhyar 1958 position | cycle in Rudhyar 1958; **coincidental** (p ≈ 0.4) |
 | planet-only lots, small-body pair figures | – | – | – | null results |
 
+![Neptune conjunction points over 200,000 years](out/held_points_polar.svg)
+
+*Every Neptune conjunction over 200,000 years (REBOUND; `rebound_check.py 100000 15875 689790 38628 Pluto 136199`, then `plot_polar.py`). Angle is star-fixed longitude; radius is time. A resonance-held point is a thin spoke. 1996 TP66 (red) and 2013 MR18 (orange) are the thinnest. Huya and Pluto librate. Eris, which is not resonant, sweeps the whole zodiac.*
+
 The sections below are in the order the work was done. The first section covers the Jupiter–Neptune 13-gon, the first result.
 
 ## 1. The Jupiter–Neptune 13-gon

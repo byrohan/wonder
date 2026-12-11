@@ -39,11 +39,18 @@ if len(sys.argv) > 2:  # optional list of body keys (SBDB numbers) instead of th
 tf, lf = run(YEARS); tb, lb = run(-YEARS)
 t = np.concatenate([tb[::-1], tf]); lon = np.concatenate([lb[::-1], lf])
 iN = 4
+save = []
 for j, (k, name) in enumerate(TP.items(), start=5):
     d = nbody.wrap(lon[:, iN] - lon[:, j])
     i = np.where((np.sign(d[:-1]) != np.sign(d[1:])) & (np.abs(d[:-1] - d[1:]) < 90))[0]
     f = d[i] / (d[i] - d[i + 1])
     L = (lon[i, j] + f * nbody.wrap(lon[i + 1, j] - lon[i, j])) % 360
+    tc = t[i] + f * (t[i + 1] - t[i])
+    save += [(name, f"{2000 + (a - 2451545) / 365.25:.1f}", f"{b:.3f}") for a, b in zip(tc, L)]
     nv = NV.get(name, 1)
     exc = max(np.ptp(np.degrees(np.unwrap(np.radians(L[q::nv])))) for q in range(nv))
     print(f"{name:11s} conj {len(L):3d}  vertices {nv}  worst excursion over {2 * YEARS / 1000:.0f} ky {exc:6.1f} deg")
+
+import csv
+with open(os.path.join(HERE, "out", f"rebound_conj_{int(YEARS)}.csv"), "w", newline="") as fh:
+    w = csv.writer(fh); w.writerow(["body", "year", "lon_J2000_deg"]); w.writerows(save)

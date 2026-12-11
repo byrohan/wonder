@@ -1,0 +1,5 @@
+15875       conj 405  vertices 1  worst excursion over 200 ky    6.3 deg
+689790      conj 405  vertices 1  worst excursion over 200 ky    6.5 deg
+38628       conj 405  vertices 1  worst excursion over 200 ky   26.8 deg
+Pluto       conj 405  vertices 1  worst excursion over 200 ky   75.0 deg
+136199      conj 856  vertices 1  worst excursion over 200 ky  336.6 deg
