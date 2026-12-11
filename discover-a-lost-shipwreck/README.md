@@ -43,3 +43,11 @@ See [aggregate output](results/pilot.csv). The API exports are live. A source up
 - [UK Hydrographic Office marine data](https://www.admiralty.co.uk/access-data/marine-data). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Crown copyright 2026. For research only, unsuitable for navigation.
 
 Public results omit positions of possible archaeological sites. Keep any location-level follow-up with the appropriate heritage authorities. These analyses do not justify disturbing or visiting a site.
+
+## Twelve additional surveys
+
+Run `.venv/bin/python extension.py` to repeat the unchanged detector and controls on [twelve further legs](results/extension.csv), taking about 2.0 GB of downloads. Verify the [archive digests](results/extension.sha256) separately. The legs were selected for available UTM grids and known wrecks. This set contains 26 usable raster sheets, excluding a coarse 20 m canyon sheet. It adds 615,954,190 cells (15,054.591 km² summed across grids). Of 108 GSI records credited to those surveys, 96 have usable depth under the reported point. There are 84 matches within 50 m vs 3.237 expected from local offsets, and 62 matches when limited to the top ten per survey. Across the twelve top-ten lists, 77 of 120 components have a neighbour within 100 m in at least one inventory. This last statistic uses a larger radius and includes obstructions.
+
+These results show how much the seabed and survey selection affect a search. The score has no interpretation as a probability. Close passes made specifically to document already recognised sites may improve their visibility. A high rate of recovery for these surveyed sites can therefore coexist with poor performance for missed wrecks.
+
+The pilot and extension commands can each run in fresh caches. Run the pilot first if sharing a cache because one pilot TIFF expands to 10.3 GB. The scripts preserve downloaded archives but remove extracted TIFFs after each use.
