@@ -64,25 +64,25 @@ def planets():
     return out
 
 
-def run(sim0_builder, years, nb):
+def run(sim0_builder, years, nb, ti=4, dt=20.0, every=40.0):
     sim = sim0_builder()
-    sim.dt = 20.0 if years > 0 else -20.0
+    sim.dt = dt if years > 0 else -dt
     N = sim.N
     buf = np.zeros((N, 3))
     prevd, prevL, conj = None, None, [[] for _ in range(nb)]
-    steps = int(abs(years) * 365.25 / 40)
+    steps = int(abs(years) * 365.25 / every)
     for s in range(1, steps + 1):
-        sim.integrate(s * 40.0 * np.sign(years), exact_finish_time=0)
+        sim.integrate(s * every * np.sign(years), exact_finish_time=0)
         sim.serialize_particle_data(xyz=buf)
         rel = buf - buf[0]
         L = np.degrees(np.arctan2(rel[:, 1], rel[:, 0])) % 360
-        d = nbody.wrap(L[4] - L[5:])
+        d = nbody.wrap(L[ti] - L[5:])
         Lb = L[5:]
         if prevd is not None:
             hit = np.where((np.sign(prevd) != np.sign(d)) & (np.abs(prevd - d) < 90))[0]
             for j in hit:
                 f = prevd[j] / (prevd[j] - d[j])
-                conj[j].append((EPOCH + (s - 1 + f) * 40.0 * np.sign(years),
+                conj[j].append((EPOCH + (s - 1 + f) * every * np.sign(years),
                                 (prevL[j] + f * nbody.wrap(Lb[j] - prevL[j])) % 360))
         prevd, prevL = d, Lb
     return conj

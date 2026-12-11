@@ -237,3 +237,7 @@ Using only JPL Horizons' own small-body integration, not ours: heliocentric conj
 ### One million years (`rebound_check.py 500000 15875 689790`)
 
 REBOUND WHFast for ±500,000 y (2,023 conjunctions each; `out/rebound_1Myr.txt`). Neptune–1996 TP66 point: worst excursion **8.7°**. Neptune–2013 MR18: 21.6°. The 1996 TP66 point is the most persistent entity found. Caveats: no GR, no inner planets, and no Galactic tides or stellar encounters (all negligible for a 40 AU orbit over 1 Myr). Chaotic diffusion of real plutinos acts over much longer times.
+
+## Null result: Jupiter–Hilda conjunction points are not held (`survey_jupiter.py`)
+
+Would the same idea give a held point on a human time scale? Hilda asteroids are in a 3:2 resonance with Jupiter and conjoin it every ~23.7 y. We took 186 numbered Hildas (3.70 < a < 4.20 AU, H < 13, condition code ≤ 1; one SBDB query) and integrated them with REBOUND (5-day step, ±3,000 y). **None is held.** Their conjunction points travel 316–520° in 6,000 y. The resonance fixes the conjunction relative to the asteroid's perihelion, but Jupiter makes Hilda perihelia precess within a few thousand years, so the point sweeps the zodiac. For plutinos, perihelion precession takes millions of years, which is why the Neptune points stay put. This explains why the best entities are trans-Neptunian.
