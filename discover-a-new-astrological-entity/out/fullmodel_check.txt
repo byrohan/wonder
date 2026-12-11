@@ -1,0 +1,3 @@
+15875   full model (8 planets + Pluto mass): 81 conjunctions, worst excursion 5.6 deg over 40 ky
+689790  full model (8 planets + Pluto mass): 81 conjunctions, worst excursion 4.8 deg over 40 ky
+38628   full model (8 planets + Pluto mass): 81 conjunctions, worst excursion 16.1 deg over 40 ky

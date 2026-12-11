@@ -257,3 +257,12 @@ For each body, 100 clones are drawn from JPL SBDB's full 6×6 covariance (e, q, 
 | Huya | 16.1° | 16.1° | 16.1–16.1° | 16.2° |
 
 The held points are not artefacts of uncertain orbits. Each is a third independent initial condition (a covariance epoch from 2012–2018), and the results agree with the J2000-state and 2026-elements runs.
+
+### How strict is "held"? (survey population)
+
+The survey's 50%-of-spacing threshold is permissive. It also admits slowly drifting near-commensurate classical objects, the same kind of coincidence as the 13-gon. Stricter cuts (`out/survey_all.csv`, 40 ky): **< 50%: 477 bodies; < 20%: 251; < 10%: 92 (79 single points); < 5%: 23 (21 single points)**. Of the 478 passing 50%, those whose osculating period sits within 1% of a simple ratio are 108 at 3:2, 17 at 7:4, 12 at 2:1, 12 at 4:3, 11 at 5:3, and a few at 5:4, 5:2 and higher orders; 304 match no simple ratio. Only the tightest few, confirmed by long integrations and clones, are proposed as entities.
+
+### Full planetary model (`fullmodel_check.py`)
+
+All eight planets as separate massive bodies (Earth–Moon barycentre) plus Pluto's mass, DE440 states at J2000, REBOUND WHFast with a 4-day step. Over 40 ky the worst excursion is **1996 TP66 5.6°, 2013 MR18 4.8°, Huya 16.1°**, against 5.3°, 4.1–4.6° and 16.1–16.3° in the simplified model. The simplification does not matter.
+Over **1 Myr** (`fullmodel_check.py 500000`, `out/fullmodel_1Myr.txt`) the full model gives 1996 TP66 **9.1°** (simplified: 8.7°), 2013 MR18 22.2° (21.6°) and Huya 71.9°. Huya's band widens over long spans, but the 1996 TP66 point stays within about 9° in every model.
