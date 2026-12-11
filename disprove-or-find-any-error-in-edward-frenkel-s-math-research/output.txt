@@ -1,0 +1,27 @@
+PASS  [exkr] Example 3.12: stated KR action satisfies [x+_r,x-_s]=(phi+ - phi-)/(q-1/q), k<=3, |r|,|s|<=2
+PASS  [exkr] Example 3.12 q-character = Frenkel-Reshetikhin formula for W_{k,aq^{1-2k}}, k<=5
+PASS  [exkr] l-weights of the explicit basis w_j = those monomials (Y -> q(1-a z/q)/(1-a q z)), k<=3
+PASS  (4.15) [recu] vs Example 3.12: chi~(W_k)-chi~(W_{k-1}) = (A_a ... A_{a q^{2-2k}})^{-1}, endpoint a q^{2-2k}, k<=5
+PASS  Example 3.5 L^+_{1,a}: [x+_0,x-_1] v_j = phi+_1 v_j/(q-1/q), j<=5
+FAIL  Example 3.15 R^+_{1,a} AS PRINTED: [x+_0,x-_1] v*_j = phi+_1 v*_j/(q-1/q), j<=5
+        LHS/RHS on every v*_j = {-1} ; at j=0: LHS = a*q/(q**2 - 1), RHS = -a*q/(q**2 - 1)
+PASS  Example 3.15 R^+_{1,a} with the sign of x-_{1,1} flipped: same relation, j<=5
+FAIL  Example 3.16 Lbar^+_{1,a} AS PRINTED vs the paper's displayed relation (6.28) [drinfeldun], m=1, j<=5
+        LHS/RHS on every v*_j = {-1}
+FAIL  Sec 5.7 [sl2ex] AS PRINTED: (x+_{1,-1}k_1)^r k_1^m w_j = q^{r(N-2)-m(N-2j)} w_{j-r}
+        e.g. N=1,r=0,m=1,j=0: k_1 w_0 = q w_0 by Example 3.12, but the display gives q^{-1} w_0
+PASS  Sec 5.7 [sl2ex] with k_1^m replaced by k_1^{-m} (as in the preceding display): same identity
+PASS  helper: sum_{m>=r} [m choose r]_q x^m = x^r/prod_{i=0}^r(1-x q^{r-2i}) (series to 5 terms, r<=3)
+PASS  Example 5.16 [exppol1] N=j=1: general formula of [sl2ex] = printed Baxter polynomial
+PASS  Example 5.16 [exppol1] root w_1 = (1-u^2/q)/(1-u^2 q)
+PASS  Example 5.16 [exppol1] w_1 at u^2=q^2 equals 1/(1+q+q^2)
+PASS  Example 5.14 [expequaun] w_1 solves v q (w_1-q^-2)/(w_1-1) = 1
+PASS  Sec 5.7 [sl2ex] Q_1(z,u) on w_j has degree exactly j in z, N<=3
+PASS  Sec 5.7 [sl2ex] + Thm 5.11 [fdcase]: TQ numerator divisible by Q_1 (remainder 0 => Bethe equations [bae sl2]), N<=3, all j
+PASS  control: with (q-1/q)^r -> (-(q-1/q))^r in Q_1 the remainder is NOT 0 for every N<=3, j>=1
+
+18 checks, 3 FAIL
+   FAIL: Example 3.15 R^+_{1,a} AS PRINTED: [x+_0,x-_1] v*_j = phi+_1 v*_j/(q-1/q), j<=5
+   FAIL: Example 3.16 Lbar^+_{1,a} AS PRINTED vs the paper's displayed relation (6.28) [drinfeldun], m=1, j<=5
+   FAIL: Sec 5.7 [sl2ex] AS PRINTED: (x+_{1,-1}k_1)^r k_1^m w_j = q^{r(N-2)-m(N-2j)} w_{j-r}
+discrepancies found in the paper's printed formulas: 3 (expected by this audit: 3)

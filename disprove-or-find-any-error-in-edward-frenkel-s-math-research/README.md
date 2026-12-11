@@ -1,0 +1,81 @@
+# Rank-one (sl2) audit of Frenkel–Hernandez, arXiv:1308.3444v4
+
+Challenge: "Disprove or find any error in Edward Frenkel's math research"
+(https://math.berkeley.edu/~frenkel/papers.html).
+
+Paper audited: E. Frenkel, D. Hernandez, *Baxter's relations and spectra of
+quantum integrable models*, arXiv:1308.3444v4. Numbers below are the printed
+numbers of the arXiv v4 PDF; names in brackets are `\label`s in its TeX source.
+
+## Run
+
+    pip install -r requirements.txt     # sympy only
+    python3 check_sl2.py                # ~3 s, exact arithmetic over Q(q,a,v)
+
+It prints PASS/FAIL per check (a copy is in `output.txt`) and exits 0 when the
+outcome is exactly the one described here: 18 checks, 15 PASS, 3 FAIL.
+`fetch_source.sh` downloads the paper's public TeX source if you want to read
+the statements next to the checks; the checker itself needs no data.
+
+## What was found
+
+Everything uses only the paper's own conventions: the relation
+`[x+_{1,r}, x-_{1,s}] = (phi+_{r+s} - phi-_{r+s})/(q - 1/q)` is the paper's
+equation (6.28) [drinfeldun] (and its image under the paper's automorphism
+omega-hat); it is also forced at r+s=0 by `[e_1,f_1] = (k_1-k_1^{-1})/(q-1/q)`.
+
+1. **Example 3.15 (explicit sl2 action on R^+_{1,a}) is not a representation as
+   printed: a sign is wrong.** Printed: `x+_{1,r} v*_j = delta_{r,0} q^{2j} v*_{j+1}`,
+   `x-_{1,p} v*_j = -a q^{1-j} delta_{p,1} [j]_q/(q-1/q) v*_{j-1}`,
+   `phi+(z) v*_j = q^{2j}(1-za) v*_j`.
+   Substituting on the lowest vector: `[x+_{1,0}, x-_{1,1}] v*_0 = -x-_{1,1} v*_1
+   = +a/(q-1/q) v*_0`, while `phi+_{1,1} v*_0/(q-1/q) = -a/(q-1/q) v*_0`.
+   On every `v*_j` the two sides differ by exactly the factor -1.
+   The eigenvalue of `[x+_0, x-_1]` on a weight line does not depend on how the
+   basis is scaled, so no renormalisation of `v*_j` removes it. The paper's own
+   Example 3.5 (L^+_{1,a}) and Example 3.12 (KR modules) satisfy the same
+   relation with the correct sign, so it is not a convention difference.
+   Fix: `x-_{1,p} v*_j = + a q^{1-j} delta_{p,1}[j]_q/(q-1/q) v*_{j-1}`.
+
+2. **Example 3.16 (Lbar^+_{1,a}) inherits the same sign error** and contradicts
+   the displayed relation (6.28) with m=1 directly:
+   `[x+_{1,-1}, x-_{1,0}] v*_j = -a^{-1}q^{2j}/(q-1/q) v*_j` from the printed
+   action, but `-phi-_{1,-1} v*_j/(q-1/q) = +a^{-1}q^{2j}/(q-1/q) v*_j`.
+
+3. **Misprint in Section 5.7 [sl2ex].** The display
+   `(x+_{1,-1} k_1)^r k_1^m . w_j = q^{r(N-2)-m(N-2j)} w_{j-r}` is false for the
+   module of Example 3.12 (`k_1 w_j = q^{N-2j} w_j`); e.g. N=1, r=0, m=1, j=0 gives
+   `q w_0`, not `q^{-1} w_0`. It is true with `k_1^{-m}`, which is what the
+   preceding display contains.
+
+## What was checked and holds (the plan's piece P1)
+
+* Example 3.12 vs (4.15) [recu] and the proof of Lemma 4.5: consistent. The
+  q-character of Example 3.12 equals the Frenkel–Reshetikhin formula, its
+  l-weights are those of the explicit basis, and
+  `chi~_q(W_k) - chi~_q(W_{k-1})` is the single monomial
+  `(A_a A_{aq^-2} ... A_{a q^{2-2k}})^{-1}`: the endpoint `a q^{2-2k}` in (4.15)
+  is right (k <= 5).
+* Example 3.12's explicit action satisfies the Drinfeld relation for all
+  r, s in [-2,2], k <= 3. Example 3.5 (L^+) satisfies it.
+* Example 5.14, Example 5.16: the printed Baxter polynomial, its root and the
+  Bethe equation agree with the general formula of Section 5.7.
+* The final formula for Q_1(z,u) in Section 5.7 has degree exactly j and the
+  generalized TQ numerator `(z-q^{-2N}) Q(zq^{-2}) + v^{-1}q^{-N-2j}(z-1)Q(zq^2)`
+  is divisible by Q(z) for all N <= 3, 0 <= j <= N (remainder 0), i.e. its
+  roots satisfy the Bethe Ansatz equations (5.24).
+
+## How serious is it
+
+These are errors in illustrative examples, not in a theorem. Theorem 4.1,
+Lemma 4.5, Theorem 4.8 and Theorem 5.11 are not contradicted by anything here.
+One consequence is worth recording: the Section 5.7 computation takes its trace
+over V = R^+_{1,1} with the printed (wrong-sign) action and still ends at a
+Q_1 that passes the Bethe-equation test, while flipping only that sign
+(`(q-1/q)^r -> (-(q-1/q))^r`) fails the test (control check). So the printed
+sign of the R^- factor of the R-matrix used there (Example 7.1 / the factor
+L_V^-(z)) and the printed sign in Example 3.15 cannot both be right as printed
+with all else unchanged; `rmatrix_sign.py` (if present) tests that directly.
+
+Not checked: versions v1–v3 and the Duke journal version (plan piece P2);
+anything beyond rank one.
