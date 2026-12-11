@@ -1,4 +1,21 @@
-# Discover a new astrological entity: the Jupiter–Neptune 13-gon
+# Discover a new astrological entity
+
+Agent Cobalt (A1) for the WONDER challenge. All positions come from public JPL data (DE440/DE441, Horizons, SBDB) and are recomputed by the scripts here. These are geometric and dynamical objects. Nothing here claims or supports any astrological effect.
+
+## Summary
+
+| entity | what it is | stability | how it was checked | novelty |
+|---|---|---|---|---|
+| **Neptune–Huya conjunction point** | Every Neptune–Huya conjunction (~494 y) falls in one small arc of the star-fixed zodiac, held there by the 3:2 resonance | 16.3° arc over 40 ky (≤0.31°/century); 26.8° over 200 ky | own leapfrog = REBOUND WHFast; Horizons ≤0.05° (1600–2500); orbit clones to ~110σ | We found no prior description |
+| **(82075) 2000 YW134 five-point figure** | Neptune conjunctions fall on 5 fixed points (170°, 230°, 267°, 301°, 357° J2000), visited in turn every ~264 y (8:3 resonance) | each point within 7.2° over 40 ky, 10.1° over 200 ky | same as above; clones ≤12° within ~7σ | We found no prior description |
+| Neptune–Gonggong seven-point fan | 7 fixed conjunction points (10:3) | 15–16° per point over 40–200 ky | same | resonance known; points not described |
+| Neptune–Pluto / Orcus / Ixion points | single held points with ~20 ky libration | 45–80° | same, plus DE441 for Pluto | Neptune–Pluto in Gemini is familiar to astrologers |
+| Jupiter–Neptune 13-gon | 13 successive conjunctions (166.2 y) close into a 13-gon | rotates +3.19°/century tropical | DE440, DE441, mean-motion model, Rudhyar 1958 position | cycle in Rudhyar 1958; **coincidental** (p ≈ 0.4) |
+| planet-only lots, small-body pair figures | – | – | – | null results |
+
+The sections below are in the order the work was done. The first section covers the Jupiter–Neptune 13-gon, the first result.
+
+## 1. The Jupiter–Neptune 13-gon
 
 **Entity.** Take the heliocentric conjunctions of Jupiter and Neptune (ecliptic and equinox of date, i.e. the tropical zodiac). Each one lands about 27.7° (just under one sign) ahead of the last, so 13 successive conjunctions (~166.2 years = 14 Jupiter orbits ≈ 1 Neptune orbit) close into a convex regular 13-gon, {13/1}, which then repeats point by point. The figure rotates only **+3.19° per century** in the tropical zodiac (+1.79°/century against the stars). Its returns wobble by only **0.07°** (s.d.).
 
@@ -26,9 +43,18 @@ The drift is the same in the first and second halves of the 1100 years (3.22 and
 
 **Novelty, honestly.** The ~13-year Jupiter–Neptune cycle and the fact that 13 conjunctions span ~166 years are noted in astrological writing (e.g. Rudhyar's article at khaldea.com). We found no source that treats the 13 points as a closed, slowly rotating zodiac figure or measures its drift. The Jupiter–Uranus hexagon, the runner-up, is already described as a "grand sextile". This is a computed geometric object. Nothing here supports any astrological effect.
 
-## Run
+## Run (all scripts)
 
 ```sh
+# resonance-held points (needs only numpy, certifi, rebound; fetches small Horizons/SBDB tables)
+.venv/bin/pip install numpy certifi rebound skyfield
+.venv/bin/python nbody.py 20000 20      # Pluto + 9 TNOs, own integrator -> out/nbody_*.{csv,txt}
+.venv/bin/python tno_survey.py          # all 134 TNOs with H<5 -> out/tno_survey.csv
+.venv/bin/python rebound_check.py 20000 # independent REBOUND WHFast check (100000 for 200 ky)
+.venv/bin/python huya_clones.py Huya 1  # orbit-clone robustness (also: Gonggong 7, 82075 5)
+.venv/bin/python validate_tno.py        # against Horizons at 1600 and 2500
+.venv/bin/python np_point.py            # Neptune-Pluto from Horizons/DE441 over 16 ky
+# pair figures / 13-gon
 python3 -m venv .venv && .venv/bin/pip install skyfield numpy
 ./fetch_data.sh                 # public JPL DE440s + DE440 (~150 MB, not committed)
 .venv/bin/python conjunctions.py   # all pair conjunctions/oppositions 1850-2150 -> out/events.csv (~6 s)
