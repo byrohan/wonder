@@ -69,3 +69,7 @@ Possible prior art: Martineau's *A Little Book of Coincidence in the Solar Syste
 ## Independent ephemeris check (`horizons_check.py`)
 
 Jupiter and Neptune barycentre vectors come straight from JPL Horizons (DE441, 1551–2649, 5-day step, two requests). The check uses no skyfield and no local .bsp file, and has its own conjunction finder. Result: 86 conjunctions, 13-step drift **+1.790°/century J2000 → +3.187 tropical** (DE440 run: +3.19), wobble 0.075°, period 166.17 y. Every vertex longitude agrees with the DE440 run to within **0.016°**.
+
+## A different entity class that failed: near-stationary planetary lots (`lots_scan.py`)
+
+A lot (Arabic part) is Σ cᵢ·λᵢ with integer coefficients summing to 1, so it is a true zodiac point. We built planet-only lots, the same for everyone with no Ascendant, from the geocentric tropical Sun, Mars–Pluto and the mean node. We used 2–4 bodies with c ∈ {±1, ±2}, giving 2520 lots. The goal was one that stays almost fixed. **None does.** The slowest by mean rate is 2·Neptune − Uranus (+9.6°/century, peak-to-peak wobble 23° from retrograde loops). It is slower than Pluto but not stationary. Next are −Jupiter + 2·Uranus + Neptune − Node (−21.9°/c, wobble 56°) and −Jupiter + 2·Saturn + 2·Uranus − 2·Pluto (−39°/c, wobble 186°). The Jupiter–Neptune 13-gon (+3.19°/c) stays the most stable entity we found.
