@@ -1,0 +1,8 @@
+{
+  "verified_pairs": 7889,
+  "reconstructed_from": "publication contact workbook and deduplicated synapse list",
+  "fields_checked": "all six larval contact areas, six forward and reverse chemical counts, two adult counts, contact frequency and binary outcomes",
+  "independent_AP_max_absolute_error": 4.931055563872633e-13,
+  "grouped_outer_folds": true,
+  "tie_weight_checks": 50
+}

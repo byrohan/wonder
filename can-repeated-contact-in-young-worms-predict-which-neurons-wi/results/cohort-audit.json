@@ -1,0 +1,83 @@
+{
+  "revision": "Witvliet nature2021; see source-sha256.json",
+  "stage_contact_matrix_sizes": {
+    "1": 201,
+    "2": 200,
+    "3": 205,
+    "4": 212,
+    "5": 216,
+    "6": 210
+  },
+  "in_brain_neurons_by_contact_matrix": {
+    "1": 162,
+    "2": 162,
+    "3": 162,
+    "4": 171,
+    "5": 174,
+    "6": 174
+  },
+  "missing_birth_neurons_in_later_matrices": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+  },
+  "missing_from_adult_skeletons": {
+    "7": [],
+    "8": []
+  },
+  "shared_neurons": 162,
+  "eligible_directed_pairs": 7889,
+  "birth_contact_directions": 8564,
+  "excluded_existing_directions": 675,
+  "bilateral_pair_groups": 1980,
+  "endpoint_blocks": 86,
+  "adult7_only": 340,
+  "adult8_only": 389,
+  "positive_both_one": 512,
+  "positive_both_two": 232,
+  "raw_synapse_records": {
+    "1": {
+      "sites": 608,
+      "repeated_partner_entries": 1,
+      "directed_site_partners": 1296
+    },
+    "2": {
+      "sites": 817,
+      "repeated_partner_entries": 7,
+      "directed_site_partners": 1889
+    },
+    "3": {
+      "sites": 949,
+      "repeated_partner_entries": 11,
+      "directed_site_partners": 2118
+    },
+    "4": {
+      "sites": 1296,
+      "repeated_partner_entries": 18,
+      "directed_site_partners": 2761
+    },
+    "5": {
+      "sites": 1887,
+      "repeated_partner_entries": 26,
+      "directed_site_partners": 4092
+    },
+    "6": {
+      "sites": 2016,
+      "repeated_partner_entries": 30,
+      "directed_site_partners": 4429
+    },
+    "7": {
+      "sites": 3578,
+      "repeated_partner_entries": 72,
+      "directed_site_partners": 7439
+    },
+    "8": {
+      "sites": 3674,
+      "repeated_partner_entries": 86,
+      "directed_site_partners": 7906
+    }
+  }
+}

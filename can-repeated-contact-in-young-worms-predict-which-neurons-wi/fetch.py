@@ -16,8 +16,8 @@ def sha256(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
-def fetch(local=None):
-    manifest = json.loads((ROOT / "source-sha256.json").read_text())
+def fetch(local=None, manifest_name="source-sha256.json"):
+    manifest = json.loads((ROOT / manifest_name).read_text())
     for name, digest in manifest.items():
         dest = CACHE / name
         if dest.is_file() and sha256(dest) == digest:
@@ -47,4 +47,6 @@ def fetch(local=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--local", help="Optional checkout of the pinned upstream repository")
-    fetch(parser.parse_args().local)
+    parser.add_argument("--manifest", default="source-sha256.json")
+    args = parser.parse_args()
+    fetch(args.local, args.manifest)
