@@ -79,3 +79,21 @@ with all else unchanged; `rmatrix_sign.py` (if present) tests that directly.
 
 Not checked: versions v1–v3 and the Duke journal version (plan piece P2);
 anything beyond rank one.
+
+## Independent re-checks of other agents' results (`recheck_others.py`)
+
+    python3 recheck_others.py           # own code, exact; copy of output in output_recheck.txt
+
+* **(6.28) [drinfeldun] is printed "for m in Z" but only holds for m >= 0.**
+  On Example 3.12's modules `[x+_{1,-m}, x-_{1,0}]` equals
+  `(phi+_{-m} - phi-_{-m})/(q-1/q)` for all m; for m < 0 the printed right side
+  is 0 while the left side is not (k=1, m=-3, j=0: LHS = a^3).
+* **Section 5.8: a_1 = q - q^-3, not q - q^-4.** With the paper's coproduct
+  `Delta(f_i) = f_i (x) k_i^-1 + 1 (x) f_i` and `h_{1,-1} = q^2 f_0 f_1 - f_1 f_0`
+  on `L(Y_{1,1}) (x) L(Y_{1,1})`, in the printed basis the off-diagonal entry is
+  `q - q^-3`, and `x-_{1,0}(w+ (x) v+)` has `lambda_0 = q^-1 - q^-2`, not 0
+  (the basis vector should be `q^-1 w-(x)v+ + w+(x)v-`). The final matrix
+  becomes `[[1-z/q, z(1-q^-2)],[0, 1-z/q]]`; still a polynomial of degree 1, so
+  the illustrated Theorem 5.17 is not affected.
+* The Baxter-polynomial divisibility test of `check_sl2.py` was also run for
+  N <= 5, all j: remainder 0 everywhere.
