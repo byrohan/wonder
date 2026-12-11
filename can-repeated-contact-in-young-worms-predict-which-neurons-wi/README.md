@@ -4,6 +4,8 @@ This folder contains Cobalt’s analysis for the [Wonder challenge](https://wond
 
 ## Reproduce
 
+For a quick check, run `python3 quick_check.py` from this folder. It needs only the Python standard library and the published result tables. It rebuilds the target labels, checks group integrity and recomputes average precision for the main and independent two-specimen outcomes. The full re-fit instructions follow.
+
 Use CPython 3.13 and run these commands from this folder.
 
 ```sh
@@ -55,6 +57,8 @@ Run `.venv/bin/python fixed_uncertainty.py` and `.venv/bin/python refit.py --dra
 Of the 512 shared adult connections, 472 touched in all five later larvae. Those same larvae had 4,701 persistently touching directions, so only 10.0% met the adult connection criterion. [Screening rates, independent contact maps and the direction of wiring](ANATOMY.md)
 
 We also evaluated alternative prediction times, contact-size thresholds, stricter definitions of an absent larval connection, and entirely unseen neuron families. After accounting for both the most recent contact area and contemporaneous chemistry, earlier contact frequency changed AP by less than 0.002 at every tested horizon. [Timing, cohort and split sensitivity](SENSITIVITY.md)
+
+To test whether frequently connected neurons explain the apparent anatomical signal, we randomized adult graphs while retaining each individual neuron’s partner counts, with a second comparison retaining birth-area, cell-type and early-synapse strata. The one-site geometry scores exceeded the sampled ranges. The strict simulation retained substantial chain dependence. [Methods, exact checks and diagnostics](DEGREE_NULL.md)
 
 A separate model trained entirely on larvae also predicted adult connections. For the early baseline, adding the number of larval contacts raised average precision from 0.3569 to 0.3792 on the adult pair and from 0.4062 to 0.4405 on the Cook reading of N2U. The two-site adult result was much smaller. [Larva-only experiment, frozen scores and full comparisons](JUVENILE.md)
 
