@@ -26,6 +26,8 @@ Both samplers preserve structural zeros, directed in- and out-degrees, and optio
 
 Run the following with a C++17 compiler on the path. Both commands use four chains of 1,000 samples per condition and compile the local sampler.
 
+The C++ standard-library implementation can change which random proposals a seed generates. Compare the distributions and exact small-graph test when running on a different platform. The published draws allow a direct check of each reported quantile without recompiling.
+
 ```sh
 .venv/bin/python degree_null.py --kernel swap
 .venv/bin/python degree_null.py --kernel trade
