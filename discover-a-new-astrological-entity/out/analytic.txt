@@ -1,0 +1,16 @@
+pair               {n/k}     period y  drift tropical deg/c  rotation/return
+Uranus-Neptune     {25/1}      4285.3                  1.43             1.54
+Saturn-Neptune     {23/5}       824.7                  1.59             1.58
+Jupiter-Pluto      {20/1}       249.2                  2.13             1.82
+Mars-Saturn        {44/3}        88.4                  2.22             0.73
+Saturn-Uranus      {13/7}       589.4                  2.33             5.52
+Jupiter-Neptune    {13/1}       166.2                  3.22             3.03
+Earth-Saturn       {57/2}        59.0                  3.65             1.33
+Earth-Mars         {37/5}        79.0                  4.38             2.35
+Jupiter-Uranus     {6/1}         82.9                 -4.50            -4.89
+Venus-Saturn       {47/1}        29.5                  4.84             1.02
+Uranus-Pluto       {2/1}        254.2                  4.97             9.08
+Jupiter-Saturn     {3/2}         59.6                 15.72             8.54
+Mars-Jupiter       {16/3}        35.8                 16.35             5.35
+Mercury-Mars       {34/5}         9.4                -24.83            -2.46
+Venus-Earth        {5/3}          8.0                -28.74            -2.41

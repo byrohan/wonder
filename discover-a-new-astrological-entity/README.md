@@ -46,3 +46,9 @@ Check: `longrun.py` prints the drift line for the 13-gon. Independently, compute
 .venv/bin/pip install certifi   # macOS python.org builds lack a CA bundle
 .venv/bin/python smallbodies.py
 ```
+
+## Analytic cross-check and a correction to the "slowest" claim
+
+`analytic.py` uses no ephemeris file, only JPL's published mean longitude rates. For each pair and n ≤ 60 it predicts the figure drift as wrap(n·S·n_b)/(n·S) + precession. It reproduces the numerical results: Jupiter–Neptune {13/1} **+3.22** vs +3.19°/c (DE440), Jupiter–Uranus {6/1} −4.50 vs −4.48, Venus pentagram −28.74 vs −28.74. For Jupiter–Saturn it gives +15.7 vs +14.9. That gap is expected, because Jupiter and Saturn are near a 5:2 resonance (the "great inequality"), which mean motions ignore.
+
+**Correction.** The 13-gon is the slowest figure only among figures with **at most 13 vertices**. Allowing more vertices gives slower, but less figure-like, rings (`out/analytic.txt`): Uranus–Neptune {25/1} (4285 y, +1.43°/c), Saturn–Neptune {23/5} (825 y, +1.59), Jupiter–Pluto {20/1} (249 y, +2.13, but very irregular because Pluto's e = 0.25), Mars–Saturn {44/3} (88 y, +2.22), Saturn–Uranus {13/7} (589 y, +2.33). With at most 12 vertices the Jupiter–Uranus hexagon would win, but astrologers already call it a "grand sextile". Among figures with at most 13 vertices that also complete within a human lifetime or two (≤ 200 y), the Jupiter–Neptune 13-gon has both the slowest drift and the smallest return wobble.
