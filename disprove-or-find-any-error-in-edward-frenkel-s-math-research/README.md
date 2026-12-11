@@ -146,3 +146,19 @@ The R^- factor was rewritten between v3 and v4. On the 2-dimensional test of
 `rmatrix_sign.py` neither printed form intertwines; `(q^-1-q) k^-1 x-_m (x) x+_{-m} k`
 does (the v1–v3 form is off by q^2, the v4 form by a sign).
 Not compared: the published journal version.
+
+## Theorem 5.11, formula (5.22): index in the constant a_i (`cartan_constant.py`)
+
+    python3 cartan_constant.py          # no dependencies
+
+(5.22), part of the statement of Theorem 5.11, prints
+`a_i = prod_j q_j^{-(C^-1)_{j,i} omega(alpha_i^vee)}`. The proof defines `a_i`
+as the eigenvalue of `ktilde_i^{-1} = prod_j k_j^{-(C^-1)_{j,i}}` on the highest
+weight vector, which is `prod_j q_j^{-(C^-1)_{j,i} omega(alpha_j^vee)}`. The two
+agree for sl2 and differ in rank >= 2 (sl3, omega = omega_1: `q^-1` printed vs
+`q^-2/3`). Only the `alpha_j` version satisfies `prod_j a_j^{-C_{j,i}} =
+q_i^{omega(alpha_i^vee)}` (the eigenvalue of `k_i`), which is what Example
+5.13(ii) uses. So Theorem 5.11 read literally has the wrong constant in rank
+>= 2; with the index corrected it is what the proof gives. This was checked
+against the paper's own proof and example, not against an independently
+computed transfer matrix.
