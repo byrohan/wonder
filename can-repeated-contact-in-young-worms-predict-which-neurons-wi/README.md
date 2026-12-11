@@ -20,6 +20,8 @@ The input manifest checks SHA-256 digests. The source metadata module is pinned,
 
 Adding the number of later larvae in which a neuron pair touches raised held-out average precision (AP) from 0.3817 to 0.3932 when the baseline had synapse evidence only through early L1. With synapse evidence through L3, AP was already 0.6644 and rose to 0.6676. All four comparisons use the same 7,889 directed pairs among 162 neurons. A pair had to touch at hatching and have no recorded chemical synapse in the tested direction at that time.
 
+**The amount of surface shared across larvae was more informative.** Replacing contact count with mean area raised early one-site AP to 0.4345. Adding contact count after mean area changed AP by −0.0031, with a 95% fixed-score interval spanning zero. Mean area also outperformed count on both annotations of the historical N2U adult. [Surface area comparison](AREA.md)
+
 | Synapse evidence in baseline | Minimum sites in each adult | Positive pairs | Baseline AP | With contact frequency | Change in AP | 95% neuron-family interval |
 |---|---:|---:|---:|---:|---:|---:|
 | Through early L1 (D2) | 1 | 512 | 0.38174 | 0.39321 | +0.01146 | +0.00012 to +0.02512 |
