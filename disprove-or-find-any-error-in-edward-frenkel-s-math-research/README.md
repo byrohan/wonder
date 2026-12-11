@@ -162,3 +162,9 @@ q_i^{omega(alpha_i^vee)}` (the eigenvalue of `k_i`), which is what Example
 >= 2; with the index corrected it is what the proof gives. This was checked
 against the paper's own proof and example, not against an independently
 computed transfer matrix.
+
+`bae_sl3.py` (needs sympy) adds a second, independent consequence: for sl3 the
+pole-cancellation condition between `M` and `M A_{1,q}^{-1}` under Theorem
+5.11's substitution is exactly the printed Bethe equation (5.23) when `a_i`
+uses `alpha_j^vee`, and is not when `a_i` is taken as printed (5 choices of
+highest weight and root numbers, symbolic). So (5.23) itself is right for sl3.
