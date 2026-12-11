@@ -158,6 +158,23 @@ def fit(target, terr, tmpl, baseline, lo=700.0, hi=1000.0):
     return float(np.sum(((target[m] - model) / terr[m]) ** 2)), coef, model, m
 
 
+def ccm89(wave_nm, rv=3.1):
+    """A(lambda)/A_V of Cardelli, Clayton & Mathis (1989), optical and near-infrared branches."""
+    x = 1000.0 / np.asarray(wave_nm, float); y = x - 1.82
+    a = np.where(x >= 1.1, 1 + 0.17699 * y - 0.50447 * y**2 - 0.02427 * y**3 + 0.72085 * y**4 + 0.01979 * y**5 - 0.77530 * y**6 + 0.32999 * y**7, 0.574 * x**1.61)
+    b = np.where(x >= 1.1, 1.41338 * y + 2.28305 * y**2 + 1.07233 * y**3 - 5.38434 * y**4 - 0.62251 * y**5 + 5.30260 * y**6 - 2.09002 * y**7, -0.527 * x**1.61)
+    return a + b / rv
+
+
+def reddened_fit(target, terr, tmpl, lo=700.0, hi=1000.0):
+    """Best chi2 of a template dimmed by interstellar extinction with A_V free between 0 and 8 mag."""
+    k = ccm89(WAVE); best = (np.inf, 0.0)
+    for av in np.arange(0.0, 8.01, 0.05):
+        c = fit(target, terr, tmpl * 10 ** (-0.4 * av * k), False, lo, hi)[0]
+        if c < best[0]: best = (c, float(av))
+    return best
+
+
 def type_from_chi2(d):
     """Spectral type at the minimum of a parabola through the lowest chi2 of each integer type and its neighbours."""
     by = d.groupby(np.floor(d.spt)).chi2.min(); k = by.idxmin()
@@ -231,6 +248,23 @@ def main():
                 n_templates=int(len(d)), type_at_minimum=f"L{type_from_chi2(d) - 10:.1f}", best_template_sptnum=float(best.spt),
                 chi2_min=float(best.chi2), best_M_type_chi2=float(d[d.spt < 10].chi2.min()))
     print("robustness:", sorted({v["type_at_minimum"] for v in out["robustness"].values()}))
+    # Gaia's general-purpose module (GSP-Phot) instead fits a 2500 K star behind A0 = 3.67 mag of dust.  Test that
+    # alternative directly: let every template be reddened by a free amount and see whether an M dwarf can match.
+    rows = []
+    for r in tpl.itertuples():
+        f, e = spec[r.source_id]; sn = np.nanmedian((f / e)[(WAVE > 800) & (WAVE < 950)])
+        if np.isfinite(sn) and sn >= 15:
+            c, av = reddened_fit(tf, te, f); rows.append(dict(name=r.name, spt=r.spt, spt_opt=r.spt_opt, chi2=c, av=av))
+    rd = pd.DataFrame(rows).sort_values("chi2")
+    bym = rd.loc[rd.groupby(np.floor(rd.spt)).chi2.idxmin()]
+    out["reddened_template_test"] = dict(
+        best_by_type={f"{'M' if k < 10 else 'L'}{int(k if k < 10 else k - 10)}": dict(chi2=float(c), av=float(a), name=n) for k, c, a, n in zip(np.floor(bym.spt), bym.chi2, bym.av, bym.name)},
+        best_overall=rd.head(5).to_dict("records"),
+        best_M8_or_earlier=rd[rd.spt < 9].head(1).to_dict("records"), best_M9=rd[(rd.spt >= 9) & (rd.spt < 10)].head(1).to_dict("records"))
+    # total Galactic reddening on this sightline (IRSA DUST service, queried 2026-12-11): E(B-V) = 0.018 (SFD), 0.016 (S&F)
+    out["line_of_sight_dust"] = dict(ebv_sfd=0.0181, ebv_schlafly_finkbeiner=0.0155, gaia_gspphot_azero=3.672, gaia_gspphot_teff=2500.1,
+                                     note="GSP-Phot's solution sits on its 2500 K grid edge and needs ~70 times the whole Galactic dust column")
+    print("reddened fit, best per type:", {k: (round(v["chi2"]), v["av"]) for k, v in out["reddened_template_test"]["best_by_type"].items()})
     loo = leave_one_out(tpl, spec); loo["err"] = loo.estimated - loo.true
     near = loo[loo.true.between(9, 14)]
     out["leave_one_out"] = dict(n=int(len(loo)), rms_subtypes_all=float(np.sqrt(np.mean(loo.err ** 2))), median_offset_all=float(loo.err.median()),

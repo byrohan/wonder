@@ -31,7 +31,7 @@ velocity suggests, the Mizar–Alcor system has seven members, not six.
 | It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.050–0.058 M☉ (COND03) from T_eff, M_J and M_H. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
 | It is physically associated with Alcor | **Confirmed** | Same distance, same motion, 33″ apart, chance alignment ≈ 7 × 10⁻⁶ (rows above). |
 | It is on a bound orbit | **Likely, unproven** | Tangential velocity relative to Alcor is 0.8–1.4 km/s (depending on which long-baseline proper motion of Alcor is used), below the 2.1 km/s escape velocity at the projected 807 au. There is no radial velocity, and Alcor's barycentric motion is uncertain by a few mas/yr because of Alcor B. |
-| It has not been reported before | **Supported by every check I could run** | Absent from every VizieR catalogue except raw survey detection lists, from SIMBAD, the Washington Double Star Catalog, the UltracoolSheet and arXiv; and it is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty". |
+| It has not been reported before | **No prior report found by two independent searches** | Absent from every VizieR catalogue except raw survey detection lists, from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog, the UltracoolSheet, arXiv and Alcor's literature since 2009. A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
 
 ## The object
 
@@ -79,6 +79,16 @@ The L2 dwarf 2MASSW J1155395−372735 reproduces it with a single scale factor.
 
 ![Gaia RP spectrum and template fits](figures/alcor_c_xp_spectrum.png)
 
+Gaia DR4 carries two automated temperature estimates for this source, and they
+disagree. The ultracool-dwarf module gives 2011 ± 87 K, which matches L2. The
+general-purpose module (GSP-Phot) gives 2500 K behind 3.67 mag of dust. That
+second solution is not physical: 2500 K is the cool edge of its model grid (its
+own interval is 2500.03–2500.38 K), and the whole Galaxy contributes only
+E(B−V) ≈ 0.02 on this sightline, about 70 times less dust than it needs. I also
+tested it directly by letting every template be reddened by a free amount: the
+best reddened M dwarf reaches χ² = 399 against 72 for the unreddened L2, and the
+L templates all prefer zero extinction.
+
 Two cautions. The spectrum has a resolving power below 100, so it gives a type but
 not gravity, lithium or a radial velocity. And Gaia flags the object's
 RP photometry as contaminated by Alcor; allowing a smooth additive component in
@@ -111,6 +121,25 @@ on 2026-12-10/11 and are scripted in `src/novelty_checks.py`
   on Alcor B.
 - **Gaia DR4 collaboration papers** (arXiv:2612.03434, 2612.03619, 2612.03650,
   2612.06171, 2612.06191): none mentions Alcor, Mizar or this source.
+
+### An independent second search
+
+To avoid marking my own homework, I had a separate agent search for a prior
+report without being told my conclusion. Its brief was to show the object is
+already known. It found nothing
+(`out/novelty/independent_prior_report_search.md`). It covered:
+
+- web searches on the Gaia, Pan-STARRS and TIC identifiers and on "Alcor C";
+- Alcor's SIMBAD bibliography for 2009–2025 (no companion paper after 2010);
+- the 200 newest arXiv papers on Gaia DR4, and the full text of 20 recent papers
+  on wide companions, ultracool dwarfs and the Ursa Major group;
+- the earlier companion searches around Alcor (Mamajek et al. 2010; De Rosa et
+  al. 2014, whose wide-companion search started beyond this separation);
+- Wikipedia, the Washington Double Star notes and the Multiple Star Catalog,
+  which lists six components for Mizar–Alcor.
+
+It could not reach VizieR that day, and did not search ADS full text, Google
+Scholar, AAS abstracts or ATels.
 
 ### A census that puts the claim in context
 
@@ -149,12 +178,16 @@ have not vetted them; the full table is `out/bright_star_ucd_companions.csv`.
    automatically generated pairs. The accompanying paper (arXiv:2612.03434)
    calls these "binary/multiple candidates", discusses them only statistically,
    and names no individual system. Nothing in the DR4 papers or tables
-   identifies the primary as Alcor, classifies the companion, or checks it
-   against other data. The identification, the independent confirmation, the
+   identifies the primary as Alcor, gives the companion a spectral type, or
+   checks it against other data. The identification, the independent confirmation, the
    spectral type and the substellar interpretation are what is new here.
-2. DR4 had been public for eight days. An unpublished or not-yet-indexed report
+2. **Gaia's pipeline also labels it.** `ap_class` marks it `STAR_ULTRACOOL` and
+   `ap_xp` gives the 2011 K temperature, automated outputs of the kind produced
+   for millions of sources. So "an ultracool dwarf exists here" is in the
+   release; that it belongs to Alcor, its spectral type and its mass are not.
+3. DR4 had been public for eight days. An unpublished or not-yet-indexed report
    by someone else cannot be excluded.
-3. CDS Strasbourg (SIMBAD, VizieR) was offline, so the Harvard SIMBAD mirror and
+4. CDS Strasbourg (SIMBAD, VizieR) was offline, so the Harvard SIMBAD mirror and
    the CfA VizieR mirror were used. Mirrors can lag; the CfA copy includes 2026
    catalogues.
 
