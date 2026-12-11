@@ -80,3 +80,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Template recovery experiment](RECOVERY.md) measures how detection depends on terrain and signal strength in the five alternative search areas.
 
 [Compass calibration](CALIBRATION.md) compares 31 other wartime loss descriptions against surveyed wrecks, with fixed-reference and date sensitivity tests.
+
+[Checking *Osage* and *Jimmy*](OTHER_CASES.md) shows why the apparent dimensional matches are weak.
