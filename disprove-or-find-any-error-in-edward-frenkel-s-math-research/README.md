@@ -307,6 +307,12 @@ math/9810055v5, Section 6.3 "General case" (TeX label `bae gen`) prints the neig
 the printed form differs by a function of the roots at the 14 nodes (of 31 tested) that have a long
 neighbour. So the 2013 formula (5.23) inherits the slip from the 1998 paper.
 
+## D_l series in Frenkel-Reshetikhin (`fr_dl_series.py`, no dependencies)
+
+Re-run of another agent's finding (R36): in math/9810055v5 Sec 5.4.4 the closed formula for
+`Lambda_{bar(l-1),a}` prints `Y_{l,aq^l}` where the recursion printed just below it gives `Y_{l,aq^l}^{-1}`.
+For l = 4..9 this is the only one of the 2l closed formulas that disagrees with the recursion.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for

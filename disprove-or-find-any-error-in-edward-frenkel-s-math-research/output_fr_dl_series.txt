@@ -1,0 +1,7 @@
+D_4: closed formulas differing from the printed recursion: ['bar3'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+D_5: closed formulas differing from the printed recursion: ['bar4'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+D_6: closed formulas differing from the printed recursion: ['bar5'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+D_7: closed formulas differing from the printed recursion: ['bar6'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+D_8: closed formulas differing from the printed recursion: ['bar7'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+D_9: closed formulas differing from the printed recursion: ['bar8'] ; all agree once Y_{l,aq^l} -> Y_{l,aq^l}^-1 in Lambda_{bar(l-1)}: True ; the two printed recursions for it agree: True ; last term is Y_{1,aq^{2l-2}}^-1: True
+exactly one closed formula (Lambda_{bar(l-1)}) disagrees with the recursion, by the sign of one exponent: True
