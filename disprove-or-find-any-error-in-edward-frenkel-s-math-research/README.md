@@ -190,3 +190,12 @@ On every weight space `f(z)^-1 t_V(z,u)` is a polynomial in z of degree exactly
 `ht`, and on the one-magnon spaces the roots of `det(B_0 + B_1 w)` are exactly
 the solutions of the Bethe equation (5.24) with N sites.
 **Theorem 5.9 / 5.11 hold in all 8 cases; no counterexample.**
+
+## Attempt to refute the "simple roots" expectation of Section 5.6 (`simple_roots_attack.py`)
+
+The discriminant in z of the single-site Q_1(z,u) (N <= 4, 2 <= j <= N) is not
+identically zero, so the roots are simple for formal/generic v, as the paper
+expects. It does vanish at special values of v (for N = j = 2 on the curve
+`q^4 v - q^2 v^2 + 4 q^2 v - q^2 + v = 0`, which does not contain the untwisted
+point v = q^2), where two Bethe roots collide; the paper makes no claim there.
+**No counterexample.**

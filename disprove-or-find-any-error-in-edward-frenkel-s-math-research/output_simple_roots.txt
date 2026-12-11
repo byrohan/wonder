@@ -1,0 +1,8 @@
+N=2 j=2: degree 2, discriminant identically zero: False ; v-dependent factors of the discriminant: 3
+      N=2, j=2 discriminant factors containing v: [q**2 - v, q**2*v - 1, q**4*v - q**2*v**2 + 4*q**2*v - q**2 + v]
+N=3 j=2: degree 2, discriminant identically zero: False ; v-dependent factors of the discriminant: 3
+N=3 j=3: degree 3, discriminant identically zero: False ; v-dependent factors of the discriminant: 5
+N=4 j=2: degree 2, discriminant identically zero: False ; v-dependent factors of the discriminant: 3
+N=4 j=3: degree 3, discriminant identically zero: False ; v-dependent factors of the discriminant: 5
+N=4 j=4: degree 4, discriminant identically zero: False ; v-dependent factors of the discriminant: 6
+identically repeated roots found: []
