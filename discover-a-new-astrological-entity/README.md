@@ -278,3 +278,7 @@ At a Neptune conjunction λ = λ_N, so the conjunction longitude is ϖ + φ, whe
 | (38628) Huya | 183.6° | 23.4° | 2.3° |
 
 The ranking matches the held-point ranking. Published value for TP66: Δφ = 7.2°, the smallest in that sample (arXiv:0910.0865), which used a different epoch and averaging. Our unfiltered osculating amplitude (9.9°) includes short-period terms, so they agree to within the expected difference. Heliocentric elements give larger values (11.9° for TP66) because of the Sun's barycentric wobble, so use barycentric ones.
+
+### Whole plutino population (population_resonance.py)
+
+`population_resonance.py 20000` does the same for all 269 one-vertex 3:2 bodies in `out/survey_all.csv`, using the same SBDB elements and model as the survey. 176 librate (φ half-range < 90°). Among them, the predicted excursion 2·half-range + ϖ drift ranks the measured conjunction-point excursion with a rank correlation of **0.90**. The measured values are about 0.38 of the prediction (median), because conjunction sampling filters out the short-period part of osculating φ. The three best are again 2013 MR18 (φ 6.4°), 2013 VF24 (6.9°) and 1996 TP66 (8.4°). So the held points follow from resonance dynamics: they are not a numerical artefact. Output: `out/population_resonance.csv`.
