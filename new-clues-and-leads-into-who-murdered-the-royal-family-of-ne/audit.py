@@ -57,7 +57,8 @@ def fetch(cache, key, source):
             # The BBC's 2001 archive serves its original public pages over HTTP.
             protocols = "=http,https" if source["url"].startswith("http://") else "=https"
             subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
-                            "--proto", protocols, "--proto-redir", "=https", "--max-time", "90",
+                            "--proto", protocols, "--proto-redir", "=https",
+                            "--connect-timeout", "20", "--max-time", "300", "--retry", "2",
                             "--max-filesize", "75000000", "--output", str(temp), source["url"]],
                            check=True)
             check_file(temp, source)
