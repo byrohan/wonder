@@ -12,7 +12,8 @@ import survey_all as sa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 YEARS = float(sys.argv[1]) if len(sys.argv) > 1 else 3000
-d = json.load(open(os.path.join(HERE, "data", "hilda_elements.json")))
+d = sa.sbdb_elements("hilda_elements.json", ["a|RG|3.70|4.20", "e|LT|0.35", "i|LT|20", "H|LT|13", "condition_code|LE|1"],
+                     {"sb-kind": "a", "sb-ns": "n"})
 bl = [dict(zip(d["fields"], r)) for r in d["data"] if float(dict(zip(d["fields"], r))["epoch"]) == sa.EPOCH]
 pl = sa.planets()
 xs, vs = pl["Sun"]

@@ -42,8 +42,23 @@ def kepler_state(a, e, i, om, w, ma, mu):
     return np.einsum("ijk,jk->ki", R, np.array([xo, yo])), np.einsum("ijk,jk->ki", R, np.array([vxo, vyo]))
 
 
+def sbdb_elements(fname, cdata, extra=None):
+    """One SBDB query for osculating elements, cached in data/<fname>."""
+    import urllib.parse
+    path = os.path.join(HERE, "data", fname)
+    if not os.path.exists(path):
+        q = {"fields": "spkid,full_name,pdes,epoch,e,a,q,i,om,w,ma,H,condition_code,data_arc",
+             "sb-cdata": json.dumps({"AND": cdata})}
+        q.update(extra or {})
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        txt = nbody.urllib.request.urlopen("https://ssd-api.jpl.nasa.gov/sbdb_query.api?" + urllib.parse.urlencode(q),
+                                           timeout=180, context=nbody.ctx()).read().decode()
+        open(path, "w").write(txt)
+    return json.load(open(path))
+
+
 def bodies():
-    d = json.load(open(os.path.join(HERE, "data", "tno_elements.json")))
+    d = sbdb_elements("tno_elements.json", ["condition_code|LE|3"], {"sb-class": "TNO"})
     rows = [dict(zip(d["fields"], r)) for r in d["data"]]
     # the body must complete >= 5 orbits in 2*YEARS, otherwise it is trivially "held"
     amax = (2 * YEARS / 5) ** (2 / 3)
