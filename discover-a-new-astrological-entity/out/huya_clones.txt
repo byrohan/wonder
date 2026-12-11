@@ -1,0 +1,12 @@
+heliocentric a(Huya) at J2000 = 39.156 AU
+Huya da=-0.10    conj  81  centre   57.1  arc   37.9 deg
+Huya da=-0.03    conj  81  centre   57.1  arc   17.0 deg
+Huya da=-0.01    conj  81  centre   57.1  arc   16.0 deg
+Huya da=+0.00    conj  81  centre   57.1  arc   16.3 deg
+Huya da=+0.01    conj  81  centre   57.0  arc   18.0 deg
+Huya da=+0.03    conj  81  centre   56.9  arc   24.4 deg
+Huya da=+0.10    conj  81  centre   56.4  arc   48.1 deg
+Huya rot=-2.0    conj  81  centre   55.2  arc   18.9 deg
+Huya rot=-0.5    conj  81  centre   56.6  arc   17.0 deg
+Huya rot=+0.5    conj  81  centre   57.5  arc   15.7 deg
+Huya rot=+2.0    conj  81  centre   58.9  arc   14.0 deg
