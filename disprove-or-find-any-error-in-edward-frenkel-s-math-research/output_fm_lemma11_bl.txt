@@ -1,0 +1,6 @@
+B_2: det C(q) = q^3 + q^-3: True ; that d clears C(q)^-1: True ; the arithmetic-sum d clears it: False
+B_3: det C(q) = q^5 + q^-5: True ; that d clears C(q)^-1: True ; the arithmetic-sum d clears it: False
+B_4: det C(q) = q^7 + q^-7: True ; that d clears C(q)^-1: True ; the arithmetic-sum d clears it: False
+B_5: det C(q) = q^9 + q^-9: True ; that d clears C(q)^-1: True ; the arithmetic-sum d clears it: False
+B_6: det C(q) = q^11 + q^-11: True ; that d clears C(q)^-1: True ; the arithmetic-sum d clears it: False
+matches R37's mathematics for l = 2..6: True

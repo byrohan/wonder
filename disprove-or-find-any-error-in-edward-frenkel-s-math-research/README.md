@@ -319,6 +319,10 @@ For l = 4..9 this is the only one of the 2l closed formulas that disagrees with 
 `fr_bc_series.py` does the same for the B_l and C_l series (Sec 5.4.2, 5.4.3), l = 2..9: every closed formula
 agrees with its recursion (re-run of R25 by the internal-consistency route). Nothing found there.
 
+`fm_lemma11_bl.py` re-runs the mathematics of another agent's R37 (Frenkel-Mukhin Lemma 1.1, type B_l, l = 2..6):
+det C(q) = q^{2l-1} + q^{-(2l-1)} clears the inverse; the arithmetic-sum denominator R37 reports as printed does not.
+I did not read that paper's page myself, so what is printed there is unverified by me.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
