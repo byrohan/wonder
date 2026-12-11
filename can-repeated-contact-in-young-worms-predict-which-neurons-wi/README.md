@@ -46,6 +46,8 @@ Run `.venv/bin/python fixed_uncertainty.py` and `.venv/bin/python refit.py --dra
 
 ## Inspect or recheck
 
+We also evaluated alternative prediction times, contact-size thresholds, stricter definitions of an absent larval connection, and entirely unseen neuron families. After accounting for both the most recent contact area and contemporaneous chemistry, earlier contact frequency changed AP by less than 0.002 at every tested horizon. [Timing, cohort and split sensitivity](SENSITIVITY.md)
+
 A separate model trained entirely on larvae also predicted adult connections. For the early baseline, adding the number of larval contacts raised average precision from 0.3569 to 0.3792 on the adult pair and from 0.4062 to 0.4405 on the Cook reading of N2U. The two-site adult result was much smaller. [Larva-only experiment, frozen scores and full comparisons](JUVENILE.md)
 
 - [Predictions and larval measurements for every pair](results/pairs.csv.gz). Each row names the source neuron, target neuron and held-out fold. The `p_` columns give the probabilities from models that excluded that pair’s entire bilateral group from their training data. `y1` and `y2` indicate the adult outcomes.
