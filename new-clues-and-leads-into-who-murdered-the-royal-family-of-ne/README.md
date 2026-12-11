@@ -58,6 +58,12 @@ The June 2001 English synopsis, point 19, mentions group B on tested items and g
 
 The examination table contains **28 exhibit rows**. Twenty-one are marked positive for human blood. Of those, 12 are B, four AB, two A, two inconclusive, and one insufficient for grouping. Five other rows are negative for blood, and two concern saliva. The script reads the roster and table and cross-checks the exhibit identifiers against all eight numbered conclusions on the next page. These are counts of entries. Several entries can contain material from the same person. A group B result alone cannot identify an individual donor, and even a known donor would not establish who fired. The study reports aggregates and checks the appendix’s internal accounting. It does not re-test the material or authenticate the chain of custody.
 
+## The recorded interview and its editorial introduction
+
+Devyani Rana’s June 11 interview in New Delhi concerns conversations she had by telephone. The 2016 Nepali dialogue and a 2024 English translation both have her call the relationship personal and decline to elaborate. She describes her impression of the crown prince’s voice. Point 5 of the English committee synopsis characterized the interview as confirmation of a close relationship. Paras separately offered marriage as his own explanation for the killings. The call and the interview do not establish motive. [Compiled interview, pp. 108–109](https://archive.org/download/DurbarHatyakanda/Durbar%20Hatyakanda.pdf#page=108) · [Translated interview](https://nepalitimes.com/1-june-2001-fvoqirmw) · [English synopsis](https://www.raonline.ch/pages/story/np/npstory22h.html) · [Paras’s statement, p. 5](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_048.pdf#page=5)
+
+The 2024 editorial introduction misidentifies the House Speaker as committee chair. The formation statement names Chief Justice Keshav Prasad Upadhyaya as chairman and the Speaker as a member. The introduction also says the prime minister attended the opening of the sealed cassette. The receipt narrative on compilation p. 108 names the chief justice and staff. It does not mention the prime minister. This leaves the latter’s attendance uncorroborated by that passage. The sources agree that a recording was sent from New Delhi. The audit checks the published texts and makes no claim to have recovered the original cassette.
+
 ## Reproduce the locator checks
 
 From this directory, with Python 3.11+ and curl installed, run
@@ -72,6 +78,7 @@ python3 -m venv .venv
 .venv/bin/python audit.py diplomatic_lead
 .venv/bin/python audit.py chester
 .venv/bin/python audit.py speaker_clues
+.venv/bin/python audit.py recorded_interview
 .venv/bin/python report_times.py
 .venv/bin/python serology.py
 .venv/bin/python compare_editions.py --sensitivity

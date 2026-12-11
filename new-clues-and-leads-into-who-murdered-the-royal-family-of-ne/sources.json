@@ -113,5 +113,17 @@
     "format": "pdf",
     "issued": "2003",
     "sha256": "44cb7a4bc83032e94913c8aef256004fc2b6ba73da30257fbb3e36f1c0298f9e"
+  },
+  "ra": {
+    "title": "RAOnline archived English text, Synopsis of the High Level Committee Report on the Royal Palace Incident",
+    "url": "https://www.raonline.ch/pages/story/np/npstory22h.html",
+    "format": "html",
+    "issued": "press release dated 2001-06-15"
+  },
+  "devyani": {
+    "title": "Nepali Times, English translation of Devyani Rana interview, 1 June 2001",
+    "url": "https://nepalitimes.com/1-june-2001-fvoqirmw",
+    "format": "html",
+    "issued": "2024-06-01"
   }
 }

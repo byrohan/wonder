@@ -1,0 +1,96 @@
+[
+  {
+    "id": "T1",
+    "source": "ra",
+    "person": "High-Level Committee",
+    "class": "committee chair",
+    "observation": "The English statement names Chief Justice Keshav Prasad Upadhyaya as chairman.",
+    "words": 12,
+    "digest": "1dff3fdf7a77518796d0a34ce42bcddb7da86c5af015a7a35c899b602642d51f"
+  },
+  {
+    "id": "T2",
+    "source": "devyani",
+    "person": "2024 editorial introduction",
+    "class": "committee chair",
+    "observation": "The new introduction instead identifies the House Speaker as the chair.",
+    "words": 10,
+    "digest": "1adf32c07ad3b42727408a23386bbe406528d4a219adaf47e2a6e8383d877c1f"
+  },
+  {
+    "id": "T3",
+    "source": "devyani",
+    "person": "2024 editorial introduction",
+    "class": "cassette receipt",
+    "observation": "The introduction says the prime minister was present when the envelope was opened.",
+    "words": 10,
+    "digest": "ebc663a7b270a87cad031cef34b54d098da6184779801a0b8c20b9013c4e61f4"
+  },
+  {
+    "id": "T4",
+    "source": "durbar",
+    "person": "Compiled receipt narrative",
+    "page": 108,
+    "class": "cassette receipt",
+    "observation": "In this edition the receipt passage names the committee chairman, the chief justice, and other staff as present. The prime minister is not named in this passage.",
+    "words": 46,
+    "digest": "2a62436a5c73aa107ad670f5fc60f5676d33adb39531df844b748e53a6952c6a"
+  },
+  {
+    "id": "T5",
+    "source": "ra",
+    "person": "High-Level Committee",
+    "class": "summary of interview",
+    "observation": "Point 5 characterizes the interview as confirming a close relationship.",
+    "words": 15,
+    "digest": "d4aa6d886b04716f5f4c127cc791522e39ac8ceb2bbd55c7329fd0aca0f82c4b"
+  },
+  {
+    "id": "T6",
+    "source": "devyani",
+    "person": "Devyani Rana",
+    "class": "personal question",
+    "observation": "The published dialogue has Rana call the relationship personal and decline to discuss it.",
+    "words": 12,
+    "digest": "80cdca377a5cb259f5dfc7cffaf85f0be4baf208db4b63c872c1e8eacd1202af"
+  },
+  {
+    "id": "T7",
+    "source": "devyani",
+    "person": "Devyani Rana",
+    "class": "telephone observation",
+    "observation": "She describes her perception of Dipendra’s voice on the phone.",
+    "words": 6,
+    "digest": "6b617f47eaf75f5fe3a56d9db0a2910581c394b10a38bada6aebadf40ce0af22"
+  },
+  {
+    "id": "T8",
+    "source": "durbar",
+    "person": "Devyani Rana",
+    "page": 108,
+    "class": "personal question",
+    "observation": "The Nepali dialogue also says she does not want to discuss the personal matter.",
+    "words": 15,
+    "digest": "15ca9d89fb7531d21efb53e7e70afe58d73320c563138a356b28bb2fe005c7d2"
+  },
+  {
+    "id": "T9",
+    "source": "nt48",
+    "person": "Paras",
+    "page": 5,
+    "class": "motive opinion",
+    "observation": "The published excerpt explicitly marks a possible marriage motive as the speaker’s own inference.",
+    "words": 10,
+    "digest": "f01308b243ffffb56a56288a0b051b30a593b119b06154017b3a41fa3844d77b"
+  },
+  {
+    "id": "T10",
+    "source": "nt47",
+    "person": "Nepali Times reporters",
+    "page": 1,
+    "class": "scope",
+    "observation": "The contemporary article distinguished the question of motive from the committee’s mandate.",
+    "words": 13,
+    "digest": "30a118d3268251782a9bde338b2b47bafc55d7f78496cb399952f4803b844a6a"
+  }
+]
