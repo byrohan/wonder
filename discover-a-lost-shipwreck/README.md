@@ -96,3 +96,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Nearby 1945 contact](CONTACT.md) compares a historical position and orientation with 76 later hydrographic fixes and measures two renderings of the site.
 
 [Alternative Vedamore size match](ALTERNATIVES.md) checks two features against nearby ridges, acoustic intensity and the dimensions of other ships.
+
+[Historical steamships and unlisted relief](STEAM.md) tests the best match across 75 surveys against shuffled ship dimensions.
