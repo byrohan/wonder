@@ -93,6 +93,18 @@ def main():
         offset_from_2017p5_position_mas=[(float(a), float(c)) for a, c in zip(kx, ky)],
         non_gaia_proper_motion_including_these=dict(pmra=(float(px3[1]), float(epx3[1])), pmdec=(float(py3[1]), float(epy3[1])),
                                                     zero_motion_rejected_sigma=float(np.hypot(px3[1] / epx3[1], py3[1] / epy3[1]))))
+    # UKIRT Hemisphere Survey (J 2015, K 2019, H 2023; see uhs_alcor_c.py): a fourth telescope, reaching three years past Gaia DR4
+    uhs_path = D("out", "alcor_c_uhs_detections.csv")
+    if os.path.exists(uhs_path):
+        u = pd.read_csv(uhs_path); ut = 2000.0 + (u.mjdObs.values - 51544.5) / 365.25 - 2012.0
+        ux = (u.ra.values - GAIA["ra"]) * COSD * 3600e3; uy = (u.dec.values - GAIA["dec"]) * 3600e3
+        EU = 100.0                                                     # mas; covers the 0.09 arcsec offset in Dec common to all three and the parallax
+        T4 = np.concatenate([T, ut])
+        px4, epx4 = linfit(T4, np.concatenate([x[keep], tx, [sx], ux]), np.concatenate([ex[keep], [E2, E2], [SDSS["err_mas"]], [EU] * len(u)]))
+        py4, epy4 = linfit(T4, np.concatenate([y[keep], ty, [sy], uy]), np.concatenate([ey[keep], [E2, E2], [SDSS["err_mas"]], [EU] * len(u)]))
+        out["non_gaia_proper_motion_with_ukirt"] = dict(pmra=(float(px4[1]), float(epx4[1])), pmdec=(float(py4[1]), float(epy4[1])), baseline_yr=float(T4.max() - T4.min()),
+                                                        zero_motion_rejected_sigma=float(np.hypot(px4[1] / epx4[1], py4[1] / epy4[1])),
+                                                        difference_from_gaia_sigma=(float((px4[1] - GAIA["pmra"]) / epx4[1]), float((py4[1] - GAIA["pmdec"]) / epy4[1])))
     # position residuals of every archival epoch with respect to the Gaia DR4 ephemeris
     rx = x - pred(d.year.values)[0]; ry = y - pred(d.year.values)[1]
     out["ps1_residual_vs_gaia_ephemeris_mas"] = dict(median=(float(np.median(rx)), float(np.median(ry))), rms=(float(rx.std()), float(ry.std())))

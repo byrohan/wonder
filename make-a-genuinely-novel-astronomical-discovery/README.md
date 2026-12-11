@@ -9,7 +9,7 @@ Gaia DR4 source **1565090038328509696** is a faint (G = 19.1), extremely red poi
 source 32.8″ north of **Alcor** (80 UMa, the naked-eye companion of Mizar in the
 handle of the Big Dipper). It has the same parallax and the same proper motion as
 Alcor, and it is detected independently by 2MASS (1999–2000), SDSS (2002), Pan-STARRS1
-(2010–2014) and the Legacy Surveys (≈2016–17). Gaia's own low-resolution spectrum
+(2010–2014), the Legacy Surveys (≈2016–17) and UKIRT (2015, 2019, 2023). Gaia's own low-resolution spectrum
 of it, compared with 72 known dwarfs, gives spectral type **L2 ± 1**. An object
 that cool at the age of the Ursa Major group (414 ± 23 Myr) is below the
 hydrogen-burning limit: three sets of evolutionary models put it at 0.05–0.06 M☉
@@ -33,12 +33,12 @@ years. The table below keeps these apart.
 
 | Claim | Status | Evidence |
 |---|---|---|
-| A real astrophysical source exists at this position | **Confirmed** | Point source in five independent surveys over 20 years: 2MASS J/H/Ks images (1999) and the 2MASS pipeline's own Ks detections on three separate nights (April 1999, May and June 2000), SDSS (2002), 23 Pan-STARRS1 detections in i/z/y (2010–2014), Legacy Surveys z (≈2016–17), Gaia (2014–2020). Invisible in g and r. |
+| A real astrophysical source exists at this position | **Confirmed** | Point source in six independent surveys over 24 years: 2MASS J/H/Ks images (1999) and the 2MASS pipeline's own Ks detections on three separate nights (April 1999, May and June 2000), SDSS (2002), 23 Pan-STARRS1 detections in i/z/y (2010–2014), Legacy Surveys z (≈2016–17), UKIRT Hemisphere Survey J, K and H (2015, 2019, 2023), Gaia (2014–2020). Invisible in g and r. |
 | It is at Alcor's distance | **Confirmed** | Gaia DR4 parallax 40.66 ± 0.17 mas; my own fit to the 596 epoch measurements gives 40.61 ± 0.18 mas (bootstrap ± 0.22), and the same value from each half of the mission and from each scan direction. Alcor: 40.59 ± 0.06 mas. |
-| It moves with Alcor | **Confirmed** | Gaia DR4: (114.55, −11.61) mas/yr. From non-Gaia data only (2MASS + SDSS + Pan-STARRS1): (115 ± 9, −15 ± 9) mas/yr; zero motion is rejected at 13σ (16σ if the three 2MASS pipeline positions of 1999–2000 are added). The 2002 SDSS position lies 0.15″ from the Gaia ephemeris. Alcor (Tycho-2, century baseline): (119.0, −18.3) mas/yr. |
+| It moves with Alcor | **Confirmed** | Gaia DR4: (114.55, −11.61) mas/yr. From non-Gaia data only (2MASS + SDSS + Pan-STARRS1): (115 ± 9, −15 ± 9) mas/yr; zero motion is rejected at 13σ (16σ if the three 2MASS pipeline positions of 1999–2000 are added). UKIRT alone, from three dates in 2015–2023: (120 ± 10, −12 ± 10) mas/yr. Its 2023 position, taken three years after Gaia DR4's last observation, is 0.10″ from where Gaia's track puts the object. The 2002 SDSS position lies 0.15″ from the Gaia ephemeris. Alcor (Tycho-2, century baseline): (119.0, −18.3) mas/yr. |
 | The pairing is not a chance alignment | **Confirmed (statistically)** | 9 co-moving DR4 sources within 10° (four of them are the system itself) give ≈ 7 × 10⁻⁶ expected interlopers within 33″. |
-| It is an L dwarf | **Confirmed** (spectrum) | Gaia DR4 RP spectrum (640–1040 nm, S/N ≈ 18 per 4 nm) fitted with the Gaia spectra of 72 dwarfs of published optical type M6–L6: best match L2, χ² = 72 for 76 samples; type at the χ² minimum L1.8. Every template of type M9 or earlier is rejected (χ² ≥ 401). Classifying each template with the others recovers its published type with an rms of 0.65 subtype, so **L2 ± 1**. Five other wavelength windows and a stricter template cut give L1.5–L1.8, always with an L2 as best match. Photometry agrees: M_G = 17.15, M_J = 11.99, M_H = 11.25, M_Ks = 10.84 correspond to L1–L2, and Gaia's own estimate is T_eff = 2011 ± 87 K. |
-| It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.050–0.062 M☉ (COND03) from four separate measurements: T_eff, M_J, M_H and M_Ks. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
+| It is an L dwarf | **Confirmed** (spectrum) | Gaia DR4 RP spectrum (640–1040 nm, S/N ≈ 18 per 4 nm) fitted with the Gaia spectra of 72 dwarfs of published optical type M6–L6: best match L2, χ² = 72 for 76 samples; type at the χ² minimum L1.8. Every template of type M9 or earlier is rejected (χ² ≥ 401). Classifying each template with the others recovers its published type with an rms of 0.65 subtype, so **L2 ± 1**. Five other wavelength windows and a stricter template cut give L1.5–L1.8, always with an L2 as best match. Photometry agrees: UKIRT's J, H and K magnitudes each give L1.5–L1.7 and its J − K colour gives L1.4; M_G = 17.15 gives L2, and Gaia's own estimate is T_eff = 2011 ± 87 K. |
+| It is a brown dwarf of 50–60 M_Jup | **Follows from its type and the system's age; no direct mass** | At 414 Myr three model grids give 0.055–0.058 M☉ (BHAC15), 0.056–0.059 M☉ (DUSTY00) and 0.049–0.063 M☉ (COND03) from T_eff and from J, H and K magnitudes measured with two telescopes. An object at the 0.072 M☉ hydrogen-burning limit at this age would have T_eff ≈ 2400 K (about M9) and be 0.8–1.0 mag brighter in J; both are excluded by the data. It reaches the stellar boundary only if the system is about 1 Gyr old, more than twice the measured age. No brown dwarf of this kind has a directly measured mass unless it is in a close binary. |
 | It is physically associated with Alcor | **Confirmed** | Same distance, same motion, 33″ apart, chance alignment ≈ 7 × 10⁻⁶ (rows above). |
 | It is on a bound orbit | **Established statistically; no measured orbit** | An unbound object sharing Alcor's distance and motion (other Ursa Major group members included) is expected within 33″ with probability 7 × 10⁻⁶. Its sky-plane speed relative to Alcor, 0.8–1.4 km/s, is below the 2.2 km/s escape speed and falls at the 40th–85th percentile of what random bound orbits give at this separation. There is no radial velocity; a bound orbit requires it to differ from Alcor's by less than 1.7–2.0 km/s, which is a test anyone with a spectrograph can make. |
 | It has not been reported before | **No prior report in any registry or literature database searched** | Absent from every VizieR catalogue except raw survey detection lists, and from SIMBAD, the Washington Double Star Catalog, the Multiple Star Catalog (June 2026 release), the UltracoolSheet, the SIMPLE brown-dwarf database and ADS (full text). None of the 113 relevant arXiv papers posted since 25 November 2026, which include every Gaia DR4 collaboration paper, mentions Alcor or Mizar anywhere in its text. A second search, run separately with the brief to find a prior report, also found none. It is the only uncatalogued L-type companion in a census of all bright stars. See "Novelty" for what Gaia's own tables already say. |
@@ -54,15 +54,17 @@ years. The table below keeps these apart.
 | Proper motion | (114.55 ± 0.10, −11.61 ± 0.10) mas/yr | Gaia DR4 |
 | RUWE, visibility periods | 1.07, 43 | Gaia DR4 |
 | G, BP, RP | 19.105, 20.39 (S/N 5), 17.36 (contaminated by Alcor) | Gaia DR4 |
-| J, H | 13.94 ± 0.15, 13.20 ± 0.15 | this work, 2MASS images |
-| Ks | 12.79 ± 0.10 | this work, 2MASS image, mirror subtraction (below) |
+| J, H, K (MKO) | 14.033, 13.380, 12.733 (formal errors 0.004) | UKIRT Hemisphere Survey, 2015 / 2023 / 2019 |
+| J, H (2MASS) | 13.94 ± 0.15, 13.20 ± 0.15 | this work, 2MASS images |
+| Ks (2MASS) | 12.79 ± 0.10 | this work, 2MASS image, mirror subtraction (below) |
 | i, z, y (AB) | 17.67, 16.63, 15.37, scatter 0.2–0.3 mag | Pan-STARRS1 DR2 detections |
-| M_G, M_J, M_H, M_Ks | 17.15, 11.99, 11.25, 10.84 | |
-| J − Ks | 1.15 ± 0.2 | bluer than the median field L2 (1.47, scatter 0.22); nearer L0–L1 (1.23–1.33) |
+| M_G | 17.15 | |
+| M_J, M_H, M_K (MKO) | 12.08, 11.43, 10.78 | from UKIRT |
+| J − K (MKO) | 1.30 | from UKIRT; corresponds to L1.4 |
 | Spectral type | L2 ± 1 (L1.8 at the χ² minimum) | this work, Gaia DR4 RP spectrum |
-| Photometric spectral type | L1–L2 | this work |
+| Photometric spectral type | L1.5–L1.7 from M_J, M_H, M_K (UKIRT); L2 from M_G | this work |
 | T_eff | 2011 ± 87 K | Gaia DR4 `ap_xp.teff_espucd` |
-| Mass at 414 ± 23 Myr | 0.050–0.062 M☉ ≈ 52–65 M_Jup (0.044–0.071 M☉ for 300–625 Myr) | BHAC15, DUSTY00, COND03 |
+| Mass at 414 ± 23 Myr | 0.049–0.063 M☉ ≈ 51–66 M_Jup (0.043–0.072 M☉ for 300–625 Myr) | BHAC15, DUSTY00, COND03 |
 | Ursa Major group membership | 99.98 % | BANYAN Σ, in Gaia DR4 `gbms` |
 | Variability | none: G scatter 0.019 mag over 72 transits, equal to the errors | Gaia DR4 epoch photometry |
 
@@ -110,7 +112,38 @@ not gravity, lithium or a radial velocity. And Gaia flags the object's
 RP photometry as contaminated by Alcor; allowing a smooth additive component in
 the fit puts it at about 10 % of the flux at 850 nm and leaves the best type at L2.
 
-### Near-infrared brightness, measured two ways
+### UKIRT: a second telescope, and a test of Gaia's track
+
+The UKIRT Hemisphere Survey imaged the field with the 3.8 m UKIRT at 0.4″ per
+pixel: J on 18 January 2015, K on 16 June 2019 and H on 15 May 2023. Its public
+catalogue has a point source at the companion's position each time
+(`src/uhs_alcor_c.py`, `out/alcor_c_uhs.json`).
+
+- **Position.** All three lie about 0.10″ from Gaia's track (proper motion plus
+  parallax). The 2023 one was taken 3.3 years after the last observation that
+  went into Gaia DR4, so it is a prediction that came true, not a fit. The
+  three share a 0.09″ offset in declination, which I take to be the survey's
+  astrometric zero point next to a 4th-magnitude star.
+- **Motion.** A straight line through the three UKIRT positions gives
+  (120, −12) mas/yr against Gaia's (114.6, −11.6); with a cautious 60 mas error
+  per position the uncertainty is ±10 mas/yr and zero motion is rejected at 12σ.
+- **Brightness.** J = 14.03, H = 13.38, K = 12.73. Against 1,039 dwarfs with
+  parallaxes these give L1.6, L1.7 and L1.5, and the J − K colour gives L1.4:
+  four numbers that agree with each other and with the L2 ± 1 from Gaia's
+  spectrum. My 2MASS values (J 13.94, H 13.20–13.28, Ks 12.79) agree with them
+  to 0.1–0.2 mag, as expected from 0.15 mag errors and the different filter
+  systems.
+- **Mass.** The same magnitudes give 0.049–0.063 M☉ at 414 Myr. An object at the
+  hydrogen-burning limit at that age would be 0.9–1.1 mag brighter in J, 0.8 in
+  H and 0.4 in K.
+
+![Positions since 1999](figures/alcor_c_position_track.png)
+
+The first UKIRT release had only the J image and classified the source as a
+galaxy (probability of being a star 0.05), probably because Alcor's spike
+broadens it in J. Later releases with K and H call it a star.
+
+### Near-infrared brightness from 2MASS, measured two ways
 
 In the 2MASS images the object sits exactly on Alcor's northern diffraction
 spike. I removed the spike in two independent ways: a polynomial fitted along
@@ -210,6 +243,12 @@ least one of those: a Gaia parallax or proper motion, 2MASS, or WISE. The census
 the consequence: all eight other L-type companions of bright stars had DR3
 parallaxes and were already known; this one had none and was not.
 
+A concrete case: Gratton et al. (2025, A&A 694, A175) searched the members of
+the Ursa Major, Coma Berenices and Hyades groups for co-moving companions
+within 600″ in Gaia DR3, with a quoted Gaia limit of G = 19. That search needs a DR3
+parallax and proper motion for the companion, which this object, at G = 19.1,
+did not have. The paper names no companion of Alcor.
+
 ### A census that puts the claim in context
 
 `src/bright_star_ucd_companions.py` repeats the search for every star brighter
@@ -259,8 +298,10 @@ have not vetted them; the full table is `out/bright_star_ucd_companions.csv`.
    has not been posted anywhere public. No search can exclude that; publication
    is what settles priority.
 4. CDS Strasbourg (SIMBAD, VizieR) was offline on all three days I tried, so the
-   Harvard SIMBAD mirror and the CfA VizieR mirror were used. Mirrors can lag;
-   the CfA copy includes 2026 catalogues. A new object is added to SIMBAD only
+   Harvard SIMBAD mirror and the CfA VizieR mirror were used. The Harvard
+   mirror is current: it holds 11,711 papers dated 2026, through A&A volume 713
+   and RNAAS 10, 281. A second VizieR mirror (China-VO) answered single-catalogue
+   queries but not the all-catalogue search. A new object is added to SIMBAD only
    after a paper reports it, and no such paper exists in ADS or on arXiv.
 
 ## Is it bound?
@@ -296,8 +337,8 @@ available dynamical test is a radial velocity: bound orbits put it within
 - Lithium. In the BHAC15 models at 400 Myr a 0.06 M☉ object has burned its
   lithium and a 0.05 M☉ object has not, so this object sits at the lithium
   boundary of the Ursa Major group. That is a model expectation, not a measurement.
-- Clean J/H/K photometry (coronagraphic or PSF-subtracted); my 2MASS values carry
-  0.10–0.15 mag systematics and J comes from one method only.
+- A near-infrared spectrum. The UKIRT photometry now settles the broadband
+  colours; a spectrum would add gravity-sensitive features.
 
 ## How it was found
 
@@ -340,7 +381,7 @@ python3 -m venv .venv && ./.venv/bin/pip install numpy scipy pandas astropy matp
 ```
 
 ```bash
-./.venv/bin/python src/fit_epoch_astrometry.py && ./.venv/bin/python src/alcor_c_archival_astrometry.py && ./.venv/bin/python src/characterise_alcor_c.py
+./.venv/bin/python src/fit_epoch_astrometry.py && ./.venv/bin/python src/uhs_alcor_c.py && ./.venv/bin/python src/alcor_c_archival_astrometry.py && ./.venv/bin/python src/characterise_alcor_c.py
 ```
 
 ```bash
@@ -371,7 +412,7 @@ Numbers quoted above are in `out/*.json`.
 ## Data and credits
 
 ESA Gaia DR4 (archive, DataLink and the DR4 performance-verification tables);
-2MASS (IPAC/IRSA); SDSS DR17 (SkyServer); Pan-STARRS1 DR2 (MAST); DESI Legacy Imaging Surveys DR9; VizieR (CfA mirror);
+2MASS (IPAC/IRSA); UKIRT Hemisphere Survey (WFCAM Science Archive, Edinburgh); SDSS DR17 (SkyServer); Pan-STARRS1 DR2 (MAST); DESI Legacy Imaging Surveys DR9; VizieR (CfA mirror);
 AllWISE/unWISE (IRSA); Hipparcos and Tycho-2 (via the Gaia archive); SIMBAD
 (Harvard mirror); Washington Double Star Catalog (USNO/GSU); the UltracoolSheet
 (Best, Dupuy, Liu, Sanghi, Siverd, Zhang); GaiaXPy (Gaia DPAC); BHAC15 models (Baraffe et al. 2015),

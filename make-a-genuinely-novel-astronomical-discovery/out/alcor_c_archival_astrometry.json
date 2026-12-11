@@ -133,6 +133,22 @@
    "zero_motion_rejected_sigma": 15.694888296418675
   }
  },
+ "non_gaia_proper_motion_with_ukirt": {
+  "pmra": [
+   118.22859275882516,
+   5.7448590587387836
+  ],
+  "pmdec": [
+   0.10302161035164559,
+   5.728125130370101
+  ],
+  "baseline_yr": 24.113883690622743,
+  "zero_motion_rejected_sigma": 20.579902256594238,
+  "difference_from_gaia_sigma": [
+   0.6396314898684163,
+   2.044128112403004
+  ]
+ },
  "ps1_residual_vs_gaia_ephemeris_mas": {
   "median": [
    -38.68201888681608,
