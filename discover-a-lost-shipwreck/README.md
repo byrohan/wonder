@@ -100,3 +100,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Historical steamships and unlisted relief](STEAM.md) tests the best match across 75 surveys against shuffled ship dimensions.
 
 [Coastal search](COASTAL.md) extends the detector and ranking tests to 58 nominal 2 m surveys, including a geographic-grid correction.
+
+[Multiple and qualified survey credits](CREDITS.md) checks the impact of exact record matching and duplicate survey credits across the first 75 legs.
