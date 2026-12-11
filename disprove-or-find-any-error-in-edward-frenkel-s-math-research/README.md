@@ -313,6 +313,9 @@ Re-run of another agent's finding (R36): in math/9810055v5 Sec 5.4.4 the closed 
 `Lambda_{bar(l-1),a}` prints `Y_{l,aq^l}` where the recursion printed just below it gives `Y_{l,aq^l}^{-1}`.
 For l = 4..9 this is the only one of the 2l closed formulas that disagrees with the recursion.
 
+`fr_bc_series.py` does the same for the B_l and C_l series (Sec 5.4.2, 5.4.3), l = 2..9: every closed formula
+agrees with its recursion (re-run of R25 by the internal-consistency route). Nothing found there.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
