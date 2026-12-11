@@ -32,7 +32,7 @@ Left, dots show the change in AP on the original sample and lines span the centr
 |---|---:|---:|---:|---:|---:|---:|
 | Through early L1 (D2) | 1 | 512 | 0.38174 | 0.39321 | +0.01146 | +0.00012 to +0.02512 |
 | Through early L1 (D2) | 2 | 232 | 0.37832 | 0.38434 | +0.00602 | −0.00381 to +0.01980 |
-| Through L3 (D6) | 1 | 512 | 0.66444 | 0.66760 | +0.00317 | −0.00223 to +0.00810 |
+| Through L3 (D6) | 1 | 512 | 0.66443 | 0.66760 | +0.00317 | −0.00223 to +0.00810 |
 | Through L3 (D6) | 2 | 232 | 0.72922 | 0.72928 | +0.00007 | −0.00286 to +0.00319 |
 
 The intervals use 4,000 paired draws over 86 neuron families, holding the out-of-fold predictions fixed. The first lower bound is extremely close to zero. The animals at successive stages are different individuals. These data establish the repeatability of measured contacts across specimens and the accuracy of a prediction rule for two specific adults.

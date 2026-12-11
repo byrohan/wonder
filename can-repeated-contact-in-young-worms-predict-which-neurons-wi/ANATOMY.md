@@ -15,6 +15,8 @@ Of 7,889 eligible directions, 4,701 touched in all five post-hatch larvae. This 
 
 Requiring at least four contacts retained 5,811 directions, 26.3% fewer to consider. It retained 504 of 512 positives (98.4%, family interval 95.9–100%) on D7/D8. On the single N2U adult it retained 1,105 of 1,174 Cook positives (94.1%) and 567 of 601 White/Durbin positives (94.3%). These are empirical screening rates on these specimens. [Frequency strata](results/frequency-strata.csv) · [Precision and recall at every cutoff](results/frequency-screen.csv)
 
+The model rankings give a different shortlist. For the top 100 early predictions, the baseline recovered 71 shared adult directions, the count model 73, and the mean-area model 73. Among the first 500, the corresponding counts were 199, 202 and 217. At 1,000 they were 275, 287 and 304. Mean area had a larger overall AP gain, while the two geometry models recovered the same number of positives among their top 100. The family-resampled interval for the top-500 area-over-baseline precision change was −0.010 to +0.094. [Ranked shortlist sizes, hits and intervals](results/shortlist-scores.csv)
+
 ## Predicting physical neighbors
 
 We tested the frozen larval geometry on 4,224 unique undirected physical pairs, counting a candidate only once if both directions were eligible. We used held-out contact matrices from adult D8 and independent adult N2U, as well as a separate L4 larva JSH. Every one of the 162 analyzed neurons had nonzero contact with at least one neuron on the relevant roster in each matrix. The historical matrices quantify nerve-ring and ventral-ganglion contacts. Their units differ from the Witvliet surface areas, so only ranks and nonzero status are compared across data sources. [Historical matrices](https://www.wormwiring.org/pages/adjacency.html) · [Historical reconstruction methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC11648602/)
@@ -50,4 +52,5 @@ As a directional check, we normalized larval area separately by each endpoint’
 .venv/bin/python count_limit.py
 .venv/bin/python contact_patterns.py
 .venv/bin/python directional_area.py
+.venv/bin/python shortlist.py
 ```
