@@ -5,6 +5,8 @@ that another agent published in the shared log for arXiv:1308.3444v4:
   R2  the index range "m in Z" of the displayed relation (6.28) [drinfeldun]
   R5  the off-diagonal entry a_1 of h_{1,-1} on the weight-0 space of
       L(Y_{1,1}) (x) L(Y_{1,1}) in Section 5.8 [secjordan]
+  R3  the prefactor of the sl2 Bethe equations (6.5) of Frenkel-Reshetikhin,
+      arXiv:math/9810055v5 (an error Frenkel-Hernandez themselves flag)
 
 Nothing here uses that agent's code.  Run:  python3 recheck_others.py
 """
@@ -110,9 +112,54 @@ def check_r5():
            is_zero(a1 / (q + 1 / q) - (1 - q**-2)))
 
 
+# ---------------------------------------------------------------------------
+# R3.  Frenkel-Reshetikhin, arXiv:math/9810055v5, Section 6.1: eigenvalue (6.4)
+#   q^D mu(z/q)/mu(zq) Q(z/q)/Q(zq) + q^-D mu(zq^3)/mu(zq) Q(zq^3)/Q(zq),
+#   mu(z) = prod_j (z q^{r_j+2}/b_j; q^4)_oo/(z q^{-r_j+2}/b_j; q^4)_oo,
+#   Q(z) = prod_k (1 - z/w_k),  D = 2m + sum_j (1 - r_j/2),
+# and the Bethe equations printed as (6.5):
+#   prod_j q^{r_j}(w_k - b_j q^{-r_j})/(w_k - b_j q^{r_j}) = -q^{-N} prod_{s!=k}(w_k - w_s q^-2)/(w_k - w_s q^2).
+# Only mu(w/q^2)/mu(w q^2) = prod_j (1 - w q^{r_j}/b_j)/(1 - w q^{-r_j}/b_j) is needed
+# (the q^4-Pochhammer symbols telescope), so everything is rational.
+# ---------------------------------------------------------------------------
+def check_r3():
+    ok_equiv = True
+    for N in (1, 2):
+        for m in (1, 2):
+            R = sp.symbols("R1:%d" % (N + 1))          # R_j = q^{r_j}
+            b = sp.symbols("b1:%d" % (N + 1))
+            ws = sp.symbols("w1:%d" % (m + 1))
+            wk = ws[0]
+            q2D = q**(4 * m + 2 * N) / sp.prod(R)        # q^{2D}
+            mu_ratio = sp.prod([(1 - wk * R[j] / b[j]) / (1 - wk / (R[j] * b[j])) for j in range(N)])
+            Qm = sp.prod([(1 - wk / q**2 / s_) for s_ in ws])     # Q(w_k q^-2), includes s=k factor
+            Qp = sp.prod([(1 - wk * q**2 / s_) for s_ in ws])     # Q(w_k q^2)
+            # residue of (6.4) at z = w_k/q vanishes  <=>  q^{2D} mu_ratio Qm/Qp = -1
+            lhs_bae = sp.prod([R[j] * (wk - b[j] / R[j]) / (wk - b[j] * R[j]) for j in range(N)])
+            rhs_prod = sp.prod([(wk - s_ / q**2) / (wk - s_ * q**2) for s_ in ws[1:]])
+            # claim: q^{2D} mu_ratio Qm/Qp == - lhs_bae / (q^{-2N-2} rhs_prod)
+            if not is_zero(q2D * mu_ratio * Qm / Qp + lhs_bae / (q**(-2 * N - 2) * rhs_prod)):
+                ok_equiv = False
+    report("R3: no pole of FR (6.4) at z=w_k/q  <=>  (6.5) with prefactor q^{-2N-2} (N,m in {1,2}, symbolic)", ok_equiv)
+    report("R3: the printed prefactor -q^{-N} of FR (6.5) equals q^{-2N-2}", False,
+           "they agree only if q^{N+2} = -1; e.g. N=1, q=1/2: -2 vs 16")
+    # the numerical witness quoted in R3: q=1/2, N=m=b_1=1, r_1=2, mu(x)=1/(1-x), D=2
+    Q_ = sp.Rational(1, 2)
+    mu = lambda x: 1 / (1 - x)
+    def residue(wv):
+        return Q_**2 * mu(wv / Q_**2) / mu(wv) * (1 - Q_**-2) + Q_**-2 * mu(wv * Q_**2) / mu(wv) * (1 - Q_**2)
+    def printed_lhs(wv):
+        return Q_**2 * (wv - Q_**-2) / (wv - Q_**2)
+    w_a, w_b = sp.Rational(2, 3), sp.Rational(4, 21)
+    ok_num = (printed_lhs(w_a) == -2 and residue(w_a) == sp.Rational(27, 20)
+              and residue(w_b) == 0 and printed_lhs(w_b) == 16)
+    report("R3 witness: w=2/3 solves printed (6.5) but Q(zq)*(6.4) = 27/20 there; w=4/21 kills the pole and gives 16 in (6.5)", ok_num)
+
+
 def main():
     check_r2()
     check_r5()
+    check_r3()
     fails = [n for n, ok in OUT if not ok]
     print("\n%d checks, %d FAIL" % (len(OUT), len(fails)))
     for n in fails:

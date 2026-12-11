@@ -11,9 +11,14 @@ FAIL  R5: x-_{1,0}(w+ (x) v+) has lambda_0 = 0, mu_0 = 1 in the printed basis
 FAIL  R5 control: with the opposite coproduct a_1 would be q - q^-4
         opposite-coproduct a_1 = -(q - 1)*(q + 1)*(q**2 + 1)/q**7, (lambda_0, mu_0) = ((q - 1)*(q**2 + q + 1)/q**3, 1/q)
 PASS  R5: corrected final off-diagonal entry z a_1/(q+1/q) equals z(1-q^-2)
+PASS  R3: no pole of FR (6.4) at z=w_k/q  <=>  (6.5) with prefactor q^{-2N-2} (N,m in {1,2}, symbolic)
+FAIL  R3: the printed prefactor -q^{-N} of FR (6.5) equals q^{-2N-2}
+        they agree only if q^{N+2} = -1; e.g. N=1, q=1/2: -2 vs 16
+PASS  R3 witness: w=2/3 solves printed (6.5) but Q(zq)*(6.4) = 27/20 there; w=4/21 kills the pole and gives 16 in (6.5)
 
-9 checks, 4 FAIL
+12 checks, 5 FAIL
    FAIL: R2: (6.28) as printed holds for m < 0 (k<=3, -3<=m<0)
    FAIL: R5: a_1 equals the printed value q - q^-4
    FAIL: R5: x-_{1,0}(w+ (x) v+) has lambda_0 = 0, mu_0 = 1 in the printed basis
    FAIL: R5 control: with the opposite coproduct a_1 would be q - q^-4
+   FAIL: R3: the printed prefactor -q^{-N} of FR (6.5) equals q^{-2N-2}

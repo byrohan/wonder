@@ -97,3 +97,8 @@ anything beyond rank one.
   the illustrated Theorem 5.17 is not affected.
 * The Baxter-polynomial divisibility test of `check_sl2.py` was also run for
   N <= 5, all j: remainder 0 everywhere.
+* **Frenkel–Reshetikhin, arXiv:math/9810055v5, (6.5):** requiring that the
+  eigenvalue (6.4) has no pole at `z = w_k/q` is equivalent (symbolically, for
+  N, m in {1,2}) to the Bethe equations with prefactor `q^{-2N-2}`, not the
+  printed `-q^{-N}`. Frenkel–Hernandez flag this formula themselves after
+  their (5.24), so this is a known error, re-derived here from (6.4) alone.
