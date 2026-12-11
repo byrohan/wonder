@@ -22,6 +22,10 @@ Adding the number of later larvae in which a neuron pair touches raised held-out
 
 **The amount of surface shared across larvae was more informative.** Replacing contact count with mean area raised early one-site AP to 0.4345. Adding contact count after mean area changed AP by −0.0031, with a 95% fixed-score interval spanning zero. Mean area also outperformed count on both annotations of the historical N2U adult. [Surface area comparison](AREA.md)
 
+![Contact-count and surface-area gains with fixed-score and refitted intervals, and prediction scores for three held-out adults](results/area-and-count.png)
+
+Left, dots show the change in AP on the original sample and lines span the central 95% of endpoint-family resamples. Right, each row shows scores on one adult omitted from training, using Cook’s N2U annotation. [Rotation design and values](CROSS_ADULT.md)
+
 | Synapse evidence in baseline | Minimum sites in each adult | Positive pairs | Baseline AP | With contact frequency | Change in AP | 95% neuron-family interval |
 |---|---:|---:|---:|---:|---:|---:|
 | Through early L1 (D2) | 1 | 512 | 0.38174 | 0.39321 | +0.01146 | +0.00012 to +0.02512 |

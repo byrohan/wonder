@@ -1,0 +1,34 @@
+{
+  "N2U_region": {
+    "image_rows": 4851,
+    "object_rows": 240954,
+    "synapsecombined_rows": 7446,
+    "eligible_chemical_rows": 4476,
+    "images": 309,
+    "region_contins": 5616,
+    "directed_pairs": 2653
+  },
+  "JSH_L4_region": {
+    "image_rows": 410,
+    "object_rows": 88080,
+    "synapsecombined_rows": 3579,
+    "eligible_chemical_rows": 2834,
+    "images": 410,
+    "region_contins": 3922,
+    "directed_pairs": 1731
+  },
+  "N2U_SI3_full": {
+    "rows": 6245,
+    "repeated_id_rows": 20
+  },
+  "SI3_vs_redistributed_1": {
+    "both": 1174,
+    "only_SI3": 64,
+    "only_redistributed": 0
+  },
+  "SI3_vs_redistributed_2": {
+    "both": 516,
+    "only_SI3": 39,
+    "only_redistributed": 2
+  }
+}
