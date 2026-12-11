@@ -1,0 +1,306 @@
+[
+  {
+    "first": 1900,
+    "stop_exclusive": 2000,
+    "eligible": 22,
+    "max_inner_pair_angles": [
+      27.788005755714096,
+      47.25797266448504,
+      73.55904188610134
+    ],
+    "rows": [
+      {
+        "minutes": 5,
+        "orb": 1,
+        "expected_runs": 188.4847163409102,
+        "actual_runs": 151,
+        "expected_triple_times": 10713.706666666667
+      },
+      {
+        "minutes": 5,
+        "orb": 3,
+        "expected_runs": 565.9135023981529,
+        "actual_runs": 493,
+        "expected_triple_times": 96423.36
+      },
+      {
+        "minutes": 5,
+        "orb": 6,
+        "expected_runs": 1132.0719592617943,
+        "actual_runs": 950,
+        "expected_triple_times": 385693.44
+      },
+      {
+        "minutes": 5,
+        "orb": 8,
+        "expected_runs": 1509.521115689407,
+        "actual_runs": 1273,
+        "expected_triple_times": 685677.2266666667
+      },
+      {
+        "minutes": 60,
+        "orb": 1,
+        "expected_runs": 185.9916997186111,
+        "actual_runs": 151,
+        "expected_triple_times": 892.8088888888889
+      },
+      {
+        "minutes": 60,
+        "orb": 3,
+        "expected_runs": 563.4201113835026,
+        "actual_runs": 491,
+        "expected_triple_times": 8035.28
+      },
+      {
+        "minutes": 60,
+        "orb": 6,
+        "expected_runs": 1129.5780066586158,
+        "actual_runs": 948,
+        "expected_triple_times": 32141.12
+      },
+      {
+        "minutes": 60,
+        "orb": 8,
+        "expected_runs": 1507.0267886938748,
+        "actual_runs": 1270,
+        "expected_triple_times": 57139.76888888889
+      },
+      {
+        "minutes": 360,
+        "orb": 1,
+        "expected_runs": 92.81846588453475,
+        "actual_runs": 77,
+        "expected_triple_times": 148.8014814814815
+      },
+      {
+        "minutes": 360,
+        "orb": 3,
+        "expected_runs": 548.0666098202162,
+        "actual_runs": 474,
+        "expected_triple_times": 1339.2133333333334
+      },
+      {
+        "minutes": 360,
+        "orb": 6,
+        "expected_runs": 1115.9745716957661,
+        "actual_runs": 941,
+        "expected_triple_times": 5356.8533333333335
+      },
+      {
+        "minutes": 360,
+        "orb": 8,
+        "expected_runs": 1493.4212420816357,
+        "actual_runs": 1260,
+        "expected_triple_times": 9523.294814814815
+      },
+      {
+        "minutes": 720,
+        "orb": 1,
+        "expected_runs": 51.93891020132714,
+        "actual_runs": 36,
+        "expected_triple_times": 74.40074074074074
+      },
+      {
+        "minutes": 720,
+        "orb": 3,
+        "expected_runs": 400.2542477225467,
+        "actual_runs": 342,
+        "expected_triple_times": 669.6066666666667
+      },
+      {
+        "minutes": 720,
+        "orb": 6,
+        "expected_runs": 1096.1462408566263,
+        "actual_runs": 921,
+        "expected_triple_times": 2678.4266666666667
+      },
+      {
+        "minutes": 720,
+        "orb": 8,
+        "expected_runs": 1477.0942829045866,
+        "actual_runs": 1245,
+        "expected_triple_times": 4761.647407407408
+      },
+      {
+        "minutes": 1440,
+        "orb": 1,
+        "expected_runs": 30.859965393059014,
+        "actual_runs": 17,
+        "expected_triple_times": 37.20037037037037
+      },
+      {
+        "minutes": 1440,
+        "orb": 3,
+        "expected_runs": 217.28549136836824,
+        "actual_runs": 172,
+        "expected_triple_times": 334.80333333333334
+      },
+      {
+        "minutes": 1440,
+        "orb": 6,
+        "expected_runs": 800.5167084982612,
+        "actual_runs": 663,
+        "expected_triple_times": 1339.2133333333334
+      },
+      {
+        "minutes": 1440,
+        "orb": 8,
+        "expected_runs": 1311.4104473818809,
+        "actual_runs": 1111,
+        "expected_triple_times": 2380.823703703704
+      }
+    ]
+  },
+  {
+    "first": 2000,
+    "stop_exclusive": 2100,
+    "eligible": 22,
+    "max_inner_pair_angles": [
+      27.790892259619,
+      47.26665572673295,
+      73.76217523964277
+    ],
+    "rows": [
+      {
+        "minutes": 5,
+        "orb": 1,
+        "expected_runs": 188.46706050023238,
+        "actual_runs": 165,
+        "expected_triple_times": 10714.0
+      },
+      {
+        "minutes": 5,
+        "orb": 3,
+        "expected_runs": 565.8604773346037,
+        "actual_runs": 473,
+        "expected_triple_times": 96426.0
+      },
+      {
+        "minutes": 5,
+        "orb": 6,
+        "expected_runs": 1131.9658803639356,
+        "actual_runs": 954,
+        "expected_triple_times": 385704.0
+      },
+      {
+        "minutes": 5,
+        "orb": 8,
+        "expected_runs": 1509.379667568675,
+        "actual_runs": 1285,
+        "expected_triple_times": 685696.0
+      },
+      {
+        "minutes": 60,
+        "orb": 1,
+        "expected_runs": 185.9743359396225,
+        "actual_runs": 163,
+        "expected_triple_times": 892.8333333333334
+      },
+      {
+        "minutes": 60,
+        "orb": 3,
+        "expected_runs": 563.3673279657572,
+        "actual_runs": 471,
+        "expected_triple_times": 8035.5
+      },
+      {
+        "minutes": 60,
+        "orb": 6,
+        "expected_runs": 1129.4720937827406,
+        "actual_runs": 952,
+        "expected_triple_times": 32142.0
+      },
+      {
+        "minutes": 60,
+        "orb": 8,
+        "expected_runs": 1506.8854561792434,
+        "actual_runs": 1282,
+        "expected_triple_times": 57141.333333333336
+      },
+      {
+        "minutes": 360,
+        "orb": 1,
+        "expected_runs": 92.81755464181033,
+        "actual_runs": 85,
+        "expected_triple_times": 148.80555555555554
+      },
+      {
+        "minutes": 360,
+        "orb": 3,
+        "expected_runs": 548.0193406161054,
+        "actual_runs": 456,
+        "expected_triple_times": 1339.25
+      },
+      {
+        "minutes": 360,
+        "orb": 6,
+        "expected_runs": 1115.869549634647,
+        "actual_runs": 940,
+        "expected_triple_times": 5357.0
+      },
+      {
+        "minutes": 360,
+        "orb": 8,
+        "expected_runs": 1493.2805152770786,
+        "actual_runs": 1265,
+        "expected_triple_times": 9523.555555555555
+      },
+      {
+        "minutes": 720,
+        "orb": 1,
+        "expected_runs": 51.935606431876806,
+        "actual_runs": 49,
+        "expected_triple_times": 74.40277777777777
+      },
+      {
+        "minutes": 720,
+        "orb": 3,
+        "expected_runs": 400.25479289517966,
+        "actual_runs": 324,
+        "expected_triple_times": 669.625
+      },
+      {
+        "minutes": 720,
+        "orb": 6,
+        "expected_runs": 1096.050768518671,
+        "actual_runs": 916,
+        "expected_triple_times": 2678.5
+      },
+      {
+        "minutes": 720,
+        "orb": 8,
+        "expected_runs": 1476.9543601800826,
+        "actual_runs": 1253,
+        "expected_triple_times": 4761.777777777777
+      },
+      {
+        "minutes": 1440,
+        "orb": 1,
+        "expected_runs": 30.85558376682441,
+        "actual_runs": 25,
+        "expected_triple_times": 37.201388888888886
+      },
+      {
+        "minutes": 1440,
+        "orb": 3,
+        "expected_runs": 217.27971992387896,
+        "actual_runs": 164,
+        "expected_triple_times": 334.8125
+      },
+      {
+        "minutes": 1440,
+        "orb": 6,
+        "expected_runs": 800.5176039034251,
+        "actual_runs": 652,
+        "expected_triple_times": 1339.25
+      },
+      {
+        "minutes": 1440,
+        "orb": 8,
+        "expected_runs": 1311.3607374795304,
+        "actual_runs": 1102,
+        "expected_triple_times": 2380.8888888888887
+      }
+    ]
+  }
+]

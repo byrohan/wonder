@@ -80,3 +80,5 @@ Several tighter thresholds differ if applied to full-precision side errors. At 3
 ```
 
 [Counts, exact-cutoff values and rounding sensitivity](reference/published-census-reconstruction.json)
+
+The [time and episode model](PHASE-MODEL.md) derives exact two-epoch overlap probabilities, gives an analytic entry rate for linear motion, and checks the resulting run-count predictions with 16,384 two-century track rotations.
