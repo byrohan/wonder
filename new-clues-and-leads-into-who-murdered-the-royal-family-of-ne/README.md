@@ -52,6 +52,12 @@ Ketaki Chester’s June 2001 inquiry excerpt identifies Dipendra and describes h
 
 In a film transcript printed in 2002, Chester explicitly said she watched Dipendra kill Princess Sharada. In the same transcript, Chester described the later events outside through what she heard. Her 2011 account, as told to Kunda Dixit, includes her own recollection of the king being shot. When reconstructing the subsequent deaths outside, she used language of inference and attributed a reported remark of the queen to someone else. These differences matter when citing this witness about a specified victim. The three publications preserve different selections of one survivor’s account. [2002 film transcript, printed pp. 8–9, PDF p. 5](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_096.pdf#page=5) · [2011 account, pp. 12–13](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/nepalitimes/pdf/Nepali_Times_555.pdf#page=12)
 
+## What can be inferred from the blood-group table
+
+The June 2001 English synopsis, point 19, mentions group B on tested items and gives the queen and crown prince as people with that group. The detailed appendix reproduced in the 2016 compilation lists **14** deceased or injured people. Counting the ABO column gives A = 3, AB = 5, B = 5 and O = 1. Five people on the roster shared group B. The report attributes the roster information to the palace and omits the Rh factor from the exhibit results. The five are an overlap within the printed roster, not an exhaustive list of possible donors. [English synopsis, point 19](https://www.raonline.ch/pages/story/np/npstory22h.html) · [Nepali report compilation, PDF pp. 123–124](https://archive.org/download/DurbarHatyakanda/Durbar%20Hatyakanda.pdf#page=123)
+
+The examination table contains **28 exhibit rows**. Twenty-one are marked positive for human blood. Of those, 12 are B, four AB, two A, two inconclusive, and one insufficient for grouping. Five other rows are negative for blood, and two concern saliva. The script reads the roster and table and cross-checks the exhibit identifiers against all eight numbered conclusions on the next page. These are counts of entries. Several entries can contain material from the same person. A group B result alone cannot identify an individual donor, and even a known donor would not establish who fired. The study reports aggregates and checks the appendix’s internal accounting. It does not re-test the material or authenticate the chain of custody.
+
 ## Reproduce the locator checks
 
 From this directory, with Python 3.11+ and curl installed, run
@@ -67,6 +73,7 @@ python3 -m venv .venv
 .venv/bin/python audit.py chester
 .venv/bin/python audit.py speaker_clues
 .venv/bin/python report_times.py
+.venv/bin/python serology.py
 .venv/bin/python compare_editions.py --sensitivity
 ```
 
