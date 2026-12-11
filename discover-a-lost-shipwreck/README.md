@@ -82,3 +82,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Compass calibration](CALIBRATION.md) compares 31 other wartime loss descriptions against surveyed wrecks, with fixed-reference and date sensitivity tests.
 
 [Checking *Osage* and *Jimmy*](OTHER_CASES.md) shows why the apparent dimensional matches are weak.
+
+[A second resolution for the TC23_02 peaks](FINEGRID.md) tests the five leading returns with 2 m XYZ data and backscatter.

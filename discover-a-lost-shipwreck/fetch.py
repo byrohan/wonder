@@ -31,17 +31,39 @@ def get(name, url, params=None):
         temp = out.with_suffix(".part")
         time.sleep(1)
         print("Fetching", name, flush=True)
-        with session.get(url, params=params, stream=True, timeout=(30, 180)) as r:
-            r.raise_for_status()
-            limit = int(15e9) - sum(p.stat().st_size for p in CACHE.rglob("*") if p.is_file() and p != temp)
-            if int(r.headers.get("Content-Length", 0)) > limit:
-                raise RuntimeError("Cache limit, remove processed survey downloads first")
-            with temp.open("wb") as f:
-                for chunk in r.iter_content(1 << 20):
-                    limit -= len(chunk)
-                    if limit < 0:
-                        raise RuntimeError("Cache limit")
-                    f.write(chunk)
+        limit = int(15e9) - sum(p.stat().st_size for p in CACHE.rglob("*")
+                                if p.is_file() and p != temp)
+        # Resume only within this call and only when an unchanged server
+        # validator and a matching Content-Range identify the same object.
+        offset = 0
+        validator = None
+        for attempt in range(3):
+            headers = {}
+            if offset and validator:
+                headers = {'Range': f'bytes={offset}-', 'If-Range': validator}
+            try:
+                with session.get(url, params=params, stream=True, timeout=(30, 180),
+                                 headers=headers) as r:
+                    r.raise_for_status()
+                    if r.status_code==206:
+                        if not headers or not r.headers.get('Content-Range','').startswith(f'bytes {offset}-'):
+                            raise ValueError("Unexpected range")
+                    else:
+                        offset = 0
+                    validator = r.headers.get('ETag') or r.headers.get('Last-Modified')
+                    if offset+int(r.headers.get("Content-Length", 0)) > limit:
+                        raise RuntimeError("Cache limit, remove processed survey downloads first")
+                    with temp.open("ab" if offset else "wb") as f:
+                        for chunk in r.iter_content(1 << 20):
+                            offset += len(chunk)
+                            if offset > limit:
+                                raise RuntimeError("Cache limit")
+                            f.write(chunk)
+                break
+            except (requests.exceptions.ConnectionError,requests.exceptions.ChunkedEncodingError):
+                if attempt==2 or not validator or not offset:
+                    raise
+                time.sleep(10*(attempt+1))
         if name.endswith(".json"):
             d = json.loads(temp.read_bytes())
             if "error" in d or d.get("exceededTransferLimit") or not d.get("features"):
