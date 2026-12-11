@@ -1,0 +1,72 @@
+===== v1
+[Ex 3.15 x- on R+]
+947: x_{1,p}^-v_j^* = \frac{- aq^{1-j}\delta_{p,1}[j]_q}{q-q^{-1}} v_{j-1}^*\,,\quad
+[Ex 4.9(ii) sl3 last term]
+[Sec 5.7 L_V^-]
+[Sec 5.7 k power]
+[Sec 5.8 a_1]
+1498:where $a_m\in\CC^*$ and $a_1 = q - q^{-4}$. For $r \geq 0$, the vector
+[(6.28) range]
+1729-    q_i^{-1}}\text{ for $m\in\ZZ$,  $i,j\in I$,}\end{equation}
+[Ex 6.8]
+1783:$$x_{1,0}^- F_{r\delta-\alpha_1} = q^2 F_{r\delta-\alpha_1} x_{1,0}^- + \phi_{1,-r}^-k_1.$$
+[Ex 7.1 R^-]
+2012-\prod_{m > 0}\text{exp}_q\left((q^{-1} - q)k_1^{-1}x_{1,m}^-\otimes
+2013-  k_1 x_{1,-m}^+\right),$$
+===== v2
+[Ex 3.15 x- on R+]
+1003: x_{1,p}^-v_j^* = \frac{- aq^{1-j}\delta_{p,1}[j]_q}{q-q^{-1}} v_{j-1}^*\,,\quad
+[Ex 4.9(ii) sl3 last term]
+[Sec 5.7 L_V^-]
+1614:$$\mathcal{L}_V^-(z) = \sum_{0\leq r\leq N} \frac{((q^{-1} - q)z
+1615-  \pi_V(k_1^{-1}x_{1,1}^-)\otimes
+1616-  \pi_W(k_1x_{1,-1}^+))^r}{q^{\frac{r(r-1)}{2}}[r]_q!}$$
+[Sec 5.7 k power]
+[Sec 5.8 a_1]
+1686:where $a_m\in\CC^*$ and $a_1 = q - q^{-4}$. For $r \geq 0$, the vector
+[(6.28) range]
+1918-    q_i^{-1}}\text{ for $m\in\ZZ$,  $i,j\in I$,}\end{equation}
+[Ex 6.8]
+1973:+ \phi_{1,-r}^-k_1.$$
+[Ex 7.1 R^-]
+2195-\prod_{m > 0}\text{exp}_q\left((q^{-1} - q)k_1^{-1}x_{1,m}^-\otimes
+2196-  k_1 x_{1,-m}^+\right),$$
+===== v3
+[Ex 3.15 x- on R+]
+1056: x_{1,p}^-v_j^* = \frac{- aq^{1-j}\delta_{p,1}[j]_q}{q-q^{-1}} v_{j-1}^*\,,\quad
+[Ex 4.9(ii) sl3 last term]
+1269:+ [L_{1,q}^+][L_{2,q^4}^+][- \omega_1]
+[Sec 5.7 L_V^-]
+1900:$$\mathcal{L}_V^-(z) = \sum_{0\leq r\leq N} \frac{((q^{-1} - q)z
+1901-  \pi_V(k_1^{-1}x_{1,1}^-)\otimes
+1902-  \pi_W(k_1x_{1,-1}^+))^r}{q^{\frac{r(r-1)}{2}}[r]_q!}$$
+[Sec 5.7 k power]
+[Sec 5.8 a_1]
+1972:where $a_m\in\CC^*$ and $a_1 = q - q^{-4}$. For $r \geq 0$, the vector
+[(6.28) range]
+2205-    q_i^{-1}}\text{ for $m\in\ZZ$,  $i,j\in I$,}\end{equation}
+[Ex 6.8]
+2260:+ \phi_{1,-r}^-k_1.$$
+[Ex 7.1 R^-]
+2482-\prod_{m > 0}\text{exp}_q\left((q^{-1} - q)k_1^{-1}x_{1,m}^-\otimes
+2483-  k_1 x_{1,-m}^+\right),$$
+===== v4
+[Ex 3.15 x- on R+]
+1060: x_{1,p}^-v_j^* = \frac{- aq^{1-j}\delta_{p,1}[j]_q}{q-q^{-1}} v_{j-1}^*\,,\quad
+[Ex 4.9(ii) sl3 last term]
+1273:+ [L_{1,q}^+][L_{2,q^4}^+][- \omega_1]
+[Sec 5.7 L_V^-]
+1910:$$\mathcal{L}_V^-(z) = \sum_{0\leq r\leq N} \frac{((q - q^{-1})z
+1911-  \pi_V(k_1^{-1}x_{1,1}^-)\otimes
+1912-  \pi_W(x_{1,-1}^+)k_1)^r}{q^{\frac{r(r-1)}{2}}[r]_q!}$$
+[Sec 5.7 k power]
+1930:Then $(x_{1,-1}^+ k_1)^r k_1^m.w_j = q^{r(N-2)-m(N-2j)} w_{j-r}$
+[Sec 5.8 a_1]
+1996:where $a_m\in\CC^*$ and $a_1 = q - q^{-4}$. For $r \geq 0$, the vector
+[(6.28) range]
+2229-    q_i^{-1}}\text{ for $m\in\ZZ$,  $i,j\in I$,}\end{equation}
+[Ex 6.8]
+2284:+ \phi_{1,-r}^-k_1.$$
+[Ex 7.1 R^-]
+2506-\prod_{m > 0}\text{exp}_q\left((q - q^{-1})k_1^{-1}x_{1,m}^-\otimes
+2507-  x_{1,-m}^+  k_1\right),$$

@@ -129,3 +129,20 @@ is printed `[L_{1,q}][L_{2,q^4}][-omega_1]` but must be `[... ][-omega_2]`
 (it comes from `Y_{2,q^3}^{-1}`; the lowest weight of the 3-dimensional
 representation is -omega_2). As printed, the two sides have different
 characters. A misprint in an example; Theorem 4.8 itself is not affected.
+
+## Versions (`compare_versions.sh`, output in `output_versions.txt`)
+
+| flagged formula | v1 | v2 | v3 | v4 |
+|---|---|---|---|---|
+| Ex 3.15 sign of x- on R^+ | wrong | wrong | wrong | wrong |
+| Ex 4.9(ii) sl3 `[-omega_1]` | (example absent) | (absent) | wrong | wrong |
+| Sec 5.7 `k_1^m` | (sentence absent) | (absent) | (absent) | wrong |
+| Sec 5.8 `a_1 = q - q^-4` | wrong | wrong | wrong | wrong |
+| (6.28) "m in Z" | wrong | wrong | wrong | wrong |
+| Ex 6.8 `+phi^- k_1` | wrong | wrong | wrong | wrong |
+| Ex 7.1 R^- | `(q^-1-q) k^-1x- (x) k x+` | same | same | `(q-q^-1) k^-1x- (x) x+ k` |
+
+The R^- factor was rewritten between v3 and v4. On the 2-dimensional test of
+`rmatrix_sign.py` neither printed form intertwines; `(q^-1-q) k^-1 x-_m (x) x+_{-m} k`
+does (the v1–v3 form is off by q^2, the v4 form by a sign).
+Not compared: the published journal version.
