@@ -118,3 +118,14 @@ off, and they cancel in the Section 5.7 trace, whose final Q_1 is correct.
 `root_vector_recheck.py` re-checks another agent's claim about Example 6.8:
 `x-_{1,0}F - q^2 F x-_{1,0}` equals `-phi^-_{1,-r}k_1/(q-1/q)`, not the printed
 `+phi^-_{1,-r}k_1`.
+
+## Example 4.9: Baxter relations beyond rank one (`baxter_relations.py`)
+
+    python3 baxter_relations.py         # no dependencies
+
+Applying the substitution of Theorem 4.8 to the printed q-characters:
+the B2 relation (iii) is exactly right; in the sl3 relation (ii) the last term
+is printed `[L_{1,q}][L_{2,q^4}][-omega_1]` but must be `[... ][-omega_2]`
+(it comes from `Y_{2,q^3}^{-1}`; the lowest weight of the 3-dimensional
+representation is -omega_2). As printed, the two sides have different
+characters. A misprint in an example; Theorem 4.8 itself is not affected.
