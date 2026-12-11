@@ -1,0 +1,19 @@
+{
+  "data/physical_contact/Dataset1_adjacency.csv": "2f6340e736c4c0d9efcaca1b25c3d43637dedb112facd14330fc34ab8e5b2142",
+  "data/physical_contact/Dataset2_adjacency.csv": "54f86158c00ef11f08e912fff336993e5ac82aad42d09eb7d35542825e0d011f",
+  "data/physical_contact/Dataset3_adjacency.csv": "3b22461562f6123585c2882bedc622cc52abe7a7fbc8b128c7dce7f62ce0a0d8",
+  "data/physical_contact/Dataset4_adjacency.csv": "e1ea0f9450d2e48b5e692fa0e04e89cbb33f93b15edbc0e753f16fca7fa18184",
+  "data/physical_contact/Dataset5_adjacency.csv": "a220fc9197d57c13fe652b7a5f36f49c78b654c968e5627989f4579e2abd4bcd",
+  "data/physical_contact/Dataset6_adjacency.csv": "f211c2671b0bbb2d61f71694de28b8395b66b00bb8ccdfcfe0c89ff583d827f4",
+  "data/skeletons/Dataset7_skeletons.json": "7e462712f2b38864c03f9db31a5b6e8f879651e5dbfcd195f602fd746c585b21",
+  "data/skeletons/Dataset8_skeletons.json": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f",
+  "data/synapses/Dataset1_synapses.json": "d0a9b31c23b9c187e89c01e6b4b8b2a70e235a51fa8593d4af16e16123c0d3eb",
+  "data/synapses/Dataset2_synapses.json": "f9f3a145238bcef85514917eb0ff00845353fb58824a2af3c5ff5e7a09fe731a",
+  "data/synapses/Dataset3_synapses.json": "85a29d9bbed6704de72a13ada6c6d01171d9e624a032dc179cf0f89b5e3b7f9c",
+  "data/synapses/Dataset4_synapses.json": "3a415a13357a4e6c56c63a7150447086bdc424568486bdeed5844300df0ca05e",
+  "data/synapses/Dataset5_synapses.json": "d31f144fec7ed7206a8456ef68ecf2ff1bb8d129df69e8c5ebbc5db59ff452a0",
+  "data/synapses/Dataset6_synapses.json": "b1c973b4b7ec60f73d93726e13b9f48d84f67dbb3c01bcb1da15e3e939844dd0",
+  "data/synapses/Dataset7_synapses.json": "4d8d1ad47c6c986f7c6dac5d6ef16a6065afe805255c92d02885a0bb78be6228",
+  "data/synapses/Dataset8_synapses.json": "234ff5d5e88d004329898330ad17548afa9cfd66b11c6496d812e1a7798b4282",
+  "src/data/neuron_info.py": "fc334175f8887d23e147a78af859e1cf92bad9f0f325de6c5145a47b935c8c2d"
+}
