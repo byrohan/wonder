@@ -227,7 +227,13 @@ with up to 3 magnons; a control with the twist factor off by q fails in all 7 mu
 (action of L^- derived from the relations and self-checked), including b = a q^{+-2}, a q^{+-4}:
 again no candidate submodule up to depth 7. **No counterexample.**
 
+`sweep_attack.py [N]` runs the same battery on N seeded random chains (1-3 sites, spins up to 3/2,
+q in {2, 3, 3/2, 5/2, 1/2, -2}, resonant and generic parameters). With N = 200: 0 failures.
+
 ## Bottom line
 
-No theorem or conjecture of the paper is contradicted by anything here. What
-fails are printed formulas (signs, an index, a range, two constants), listed above.
+The closest thing to a disproof is Theorem 5.11 as printed: its constant `a_i` in (5.22)
+is wrong for every algebra except sl2 (`cartan_constant.py`), so the statement fails
+literally for sl3; with the index corrected it holds (`bae_sl3.py`). Every other
+theorem attacked here (4.11, 5.3, 5.9, 5.17, the Bethe equations) survived all tests.
+The remaining failures are printed formulas in examples (signs, a range, two constants).
