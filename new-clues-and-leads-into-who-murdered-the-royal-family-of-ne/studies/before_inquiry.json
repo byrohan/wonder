@@ -1,0 +1,77 @@
+[
+  {
+    "id": "E1",
+    "source": "bbcquotes",
+    "person": "BBC",
+    "class": "publication date",
+    "observation": "The eyewitness article bears the evening of June 7 in GMT.",
+    "words": 7,
+    "digest": "c130551e8f89f2ebdef09b20bc826f74c656eb4270ebba471064d0a5f7a3c33c"
+  },
+  {
+    "id": "E2",
+    "source": "bbcquotes",
+    "person": "Maheswar Kumar Singh",
+    "class": "named identification",
+    "observation": "The BBC quotes Singh identifying Dipendra in his own words.",
+    "words": 9,
+    "digest": "3d321bdc3d975072627b24b94c89450fe040d57744de20e02a57f1999f542571"
+  },
+  {
+    "id": "E3",
+    "source": "bbc7",
+    "person": "Daniel Lak",
+    "class": "interview provenance",
+    "observation": "The companion article names the BBC correspondent to whom Singh spoke.",
+    "words": 9,
+    "digest": "ddcb6b9ba6087d6d58df3d3e9180c49b581300f76806136872d51ec96ccbeec1"
+  },
+  {
+    "id": "E4",
+    "source": "bbcquotes",
+    "person": "Maheswar Kumar Singh",
+    "class": "scope",
+    "observation": "The article distinguishes his observations from what he heard after seeking cover.",
+    "words": 8,
+    "digest": "de8f99c7f20a5458abbb9db8676dc74fbdf9641383c0b78d8c5168a1aab2e130"
+  },
+  {
+    "id": "E5",
+    "source": "cnn",
+    "person": "Rajiv Shahi",
+    "class": "named identification",
+    "observation": "Shahi independently of the Singh interview addressed journalists. The two men were at the same gathering.",
+    "words": 9,
+    "digest": "0d2b00f3d598aa9b2d415ed14ca9d1e0ca5de561fb91c4b855f94b9af4c30815"
+  },
+  {
+    "id": "E6",
+    "source": "nt48",
+    "person": "Maheswor Kumar Singh",
+    "page": 5,
+    "class": "inquiry publication",
+    "observation": "The later English excerpt documents his recognition of the armed prince.",
+    "words": 9,
+    "digest": "5b91ab99557ff62bdf72cd9624cd82a59096b8c75bbf280cdadac3a05dfcb4c3"
+  },
+  {
+    "id": "E8",
+    "source": "insec",
+    "person": "INSEC",
+    "page": 194,
+    "class": "report publication",
+    "observation": "The June 14 entry dates submission and public release of the committee report.",
+    "words": 11,
+    "digest": "1f0e47d7d7b17e14153a118909f76c66f596ccf3092c0fa0bb2fe387d6a3d2c1"
+  },
+  {
+    "id": "E7",
+    "source": "nt48",
+    "person": "Rajeev Shahi",
+    "page": 5,
+    "class": "inquiry publication",
+    "observation": "The later English excerpt includes a statement from the same doctor interviewed by the press.",
+    "words": 12,
+    "digest": "fa0f33d0881e8d0fb9cfc59f66c30ee190d09535f50815f7f60f0fe1ec8d1a53"
+  }
+]

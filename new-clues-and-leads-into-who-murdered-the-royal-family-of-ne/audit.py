@@ -54,8 +54,10 @@ def fetch(cache, key, source):
         with NamedTemporaryFile(dir=cache, delete=False) as handle:
             temp = Path(handle.name)
         try:
+            # The BBC's 2001 archive serves its original public pages over HTTP.
+            protocols = "=http,https" if source["url"].startswith("http://") else "=https"
             subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
-                            "--proto", "=https", "--proto-redir", "=https", "--max-time", "90",
+                            "--proto", protocols, "--proto-redir", "=https", "--max-time", "90",
                             "--max-filesize", "75000000", "--output", str(temp), source["url"]],
                            check=True)
             check_file(temp, source)

@@ -38,5 +38,31 @@
     "format": "pdf",
     "issued": "2019-05-31",
     "sha256": "2aa5fec48b3e8ac08b9ceaeffe2a8dc4e0e37a265f40bc16dd14fd8853cd969c"
+  },
+  "bbcquotes": {
+    "title": "BBC News, Nepal massacre: Eyewitness accounts",
+    "url": "http://news.bbc.co.uk/1/hi/world/south_asia/1375616.stm",
+    "format": "html",
+    "issued": "2001-06-07"
+  },
+  "bbc7": {
+    "title": "BBC News, Nepal survivors blame prince",
+    "url": "http://news.bbc.co.uk/1/hi/world/south_asia/1375097.stm",
+    "format": "html",
+    "issued": "2001-06-07"
+  },
+  "library": {
+    "title": "Paudel and Nyaichyai, Samshodhana Mandala: An Important Private Library in Nepal, ACCESS 2(1)",
+    "url": "https://www.nepjol.info/index.php/access/article/download/59003/44060",
+    "format": "pdf",
+    "issued": "2023",
+    "sha256": "930d17818ae46d812c0f520f6228762f95a059340f3805c99141552636f194e8"
+  },
+  "insec": {
+    "title": "INSEC, Nepal Human Rights Yearbook 2002, chronology",
+    "url": "https://www.insec.org.np/wp-content/uploads/2024/07/RS2711_Nepal-Human-Rights-Year-book-2002-english.pdf",
+    "format": "pdf",
+    "issued": "2002",
+    "sha256": "10a0cdcae3dc2dfe045736832ef0a36aa0034000159ae285243caa37f5dc0f8c"
   }
 }

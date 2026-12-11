@@ -20,6 +20,16 @@ The evidence establishes a disagreement between editions over who said particula
 
 The two Internet Archive items called *Durbar Hatyakanda* carry the same 2,485,668-byte PDF (SHA-256 in the manifest). I retrieved and compared both binaries. The file identifies PahiloPost and was produced in 2016. It is a later typeset edition. The archive upload dates are 2016 and 2025. [2016 item](https://archive.org/details/DurbarHatyakanda) · [2025 item](https://archive.org/details/durbar-hatyakanda)
 
+## What the public could know on June 7
+
+Two named survivors publicly identified Dipendra a week before the committee released its report on June 14. On June 7 Dr. Rajiv Shahi spoke at a press conference. The BBC also identified Maheswar Kumar Singh as speaking to its correspondent Daniel Lak and published Singh’s direct attribution. The BBC distinguishes what Singh saw before taking cover from events he subsequently heard. The later newspaper excerpts include both men. There are two named voices in this comparison. Source overlap and the scope of each man’s observation matter for evaluating any particular death. [BBC report, June 7](https://news.bbc.co.uk/1/hi/world/south_asia/1375097.stm) · [BBC eyewitness quotations, June 7](https://news.bbc.co.uk/1/hi/world/south_asia/1375616.stm) · [CNN, June 7](https://transcripts.cnn.com/show/lt/date/2001-06-07/segment/15) · [INSEC chronology, printed p. 186](https://www.insec.org.np/wp-content/uploads/2024/07/RS2711_Nepal-Human-Rights-Year-book-2002-english.pdf#page=194)
+
+## Archival routes to the disputed label
+
+Madan Puraskar Pustakalaya’s catalogue lists two publications by the High-Level Committee. MPP serial **17750** is dated Jestha 2058, marked first edition, and catalogued as the committee’s report. Serial **20972** has the qualifier *prārambhik* (preliminary) and the year 2058. These catalogue descriptions were checked on the library’s website. The extent of the interviews, if any, and their speaker headings still require inspection of the volumes. Comparing titles, pagination and whether either contains signed statements is the first step. [MPP entry 17750](https://www.madanpuraskar.org/search/monographslist.php?pageno=352&recperpage=50&t=monographs) · [MPP entry 20972](https://www.madanpuraskar.org/search/monographslist.php?pageno=21&recperpage=1000&t=monographs)
+
+The source credit for Saptahik’s interviews names **Kantipur** and **Gorkhapatra**. A published inventory of the Samshodhana Mandala library lists both newspapers for the interval beginning in 2058 BS. That connects a specific edition dispute to a specific collection. Inspect issues around the inquiry’s June 14 release and the following weeks, preserving each heading, the full page break and the issue date. The inventory describes a run and gives no issue-level confirmation. The two holdings locators verify the published inventory. The MPP catalogue links are separate manual lookups. [Saptahik, p. 8](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/saptahik/pdf/Saptahik_25_03.pdf#page=8) · [Paudel and Nyaichyai, inventory, printed p. 238](https://www.nepjol.info/index.php/access/article/download/59003/44060#page=4)
+
 ## Reproduce the locator checks
 
 From this directory, with Python 3.11+ and curl installed, run
@@ -29,9 +39,11 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python audit.py witnesses
 .venv/bin/python audit.py press
+.venv/bin/python audit.py before_inquiry
+.venv/bin/python audit.py holdings
 .venv/bin/python compare_editions.py --sensitivity
 ```
 
-The first run downloads the public sources into the ignored `.sources/` directory. The studies check 12 and 8 passage locators respectively. For each row the program retrieves the document, checks the edition digest for a PDF, and requires exactly one matching word sequence on its specified page or HTML document. A digest and word count identify a passage without redistributing it. In the press study B03/B04 share a digest and B05/B06 share another. The counts are passages per human-assigned category. The program cannot judge whether testimony is true.
+The first run downloads the public sources into the ignored `.sources/` directory. The four studies check 12, 8, 8 and 2 passage locators respectively. For each row the program retrieves the document, checks the edition digest for a PDF, and requires exactly one matching word sequence on its specified page or HTML document. A digest and word count identify a passage without redistributing it. In the press study B03/B04 share a digest and B05/B06 share another. The counts are passages per human-assigned category. The program cannot judge whether testimony is true.
 
 Add `--show` to inspect local text around a match. The JSON under `studies/` gives the person, interpretation and source for every row. `sources.json` identifies the editions. PDF columns and captions can extract out of reading order. When in doubt, open the linked print page. A rerun with a different source edition or a changed web page can fail explicitly. No source documents are committed.

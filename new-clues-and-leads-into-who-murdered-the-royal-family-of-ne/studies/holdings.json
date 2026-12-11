@@ -1,0 +1,22 @@
+[
+  {
+    "id": "L1",
+    "source": "library",
+    "person": "Samshodhana Mandala",
+    "page": 4,
+    "class": "newspaper holdings",
+    "observation": "Inventory gives coverage for Gorkhapatra from 2058 BS following earlier ranges.",
+    "words": 11,
+    "digest": "16ea745b63a94a0d4b29e873584cb927682fe82836f2423a26bd706325b63fa9"
+  },
+  {
+    "id": "L2",
+    "source": "library",
+    "person": "Samshodhana Mandala",
+    "page": 4,
+    "class": "newspaper holdings",
+    "observation": "Inventory gives coverage for Kantipur starting in 2058 BS. Individual issue availability needs confirmation.",
+    "words": 4,
+    "digest": "416d178c87a2d72b120c8a1cae38a2af0e9f67a8afb948aa992ebbc8bc6e59b3"
+  }
+]
