@@ -1,0 +1,7 @@
+A_1: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+A_2: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+A_3: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+A_4: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+A_5: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+A_6: formula as reported equals C^-1: False ; after dividing by (q/t - t/q): True
+agrees with R38 for A_1..A_6: True

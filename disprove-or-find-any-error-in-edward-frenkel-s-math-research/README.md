@@ -335,6 +335,10 @@ a proper divisor of the listed d(q) (G_2: q^4 - 1 + q^-4 against q^6 + q^-6), al
 lemma, so the listed d(q) is not the smallest one there unless d(q) itself is required to have non-negative
 coefficients (the lemma as I read it does not say so; not checked against Section 3.2's use).
 
+`fr_wq_appendix_al.py` re-derives the algebra behind another agent's R38 (Frenkel-Reshetikhin q-alg/9708006,
+Appendix C, type A_l, l = 1..6): the closed formula as R38 reports it is off from C(q,t)^-1 by the factor
+(q/t - t/q). I did not read that paper's page, so what is printed there is unverified by me.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
