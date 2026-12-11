@@ -273,7 +273,9 @@ quantum group action with the 2013 paper's coproduct (relations, Yang-Baxter and
 R-matrix formula is taken from memory). 12 true eigenvalues on 1 and 2 sites are reproduced by the q-character
 ansatz of Theorem 5.11 at 12 unused points to 1e-13. On the 7 with roots at both nodes the short-node Bethe
 equation holds to 2e-11 with `q^{B_12}` and misses by 3% to 44% with the printed `q^{C_12}`; the long-node
-control passes with the printed shift and fails with a wrong one. One eigenvalue skipped (no fit found).
+control passes with the printed shift and fails with a wrong one. With the wider root search of the
+current version nothing is skipped: 13 eigenvalues fitted, 8 with roots at both nodes (default parameters;
+the seven-setting table in `output_trig_c2_params.txt` was made with the narrower search, 7 each).
 `python3 trig_c2_chain.py q t1 t2` runs other parameters: (1.3, 1.7, 0.6), (0.8, 2.3, 0.4) and (1.7, 0.5, 1.4)
 and four further settings (q = 2.1, 0.6, 1.15, 0.9) all give 7 eigenvalues with the same verdict
 (`output_trig_c2_params.txt`); the same one eigenvalue is skipped each time.

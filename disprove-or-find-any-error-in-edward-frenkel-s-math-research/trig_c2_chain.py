@@ -163,8 +163,9 @@ for th in ([1.0], [1.0, 1.6]):
                 break
             p = q ** c
             f = lambda r: np.array([ansatz(z_, th, r[:m1], r[m1:], p, sig, m1, m2) for z_ in pts]) - target
-            for seed in range(40):
-                sol = newton(f, np.exp(rng.normal(size=m1 + m2)) * np.exp(1j * rng.normal(size=m1 + m2) * 0.5))
+            for seed in range(400):
+                # starting points on both sides of the unit circle and with either sign (roots can be negative)
+                sol = newton(f, np.exp(rng.normal(size=m1 + m2) * 1.5) * np.exp(1j * rng.normal(size=m1 + m2) * 0.5) * rng.choice([1, -1], size=m1 + m2))
                 if sol is None:
                     continue
                 w, y = sol[:m1], sol[m1:]
