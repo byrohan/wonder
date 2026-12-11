@@ -1,0 +1,16 @@
+[e_i, f_j] relations on V(z): True
+unique intertwiner found; Yang-Baxter equation: True
+L=1: transfer matrices commute: True
+   L=1 (m1,m2)=(0,1): no fit found (skipped)
+   L=1 (m1,m2)=(1,1): no fit found (skipped)
+   L=1 (m1,m2)=(1,2): no fit found (skipped)
+L=2: transfer matrices commute: True
+   L=2 (m1,m2)=(0,1): no fit found (skipped)
+   L=2 (m1,m2)=(0,1): no fit found (skipped)
+   L=2 (m1,m2)=(1,1): no fit found (skipped)
+   L=2 (m1,m2)=(1,1): no fit found (skipped)
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+eigenvalues with roots of both kinds: 0 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: False
