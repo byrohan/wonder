@@ -7,3 +7,15 @@ eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_l
 == q t1 t2 = 1.7 0.5 1.4
 1
 eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
+== q t1 t2 = 2.1 0.3 1.9
+eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
+skipped (no fit): 1
+== q t1 t2 = 0.6 1.2 3.1
+eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
+skipped (no fit): 1
+== q t1 t2 = 1.15 4.0 0.25
+eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
+skipped (no fit): 1
+== q t1 t2 = 0.9 0.7 0.45
+eigenvalues with roots of both kinds: 7 ; q^{B_li} form holds and printed q^{C_li} form fails on all of them: True
+skipped (no fit): 1
