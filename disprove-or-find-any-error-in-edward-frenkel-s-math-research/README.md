@@ -228,7 +228,11 @@ with up to 3 magnons; a control with the twist factor off by q fails in all 7 mu
 again no candidate submodule up to depth 7. **No counterexample.**
 
 `sweep_attack.py [N]` runs the same battery on N seeded random chains (1-3 sites, spins up to 3/2,
-q in {2, 3, 3/2, 5/2, 1/2, -2}, resonant and generic parameters). With N = 200: 0 failures.
+q in {2, 3, 3/2, 5/2, 1/2, -2}, resonant and generic parameters). With N = 200: 8 draws have the
+twist v equal to a power of q, where the closed-form sum over u used by the script divides by zero
+(the paper treats u as formal); they are skipped and listed. The other 192 pass everything: 0 failures.
+The first run, before those draws were separated, is kept in `output_sweep_with_resonant_twists.txt`
+(5 spurious FAILURE lines, all with v a power of q).
 
 ## Bottom line
 

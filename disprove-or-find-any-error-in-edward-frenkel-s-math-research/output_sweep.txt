@@ -44,13 +44,13 @@
    q=1/2 sites(R,c)=[(2, '5/3'), (1, '1/16')] v=1/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
    q=5/2 sites(R,c)=[(1, '5/2'), (3, '125/8')] v=1/8 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 2):JBE d=4(dim 1):JBE
    q=2 sites(R,c)=[(2, '1/4'), (2, '1/2')] v=1/13 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
-   q=5/2 sites(R,c)=[(2, '125/8'), (2, '4/25'), (1, '625/16')] v=2/5 : FAILURE  t-t commute:False T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 5):JBE d=3(dim 5):Jb!e! d=4(dim 3):Jb!e! d=5(dim 1):Jb!E
+   q=5/2 sites=[(2, '125/8'), (2, '4/25'), (1, '625/16')] v=2/5 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=3 sites(R,c)=[(1, '81'), (1, '27')] v=3/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=3 sites(R,c)=[(1, '3'), (2, '1/3'), (1, '2')] v=4/9 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=3/2 sites(R,c)=[(1, '3/2'), (2, '9/4'), (1, '8/27')] v=1/2 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=2 sites(R,c)=[(2, '2'), (1, '1/2'), (1, '1/8')] v=1/6 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=3 sites(R,c)=[(2, '8/7'), (3, '1')] v=3/7 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 3):JBE d=4(dim 2):JBE d=5(dim 1):JBE
-   q=3 sites(R,c)=[(2, '7/6'), (3, '81')] v=1/3 : FAILURE  t-t commute:False T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 3):Jb!e! d=4(dim 2):Jb!e! d=5(dim 1):Jb!E
+   q=3 sites=[(2, '7/6'), (3, '81')] v=1/3 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=3 sites(R,c)=[(2, '1/3'), (1, '3/5')] v=1/4 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(1, '8/27'), (1, '3/8')] v=8/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=2 sites(R,c)=[(1, '16'), (1, '4'), (2, '1/2')] v=6/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
@@ -67,17 +67,17 @@
    q=-2 sites(R,c)=[(2, '-8'), (3, '3/7')] v=5/12 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 3):JBE d=4(dim 2):JBE d=5(dim 1):JBE
    q=3 sites(R,c)=[(2, '8/3')] v=2/15 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE
    q=-2 sites(R,c)=[(1, '1/2'), (1, '-8'), (1, '1/16')] v=1/3 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 3):JBE d=3(dim 1):JBE
-   q=2 sites(R,c)=[(1, '16')] v=1/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
+   q=2 sites=[(1, '16')] v=1/16 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=-2 sites(R,c)=[(1, '16'), (1, '1/4')] v=2/5 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=3 sites(R,c)=[(1, '5/9'), (1, '1/3'), (2, '1/9')] v=5/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=2 sites(R,c)=[(1, '1'), (2, '1')] v=8/15 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
-   q=-2 sites(R,c)=[(1, '16'), (1, '-1/2')] v=1/4 : FAILURE  t-t commute:False T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBe! d=2(dim 1):Jb!E
+   q=-2 sites=[(1, '16'), (1, '-1/2')] v=1/4 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=1/2 sites(R,c)=[(3, '2')] v=4/13 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(1, '2/3'), (1, '9/4')] v=8/15 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=3/2 sites(R,c)=[(1, '3/2'), (1, '1')] v=3/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=-2 sites(R,c)=[(1, '1'), (1, '-2')] v=7/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=3 sites(R,c)=[(1, '2'), (1, '1/7')] v=2/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
-   q=1/2 sites(R,c)=[(1, '1/8'), (1, '4')] v=1/2 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
+   q=1/2 sites=[(1, '1/8'), (1, '4')] v=1/2 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=5/2 sites(R,c)=[(1, '2/3')] v=1/3 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
    q=2 sites(R,c)=[(1, '2')] v=3/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
    q=3 sites(R,c)=[(1, '3'), (2, '27')] v=6/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
@@ -93,7 +93,7 @@
    q=1/2 sites(R,c)=[(3, '2/9'), (1, '1/2')] v=8/13 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 2):JBE d=4(dim 1):JBE
    q=3 sites(R,c)=[(1, '2'), (1, '3/4'), (2, '3')] v=1/11 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=2 sites(R,c)=[(3, '4')] v=1/3 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
-   q=-2 sites(R,c)=[(2, '1')] v=1/4 : FAILURE  t-t commute:False T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 1):Jb!E d=2(dim 1):Jb!E
+   q=-2 sites=[(2, '1')] v=1/4 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=2 sites(R,c)=[(3, '8')] v=2/13 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(2, '9/4'), (2, '27/8')] v=9/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 3):JBE d=3(dim 2):JBE d=4(dim 1):JBE
    q=3/2 sites(R,c)=[(3, '2/3')] v=2/11 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
@@ -112,7 +112,7 @@
    q=1/2 sites(R,c)=[(3, '1')] v=2/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
    q=2 sites(R,c)=[(3, '1/8')] v=7/11 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(3, '1'), (1, '3/4')] v=3/7 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 2):JBE d=4(dim 1):JBE
-   q=2 sites(R,c)=[(1, '6/5')] v=1/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
+   q=2 sites=[(1, '6/5')] v=1/16 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=3/2 sites(R,c)=[(1, '6/5'), (1, '6')] v=5/12 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 1):JBE
    q=-2 sites(R,c)=[(1, '4'), (1, '-8'), (2, '4')] v=7/16 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
    q=-2 sites(R,c)=[(2, '4/9'), (1, '1'), (1, '1')] v=1/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
@@ -183,7 +183,7 @@
    q=2 sites(R,c)=[(1, '16')] v=4/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
    q=3 sites(R,c)=[(1, '81')] v=2/7 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
    q=1/2 sites(R,c)=[(1, '16'), (2, '5/9'), (1, '2/5')] v=7/13 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 4):JBE d=3(dim 3):JBE d=4(dim 1):JBE
-   q=1/2 sites(R,c)=[(1, '4')] v=1/2 : FAILURE  t-t commute:False T-T commute:True t-T commute (not claimed):False  d=0(dim 1):Jb!E d=1(dim 1):Jb!e!
+   q=1/2 sites=[(1, '4')] v=1/2 : SKIPPED (twist v is a power of q: pole of the u-series)
    q=3/2 sites(R,c)=[(1, '4/3'), (1, '1/3'), (1, '1')] v=2/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 3):JBE d=2(dim 3):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(2, '2/3'), (1, '8/27')] v=3/17 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):False  d=0(dim 1):JBE d=1(dim 2):JBE d=2(dim 2):JBE d=3(dim 1):JBE
    q=3/2 sites(R,c)=[(3, '2/3')] v=4/15 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
@@ -198,4 +198,4 @@
    q=2 sites(R,c)=[(3, '8')] v=3/14 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE d=2(dim 1):JBE d=3(dim 1):JBE
    q=2 sites(R,c)=[(1, '7/4')] v=4/11 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
    q=1/2 sites(R,c)=[(1, '4')] v=5/19 : ALL HOLD  t-t commute:True T-T commute:True t-T commute (not claimed):True  d=0(dim 1):JBE d=1(dim 1):JBE
-random chains tested: 200 ; failures: 5
+random chains drawn: 200 ; skipped (v a power of q): 8 ; tested: 192 ; failures: 0

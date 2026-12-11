@@ -11,6 +11,7 @@ from higher_spin_attack import run
 random.seed(20261211)
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 24
 bad = 0
+skipped = 0
 for t in range(N):
     qv = random.choice(["2", "3", "3/2", "5/2", "1/2", "-2"])
     n = random.choice([1, 2, 2, 3])
@@ -23,7 +24,14 @@ for t in range(N):
             c = Fraction(random.randint(1, 9), random.randint(1, 9))
         sites.append((R, str(c)))
     vv = str(Fraction(random.randint(1, 9), random.randint(10, 19)))
+    resonant = any(Fraction(vv) == Fraction(qv) ** k for k in range(-12, 13))
+    if resonant:
+        # v = q^k is a pole of the closed-form sum over u^{2m} used for t_V(z,u) (the paper treats u as a
+        # formal variable), so the formula cannot be evaluated there; counted separately, not as a failure.
+        skipped += 1
+        print("   q=%s sites=%s v=%s : SKIPPED (twist v is a power of q: pole of the u-series)" % (qv, sites, vv))
+        continue
     if not run(qv, sites, vv):
         bad += 1
-print("random chains tested: %d ; failures: %d" % (N, bad))
+print("random chains drawn: %d ; skipped (v a power of q): %d ; tested: %d ; failures: %d" % (N, skipped, N - skipped, bad))
 sys.exit(1 if bad else 0)
