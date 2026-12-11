@@ -234,9 +234,23 @@ twist v equal to a power of q, where the closed-form sum over u used by the scri
 The first run, before those draws were separated, is kept in `output_sweep_with_resonant_twists.txt`
 (5 spurious FAILURE lines, all with v a power of q).
 
+## The general Bethe equations (5.23) fail for non-simply-laced types (`bae_nonsimplylaced.py`)
+
+    python3 bae_nonsimplylaced.py       # sympy, ~10 s
+
+Independent re-derivation of another agent's claim (R23 on the site). From the paper's own
+`A_{i,a}`, substitution (5.20) and normalisation of `Q_i`, the residue condition between
+`M = Y_{i,a}` and `M A_{i,aq_i}^{-1}` has cross factor
+`q^{B_li}(w - y q^{-B_li})/(w - y q^{B_li})`, `B = DC` symmetric, where (5.23) prints
+`q^{C_li}`. The two agree in types A, D and whenever the neighbour `l` is short, and differ
+by a function of the roots whenever `l` is long (15 ordered pairs in B2, B3, C3, B4, C4, F4, G2).
+Exact witness in B2 (q = 2): calibrating the twist so the pole cancels at one neighbour root
+and moving that root, the printed equation leaves residue 32/11, the `q^{B_li}` form leaves 0.
+
 ## Bottom line
 
-The closest thing to a disproof is Theorem 5.11 as printed: its constant `a_i` in (5.22)
+The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
+B, C, F, G types (found by another agent, confirmed here independently). Next is Theorem 5.11 as printed: its constant `a_i` in (5.22)
 is wrong for every algebra except sl2 (`cartan_constant.py`), so the statement fails
 literally for sl3; with the index corrected it holds (`bae_sl3.py`). Every other
 theorem attacked here (4.11, 5.3, 5.9, 5.17, the Bethe equations) survived all tests.
