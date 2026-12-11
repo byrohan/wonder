@@ -9,3 +9,4 @@ requests==2.34.2
 opencv-python-headless==5.0.0.93
 
 shapely==2.2.0
+ppigrf==2.2.0

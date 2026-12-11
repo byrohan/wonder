@@ -72,3 +72,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 ## Archival search
 
 [Earlier reported positions and candidate ranking](HISTORY.md) compares named historical records against unnamed surveyed sites, with sensitivity tests and shuffled controls.
+
+[Testing true and magnetic readings of the 1917 *Vedamore* account](NAVIGATION.md) includes the field calculation, uncertainty experiments and competing evidence.
