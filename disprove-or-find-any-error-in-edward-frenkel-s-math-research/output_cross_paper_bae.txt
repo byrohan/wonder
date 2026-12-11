@@ -1,0 +1,33 @@
+type node | (1) BAE_B from QQ~ | (3) BAE_B = printed (5.23)_A up to constant | BAE_B = B_li form
+  A2   1   | True  | True  | True 
+  A2   2   | True  | True  | True 
+  A3   1   | True  | True  | True 
+  A3   2   | True  | True  | True 
+  A3   3   | True  | True  | True 
+  D4   1   | True  | True  | True 
+  D4   2   | True  | True  | True 
+  D4   3   | True  | True  | True 
+  D4   4   | True  | True  | True 
+  B2   1   | True  | True  | True 
+  B2   2   | True  | False | True 
+  B3   1   | True  | False | True 
+  B3   2   | True  | False | True 
+  B3   3   | True  | False | True 
+  C3   1   | True  | True  | True 
+  C3   2   | True  | False | True 
+  C3   3   | True  | True  | True 
+  B4   1   | True  | False | True 
+  B4   2   | True  | False | True 
+  B4   3   | True  | False | True 
+  B4   4   | True  | False | True 
+  C4   1   | True  | True  | True 
+  C4   2   | True  | True  | True 
+  C4   3   | True  | False | True 
+  C4   4   | True  | True  | True 
+  F4   1   | True  | False | True 
+  F4   2   | True  | False | True 
+  F4   3   | True  | False | True 
+  F4   4   | True  | True  | True 
+  G2   1   | True  | True  | True 
+  G2   2   | True  | False | True 
+paper B's BAE = B_li form everywhere, and differs from paper A's printed (5.23) exactly at nodes with a long neighbour: True

@@ -84,32 +84,33 @@ def analyse(name, nroots=2):
     return out
 
 
-ok = True
-print("type node | printed (5.23) = residue condition up to a constant | with q^{B_li} | neighbours l with B_li != C_li")
-for name in TYPES:
-    for (i, pr, co, lnb, rp) in analyse(name):
-        print("  %-3s  %d   | %-5s | %-5s | %s" % (name, i, pr, co, lnb))
-        ok = ok and co and (pr == (not lnb))
-        if name == "B2" and not pr:
-            print("       B2 node %d: residue condition / printed right side =" % i, rp)
+if __name__ == "__main__":
+    ok = True
+    print("type node | printed (5.23) = residue condition up to a constant | with q^{B_li} | neighbours l with B_li != C_li")
+    for name in TYPES:
+        for (i, pr, co, lnb, rp) in analyse(name):
+            print("  %-3s  %d   | %-5s | %-5s | %s" % (name, i, pr, co, lnb))
+            ok = ok and co and (pr == (not lnb))
+            if name == "B2" and not pr:
+                print("       B2 node %d: residue condition / printed right side =" % i, rp)
 
-# ---- exact witness, type B2, node i = 2 (short), neighbour l = 1 (long): C_12 = -1, B_12 = -2 ------------
-# one root w of Q_2, one root y of Q_1; eigenvalue terms of M = Y_{2,a}, M A_{2,aq}^{-1} with constants K_2 = g, K_1 = 1, F = 1:
-#   t(x) = g (w - x/q^2)/(w - x)  +  g^-1 (w - x q^2)/(w - x) * (y - x/q^2)/(y - x q^2)        (x = a z q, q_1 = q^2)
-x, g = sp.symbols("x g")
-Q0 = sp.Integer(2); w0 = sp.Integer(1)
-def residue(y0, g2):          # residue at x = w0, as a function of G = g^2
-    t = (w0 - x / Q0**2) + (1 / g2) * (w0 - x * Q0**2) * (y0 - x / Q0**2) / (y0 - x * Q0**2)
-    return sp.nsimplify(t.subs(x, w0))
-pr = lambda y0: Q0**-1 * (w0 - y0 * Q0) / (w0 - y0 / Q0)        # printed cross factor, C_12 = -1
-co = lambda y0: Q0**-2 * (w0 - y0 * Q0**2) / (w0 - y0 / Q0**2)  # corrected, B_12 = -2
-y1, y2 = sp.Integer(3), sp.Integer(5)
-G1 = sp.solve(residue(y1, g), g)[0]                               # twist data that cancels the pole when y = 3
-# both forms claim  G = const * factor(y); calibrate const at y1, predict G at y2, test the true residue there
-Gp = G1 * pr(y2) / pr(y1); Gc = G1 * co(y2) / co(y1)
-rp_, rc_ = residue(y2, Gp), residue(y2, Gc)
-print("B2 witness q=2, w=1: pole cancelled at y=3 with G =", G1)
-print("   move the neighbour root to y=5:  residue with G predicted by printed (5.23):", rp_, "; by the q^{B_li} form:", rc_)
-ok = ok and rp_ != 0 and rc_ == 0
-print("printed (5.23) fails exactly for long neighbours, and the q^{B_li} form always holds:", ok)
-sys.exit(0 if ok else 1)
+    # ---- exact witness, type B2, node i = 2 (short), neighbour l = 1 (long): C_12 = -1, B_12 = -2 ------------
+    # one root w of Q_2, one root y of Q_1; eigenvalue terms of M = Y_{2,a}, M A_{2,aq}^{-1} with constants K_2 = g, K_1 = 1, F = 1:
+    #   t(x) = g (w - x/q^2)/(w - x)  +  g^-1 (w - x q^2)/(w - x) * (y - x/q^2)/(y - x q^2)        (x = a z q, q_1 = q^2)
+    x, g = sp.symbols("x g")
+    Q0 = sp.Integer(2); w0 = sp.Integer(1)
+    def residue(y0, g2):          # residue at x = w0, as a function of G = g^2
+        t = (w0 - x / Q0**2) + (1 / g2) * (w0 - x * Q0**2) * (y0 - x / Q0**2) / (y0 - x * Q0**2)
+        return sp.nsimplify(t.subs(x, w0))
+    pr = lambda y0: Q0**-1 * (w0 - y0 * Q0) / (w0 - y0 / Q0)        # printed cross factor, C_12 = -1
+    co = lambda y0: Q0**-2 * (w0 - y0 * Q0**2) / (w0 - y0 / Q0**2)  # corrected, B_12 = -2
+    y1, y2 = sp.Integer(3), sp.Integer(5)
+    G1 = sp.solve(residue(y1, g), g)[0]                               # twist data that cancels the pole when y = 3
+    # both forms claim  G = const * factor(y); calibrate const at y1, predict G at y2, test the true residue there
+    Gp = G1 * pr(y2) / pr(y1); Gc = G1 * co(y2) / co(y1)
+    rp_, rc_ = residue(y2, Gp), residue(y2, Gc)
+    print("B2 witness q=2, w=1: pole cancelled at y=3 with G =", G1)
+    print("   move the neighbour root to y=5:  residue with G predicted by printed (5.23):", rp_, "; by the q^{B_li} form:", rc_)
+    ok = ok and rp_ != 0 and rc_ == 0
+    print("printed (5.23) fails exactly for long neighbours, and the q^{B_li} form always holds:", ok)
+    sys.exit(0 if ok else 1)

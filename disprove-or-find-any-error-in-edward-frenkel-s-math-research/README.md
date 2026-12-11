@@ -262,6 +262,19 @@ and 2+1 roots). Control: at the long node, where the print is right, the printed
 skipped because the root search did not converge.
 Limit: this is the Yangian (rational) degeneration, not the trigonometric model itself.
 
+## Two Frenkel-Hernandez papers against each other (`cross_paper_bae.py`)
+
+    python3 cross_paper_bae.py          # sympy, ~15 s
+
+Frenkel-Hernandez, arXiv:1606.05301v3, Section 5, derive the Bethe equations
+`v_i^-2 prod_j Q_j(w q^{B_ij})/Q_j(w q^{-B_ij}) = -1` (B symmetrised) from their QQ~-system and state that
+this "is equivalent to formula (5.8) of [FH]", noting only a missing overall minus sign. The script checks,
+for ten types: the 2016 equations do follow from the 2016 QQ~-system; they agree with the residue condition
+derived from the 2013 paper's own formulas; and they differ from the 2013 printed (5.23) by a function of
+the roots exactly at the nodes with a long neighbour. So the later paper has the correct coupling, and
+the claimed equivalence fails as printed for every non-simply-laced type.
+Not verified: that the journal's (5.8) is the arXiv's (5.23) character for character.
+
 ## Bottom line
 
 The strongest finding is that the general Bethe equations (5.23) are wrong as printed for
