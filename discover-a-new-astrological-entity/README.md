@@ -52,3 +52,16 @@ Check: `longrun.py` prints the drift line for the 13-gon. Independently, compute
 `analytic.py` uses no ephemeris file, only JPL's published mean longitude rates. For each pair and n ≤ 60 it predicts the figure drift as wrap(n·S·n_b)/(n·S) + precession. It reproduces the numerical results: Jupiter–Neptune {13/1} **+3.22** vs +3.19°/c (DE440), Jupiter–Uranus {6/1} −4.50 vs −4.48, Venus pentagram −28.74 vs −28.74. For Jupiter–Saturn it gives +15.7 vs +14.9. That gap is expected, because Jupiter and Saturn are near a 5:2 resonance (the "great inequality"), which mean motions ignore.
 
 **Correction.** The 13-gon is the slowest figure only among figures with **at most 13 vertices**. Allowing more vertices gives slower, but less figure-like, rings (`out/analytic.txt`): Uranus–Neptune {25/1} (4285 y, +1.43°/c), Saturn–Neptune {23/5} (825 y, +1.59), Jupiter–Pluto {20/1} (249 y, +2.13, but very irregular because Pluto's e = 0.25), Mars–Saturn {44/3} (88 y, +2.22), Saturn–Uranus {13/7} (589 y, +2.33). With at most 12 vertices the Jupiter–Uranus hexagon would win, but astrologers already call it a "grand sextile". Among figures with at most 13 vertices that also complete within a human lifetime or two (≤ 200 y), the Jupiter–Neptune 13-gon has both the slowest drift and the smallest return wobble.
+
+## How unusual is it? (look-elsewhere test, `chance.py`)
+
+The search scanned 36 pairs and many vertex counts, so a slow figure was bound to turn up somewhere. `chance.py` builds 20,000 synthetic solar systems from the real periods, each multiplied by an independent random factor of about ±5%, ±10% or ±20%. It applies exactly the same rule (2–13 vertices, period ≤ 200 y, rotation < 25% of spacing per return) and records the slowest figure.
+
+* Slowest drift. Real: 1.82°/century in a fixed frame (the Jupiter–Neptune 13-gon). A figure at least this slow appears in **37–40%** of synthetic systems.
+* Best closure (rotation per return ÷ vertex spacing). Real: 3.34%, from the Venus pentagram. A figure at least this closed appears in **68–73%** of synthetic systems.
+
+**So neither the 13-gon nor the Venus pentagram is a statistically remarkable coincidence.** Any nine-body system shows figures like these. The 13-gon is a well-defined new entity, not evidence of hidden order. Its rotation also defines a long period: the 13-gon turns one full vertex spacing (27.7°) in about **870 years** in the tropical zodiac (about 1550 y against the stars), after which it looks the same again (`out/jupiter_neptune_13gon.svg` draws three cycles).
+
+![13-gon](out/jupiter_neptune_13gon.svg)
+
+Possible prior art: Martineau's *A Little Book of Coincidence in the Solar System* draws "dance" patterns for all 36 planet pairs. Those pictures may show Jupiter–Neptune's 13-fold symmetry. We did not have the book to check.

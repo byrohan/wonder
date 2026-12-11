@@ -1,0 +1,9 @@
+real solar system: min drift 1.821 deg/century (fixed frame) from ('Jupiter', 'Neptune', 13, 1, 166.17630940197523)
+null s=0.05: 8070/20000 synthetic systems at least as slow -> p = 0.404
+null s=0.1: 8003/20000 synthetic systems at least as slow -> p = 0.400
+null s=0.2: 7393/20000 synthetic systems at least as slow -> p = 0.370
+
+real solar system: best closure 3.34% of spacing per return from ('Venus', 'Earth', 5, 3, 7.99)
+null s=0.05: 14598/20000 synthetic systems at least as closed -> p = 0.730
+null s=0.1: 14118/20000 synthetic systems at least as closed -> p = 0.706
+null s=0.2: 13609/20000 synthetic systems at least as closed -> p = 0.680
