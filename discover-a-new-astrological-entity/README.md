@@ -87,3 +87,22 @@ The 13-gon is a coincidence of periods (p ≈ 0.4 above). A stronger kind of ent
 * Against the stars (J2000 ecliptic) every conjunction falls inside a **53° arc**, centred at 52.3° (22° Taurus in J2000 terms), from −29.7° to +23.1°. The point librates slowly, from 22.9° in −7521 up to 74.9° around 400 CE and back to 33° by 6300. Its fastest motion between any two conjunctions is **0.99°/century** (rms 0.73). That is slower than the 13-gon's 1.79°/c against the stars, and it comes from resonance, not chance.
 * In the tropical zodiac it is carried by precession (+212° over the span). Recent conjunctions (heliocentric, of date): 412 CE 22.8° Taurus, 906 28.4° Taurus, 1399 3.4° Gemini, **1892 8.0° Gemini** (the familiar 1891–92 conjunction), 2385 12.2° Gemini, 2878 16.0° Gemini.
 * Prior art: the 492-year Neptune–Pluto cycle, and its recent conjunctions all falling in late Taurus/Gemini, are familiar to astrologers. Pluto's resonance is textbook dynamics. New here: measuring the point over 15,000 years and identifying it as the most stable conjunction point in the star-fixed zodiac, which makes it a natural "sidereal" entity. Caveat: Pluto's DE441 orbit is fitted to about a century of observations, so positions thousands of years away carry real uncertainty. The resonance and the libration are robust; individual degrees are not.
+
+## Resonance-held conjunction points of Neptune with Pluto and the Plutinos (`nbody.py`, own integrator)
+
+Horizons serves small bodies only after 1599, so `nbody.py` is a self-contained N-body integrator. Massive bodies are the Sun (carrying Mercury–Mars) and Jupiter, Saturn, Uranus and Neptune. Pluto and nine TNOs are test particles. Initial states at J2000 come from Horizons (one row per body). It uses a kick-drift-kick leapfrog with a 20-day step, run ±20,000 years, in about 7 s. Validation:
+* Against R8's DE441 Neptune–Pluto conjunctions (−7521…+7803, 32 events): **max difference 0.27°**.
+* Halving the step to 10 days moves conjunction points by less than 0.07°.
+
+The m-fold cluster measure folds the conjunction longitudes m times and asks whether they stay in a limited arc (J2000, star-fixed, 40,000 years). Output `out/nbody_summary.txt`:
+
+| body | resonance | conjunctions | held arc | fastest motion | verdict |
+|---|---|---|---|---|---|
+| **Huya** | 3:2 | 81 | **16.3° (48.5–64.8°)** | **0.31°/century** | held, tightest |
+| Ixion | 3:2 | 81 | 45° | 0.65°/c | held |
+| Orcus | 3:2 | 81 | 62° (opposite side to Pluto) | 0.92°/c | held |
+| Pluto | 3:2 | 81 | 63° (12–76°, libration period ≈19,800 y) | 1.00°/c | held |
+| Gonggong | 10:3 | 170 | 147° | – | loosely held |
+| Haumea, Makemake, Quaoar, Eris, Sedna | none with Neptune | – | 300°+ | – | sweep the zodiac |
+
+**Candidate entity: the Neptune–Huya conjunction point.** For at least 40,000 years every Neptune–Huya conjunction (about every 494 y) falls within a 16° arc of the star-fixed zodiac. It drifts at most 0.31°/century, roughly 6× slower than the Jupiter–Neptune 13-gon against the stars. Like the Neptune–Pluto point it is held by the 3:2 resonance, not by coincidence. In the tropical zodiac precession carries it: 1388 at 10°58′ Taurus, **1883 at 17°10′ Taurus**, 2377 at 23°48′ Taurus, 2872 at 0°54′ Gemini. Caveats: Huya's orbit comes from a few decades of observations, so its libration amplitude, and therefore the exact arc, carries fit uncertainty. The model has no Mercury–Mars as separate bodies and no relativity, which does not matter for these slow outer orbits.
