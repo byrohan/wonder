@@ -1,0 +1,15 @@
+(s, kappa) satisfying the Yang-Baxter equation: [(-1, 3)]
+L=1: transfer matrices commute: True
+   L=1 (m1,m2)=(0,1) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 8.2e-15)
+   L=1 (m1,m2)=(1,1) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 1.4e-14) ; short node: B_12 shift 3.6e-11 , printed C_12 shift 7.2e-01 ; long-node control: printed 3.6e-11 , wrong 4.2e-01
+   L=1 (m1,m2)=(1,2) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 3.4e-16) ; short node: B_12 shift 4.6e-13 , printed C_12 shift 7.6e-01 ; long-node control: printed 4.6e-13 , wrong 4.2e-01
+L=2: transfer matrices commute: True
+   L=2 (m1,m2)=(1,2) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 5.3e-15) ; short node: B_12 shift 4.2e-14 , printed C_12 shift 1.9e+00 ; long-node control: printed 5.8e-15 , wrong 1.5e+00
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+   L=2 (m1,m2)=(1,2): no fit found (skipped)
+   L=2 (m1,m2)=(1,2) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 1.1e-15) ; short node: B_12 shift 2.6e-15 , printed C_12 shift 3.4e-01 ; long-node control: printed 2.8e-16 , wrong 4.0e-01
+   L=2 (m1,m2)=(0,1) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 2.2e-15)
+   L=2 (m1,m2)=(1,1) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 2.3e-14) ; short node: B_12 shift 8.6e-16 , printed C_12 shift 7.2e-01 ; long-node control: printed 1.0e-15 , wrong 4.2e-01
+   L=2 (m1,m2)=(1,1): no fit found (skipped)
+   L=2 (m1,m2)=(0,1) eta=+0.50: ansatz = true eigenvalue at 12 unused points (err 2.7e-15)
+eigenvalues with roots of both kinds: 5 ; B_li form holds and printed C_li form fails on all of them: True

@@ -262,6 +262,11 @@ and 2+1 roots). Control: at the long node, where the print is right, the printed
 skipped because the root search did not converge.
 Limit: this is the Yangian (rational) degeneration, not the trigonometric model itself.
 
+`sp4_chain.py` repeats this on the sp(4) vertex model (auxiliary space = the 4-dimensional module of the
+short node; the R-matrix is selected by the Yang-Baxter test). 5 eigenvalues with roots of both kinds on
+1 and 2 sites: the `B_12` shift holds to 4e-11 or better, the printed `C_12` shift misses by 0.34 to 1.9,
+and the long-node control behaves as in the so(5) case. Three 2-site eigenvalues were skipped (no fit found).
+
 ## Two Frenkel-Hernandez papers against each other (`cross_paper_bae.py`)
 
     python3 cross_paper_bae.py          # sympy, ~15 s
