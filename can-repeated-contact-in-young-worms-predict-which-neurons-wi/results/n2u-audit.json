@@ -1,0 +1,26 @@
+{
+  "Cook_N2U": {
+    "eligible_neurons_on_roster": 162,
+    "eligible_rows": 7889,
+    "positive_one": 1174,
+    "positive_two": 518
+  },
+  "White_Durbin_N2U": {
+    "eligible_neurons_on_roster": 162,
+    "eligible_rows": 7889,
+    "positive_one": 601,
+    "positive_two": 248
+  },
+  "agreement_at_1": {
+    "both": 548,
+    "Cook_only": 626,
+    "White_only": 53,
+    "neither": 6662
+  },
+  "agreement_at_2": {
+    "both": 221,
+    "Cook_only": 297,
+    "White_only": 27,
+    "neither": 7344
+  }
+}
