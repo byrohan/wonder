@@ -76,3 +76,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Testing true and magnetic readings of the 1917 *Vedamore* account](NAVIGATION.md) includes the field calculation, uncertainty experiments and competing evidence.
 
 [Survey comparison for the *Vedamore* hypothesis](SEABED.md) checks alternative positions, survey tracks and how the apparent footprint changes with relief threshold.
+
+[Template recovery experiment](RECOVERY.md) measures how detection depends on terrain and signal strength in the five alternative search areas.
