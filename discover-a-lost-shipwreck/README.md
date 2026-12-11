@@ -88,3 +88,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Salvor comparison](SALVAGE.md) tests whether coordinate rounding explains the *Vedamore* discrepancy and compares 134 other survey histories.
 
 [Regional extension](REGIONAL.md) applies the original detector to 59 more surveys and reports the coverage and local controls.
+
+[Cross-year repeats](REPEATS.md) checks a 17-year repeat in two surveys and tests positional recurrence across the first 75 surveys.
