@@ -1,0 +1,8 @@
+Huya        1600-01-01: own   16.197  Horizons   16.184  diff +0.013 deg
+Huya        2500-01-01: own  210.899  Horizons  210.946  diff -0.047 deg
+2000 YW134  1600-01-01: own  162.208  Horizons  162.162  diff +0.045 deg
+2000 YW134  2500-01-01: own  181.718  Horizons  181.754  diff -0.037 deg
+Gonggong    1600-01-01: own    4.414  Horizons    4.423  diff -0.010 deg
+Gonggong    2500-01-01: own  308.247  Horizons  308.227  diff +0.021 deg
+Orcus       1600-01-01: own  243.259  Horizons  243.219  diff +0.040 deg
+Orcus       2500-01-01: own  148.563  Horizons  148.594  diff -0.031 deg

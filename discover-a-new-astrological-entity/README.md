@@ -147,3 +147,11 @@ JPL SBDB lists 134 TNOs with H < 5. Each gets one Horizons state at J2000 (reque
 | Gonggong | 7 | 24 | 15.0° | 29% | 10:3 |
 
 **(82075) 2000 YW134, a resonance-held pentagram-like figure.** Its conjunctions with Neptune fall on 5 fixed points of the star-fixed zodiac (J2000 centres 170.4°, 230.3°, 266.6°, 300.6°, 356.6°), each held within 7.2° for 40,000 y. They are visited in the order 300.6 → 230.3 → 356.6 → 266.6 → 170.4 → back, one every ~264 y, so the full figure takes 1319 y. Most recent: 1834 at 300.5°; next: 2131 at 230.3°. Clones (`huya_clones.py 82075 5`; SBDB σ(a) = 0.0014 AU): worst excursion 2.5–12.1° for |Δa| ≤ 0.01 AU (~7σ), 9–22° at ±0.03 AU (~21σ), and 5–18° for rotations up to ±2°. So it is held, though closer to the edge of its resonance than Huya.
+
+### Integrator validation on TNOs (`validate_tno.py`) and diagram (`plot_held.py`)
+
+Heliocentric longitudes from `nbody.py` against JPL Horizons small-body ephemerides at 1600-01-01 and 2500-01-01, the edges of Horizons' small-body window: Huya +0.013/−0.047°, 2000 YW134 +0.045/−0.037°, Gonggong −0.010/+0.021°, Orcus +0.040/−0.031° (`out/validate_tno.txt`).
+
+![held points](out/held_points.svg)
+
+Each dot is one Neptune conjunction over 40,000 years. The Huya point (red) stays in a narrow band. Pluto, Orcus and Ixion librate in ~20,000-year waves, with Orcus mirroring Pluto. Gonggong's points sit on seven horizontal bands. Eris, which is not resonant, scatters over the whole zodiac.
