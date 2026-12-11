@@ -1,0 +1,13 @@
+ED138 orbit: a=42.913 AU e=0.1414 i=24.46; 50 covariance clones; span 1526-2725
+21 pair figures beat the Venus pentagram (|drift| < 28.74 deg/c tropical, >=3 returns, >=300 y)
+ED138-Jupiter   n=23 period  284.6 y returns   4  drift   +2.37 deg/c tropical (+0.97 J2000, clone sd 0.002)  wobble 0.25 (clones max 0.25)
+ED138-Jupiter   n=22 period  272.3 y returns   4  drift   -3.38 deg/c tropical (-4.78 J2000, clone sd 0.002)  wobble 1.13 (clones max 1.13)
+ED138-Saturn    n= 9 period  296.8 y returns   4  drift   +7.12 deg/c tropical (+5.73 J2000, clone sd 0.002)  wobble 1.09 (clones max 1.09)
+ED138-Jupiter   n=24 period  297.0 y returns   4  drift   +7.61 deg/c tropical (+6.22 J2000, clone sd 0.002)  wobble 2.16 (clones max 2.16)
+ED138-Saturn    n= 8 period  263.8 y returns   4  drift   -8.07 deg/c tropical (-9.47 J2000, clone sd 0.002)  wobble 4.23 (clones max 4.23)
+ED138-Jupiter   n=21 period  259.9 y returns   4  drift   -9.68 deg/c tropical (-11.08 J2000, clone sd 0.002)  wobble 5.23 (clones max 5.24)
+ED138-Jupiter   n=25 period  309.4 y returns   3  drift  +12.42 deg/c tropical (+11.02 J2000, clone sd 0.002)  wobble 3.66 (clones max 3.66)
+ED138-Jupiter   n=26 period  321.8 y returns   3  drift  +16.86 deg/c tropical (+15.47 J2000, clone sd 0.002)  wobble 6.75 (clones max 6.76)
+ED138-Jupiter   n=20 period  247.5 y returns   4  drift  -16.54 deg/c tropical (-17.94 J2000, clone sd 0.002)  wobble 10.31 (clones max 10.32)
+ED138-Saturn    n=10 period  329.8 y returns   3  drift  +19.21 deg/c tropical (+17.82 J2000, clone sd 0.002)  wobble 7.73 (clones max 7.73)
+best figure vertices (J2000 lon, first n conjunctions): 7.6, 22.4, 39.1, 57.6, 77.5, 97.9, 118.1, 137.7, 157.0, 176.0, 195.0, 213.6, 231.3, 247.7, 262.6, 276.1, 288.5, 300.1, 311.2, 322.0, 333.1, 342.3, 354.4

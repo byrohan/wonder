@@ -1,0 +1,2 @@
+fraction of random outer bodies with a Jupiter figure drifting <= 0.97 deg/c (J2000): 0.322
+fraction beating the Venus pentagram (<= 28.74 deg/c): 1.000
