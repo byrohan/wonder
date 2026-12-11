@@ -125,3 +125,24 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def tno_states(keys=()):
+    """Barycentric J2000-ecliptic states at JD 2451545.0 for SBDB-numbered bodies,
+    cached in data/tno_states.json; any missing key is fetched from Horizons."""
+    import time
+    path = os.path.join(HERE, "data", "tno_states.json")
+    st = json.load(open(path)) if os.path.exists(path) else {}
+    for k in keys:
+        if k in st or k in MASSIVE or k in TEST:
+            continue
+        cmd = f"'{k};'" if k.isdigit() else f"'DES={k};'"
+        q = dict(format="text", COMMAND=cmd, OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'VECTORS'",
+                 CENTER="'500@0'", TLIST="'2451545.0'", VEC_TABLE="'2'", CSV_FORMAT="'YES'", OUT_UNITS="'AU-D'")
+        txt = urllib.request.urlopen("https://ssd.jpl.nasa.gov/api/horizons.api?" + urllib.parse.urlencode(q),
+                                     timeout=120, context=ctx()).read().decode()
+        p = [x.strip() for x in txt.split("$$SOE")[1].split("$$EOE")[0].strip().split(",")]
+        st[k] = [float(x) for x in p[2:8]]
+        json.dump(st, open(path, "w"))
+        time.sleep(0.5)
+    return st

@@ -17,9 +17,8 @@ BODY = sys.argv[1] if len(sys.argv) > 1 else "Huya"
 NV = int(sys.argv[2]) if len(sys.argv) > 2 else 1  # vertex count of the figure
 
 st = nbody.init_states()
-if BODY not in st:  # bodies from the TNO survey, keyed by SBDB designation (e.g. 82075)
-    import json, os
-    st.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "tno_states.json"))))
+if BODY not in st:  # SBDB-numbered body: Horizons J2000 state, cached
+    st.update(nbody.tno_states([BODY]))
 x0 = np.array(st[BODY][:3]); v0 = np.array(st[BODY][3:])
 xs = np.array(st["Sun"][:3]); vs = np.array(st["Sun"][3:])
 GM = nbody.K2 * nbody.MASSIVE["Sun"][1]

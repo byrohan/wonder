@@ -10,7 +10,7 @@ import nbody
 HERE = os.path.dirname(os.path.abspath(__file__))
 TP = {"Pluto": "Pluto", "38628": "Huya", "82075": "2000 YW134", "225088": "Gonggong", "90482": "Orcus", "28978": "Ixion"}
 NV = {"2000 YW134": 5, "Gonggong": 7}
-st = nbody.init_states(); st.update(json.load(open(os.path.join(HERE, "data", "tno_states.json"))))
+st = nbody.init_states(); st.update(nbody.tno_states([k for k in (sys.argv[2:] or TP) if k != "Pluto"]))
 
 
 def run(years):

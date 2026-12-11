@@ -17,9 +17,10 @@ BODIES = ["15875", "689790", "38628"]
 GM = {"sun": 1.0, "mercury": 1 / 6023600, "venus": 1 / 408523.7, "earth": 1 / 328900.56, "mars barycenter": 1 / 3098708.0,
       "jupiter barycenter": 1 / 1047.3486, "saturn barycenter": 1 / 3497.898, "uranus barycenter": 1 / 22902.98,
       "neptune barycenter": 1 / 19412.24, "pluto barycenter": 1 / 1.3605e8}
+BODIES = sys.argv[2:] or BODIES
 eph = load_file(os.path.join(HERE, "data", "de440.bsp"))
 t0 = load.timescale(builtin=True).tdb_jd(2451545.0)
-tno = json.load(open(os.path.join(HERE, "data", "tno_states.json")))
+tno = nbody.tno_states(BODIES)
 # Earth here = Earth-Moon barycentre carrying the Moon's mass
 EMB = 1 / 328900.56 + 1 / 27068700.4
 
