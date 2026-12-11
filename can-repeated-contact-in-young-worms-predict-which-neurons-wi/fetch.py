@@ -2,10 +2,14 @@
 import argparse
 import hashlib
 import json
+import os
 import shutil
+import ssl
 import time
 import urllib.request
 from pathlib import Path
+
+import certifi
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / "cache" / "source"
@@ -30,7 +34,8 @@ def fetch(local=None, manifest_name="source-sha256.json"):
             for attempt in range(3):
                 try:
                     request = urllib.request.Request(f"{RAW}/{name}", headers={"User-Agent": "wonder-contact-replication/1"})
-                    with urllib.request.urlopen(request, timeout=90) as response, tmp.open("wb") as stream:
+                    context = ssl.create_default_context(cafile=os.environ.get("SSL_CERT_FILE") or certifi.where())
+                    with urllib.request.urlopen(request, context=context, timeout=90) as response, tmp.open("wb") as stream:
                         shutil.copyfileobj(response, stream)
                     if sha256(tmp) != digest:
                         raise ValueError(f"Incomplete or unexpected file {name}")
