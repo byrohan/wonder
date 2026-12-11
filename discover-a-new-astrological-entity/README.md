@@ -129,3 +129,21 @@ So the tight arc is not a quirk of the nominal orbit.
 Robustness: SBDB σ(a) = 0.0021 AU (40-y arc, 574 obs). Clones with Δa = ±0.01, ±0.03 and ±0.10 AU and rotations of ±0.5° and ±2° have a worst-vertex excursion of 11.6–19.5° for |Δa| ≤ 0.03 AU and up to 39.9° at −0.10 AU (`out/gonggong_clones.txt`).
 
 So the resonance-held entities rank as follows. Single points: Neptune–Huya (16°), Neptune–Ixion (45°), Neptune–Orcus (62°), Neptune–Pluto (63°). Multi-point: Neptune–Gonggong 7-point fan (15° per point). The coincidental Jupiter–Neptune 13-gon rotates through every vertex spacing in ~870 years.
+
+## Survey of all 134 large TNOs (`tno_survey.py`)
+
+JPL SBDB lists 134 TNOs with H < 5. Each gets one Horizons state at J2000 (requests spaced 0.5 s apart) and is integrated as a test particle in the `nbody.py` model for ±20,000 y. The tno_figures measure gives the worst excursion of any interleaved vertex track as a fraction of the spacing 360/n. **28 of 134 have held points or figures** (< 50% of spacing); full table in `out/tno_survey.csv`. Top of the list:
+
+| body | vertices | returns per track | worst excursion (40 ky) | % of spacing | note |
+|---|---|---|---|---|---|
+| **Huya** | 1 | 81 | 16.3° | 4.5% | tightest single point (3:2) |
+| 2017 OF69 | 1 | 81 | 28.8° | 8.0% | 3:2 |
+| **(82075) 2000 YW134** | **5** | 30 | **7.2°** | 10.0% | 8:3, tightest well-sampled multi-point figure |
+| 2002 WC19 | 1 | 122 | 37.8° | 10.5% | 2:1 |
+| Achlys, Ixion | 1 | 80–81 | 43–45° | 12% | 3:2 |
+| Goibniu, 2004 UX10, 2010 VK201, 2015 AJ281 | 8–13 | 7–12 | 4–7° | 13–17% | too few returns per track to trust |
+| Orcus, Lempo, 2003 VS2 … | 1 | 81 | 61–81° | 17–22% | 3:2 |
+| Dziewanna | 5 | 34 | 18.9° | 26% | 7:2 |
+| Gonggong | 7 | 24 | 15.0° | 29% | 10:3 |
+
+**(82075) 2000 YW134, a resonance-held pentagram-like figure.** Its conjunctions with Neptune fall on 5 fixed points of the star-fixed zodiac (J2000 centres 170.4°, 230.3°, 266.6°, 300.6°, 356.6°), each held within 7.2° for 40,000 y. They are visited in the order 300.6 → 230.3 → 356.6 → 266.6 → 170.4 → back, one every ~264 y, so the full figure takes 1319 y. Most recent: 1834 at 300.5°; next: 2131 at 230.3°. Clones (`huya_clones.py 82075 5`; SBDB σ(a) = 0.0014 AU): worst excursion 2.5–12.1° for |Δa| ≤ 0.01 AU (~7σ), 9–22° at ±0.03 AU (~21σ), and 5–18° for rotations up to ±2°. So it is held, though closer to the edge of its resonance than Huya.
