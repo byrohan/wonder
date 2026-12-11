@@ -106,3 +106,18 @@ The m-fold cluster measure folds the conjunction longitudes m times and asks whe
 | Haumea, Makemake, Quaoar, Eris, Sedna | none with Neptune | – | 300°+ | – | sweep the zodiac |
 
 **Candidate entity: the Neptune–Huya conjunction point.** For at least 40,000 years every Neptune–Huya conjunction (about every 494 y) falls within a 16° arc of the star-fixed zodiac. It drifts at most 0.31°/century, roughly 6× slower than the Jupiter–Neptune 13-gon against the stars. Like the Neptune–Pluto point it is held by the 3:2 resonance, not by coincidence. In the tropical zodiac precession carries it: 1388 at 10°58′ Taurus, **1883 at 17°10′ Taurus**, 2377 at 23°48′ Taurus, 2872 at 0°54′ Gemini. Caveats: Huya's orbit comes from a few decades of observations, so its libration amplitude, and therefore the exact arc, carries fit uncertainty. The model has no Mercury–Mars as separate bodies and no relativity, which does not matter for these slow outer orbits.
+
+### Robustness of the Huya point to its orbit (`huya_clones.py`)
+
+SBDB gives σ(a) = 0.00027 AU for Huya (29-y arc, 927 observations). Clones far outside that still hold, all centred at 56–59° J2000:
+
+| clone | arc of conjunction points over 40,000 y |
+|---|---|
+| a − 0.10 AU (~370σ) | 37.9° |
+| a − 0.03 / −0.01 AU | 17.0° / 16.0° |
+| nominal | 16.3° |
+| a + 0.01 / +0.03 AU | 18.0° / 24.4° |
+| a + 0.10 AU | 48.1° |
+| longitude rotated −2°, −0.5°, +0.5°, +2° | 18.9°, 17.0°, 15.7°, 14.0° |
+
+So the tight arc is not a quirk of the nominal orbit.
