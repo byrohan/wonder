@@ -1,0 +1,39 @@
+# Discover a new astrological entity: the Jupiter–Neptune 13-gon
+
+**Entity.** Take the heliocentric conjunctions of Jupiter and Neptune (ecliptic and equinox of date, i.e. the tropical zodiac). Each one lands about 27.7° (just under one sign) ahead of the last, so 13 successive conjunctions (~166.2 years = 14 Jupiter orbits ≈ 1 Neptune orbit) close into a convex regular 13-gon, {13/1}, which then repeats point by point. The figure rotates only **+3.19° per century** in the tropical zodiac (+1.79°/century against the stars). Its returns wobble by only **0.07°** (s.d.).
+
+**Why it is a candidate.** We searched every pair among the eight planets and Pluto, conjunctions and oppositions, for star-polygon figures {n/k} with up to 60 vertices (`figures.py`, DE440s, 1850–2150). We kept the regular ones and measured them again over 1550–2650 with full DE440, heliocentric and geocentric (`longrun.py`). The 13-gon has the slowest drift of all of them, about 9× slower than the Venus pentagram and 4.7× slower than the Jupiter–Saturn great trigon:
+
+| figure | vertices / period | drift, tropical (°/century) | drift, sidereal | return wobble (s.d.) | status |
+|---|---|---|---|---|---|
+| Venus pentagram (Venus–Sun inferior conjunctions) | 5 / 8.0 y | −28.74 | −30.14 | 0.12° | named |
+| Jupiter–Saturn great trigon (helio / geo) | 3 / 59.6 y | +14.91 / +14.66 | +13.51 | 1.06° / 2.78° | named |
+| Jupiter–Uranus hexagon (helio / geo) | 6 / 82.9 y | −4.48 / −4.48 | −5.88 | 0.46° / 0.92° | astrologers have called it a "grand sextile" |
+| **Jupiter–Neptune 13-gon (helio / geo)** | **13 / 166.2 y** | **+3.19 / +3.19** | **+1.79** | **0.07° / 0.57°** | **no source describing it as a figure was found** |
+
+The drift is the same in the first and second halves of the 1100 years (3.22 and 3.16 °/c). Geocentric conjunctions (retrograde triples merged by circular mean) give the same drift. Current cycle (heliocentric, `out/Jupiter-Neptune_helio_vertices.csv`):
+
+| vertex | date | longitude |
+|---|---|---|
+| 8 | 1996-12-24 | 297.31° (27°19′ Capricorn) |
+| 9 | 2009-09-19 | 325.27° (25°16′ Aquarius) |
+| 10 | 2022-06-06 | 353.40° (23°24′ Pisces) |
+| 11 | 2035-02-18 | 21.73° (21°44′ Aries) |
+| 12 | 2047-11-08 | 50.17° (20°10′ Taurus) |
+| 0 | 2060-08-02 | 78.63° (18°38′ Gemini) |
+| … | every ~12.8 y | +27.7° each |
+| 8 | 2163-02-26 | 302.58° (+5.3° after one cycle) |
+
+**Novelty, honestly.** The ~13-year Jupiter–Neptune cycle and the fact that 13 conjunctions span ~166 years are noted in astrological writing (e.g. Rudhyar's article at khaldea.com). We found no source that treats the 13 points as a closed, slowly rotating zodiac figure or measures its drift. The Jupiter–Uranus hexagon, the runner-up, is already described as a "grand sextile". This is a computed geometric object. Nothing here supports any astrological effect.
+
+## Run
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install skyfield numpy
+./fetch_data.sh                 # public JPL DE440s + DE440 (~150 MB, not committed)
+.venv/bin/python conjunctions.py   # all pair conjunctions/oppositions 1850-2150 -> out/events.csv (~6 s)
+.venv/bin/python figures.py 40     # ranked star-polygon figures -> out/figures.csv
+.venv/bin/python longrun.py        # 1550-2650 helio+geo check of the top figures -> out/longrun.csv
+```
+
+Check: `longrun.py` prints the drift line for the 13-gon. Independently, compute Jupiter–Neptune conjunction longitudes with another ephemeris (JPL Horizons, Swiss Ephemeris) and check that vertex i and vertex i+13 differ by about +5.3°.

@@ -1,0 +1,4 @@
+.venv/
+data/
+out/events.csv
+out/figures.csv
