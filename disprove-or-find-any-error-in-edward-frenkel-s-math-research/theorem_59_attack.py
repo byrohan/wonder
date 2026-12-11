@@ -86,6 +86,16 @@ def run(qv, cs, vv):
             prop = sp.cancel(det.as_expr() * bae.LC() - bae.as_expr() * det.LC()) == 0
             ok = ok and prop
             msg = " ; roots of Q = solutions of Bethe equation (5.24): %s" % prop
+        if len(idx) == 1 and d >= 1:
+            # multi-magnon test on a one-dimensional weight space: the TQ numerator of Example 5.13(i),
+            #   prod_j (z - b_j/q) Q(z/q^2) + v^-1 q^{-n-2d} prod_j (z - b_j q) Q(z q^2),  must be divisible by Q(z)
+            wv = sp.symbols("w")
+            Qp = sum(B[k][0, 0] * wv**k for k in range(d + 1))
+            bs = [sp.Rational(c) / q for c in cs]
+            num = sp.prod([(wv - b / q) for b in bs]) * Qp.subs(wv, wv / q**2) + q**(-n - 2 * d) / v * sp.prod([(wv - b * q) for b in bs]) * Qp.subs(wv, wv * q**2)
+            rem = sp.rem(sp.Poly(sp.expand(num), wv), sp.Poly(sp.expand(Qp), wv)).as_expr()
+            ok = ok and rem == 0
+            msg += " ; %d-magnon TQ remainder is 0: %s" % (d, rem == 0)
         ok = ok and high and top
         print("   q=%s c=%s v=%s ht=%d dim=%d: polynomial of degree <= ht: %s ; degree exactly ht: %s%s" % (qv, cs, vv, d, len(idx), high, top, msg))
     return ok
