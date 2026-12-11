@@ -1,0 +1,2 @@
+689790 (2013 MR18): covariance epoch 2458113.5, 100 clones, +-20000 y
+nominal excursion 4.6 deg; clones median 4.5, 5-95% 3.9-5.1, max 5.3 deg

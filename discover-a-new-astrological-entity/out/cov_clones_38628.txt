@@ -1,0 +1,2 @@
+38628 Huya (2000 EB173): covariance epoch 2457771.5, 100 clones, +-20000 y
+nominal excursion 16.1 deg; clones median 16.1, 5-95% 16.1-16.1, max 16.2 deg

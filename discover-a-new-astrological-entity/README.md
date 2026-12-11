@@ -241,3 +241,15 @@ REBOUND WHFast for ±500,000 y (2,023 conjunctions each; `out/rebound_1Myr.txt`)
 ## Null result: Jupiter–Hilda conjunction points are not held (`survey_jupiter.py`)
 
 Would the same idea give a held point on a human time scale? Hilda asteroids are in a 3:2 resonance with Jupiter and conjoin it every ~23.7 y. We took 186 numbered Hildas (3.70 < a < 4.20 AU, H < 13, condition code ≤ 1; one SBDB query) and integrated them with REBOUND (5-day step, ±3,000 y). **None is held.** Their conjunction points travel 316–520° in 6,000 y. The resonance fixes the conjunction relative to the asteroid's perihelion, but Jupiter makes Hilda perihelia precess within a few thousand years, so the point sweeps the zodiac. For plutinos, perihelion precession takes millions of years, which is why the Neptune points stay put. This explains why the best entities are trans-Neptunian.
+
+### Real orbit uncertainty: covariance clones (`cov_clones.py`)
+
+For each body, 100 clones are drawn from JPL SBDB's full 6×6 covariance (e, q, tp, node, peri, i) at its covariance epoch. Planets at that epoch come from DE440, and the clones are integrated with REBOUND for ±20,000 y.
+
+| body | nominal | clones median | 5–95% | max |
+|---|---|---|---|---|
+| (15875) 1996 TP66 | 5.2° | 5.3° | 4.6–6.0° | 6.2° |
+| (689790) 2013 MR18 | 4.6° | 4.5° | 3.9–5.1° | 5.3° |
+| Huya | 16.1° | 16.1° | 16.1–16.1° | 16.2° |
+
+The held points are not artefacts of uncertain orbits. Each is a third independent initial condition (a covariance epoch from 2012–2018), and the results agree with the J2000-state and 2026-elements runs.

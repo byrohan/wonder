@@ -1,0 +1,2 @@
+15875 (1996 TP66): covariance epoch 2456282.5, 100 clones, +-20000 y
+nominal excursion 5.2 deg; clones median 5.3, 5-95% 4.6-6.0, max 6.2 deg
