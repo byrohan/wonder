@@ -90,3 +90,5 @@ The closely grouped offsets and weak returns justify checking bottom detection a
 [Regional extension](REGIONAL.md) applies the original detector to 59 more surveys and reports the coverage and local controls.
 
 [Cross-year repeats](REPEATS.md) checks a 17-year repeat in two surveys and tests positional recurrence across the first 75 surveys.
+
+[Ranking experiments](RANKING.md) test tree ensembles and two-sided relief profiles at a fixed budget of ten reviews per survey.
