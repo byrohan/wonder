@@ -44,3 +44,27 @@ The integrator uses linear interpolation on three axes, six-hour midpoint update
 The leading paired cases use 15 m currents plus a vector at 10° or 20° left of the downwind direction with magnitude 1.2% of the 10 m wind speed plus 0.10 m/s. [CSIRO Part II, section 2.3](https://www.atsb.gov.au/sites/default/files/2024-02/mh370_ocean_driftii_final.pdf) motivates these bracketing trials relative to drogued instruments. We simplify the sea state and leeway physics, and substitute other wind and current fields. Currents alone at each depth, simple 1.2% wind, changing current depth, no rotation and reducing the extra term provide sensitivity cases. In particular adding wind to surface currents could count wind effects twice.
 
 Check distances every six hours using spherical haversine geometry (radius 6,371.0088 km). The reference point 21.12°S 55.53°E approximates the island centre. It is not a beach coordinate. Score first entry and any recorded presence within 50, 100, 200 and 300 km. The main contrast is first entry into the 200 km circle on days 400–508. This is a broad diagnostic window chosen for the exercise, with tighter start dates at days 450 and 478. A 200 km circle also includes other waters and does not distinguish individual islands. Controls at ±5° and ±10° latitude and a 60°E crossing show broader westward transport.
+
+## How much information is there in the right year?
+
+[Score table](results/year_skill.csv) · [508-day attrition sensitivity](results/year_retention.csv) · [Individual forecast scores](results/year_forecasts.csv) · [Input hashes](results/year_inputs.csv)
+
+**The actual year helps predict real buoys over weeks and months. Its benefit after 508 days is much less certain.** The following check is deliberately separate from the flaperon scenarios. Buoys and debris drift differently.
+
+Download the 2012–2017 [NOAA AOML Global Drifter Program](https://erddap.aoml.noaa.gov/gdp/erddap/tabledap/drifter_6hour_qc.html) quality-controlled 6-hourly positions in the forcing box. For each March 8 at 00 UTC from 2012–16, start at each measured position in 22–44°S, 65–111°E with an observed endpoint in the outer box and no indicated change in drogue status through the horizon. Drop unknown 1970 loss dates. Instruments can repeat. Long-lived buoys remaining in-region are a selected sample. They can also inform the gridded products, so the check may be optimistic.
+
+Use 512 draws per observed start and forcing year. Compare the actual year with the average of the four other years at the same season and duration. The energy score is mean 3D Earth chord distance to the observed endpoint less half the mean pairwise distance between distinct draws. Lower is better. This evaluates a spread of possible endpoints. A score in km has a different meaning from point-estimate error. Use the same draws across years. Require at least 90% simulated endpoints available in **each** forcing year for the primary comparison. Average windows within ID, then equally across IDs. The ranges below are percentiles from 10,000 resamples of IDs. Shared flows and years limit their interpretation.
+
+For buoys that have lost their submerged anchors, the 15 m case with simple 1.2% downwind leeway gives the following results.
+
+| Days | Kept / eligible | IDs | Right year | Shifted years | Advantage, 2.5–97.5 percentiles (km) |
+|---:|---:|---:|---:|---:|---:|
+| 15 | 107 / 107 | 92 | 66.6 | 169.7 | 88 to 118 |
+| 60 | 90 / 94 | 75 | 210.3 | 335.0 | 94 to 158 |
+| 180 | 56 / 78 | 48 | 606.4 | 897.4 | 198 to 386 |
+| 365 | 11 / 45 | 11 | 994.6 | 1022.4 | −220 to 294 |
+| 508 | 0 / 26 | 0 | — | — | — |
+
+At 508 days none of these 26 observed windows passes the 90% rule for either wind-added buoy model. The surface-current-only case retains 13 IDs (987 vs 1,177 km, advantage range −14 to 407 km). Only two drogued windows are available. With 50% minimum survival, the 15 m wind case keeps 11 IDs with advantage range −84 to 363 km. Artificially freezing all lost particles in place gives a positive 78 to 644 km range over 23 IDs. This choice changes the question and illustrates sensitivity to handling of exits. It cannot establish drift skill at a specific island or resolve individual sonar blanks.
+
+After installing the dependencies above, run `python annual_skill.py --audit` for an offline recalculation or `python run_passage.py annual` to rebuild. Add `--packed` if the three forcing arrays and the wind latitude axis are already present.
