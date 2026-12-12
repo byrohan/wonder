@@ -66,3 +66,9 @@ If a mirror changes its response, compare input hashes and coordinate ranges bef
 [Simulation and translated controls](CLOUD.md) · [Fresh-draw verification](results/cloud_confirm.csv)
 
 At 50 km tolerance all eight variable-windage settings peak at the southeastern edge of a ±20 NM strip. Extending the strip changes the comparison with artificial photo positions. Run `python3 cloud_check.py` for an offline audit.
+
+## How many simulated objects were in the surface search area?
+
+[Recovered CSIRO Part IV paths and daily counts](SWATHS.md) · [Figure](results/swaths.png)
+
+For the report's example near 30.5°S, the four published clouds spend an average of 0.89 to 2.49 days inside reconstructed bands over five days, depending mainly on wind response. Run `python3 swath_check.py` for the offline table audit.
