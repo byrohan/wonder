@@ -1,0 +1,205 @@
+{
+ "burst_2014_ha01_minus_kaam_peak_s": 3883.2,
+ "events": [
+  {
+   "origin_utc": "2013-03-17 18:43:35",
+   "mag": "ML 4.6",
+   "lat": 2.4942,
+   "lon": 68.9253,
+   "km_from_fix": 60,
+   "bearing_from_ha01": 301.54,
+   "kaam_km": 504,
+   "kaam_T_peak_z": 23.4,
+   "ha01_minus_kaam_peak_s": 3875.5,
+   "geometric_s": 3884.0,
+   "measured_minus_geometric_s": -8.6,
+   "minus_2014_burst_s": -7.8
+  },
+  {
+   "origin_utc": "2013-11-17 02:55:12",
+   "mag": "ML 4.5",
+   "lat": 1.1266,
+   "lon": 67.3102,
+   "km_from_fix": 248,
+   "bearing_from_ha01": 299.01,
+   "kaam_km": 637,
+   "kaam_T_peak_z": 14.4,
+   "ha01_minus_kaam_peak_s": 3805.0,
+   "geometric_s": 3808.9,
+   "measured_minus_geometric_s": -3.9,
+   "minus_2014_burst_s": -78.2
+  },
+  {
+   "origin_utc": "2013-11-03 07:25:58",
+   "mag": "mb 4.5",
+   "lat": 2.8085,
+   "lon": 67.0014,
+   "km_from_fix": 268,
+   "bearing_from_ha01": 300.18,
+   "kaam_km": 714,
+   "kaam_T_peak_z": 20.0,
+   "ha01_minus_kaam_peak_s": 3851.7,
+   "geometric_s": 3860.9,
+   "measured_minus_geometric_s": -9.2,
+   "minus_2014_burst_s": -31.5
+  },
+  {
+   "origin_utc": "2014-03-07 07:40:39",
+   "mag": "mb 4.8",
+   "lat": 2.3131,
+   "lon": 66.8818,
+   "km_from_fix": 271,
+   "bearing_from_ha01": 299.66,
+   "kaam_km": 709,
+   "kaam_T_peak_z": 12.6,
+   "ha01_minus_kaam_peak_s": 3830.4,
+   "geometric_s": 3844.7,
+   "measured_minus_geometric_s": -14.3,
+   "minus_2014_burst_s": -52.9
+  },
+  {
+   "origin_utc": "2013-09-22 05:28:10",
+   "mag": "mb 4.8",
+   "lat": 2.1414,
+   "lon": 66.7588,
+   "km_from_fix": 284,
+   "bearing_from_ha01": 299.42,
+   "kaam_km": 718,
+   "kaam_T_peak_z": 12.5,
+   "ha01_minus_kaam_peak_s": 3838.8,
+   "geometric_s": 3836.6,
+   "measured_minus_geometric_s": 2.2,
+   "minus_2014_burst_s": -44.5
+  },
+  {
+   "origin_utc": "2013-04-01 06:31:48",
+   "mag": "mb 4.6",
+   "lat": 1.5544,
+   "lon": 66.8203,
+   "km_from_fix": 284,
+   "bearing_from_ha01": 298.97,
+   "kaam_km": 697,
+   "kaam_T_peak_z": 24.3,
+   "ha01_minus_kaam_peak_s": 3817.9,
+   "geometric_s": 3816.6,
+   "measured_minus_geometric_s": 1.3,
+   "minus_2014_burst_s": -65.3
+  },
+  {
+   "origin_utc": "2014-07-23 05:52:29",
+   "mag": "mb 4.7",
+   "km_from_fix": 305,
+   "kaam": "no data"
+  },
+  {
+   "origin_utc": "2014-07-23 16:18:06",
+   "mag": "ML 4.5",
+   "km_from_fix": 330,
+   "kaam": "no data"
+  },
+  {
+   "origin_utc": "2014-03-14 17:49:21",
+   "mag": "mb 4.9",
+   "lat": -0.0047,
+   "lon": 67.1804,
+   "km_from_fix": 333,
+   "bearing_from_ha01": 297.93,
+   "kaam_km": 650,
+   "kaam_T_peak_z": 27.2,
+   "ha01_minus_kaam_peak_s": 3733.7,
+   "geometric_s": 3749.0,
+   "measured_minus_geometric_s": -15.4,
+   "minus_2014_burst_s": -149.6
+  },
+  {
+   "origin_utc": "2013-11-08 09:51:02",
+   "mag": "mb 4.8",
+   "lat": -1.3166,
+   "lon": 67.6413,
+   "km_from_fix": 422,
+   "bearing_from_ha01": 297.16,
+   "kaam_km": 629,
+   "kaam_T_peak_z": 27.4,
+   "ha01_minus_kaam_peak_s": 3675.0,
+   "geometric_s": 3670.9,
+   "measured_minus_geometric_s": 4.1,
+   "minus_2014_burst_s": -208.2
+  }
+ ],
+ "clear_T_phases": 8,
+ "measured_minus_geometric_s": {
+  "median": -6.2,
+  "mad": 11.6,
+  "min": -15.4,
+  "max": 4.1
+ },
+ "within_15s_of_2014_burst": [
+  "2013-03-17 18:43:35"
+ ],
+ "position_from_kaam_and_ha01": {
+  "bearing_301.0_bias_corrected": {
+   "lat": 6.49,
+   "lon": 64.32,
+   "range_from_ha01_km": 6947,
+   "range_interval_km_for_one_mad": [
+    6405,
+    7399
+   ],
+   "km_from_official_fix": 736,
+   "km_from_2013_quake": 676
+  },
+  "bearing_301.6_as_published": {
+   "lat": 3.46,
+   "lon": 68.06,
+   "range_from_ha01_km": 6417,
+   "range_interval_km_for_one_mad": [
+    6126,
+    7399
+   ],
+   "km_from_official_fix": 204,
+   "km_from_2013_quake": 144
+  },
+  "kaam_from_ha01": {
+   "bearing": 303.46,
+   "km": 5800,
+   "largest_possible_delay_s": 3904.7
+  },
+  "bearing_wedge_from_ha01": {
+   "at_6013_km": {
+    "allowing_largest_residual": [
+     301.97,
+     304.95
+    ],
+    "at_median_residual": [
+     302.33,
+     304.59
+    ]
+   },
+   "at_6213_km": {
+    "allowing_largest_residual": [
+     301.45,
+     305.47
+    ],
+    "at_median_residual": [
+     301.92,
+     305.0
+    ]
+   },
+   "at_6413_km": {
+    "allowing_largest_residual": [
+     301.05,
+     305.87
+    ],
+    "at_median_residual": [
+     301.61,
+     305.3
+    ]
+   }
+  },
+  "published_ha01_bearing": {
+   "raw": 301.6,
+   "after_bias_correction": 301.0,
+   "one_sigma": 0.75
+  }
+ }
+}

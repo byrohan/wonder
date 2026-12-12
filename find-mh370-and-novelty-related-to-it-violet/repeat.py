@@ -8,6 +8,7 @@ Maldives station KAAM and HA01 must be the same for both, whatever the sound spe
 
     python repeat.py        # -> results/repeat.json, figs/repeat.png
     python repeat.py mnc    # the same test at Minicoy -> results/repeat_mnc.json
+    python repeat.py table  # the KAAM-to-HA01 delay for every nearby quake with HA01 picks -> results/repeat_table.json
 """
 import datetime as dt
 import json
@@ -219,6 +220,110 @@ def mnc():
     print(json.dumps(out, indent=1))
 
 
+RES_MAX = 4.1          # largest measured-minus-geometric residual on the reference quakes (set by table())
+
+
+def locate(target, bias, spread):
+    """Where on the HA01 bearing does the measured KAAM-to-HA01 delay put the 2014 source?
+
+    The delay is turned into a range difference with the speed and the peak-pick bias measured on the
+    reference quakes, then intersected with the bearing from HA01 (raw 301.6, and 301.0 after the
+    +0.59 deg bias of bulletin.py). Uses two receivers only: HA01 and the Maldives seismometer.
+    """
+    from geographiclib.geodesic import Geodesic
+    ha01 = (-34.8929, 114.1539)
+
+    def solve(bearing, delay):
+        best = None
+        for r in np.arange(5200.0, 7400.0, 1.0):
+            g = Geodesic.WGS84.Direct(ha01[0], ha01[1], bearing, r * 1000.0)
+            d = (r - seis.dist_km(g["lat2"], g["lon2"], *KAAM)) / 1.4853
+            if best is None or abs(d - delay) < best[0]:
+                best = (abs(d - delay), r, g["lat2"], g["lon2"])
+        return best[1:]
+
+    out = {}
+    for name, brg in (("bearing_301.0_bias_corrected", 301.0), ("bearing_301.6_as_published", 301.6)):
+        r, la, lo = solve(brg, target - bias)
+        lo_r = solve(brg, target - bias - spread)[0]
+        hi_r = solve(brg, target - bias + spread)[0]
+        out[name] = dict(lat=round(la, 2), lon=round(lo, 2), range_from_ha01_km=round(r),
+                         range_interval_km_for_one_mad=[round(min(lo_r, hi_r)), round(max(lo_r, hi_r))],
+                         km_from_official_fix=round(seis.dist_km(la, lo, *FIX)),
+                         km_from_2013_quake=round(seis.dist_km(la, lo, 2.4942, 68.9253)))
+
+    # KAAM lies almost on the path from the source to HA01, so the delay is close to its largest possible
+    # value (the KAAM-HA01 travel time) and says little about range. What it gives is a wedge of bearings
+    # behind KAAM as seen from HA01: the bearings at which the geometric delay is at least what was measured,
+    # allowing the whole residual range seen on the reference quakes.
+    gk = Geodesic.WGS84.Inverse(ha01[0], ha01[1], KAAM[0], KAAM[1])
+    out["kaam_from_ha01"] = dict(bearing=round(gk["azi1"] % 360, 2), km=round(gk["s12"] / 1000),
+                                 largest_possible_delay_s=round(gk["s12"] / 1000 / 1.4853, 1))
+    r_fix = seis.dist_km(*ha01, *FIX)
+
+    def wedge(r, need):
+        ok = []
+        for brg in np.arange(296.0, 309.0, 0.01):
+            g = Geodesic.WGS84.Direct(ha01[0], ha01[1], brg, r * 1000.0)
+            if (r - seis.dist_km(g["lat2"], g["lon2"], *KAAM)) / 1.4853 >= need:
+                ok.append(brg)
+        return [round(float(min(ok)), 2), round(float(max(ok)), 2)] if ok else None
+
+    lo_need, mid_need = target - RES_MAX, target - bias
+    out["bearing_wedge_from_ha01"] = {
+        f"at_{round(rr)}_km": dict(allowing_largest_residual=wedge(rr, lo_need), at_median_residual=wedge(rr, mid_need))
+        for rr in (r_fix - 200, r_fix, r_fix + 200)}
+    out["published_ha01_bearing"] = dict(raw=301.6, after_bias_correction=301.0, one_sigma=0.75)
+    return out
+
+
+def table():
+    """How specific is the KAAM-to-HA01 delay? The same measurement for every catalogued quake nearby with HA01 picks."""
+    evs = {r["origin"].isoformat()[:19]: r for r in bulletin.ridge_events(dt.date(2013, 3, 1), dt.date(2015, 3, 1))}
+    cal = json.loads((HERE / "results" / "bulletin.json").read_text())["events_with_ha01_T_picks"]
+    s14, z14 = zseries(dt.datetime(2014, 3, 7, 23, 30), dt.datetime(2014, 3, 8, 1, 30))
+    obs = t_phase(s14, z14, dt.datetime(2014, 3, 8, 0, 29, 30), dt.datetime(2014, 3, 8, 0, 31, 0))
+    target = (T_HA01_2014 - obs["peak"]).total_seconds()
+    rows = []
+    for c in cal:
+        r = evs.get(c["origin_utc"][:19])
+        if r is None:
+            continue
+        dfix = seis.dist_km(r["lat"], r["lon"], *FIX)
+        dk = seis.dist_km(r["lat"], r["lon"], *KAAM)
+        if dfix > 700:
+            continue
+        o = r["origin"]
+        try:
+            s, z = zseries(o - dt.timedelta(minutes=30), o + dt.timedelta(minutes=45))
+        except Exception as e:                       # no KAAM data that day
+            rows.append(dict(origin_utc=str(o)[:19], mag=c["mag"], km_from_fix=round(dfix), kaam="no data"))
+            continue
+        tp = t_phase(s, z, o + dt.timedelta(seconds=dk / 1.52 - 15), o + dt.timedelta(seconds=dk / 1.45 + 60))
+        tha, az, n = ha01_time(r["event"], o, r["lat"], r["lon"])
+        delay = (tha - tp["peak"]).total_seconds()
+        geo = (c["dist_km"] - dk) / 1.4853
+        rows.append(dict(origin_utc=str(o)[:19], mag=c["mag"], lat=r["lat"], lon=r["lon"], km_from_fix=round(dfix),
+                         bearing_from_ha01=c["geometric_bearing"], kaam_km=round(dk), kaam_T_peak_z=tp["z"],
+                         ha01_minus_kaam_peak_s=round(delay, 1), geometric_s=round(geo, 1),
+                         measured_minus_geometric_s=round(delay - geo, 1), minus_2014_burst_s=round(delay - target, 1)))
+    rows.sort(key=lambda x: x["km_from_fix"])
+    good = [x for x in rows if x.get("kaam_T_peak_z", 0) >= 6]
+    res = np.array([x["measured_minus_geometric_s"] for x in good])
+    out = dict(burst_2014_ha01_minus_kaam_peak_s=round(target, 1), events=rows,
+               clear_T_phases=len(good),
+               measured_minus_geometric_s=dict(median=round(float(np.median(res)), 1), mad=round(float(1.4826 * np.median(np.abs(res - np.median(res)))), 1),
+                                               min=round(float(res.min()), 1), max=round(float(res.max()), 1)),
+               within_15s_of_2014_burst=[x["origin_utc"] for x in good if abs(x["minus_2014_burst_s"]) <= 15])
+    global RES_MAX
+    RES_MAX = float(res.max())
+    out["position_from_kaam_and_ha01"] = locate(target, float(np.median(res)), float(1.4826 * np.median(np.abs(res - np.median(res)))))
+    (HERE / "results" / "repeat_table.json").write_text(json.dumps(out, indent=1))
+    for x in rows:
+        print(x)
+    print({k: v for k, v in out.items() if k != "events"})
+
+
 if __name__ == "__main__":
     import sys
-    mnc() if sys.argv[1:] == ["mnc"] else main()
+    {"mnc": mnc, "table": table}.get((sys.argv[1:] or [""])[0], main)()

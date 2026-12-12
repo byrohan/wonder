@@ -52,6 +52,7 @@ python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> 
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
 python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
+python repeat.py table            # the same delay for every nearby quake with HA01 picks -> results/repeat_table.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
 python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
 python imos.py mainshock          # size and timing check against the Mw 5.1 quake -> results/imos_mainshock.json
@@ -284,6 +285,23 @@ expected signal is 0.6 of Minicoy's median noise (z about 1.4). The three Minico
 bursts of 2f sit 460 s and 297 s before and 166 s after the predicted time and are
 several times too large. They are unrelated noise; Minicoy could not have heard this
 event and puts no constraint on its range.
+
+**2k. How specific is the timing match?** `python repeat.py table` repeats the
+measurement of 2h for every catalogued quake within 700 km of the fix that has HA01
+picks: eight have a clear T phase at KAAM (z of 12 to 27). Their HA01-minus-KAAM
+delays follow geometry to within -15 to +4 s (median -6 s) and range from 3,675 s to
+3,876 s. The 2014 burst's delay is 3,883 s. Only the 2013 quake 60 km from the fix
+comes within 15 s of it; the other seven are 31 to 208 s short. KAAM lies almost on
+the path to HA01 (5,800 km from it on bearing 303.5 deg), so the delay is near its
+largest possible value (3,905 s) and says little about range, but it confines the
+source to a wedge of bearings from HA01: 301.5 to 305.5 deg at the range of the
+official fix, allowing the largest residual seen. The published hydrophone bearing
+(301.6 +/- 0.75 deg) sits just inside that wedge; every other catalogued quake
+(297.2 to 300.2 deg) is outside it. The seismometer timing is therefore a second,
+independent measurement of direction, and it agrees with the hydrophone array.
+Caveats: the bias-corrected bearing of 2g (301.0 deg) is 0.45 deg outside the wedge
+at the fix range and inside it beyond 6,400 km; and this is still one burst whose
+chance odds are 2 % (11 % after trials).
 
 ## Result 3: what a real ocean impact and a real implosion look like here
 
