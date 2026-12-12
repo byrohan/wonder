@@ -5,6 +5,7 @@ import requests, time
 BASE='https://data.mendeley.com/public-files/datasets/nr4vt4h8gt/files/'
 FOLDER=Path("cache/lepas")
 FILEIDS={
+    'Feb25_animation.mp4': ('a5a21a93-1546-4bf2-86a8-267555afeb55','8fdfb02c9abbc26209ec0bf913f2b28e799536f2af0ef466cc49f849f2ce9589'),
     'Lepas supplemental Commons.docx': ('4a5032eb-4776-41a2-a2b4-5642c20b1157','b0f120ea056d93db861416e38737fc01c8f545b4b7dc7aa88db118ba91d17340'),
     'All_Drifters_Simulated_Trajectories_fromApr5.csv': ('758d2e02-e5b9-4287-8a20-ca6d01f4b2d0', '3fa54216924b292cf8b2a47ffb3c2ba09a5af2d58293baf83c35c3d8b116a8aa'),
     'All_Drifters_Simulated_Trajectories_fromFeb25.csv': ('b38d27f7-5f4e-4bd6-926f-20335f32d343', '0a51063fbd2eddc022b8393c8fe2eae7983ba690418a3fc1c1f7bba21d5821e1'),
