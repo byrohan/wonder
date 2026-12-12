@@ -49,6 +49,7 @@ python polar.py                   # three-component character of the burst -> re
 python aftershock.py              # matched filter for an aftershock -> results/aftershock.json
 python minicoy.py                 # second receiver (Minicoy) -> results/minicoy.json
 python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> results/bulletin.json
+python bulletin.py floor          # smallest catalogued events around the fix -> results/catalogue_floor.json
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
 python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
@@ -276,6 +277,12 @@ a timing check: the quake peaks at Perth Canyon 59 s before its HA01 pick, the 2
 signal 66 s before; the 7 s difference is what 1.9 deg more bearing predicts
 (3.8 s per degree), so the signal did not come from the Mw 5.1's own epicentre.
 
+**Why no catalogue lists it.** `python bulletin.py floor` asks the ISC Bulletin for
+every event of any size between 5 S and 10 N, 60 E and 76 E. From 6 to 10 March 2014
+it holds one: the Mw 5.1 quake. Over two years it holds 247, the smallest of
+magnitude 3.4, and only two below 3.5. A magnitude 2.3-3.1 event there is well under
+what any network locates, so its absence from the catalogues is expected.
+
 **2j. Minicoy settled.** The 2013 quake also calibrates Minicoy (`python repeat.py mnc`).
 Its T phase peaks there at 18:52:30 UTC (z = 11.4), 3,690.7 s before the HA01 pick,
 so a 2014 source at the same spot should peak at Minicoy at 00:33:19 UTC. Nothing is
@@ -359,6 +366,18 @@ format and measures 1 s levels in 5-15 and 15-60 Hz.
   01:01:28 is one of them and is not counted.
 * In all 110 minutes of Perth Canyon audio between 00:00 and 02:40 UTC the only
   5-15 Hz transient reaching z = 6 for 3 s is the 01:33:44 signal itself.
+* **How loud is "nothing"?** The Mw 5.1 quake of the day before is a yardstick on
+  the same logger (`python imos.py mainshock`): the z = 6 level of Perth Canyon 3376
+  during those hours is 19-38 dB below that quake's T phase, depending on the
+  recording. That is the sound of a ridge earthquake of roughly magnitude 2.6-3.8
+  (if T-phase energy follows moment) or 3.2-4.2 (if amplitude follows magnitude)
+  at 6,200 km; arc sources are 1,500-4,000 km away and gain another 2-6 dB. It is a
+  rough yardstick, and how much low-frequency sound an airliner impact puts into
+  the deep sound channel is not known (AF447, Result 3, suggests very little).
+* **These are all the public recorders there are.** The bucket's other sites were
+  not deployed that morning: Kangaroo Island starts on 2014-12-09, the Pilbara
+  logger has a gap from 2013-10-16 to 2014-08-11, and the Kimberley deployment after
+  Scott Reef 3250 starts on 2014-08-19.
 
 **The Portland burst in more detail** (`python imos.py portland`).
 It is a 6 s train of pulses, 14-16 dB above background from 3 to 15 Hz, 9 dB at
@@ -391,6 +410,22 @@ reached HA01 at 00:40:53-00:41:47 from 264-271 deg, far louder than at Portland.
 
 The land mask used to drop blocked paths is a 23-point outline of the Australian
 coast, good to about 50 km; absolute levels are not calibrated.
+
+## Where this leaves things
+
+Closed with public data: the island-seismometer search of the arc (null, and
+shown by AF447 to be uninformative); the 01:34:50 hydroacoustic signal (a small
+Carlsberg Ridge earthquake fits every public measurement of it); the Minicoy burst;
+the Portland burst.
+
+Still open, and not answerable from what is public: (1) Perth Canyon was between
+recordings from 00:40:10 to 00:44:36 UTC, exactly when sound from 29-35 S on the arc
+would have passed, and no other public recorder covers it. The CTBTO's HA01 array
+ran continuously; its raw data for 00:40:53-00:41:47 UTC from bearings 264-271 deg
+would test that segment directly, and Curtin's automatic detector reported nothing
+from that direction. (2) 16.0-17.75 S on the arc had no public recorder with a
+clear path at the right time. (3) None of this bounds a quiet event: the one
+calibration with a real airliner impact (AF447) was not detected at 1,500 km.
 
 ## Tried and dropped
 

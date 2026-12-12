@@ -41,6 +41,22 @@
   "signal_2014": 66.0,
   "note": "HA01: mean IDC pick 08:52:48.2 for the quake, 01:34:50 (Curtin) for the signal; Perth Canyon: 10 s peak and 01:33:44"
  },
+ "perth_canyon_3376_z6_threshold_vs_mw51": {
+  "recordings": 11,
+  "dB_below_mw51_T_phase": [
+   19.0,
+   38.0
+  ],
+  "equivalent_ridge_quake_magnitude_if_T_energy_scales_with_moment": [
+   2.6,
+   3.8
+  ],
+  "equivalent_if_T_amplitude_scales_with_magnitude": [
+   3.2,
+   4.2
+  ],
+  "note": "for a source 6,200 km away; an arc source 1,500-4,000 km away gains 2-6 dB from cylindrical spreading"
+ },
  "same_band_comparison": {
   "2-8Hz": {
    "kaam_ratio_dB": 37.3,

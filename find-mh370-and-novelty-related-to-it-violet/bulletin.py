@@ -12,6 +12,7 @@ H01W1-3: arrival time, measured back-azimuth and slowness.
    published 301.6 deg of the 01:34:50 signal against the direction of known sources.
 
     python bulletin.py      # ~20 requests to www.isc.ac.uk with pauses; writes results/bulletin.json
+    python bulletin.py floor   # two catalogue queries; writes results/catalogue_floor.json
 """
 import csv
 import datetime as dt
@@ -153,5 +154,32 @@ def main():
     print(json.dumps(out, indent=1))
 
 
+def floor():
+    """How small do catalogued events get around the fix, and was anything located there on 8 March 2014?"""
+    box = (-5, 10, 60, 76)
+
+    def cat(name, d0, d1):
+        p = dict(request="COMPREHENSIVE", out_format="CATCSV", searchshape="RECT", bot_lat=box[0], top_lat=box[1],
+                 left_lon=box[2], right_lon=box[3], start_year=d0.year, start_month=d0.month, start_day=d0.day,
+                 start_time="00:00:00", end_year=d1.year, end_month=d1.month, end_day=d1.day, end_time="00:00:00")
+        rows = []
+        for line in get(name, p).splitlines():
+            c = [x.strip() for x in line.split(",")]
+            if len(c) > 6 and c[0].isdigit():
+                rows.append(dict(date=c[3], time=c[4], lat=c[5], lon=c[6], magtype=c[10] if len(c) > 10 else "",
+                                 mag=c[11] if len(c) > 11 else ""))
+        return rows
+
+    near = cat("cat_nomag_20140306_20140310.txt", dt.datetime(2014, 3, 6), dt.datetime(2014, 3, 10))
+    two = cat("cat_nomag_2013_2014.txt", dt.datetime(2013, 3, 1), dt.datetime(2015, 3, 1))
+    mags = sorted(float(r["mag"]) for r in two if r["mag"])
+    out = dict(box_lat_lon=box, events_6_to_10_march_2014=near,
+               two_years=dict(events=len(two), with_magnitude=len(mags), smallest_five=mags[:5],
+                              below_4_0=sum(m < 4.0 for m in mags), below_3_5=sum(m < 3.5 for m in mags)))
+    (scan.RES / "catalogue_floor.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    floor() if sys.argv[1:] == ["floor"] else main()

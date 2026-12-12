@@ -510,6 +510,23 @@ def mainshock():
     out["hydrophone_minus_ha01_pick_s"] = dict(
         mw51=round((dt.datetime(2014, 3, 7, 8, 52, 48, 200000) - (start + dt.timedelta(seconds=k + 2 + 5))).total_seconds(), 1),
         signal_2014=66.0, note="HA01: mean IDC pick 08:52:48.2 for the quake, 01:34:50 (Curtin) for the signal; Perth Canyon: 10 s peak and 01:33:44")
+    # The Perth Canyon null on the arc, in the same currency: how far below the Mw 5.1 quake's T phase
+    # is the z = 6 detection level of logger 3376 during the hours the arc scan uses?
+    st76 = start_times("PC3376")
+    lev = []
+    for nm, t in sorted(st76.items(), key=lambda kv: kv[1]):
+        if T0 <= t <= T1 and (DATA / "PC3376" / nm).exists():
+            pp, ss = power("PC3376", nm)
+            lg = np.log10(ss)
+            mad = 1.4826 * np.median(np.abs(lg - np.median(lg)))
+            lev.append((10 ** (np.median(lg) + 6 * mad) - np.median(pp)) / 10 ** (-19.60))
+    if lev:
+        below = [10 * float(np.log10(ex1 / max(lev))), 10 * float(np.log10(ex1 / min(lev)))]
+        out["perth_canyon_3376_z6_threshold_vs_mw51"] = dict(
+            recordings=len(lev), dB_below_mw51_T_phase=[round(below[0], 1), round(below[1], 1)],
+            equivalent_ridge_quake_magnitude_if_T_energy_scales_with_moment=[round(5.1 - below[1] / 15, 1), round(5.1 - below[0] / 15, 1)],
+            equivalent_if_T_amplitude_scales_with_magnitude=[round(5.1 - below[1] / 20, 1), round(5.1 - below[0] / 20, 1)],
+            note="for a source 6,200 km away; an arc source 1,500-4,000 km away gains 2-6 dB from cylindrical spreading")
     out["same_band_comparison"] = same_band()
     (RES / "imos_mainshock.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))

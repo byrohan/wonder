@@ -1,0 +1,31 @@
+{
+ "box_lat_lon": [
+  -5,
+  10,
+  60,
+  76
+ ],
+ "events_6_to_10_march_2014": [
+  {
+   "date": "2014-03-07",
+   "time": "07:40:39.48",
+   "lat": "2.3131",
+   "lon": "66.8818",
+   "magtype": "mb",
+   "mag": "4.8"
+  }
+ ],
+ "two_years": {
+  "events": 247,
+  "with_magnitude": 246,
+  "smallest_five": [
+   3.4,
+   3.4,
+   3.5,
+   3.5,
+   3.5
+  ],
+  "below_4_0": 119,
+  "below_3_5": 2
+ }
+}
