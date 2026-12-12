@@ -49,7 +49,7 @@ The 40 shapes cover 822.55 km² on the main grid versus 822.36 km² using vector
 Use the environment in the [README](README.md). Allow ~14 GB temporary free space. The fetcher downloads a 5.74 GB public ZIP, checks each extracted TIFF against SHA-256 and removes the outer archive after validation. `clearance.py` also fetches a 203 MB bathymetry ZIP. No remote code is run.
 
 ```sh
-.venv/bin/python -m unittest -v
+.venv/bin/python -m unittest -v test_topology test_sonar test_inventory
 .venv/bin/python fetch_sonar.py
 .venv/bin/python inventory.py
 .venv/bin/python inventory.py --shift 0.5

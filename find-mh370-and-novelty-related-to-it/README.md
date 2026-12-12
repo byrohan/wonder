@@ -50,3 +50,7 @@ The script fetches only the needed GeoJSON at a pinned commit to ignored `data/`
 
 * [R3 verification](SONAR.md#independent-check-of-wonder-r3) uses the entire vector complement and checks the two largest disjoint radii.
 * `python3 check_doppler.py` tests R2 without other code or third-party packages. I measured the difference in slant-range rate between descent and level motion at the same horizontal velocity. At 38.8° elevation and 25° descent, treating 829 km/h as speed along the 3-D path yields −334.945831 Hz. Treating it as **ground speed**, as [Lyne 2024, Eq. 2](https://doi.org/10.1017/S0373463324000262) defines S, gives −369.571834 Hz. Either way, vertical motion contributes even when the azimuth difference is 90°, where Eq. 2's cosine forces zero. Across 9,216 cases the numerical range-rate check agreed with the vertical projection within 0.000001 Hz. This isolated geometry test says nothing about the complete frequency budget, cause, or aircraft control.
+
+## Satellite-object analysis
+
+[Scene-conditioned pair counts and sensitivity](SATELLITE.md) examine the dependence of ratings among the 70 objects of interest identified on 23 March. This analysis needs `drift-requirements.txt`. In a sonar-only environment use `python -m unittest test_topology test_sonar test_inventory` instead of full test discovery.
