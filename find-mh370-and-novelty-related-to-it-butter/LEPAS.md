@@ -32,3 +32,22 @@ Run with Python 3.13 and a C++17 compiler on macOS or Linux from this directory,
 ```
 
 Source credit for all derived thermal and trajectory statistics here is Gregory Herbert (2023), *Numerical modeling of MH370 flaperon drift based on barnacle geochemical data*, University of South Florida, V4, DOI 10.17632/nr4vt4h8gt.4, [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/), and Al-Qattan et al. (2023), AGU Advances. New analyses include re-indexing, distance measurements, interpolation comparisons, curve digitisation and re-scoring. No raw trajectory files or original figures are redistributed.
+
+## Do the January and April score files correspond to their named trajectories?
+
+**The strongest repeating patterns are cross-dated.** This gives a second way to diagnose the join, independent of temperature calibrations. It does not justify fixing it by swapping filenames.
+
+* For January there are 6,534 distinct starting coordinate pairs among 50,000. Every ID with a predecessor 6,534 rows earlier has exactly the same launch coordinates. In April that same rule holds at 5,650. February has 6,233 pairs with 99.69% agreement at that lag. Input timestamps run from each named 2015 date to July 29 in unbroken 12-hour steps.
+* Compute Pearson correlation between the ordered score table and itself at every ID separation of 1,000–20,000 using the overlapping records, median substitution for infinity in this test only. The January table's three largest correlations are at **16,950, 11,300 and 5,650**, all multiples of the April repeat. The April table peaks at **6,534, 13,068 and 19,602**, all multiples of the January repeat. The first corresponding peaks have r = 0.9125 and 0.9120. February gives no equivalent peak at its own repeat. [Computed repetitions](results/repeats.csv)
+* Independently recompute raw daily DTW with 00 UTC values, stretching the daily target uniformly over the given duration. Compare the resulting scores to all three tables by ID using finite pairs. This is a diagnostic, without assuming this preprocessing matches that used by the authors.
+
+| Trajectories | January scores | February scores | April scores |
+|---|---:|---:|---:|
+| January | −0.008 | −0.020 | **0.738** |
+| February | −0.006 | 0.009 | −0.005 |
+| April | **0.762** | 0.003 | −0.006 |
+
+* Subtract each launch position's mean among valid pairs. Cross-date correlations persist at 0.357 and 0.257. Rotate the table scores within each launch cell by one valid ID and they become −0.061 and −0.030. Yet the original cross-date median absolute differences in score are 18.45 and 5.65. This is evidence of related ordering, not a complete recovery. [All 63 comparisons](results/pairings.csv) include noon, mean, twice-daily, unrestricted and unequal-length comparisons. Unrestricted warping weakens the pattern. No same-date absolute correlation exceeds 0.014.
+* These are descriptive results for dependent simulations. They do not authenticate IDs or assign probabilities to trajectories. Repeated coordinates, common seeds, unarchived simulations, time resampling and table labels are all worth checking.
+
+Run `.venv/bin/python pairs.py` to fetch and process all three CSV sets (~5.49 GB total plus local caches). For the unequal-length sensitivity variant the band extends by the difference in array lengths on the longer side. It is a software test without a strict three-day physical interpretation.
