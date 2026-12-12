@@ -1,0 +1,37 @@
+# Start the southern archive lookup with 22NW
+
+**At 37.94154°S, 87.82790°E, ask for Fugro deep-tow lines 22NW, 21NW and 23NW across the 18A/19A junction and the adjacent outer strip.** Prioritise 22NW. Include Discovery and Equator, their line-keeping reports, source sidescan, multibeam nadir fill, alternative passes and records of survey gaps. The public data support an index into the archive. They do not establish that a particular vessel ran that line there, that acquisition failed, or that the aircraft lies nearby.
+
+![Feasible survey-line offsets around R4 south](results/line_lookup.png)
+
+## What is new
+
+The GA contact shapefile records *source paths* as well as target coordinates. Fourteen paths have unsuffixed numbered directions such as `15NW` and `23SE` as complete directory names. Two others carry special suffixes (`01NW_500mNW`, `11NWa_xtf`) and are excluded. I used the **eight ordinary NW** examples to reconstruct the number of the closest nominal line. No contact explicitly says 22NW. The test uses neither the block corners nor the orientation or appearance of the blank to fit the model.
+
+The [Fugro survey summary, section 3.4, PDF page 223](https://libraryonline.erau.edu/online-full-text/ntsb/miscellaneous-reports/Operational-Search-for-MH370-3-October-2017.pdf#page=223) describes 2,000 m spacing on 01–03 NW, then 1,800 m and mostly 1,700 m with some 1,600 m. It describes 150 m as an acceptable maximum excursion. This is a planning criterion. It can be exceeded. The records used for NW inference run from **13NW to 25NW**, so the early steps do not enter the interpolation.
+
+1. Use F. Lilani's pinned [reference arc](https://github.com/lilani-dk/mh370-open-search-map/blob/48f36b2c5c2eddaaa01373f3d654ecf1ca9f6874/layers/arc7.geojson) as a curvilinear coordinate. Measure perpendicular distance in an azimuthal equidistant projection about each contact, positive toward the northwest. Neither the aircraft altitude nor the true terminal arc is being inferred.
+2. Assume a common plan offset for each line number across blocks. Allow **every step independently** to lie between 1,600 and 1,800 m. For a contact whose recorded range is *r*, let its nominal line lie anywhere within *r* + 150 m of its measured offset. No need to choose port or starboard, or force range to be horizontal.
+3. Propagate each interval up and down the numbered lines, and intersect the resulting intervals. For a difference of *k* line numbers the offset change is 1,700*k* ± 100|*k*| m. A separate 40-variable linear program confirms all six limits for 21–23. The set is convex. Its lower and upper profiles satisfy the step bounds. A point must have 22 as its nearest number if it lies above the highest feasible 21/22 midpoint and below the lowest feasible 22/23 midpoint.
+4. [Primary NW result](results/line_sensitivity.csv), in km from the reference arc
+
+| Number | Minimum | Maximum |
+|---|---:|---:|
+| 21NW | 30.827 | 31.735 |
+| **22NW** | **32.427** | **33.335** |
+| 23NW | 34.115 | 34.935 |
+
+The unique-nearest interval is 32.535–33.271 km. The R4 point measures 32.897 km. The native blank has a mean offset of 33.099 km. Only **21,629 of 34,228** blank cell centres lie strictly inside the unique-nearest interval. Neighbouring numbers can be closer for the other cells. A line number does not describe how far its usable imagery extends. [All centre tests](results/line_centres.csv)
+
+## How this could fail
+
+* Leave one source out at a time, hide its number and give the model only its direction, offset and range. All eight true NW numbers remain possible, seven uniquely. FE0086 admits either 19 or 20. The six separate SE controls retain all six labels but only two uniquely. A stricter single-spacing model identifies eight of eight NW labels. These are internal checks on a small, selected contact catalogue. [Inputs](results/line_contacts.csv) · [Test cases](results/line_holdout.csv)
+* Every single NW omission and 27 of 28 pair omissions give only 22NW at the R4 point. **Removing both 17C contacts permits 21NW too.** The result relies on transfer between blocks. Restarted numbering, a local diversion or a changed survey plan could invalidate the assignment.
+* The R4 point still gives 22 with a 500 m allowance in place of 150 m, but only 1,070 native centres remain unambiguous and the mean falls outside. At 750 m all three numbers are possible at the point. Using 1,500–2,000 m steps or a slant-to-horizontal conversion separately retains 22 in the primary test.
+* No uncertainty bounds on the true tow path follow. The map compares the resulting envelopes with the released image. Its bright bands are visual context, without assuming their sensor origin. The 18A/19A label comes from [R28](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/GRID.md), separate from this number inference.
+
+## Reproduce
+
+Use the [README environment](README.md). Run `.venv/bin/python lines.py` for the number inference alone. This fetches only the public [GA contacts](https://www.arcgis.com/home/item.html?id=7b6fb4c4b44849cfaffcb4805513532e) and reference arc. For the figure and all native centre tests run `.venv/bin/python sea.py` and `.venv/bin/python band.py`. The isolated focal component is independently checked by `native.py`.
+
+Sonar data and contact records from Geoscience Australia, Governments of Australia, Malaysia and the People's Republic of China, 2018. Reference arc by F. Lilani, CC BY 4.0. Reprojected, resampled, masked and measured for this analysis.

@@ -43,3 +43,7 @@ The contact is 12.50 km inside the fitted 18A boundary and 23.56 km outside 17A.
 This qualifies [R29](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/GRID.md). Filtering deep-tow contacts by that field gives six Equator records in 18A, as reported. Spatial selection adds one Discovery record. Two AUV records in the polygon are separate. This supports retaining both vessels in the records search. FD0215 is **78.60 km** from the southern blank. Do not infer the vessel there from this point. HH0024 has a separate position versus label mismatch but no comparable block token in its acoustic filename.
 
 Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/home/item.html?id=7b6fb4c4b44849cfaffcb4805513532e) and [Cobalt's R28 chart vertices](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/results/a_block_corners.csv), read at pinned hashes. Both the DBF coordinate pair and the shapefile geometry agree to 5 cm in numeric value. They are redundant fields, not independent observations. The positions and labels in the table are derived from the public records, with the public source basename retained for lookup.
+
+## Which records cover the southern site?
+
+[The 22NW test](LINES.md) uses contact filenames to infer a planned survey line. Run `.venv/bin/python lines.py` for the small-data analysis and `.venv/bin/python band.py` after the sonar download for the figure.
