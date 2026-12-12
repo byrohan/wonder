@@ -66,3 +66,9 @@ The 12 highest-rated objects and a control matched to their four images have alm
 ## Réunion passage experiment
 
 [Five matched release years and validation methods](PASSAGE.md). This experiment compares near passages in the actual drift period and in four other periods. An approach to an island is only a proxy for transport. Operational search decisions need independent evidence.
+
+## Which later surveys overlap the blanks?
+
+[Two independent map registrations and a ship-track check](LATER.md) · [Equal-area sensitivity](results/ship_fit.png) · [2018 overlap test](results/ship_reference.png)
+
+Two fits to the same reported survey total share only 56% of either footprint. A distance cutoff misses most of the earlier public shading. The northern blank remains well outside the extracted shading across 90 chart settings. Actual later vehicle coverage is unresolved.

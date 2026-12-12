@@ -1,0 +1,4 @@
+gap,speed,metric,all_width_km,scheduled_width_km,intersect_km2,iou,exchanged_km2,north_all_km,north_scheduled_km
+2.5,5,sph,2.43408,4.80802,4233.66,0.38811,3337.34,40.42,38.04
+2.5,3,sph,3.41391,6.00843,4172.65,0.38039,3398.35,39.44,36.84
+2.5,7,sph,1.87114,3.97071,4528.76,0.42671,3042.24,40.98,38.88
