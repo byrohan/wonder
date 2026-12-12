@@ -59,3 +59,22 @@ From this directory, use the [README](README.md) environment and a C++17 compile
 ```
 
 Python 3.13 and Apple's C++ standard library were used. A fixed per-launch seed makes thread count immaterial. C++ normal draws can differ across standard libraries, and tiny rounding differences can change individual trajectories even with identical draws. Compare population statistics on another platform. Delete affected files under cache/fleet before rerunning with modified parameters.
+
+## Counterexample with the wrong years
+
+Repeat the transport experiments for three leeway angles with starts on 8 March 2012, 2013, 2014 and 2016, and finish 508 days later. Score all of them against the **same** dated shell temperatures, aligning dates by elapsed days from the end. The 2012–13 runs match the record **better than the actual calendar** in all three cases by both median error and the near-best tail. The 2013–14 and 2016–17 fifth percentiles are worse in each case. This is an empirical specificity check. It does not suggest alternative flight dates.
+
+I repeated the comparison with the strongest counterexample using new random draws, doubling the sample to 65,536 per half-degree band. See the fifth percentile of the raw 49-point RMS temperature error in °C below. Smaller values indicate better matches. This repeat addresses sampling variability only. The same ocean fields, proxies and post-hoc choice of the counterexample remain.
+
+| Leeway | 2014–15 initial | 2012–13 initial | 2014–15 repeat | 2012–13 repeat |
+|---|---:|---:|---:|---:|
+| 10° | 0.971 | 0.860 | 0.957 | 0.859 |
+| 15° | 1.007 | 0.818 | 0.991 | 0.827 |
+| 20° | 0.997 | 0.794 | 1.018 | 0.783 |
+
+For the repeat, **54 / 24,313** usable 2014–15 arrivals match within 0.7 °C RMS, compared with **493 / 27,923** in 2012–13. The models share launches so these counts are descriptive. See [initial rankings](results/other_ranking.csv), [counts](results/other_counts.csv), [cooling](results/other_cooling.csv), [individual minima](results/other_best.csv), [repeat](results/calendar_repeat.csv). In the initial sample the cutoff is the last of ceil(5% × n) selected observations. The repeat uses the linear quantile. Both analyses use the same definition for both calendars within a comparison. Run the following from the configured environment.
+
+```sh
+.venv/bin/python experiments.py years
+.venv/bin/python calendar_test.py
+```
