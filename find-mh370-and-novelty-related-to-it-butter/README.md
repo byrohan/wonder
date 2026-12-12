@@ -69,3 +69,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Nighttime satellite checks](NIGHT.md) tests whether a single bright spot can reliably locate a ship in the survey region.
 
 [Go Phoenix line Z2L6](PHOENIX.md) independently recovers the nearest named line to the northern blank from eight report charts.
+
+[Surface tracks through 12 December 2026](TRIPS.md) compares the three locations with eight trips and tests what can be excluded during gaps in the position record.
