@@ -656,8 +656,47 @@ def alt():
     print(json.dumps(out, indent=1))
 
 
+def alt_figure():
+    """Map of the 7th arc coloured by whether the Perth Canyon pair was recording when its sound would arrive."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import seis
+    d = json.loads((RES / "imos_alt.json").read_text())
+    case = next(v for k, v in d.items() if "00:21:06" in k)
+    lats, lons = seis.arc_points(-40, -12, 0.25)
+
+    def inside(la, ranges):
+        return any(a - 1e-6 <= la <= b + 1e-6 for a, b in ranges)
+
+    col = ["#1a9641" if inside(la, case["covered_lats"]) else "#d7191c" if inside(la, case["not_covered_lats"]) else "#bdbdbd" for la in lats]
+    fig, ax = plt.subplots(figsize=(7.5, 7))
+    ax.scatter(lons, lats, c=col, s=28, zorder=3)
+    for name, (la, lo) in SITES.items():
+        ax.plot(lo, la, marker="*", ms=13, mfc="none", mec="k", zorder=4)
+        ax.annotate(name, (lo, la), xytext=(-8, 0), textcoords="offset points", fontsize=8, ha="right", va="center")
+    for k in ("PC3315", "SR3250", "PO3275"):
+        v = LOGGERS[k]
+        ax.plot(v[4], v[3], marker="^", ms=9, color="#2b83ba", zorder=4)
+        ax.annotate({"PC3315": "Perth Canyon (2 loggers)", "SR3250": "Scott Reef", "PO3275": "Portland"}[k], (v[4], v[3]),
+                    xytext=(0, 8), textcoords="offset points", fontsize=8, ha="center")
+    ax.plot(114.1539, -34.8929, marker="s", ms=7, color="k")
+    ax.annotate("HA01 (not public)", (114.1539, -34.8929), xytext=(0, -13), textcoords="offset points", fontsize=8, ha="center")
+    for c, lab in (("#1a9641", "recorded for the whole arrival window: silent (z <= 3.6)"), ("#bdbdbd", "recorded for part of it"),
+                   ("#d7191c", "not recorded at all")):
+        ax.scatter([], [], c=c, s=28, label=lab)
+    ax.legend(loc="upper right", fontsize=8, title="7th arc as heard at Perth Canyon, impact 00:19:37-00:21:06 UTC", title_fontsize=8)
+    ax.set_xlabel("longitude E"), ax.set_ylabel("latitude")
+    ax.set_xlim(66, 145), ax.set_ylim(-42, -3)
+    ax.grid(alpha=0.3)
+    ax.set_title("Where the public hydrophones were listening on 8 March 2014", fontsize=10)
+    fig.tight_layout()
+    fig.savefig(HERE / "figs" / "imos_coverage.png", dpi=110)
+
+
 if __name__ == "__main__" and sys.argv[1:] == ["alt"]:
     alt()
+    alt_figure()
 
 if __name__ == "__main__" and sys.argv[1:] == ["sites"]:
     sites()

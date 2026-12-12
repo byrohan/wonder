@@ -406,6 +406,8 @@ Under every assumption the stretch around 33-35 S, which holds the Site 1 strip 
 the Z2L6 blank, is the part Perth Canyon did not hear, and 36.5-38.75 S is the part
 it always heard.
 
+![coverage](figs/imos_coverage.png)
+
 **The three flagged seabed sites** (`python imos.py sites`, impact 00:19:37-00:22:37 UTC):
 
 | site | Perth Canyon (3315 + 3376) | Scott Reef | Portland 3275 |
