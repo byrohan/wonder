@@ -51,6 +51,7 @@ python minicoy.py                 # second receiver (Minicoy) -> results/minicoy
 python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> results/bulletin.json
 python bulletin.py floor          # smallest catalogued events around the fix -> results/catalogue_floor.json
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
+python coast.py                   # south-west Australian seismometers during the hydrophone gap (~11 MB) -> results/coast.json
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
 python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
 python repeat.py table            # the same delay for every nearby quake with HA01 picks -> results/repeat_table.json
@@ -229,13 +230,15 @@ confirms nor kills 2e.
 
 **2g. HA01's own earthquake picks, read from a public bulletin.** HA01 waveforms are
 not public, but the IDC's T-phase picks at its three hydrophones (time, measured
-azimuth, slowness) are republished in the ISC Bulletin (`bulletin.py`). For the 46
-M >= 4.5 Carlsberg Ridge earthquakes nearest in time (2013-03 to 2015-02), 23 have
-HA01 picks. Measured azimuth minus true bearing: mean +0.59 deg, median +0.50, sd 0.58
-(range -0.53 to +1.74). Apparent speed 1.485 km/s (sd 0.012). The Mw 5.1 quake of
+azimuth, slowness) are republished in the ISC Bulletin (`bulletin.py`). The script
+asks for 51 M >= 4.5 Carlsberg Ridge earthquakes (2013-03 to 2015-02): the 40 nearest
+in time to 8 March 2014 plus every one within 700 km of the official fix. 27 have
+HA01 picks. Measured azimuth minus true bearing: median +0.50 deg; mean +0.35 and
+sd 1.22 with one bad pick of -5.1 deg (22 November 2014), mean +0.51 and sd 0.52
+without the two extremes. Apparent speed 1.485 km/s (sd 0.011). The Mw 5.1 quake of
 7 March arrived at 08:52:47-08:52:50 UTC from a measured 300.4 deg (true 299.66).
 If the published 301.6 deg of the 01:34:50 signal carries the same bias, its true
-bearing is about 301.0 deg (sd 0.95 with the scatter). The IDC lists no located event
+bearing is about 301.1 deg (sd 0.9 with the scatter). The IDC lists no located event
 with an HA01 arrival near 01:34:50 (nearest picks 20:55:51 on 7 March and 08:43:09 on
 8 March): whatever made the signal was never located teleseismically.
 
@@ -308,7 +311,7 @@ official fix, allowing the largest residual seen. The published hydrophone beari
 (301.6 +/- 0.75 deg) sits just inside that wedge; every other catalogued quake
 (297.2 to 300.2 deg) is outside it. The seismometer timing is therefore a second,
 independent measurement of direction, and it agrees with the hydrophone array.
-Caveats: the bias-corrected bearing of 2g (301.0 deg) is 0.45 deg outside the wedge
+Caveats: the bias-corrected bearing of 2g (301.1 deg) is 0.35 deg outside the wedge
 at the fix range and inside it beyond 6,400 km; and this is still one burst whose
 chance odds are 2 % (11 % after trials).
 
@@ -439,6 +442,18 @@ reached HA01 at 00:40:53-00:41:47 from 264-271 deg, far louder than at Portland.
 The land mask used to drop blocked paths is a 23-point outline of the Australian
 coast, good to about 50 km; absolute levels are not calibrated.
 
+## Reproducibility
+
+Every script was re-run from a fresh sparse clone. `imos.py`, `imos.py mainshock`,
+`repeat.py` and `repeat.py mnc` gave byte-identical result files. That check also
+caught a fault: up to commit 9497a27 `bulletin.py` asked for the 40 events nearest
+in time plus whatever was already in the local cache, so a fresh clone got 21 events
+with picks instead of 23, and `repeat.py table` lost the 2013 quake it depends on.
+The selection is now fixed by rule (40 nearest in time plus every event within
+700 km of the fix), the bearing correction uses the median, and the numbers in 2g
+and 2k are from that version. The 2013 quake's picks, the timing match and the
+bearing wedge did not change; the mean bias and its scatter did (one bad pick).
+
 ## Where this leaves things
 
 Closed with public data: the island-seismometer search of the arc (null, and
@@ -456,6 +471,18 @@ clear path at the right time. (3) None of this bounds a quiet event: the one
 calibration with a real airliner impact (AF447) was not detected at 1,500 km.
 
 ## Tried and dropped
+
+**Coastal seismometers to fill the Perth Canyon gap** (`python coast.py`). Eleven
+seismometers in south-west Australia (schools network S1, national network AU,
+IU.NWAO) recorded without gaps while the hydrophones were between recordings. The
+yardstick says they cannot stand in: the T phase of the Mw 5.1 quake, 41 dB above
+background on the Perth Canyon hydrophone, reaches z = 6 on none of them within a
+minute of its arrival (best: Rocky Gully z 4.3 and Ballidu z 4.1, 20 s after the
+hydrophone peak, 3-7 dB). In the gap itself (00:39-00:49 UTC on 8 March) ten of the
+eleven show nothing above z 4.7; the eleventh, a school in Perth at 08:40 local
+time, is cultural noise. So land stations are at least 35 dB less sensitive to ocean
+sound than the hydrophone and put no useful bound on 33-35 S.
+
 
 MH370 itself passed about 8 km from the Malaysian station MY.KUM (Kulim) at about
 17:50 UTC on 7 March, on the radar track towards Penang. Jet overflights show on

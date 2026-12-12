@@ -16,6 +16,18 @@
    "minus_2014_burst_s": -7.8
   },
   {
+   "origin_utc": "2014-12-01 22:47:27",
+   "mag": "mb 5.3",
+   "km_from_fix": 188,
+   "kaam": "no data"
+  },
+  {
+   "origin_utc": "2014-09-30 16:45:57",
+   "mag": "mb 5.4",
+   "km_from_fix": 191,
+   "kaam": "no data"
+  },
+  {
    "origin_utc": "2013-11-17 02:55:12",
    "mag": "ML 4.5",
    "lat": 1.1266,
@@ -86,6 +98,12 @@
    "minus_2014_burst_s": -65.3
   },
   {
+   "origin_utc": "2015-02-28 15:38:02",
+   "mag": "mb 4.8",
+   "km_from_fix": 288,
+   "kaam": "no data"
+  },
+  {
    "origin_utc": "2014-07-23 05:52:29",
    "mag": "mb 4.7",
    "km_from_fix": 305,
@@ -124,6 +142,12 @@
    "geometric_s": 3670.9,
    "measured_minus_geometric_s": 4.1,
    "minus_2014_burst_s": -208.2
+  },
+  {
+   "origin_utc": "2014-11-22 00:50:04",
+   "mag": "mb 4.5",
+   "km_from_fix": 697,
+   "kaam": "no data"
   }
  ],
  "clear_T_phases": 8,

@@ -1,6 +1,6 @@
 {
  "ridge_events_M4.3+_2013-03_to_2015-02": 205,
- "events_asked": 46,
+ "events_asked": 51,
  "events_with_ha01_T_picks": [
   {
    "origin_utc": "2014-03-07T07:40:39.480000",
@@ -318,6 +318,51 @@
    "n_hydrophones": 3
   },
   {
+   "origin_utc": "2014-09-30T16:45:57.600000",
+   "lat": 1.538,
+   "lon": 67.6888,
+   "mag": "mb 5.4",
+   "dist_km": 6296,
+   "geometric_bearing": 299.68,
+   "measured_azimuth": 300.2,
+   "measured_minus_geometric": 0.52,
+   "t_arrival_utc": "2014-09-30T17:56:33.787000",
+   "travel_time_s": 4236.2,
+   "apparent_speed_km_s": 1.4861,
+   "slowness_s_deg": 75.3,
+   "n_hydrophones": 3
+  },
+  {
+   "origin_utc": "2014-11-22T00:50:04.330000",
+   "lat": -4.0973,
+   "lon": 68.2124,
+   "mag": "mb 4.5",
+   "dist_km": 5827,
+   "geometric_bearing": 295.1,
+   "measured_azimuth": 290.0,
+   "measured_minus_geometric": -5.1,
+   "t_arrival_utc": "2014-11-22T01:55:35.150000",
+   "travel_time_s": 3930.8,
+   "apparent_speed_km_s": 1.4823,
+   "slowness_s_deg": null,
+   "n_hydrophones": 3
+  },
+  {
+   "origin_utc": "2014-12-01T22:47:27.360000",
+   "lat": 1.5609,
+   "lon": 67.7135,
+   "mag": "mb 5.3",
+   "dist_km": 6295,
+   "geometric_bearing": 299.72,
+   "measured_azimuth": 299.6,
+   "measured_minus_geometric": -0.12,
+   "t_arrival_utc": "2014-12-01T23:58:02.746000",
+   "travel_time_s": 4235.4,
+   "apparent_speed_km_s": 1.4864,
+   "slowness_s_deg": 75.3,
+   "n_hydrophones": 3
+  },
+  {
    "origin_utc": "2013-04-01T06:31:48.200000",
    "lat": 1.5544,
    "lon": 66.8203,
@@ -346,19 +391,37 @@
    "apparent_speed_km_s": 1.486,
    "slowness_s_deg": null,
    "n_hydrophones": 3
+  },
+  {
+   "origin_utc": "2015-02-28T15:38:02.470000",
+   "lat": 1.4314,
+   "lon": 66.8129,
+   "mag": "mb 4.8",
+   "dist_km": 6357,
+   "geometric_bearing": 298.86,
+   "measured_azimuth": 299.4,
+   "measured_minus_geometric": 0.54,
+   "t_arrival_utc": "2015-02-28T16:49:29.125000",
+   "travel_time_s": 4286.7,
+   "apparent_speed_km_s": 1.483,
+   "slowness_s_deg": 75.4,
+   "n_hydrophones": 3
   }
  ],
  "azimuth_bias": {
-  "n": 23,
-  "mean": 0.59,
+  "n": 27,
+  "mean": 0.35,
   "median": 0.5,
-  "sd": 0.58,
-  "min": -0.53,
-  "max": 1.74
+  "sd": 1.22,
+  "min": -5.1,
+  "max": 1.74,
+  "trimmed_mean_without_extremes": 0.51,
+  "trimmed_sd": 0.52,
+  "robust_sd_from_mad": 0.36
  },
  "apparent_speed": {
-  "mean": 1.4853,
-  "sd": 0.0116
+  "mean": 1.4852,
+  "sd": 0.0107
  },
  "mainshock_at_ha01": {
   "origin_utc": "2014-03-07T07:40:39.480000",
@@ -385,11 +448,11 @@
  "curtin_signal_after_bias_correction": {
   "published_bearing": 301.6,
   "published_sd": 0.75,
-  "bias_mean": 0.59,
-  "bias_sd": 0.58,
-  "corrected_bearing": 301.01,
+  "bias_median": 0.5,
+  "bias_trimmed_sd": 0.52,
+  "corrected_bearing": 301.1,
   "mainshock_geometric_bearing": 299.66,
-  "difference_deg": 1.35,
-  "difference_in_sd": 1.42
+  "difference_deg": 1.44,
+  "difference_in_sd": 1.58
  }
 }

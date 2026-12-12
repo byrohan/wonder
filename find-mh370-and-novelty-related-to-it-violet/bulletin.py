@@ -36,6 +36,7 @@ CACHE = seis.DATA / "isc"
 G = kaam.G
 SECTOR = (294.0, 308.0)      # geometric bearing from HA01: the Carlsberg Ridge either side of 301.6 deg
 MAX_EVENTS = 40              # be gentle with the server
+FIX = (2.11, 69.31)          # official least-squares fix of the 01:34:50 signal
 
 
 def get(name, params):
@@ -108,7 +109,10 @@ def main():
         brg, dist = g["azi1"] % 360, g["s12"] / 1000
         if not (SECTOR[0] <= brg <= SECTOR[1]) or dist < 5000 or float(r["mag"] or 0) < 4.5:
             continue
-        if n_asked >= MAX_EVENTS and not (CACHE / f"isf_{r['event']}.txt").exists():
+        # the 40 nearest in time, plus every event within 700 km of the official fix of the 01:34:50 signal
+        # (repeat.py table needs those). The choice must not depend on what happens to be cached.
+        near_fix = seis.dist_km(r["lat"], r["lon"], *FIX) <= 700
+        if n_asked >= MAX_EVENTS and not near_fix:
             continue
         n_asked += 1
         pk = event_picks(r)
@@ -131,6 +135,10 @@ def main():
     out["azimuth_bias"] = dict(n=int(len(d)), mean=round(float(d.mean()), 2), median=round(float(np.median(d)), 2),
                                sd=round(float(d.std(ddof=1)), 2) if len(d) > 1 else None,
                                min=round(float(d.min()), 2), max=round(float(d.max()), 2))
+    # one bad IDC azimuth (-5.1 deg, 2014-11-22) moves the mean; the median and the trimmed mean do not care
+    w = np.sort(d)[1:-1]
+    out["azimuth_bias"].update(trimmed_mean_without_extremes=round(float(w.mean()), 2), trimmed_sd=round(float(w.std(ddof=1)), 2),
+                               robust_sd_from_mad=round(float(1.4826 * np.median(np.abs(d - np.median(d)))), 2))
     out["apparent_speed"] = dict(mean=round(float(v.mean()), 4), sd=round(float(v.std(ddof=1)), 4) if len(v) > 1 else None)
     m = next(c for c in cal if c["origin_utc"].startswith("2014-03-07T07:40:39"))
     t_ha = seis.EPOCH + dt.timedelta(seconds=kaam.T_HA01)
@@ -145,11 +153,11 @@ def main():
         kaam_burst_observed_utc="2014-03-08T00:29:58 onset, 00:30:07 peak")
     b = out["azimuth_bias"]
     out["curtin_signal_after_bias_correction"] = dict(
-        published_bearing=301.6, published_sd=0.75, bias_mean=b["mean"], bias_sd=b["sd"],
-        corrected_bearing=round(301.6 - b["mean"], 2),
+        published_bearing=301.6, published_sd=0.75, bias_median=b["median"], bias_trimmed_sd=b["trimmed_sd"],
+        corrected_bearing=round(301.6 - b["median"], 2),
         mainshock_geometric_bearing=m["geometric_bearing"],
-        difference_deg=round(301.6 - b["mean"] - m["geometric_bearing"], 2),
-        difference_in_sd=round((301.6 - b["mean"] - m["geometric_bearing"]) / float(np.hypot(0.75, b["sd"] or 0.0)), 2))
+        difference_deg=round(301.6 - b["median"] - m["geometric_bearing"], 2),
+        difference_in_sd=round((301.6 - b["median"] - m["geometric_bearing"]) / float(np.hypot(0.75, b["trimmed_sd"])), 2))
     (scan.RES / "bulletin.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))
 

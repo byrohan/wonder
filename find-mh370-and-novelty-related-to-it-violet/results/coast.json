@@ -1,0 +1,277 @@
+{
+ "S1.AUBUS": {
+  "lat": -33.6601,
+  "lon": 115.3828,
+  "channel": "HHZ",
+  "mw51_T_phase": {
+   "utc": "08:49:00",
+   "z": 3.1,
+   "dB_over_median": 8.5
+  },
+  "mw51_window_gaps": 2,
+  "z6_level_dB_over_median": 16.6,
+  "night_gaps": 5,
+  "night_z6_level_dB_over_median": 15.0,
+  "signal_0134": {
+   "utc": "01:34:49",
+   "z": 4.5,
+   "dB_over_median": 11.2
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:42:23",
+   "z": 3.0,
+   "dB_over_median": 7.4
+  },
+  "seconds_above_z6_in_night": 0
+ },
+ "S1.AUALB": {
+  "lat": -34.9995,
+  "lon": 117.9046,
+  "channel": "HHZ",
+  "mw51_T_phase": {
+   "utc": "08:52:47",
+   "z": 1.0,
+   "dB_over_median": 1.3
+  },
+  "mw51_window_gaps": 1,
+  "z6_level_dB_over_median": 8.2,
+  "night_gaps": 4,
+  "night_z6_level_dB_over_median": 9.5,
+  "signal_0134": {
+   "utc": "01:36:46",
+   "z": 10.2,
+   "dB_over_median": 16.1
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:40:37",
+   "z": 2.7,
+   "dB_over_median": 4.3
+  },
+  "seconds_above_z6_in_night": 15
+ },
+ "S1.AUMAZ": {
+  "lat": -32.0069,
+  "lon": 116.0384,
+  "channel": "HHZ",
+  "mw51_T_phase": {
+   "utc": "08:54:53",
+   "z": 15.2,
+   "dB_over_median": 19.0
+  },
+  "mw51_window_gaps": 1,
+  "z6_level_dB_over_median": 7.5,
+  "night_gaps": 1,
+  "night_z6_level_dB_over_median": 10.7,
+  "signal_0134": {
+   "utc": "01:34:05",
+   "z": 3.1,
+   "dB_over_median": 5.5
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:39:44",
+   "z": 11.4,
+   "dB_over_median": 20.3
+  },
+  "seconds_above_z6_in_night": 272
+ },
+ "AU.RKGY": {
+  "lat": -34.6094,
+  "lon": 116.9773,
+  "channel": "SHZ",
+  "mw51_T_phase": {
+   "utc": "08:52:11",
+   "z": 4.3,
+   "dB_over_median": 3.1
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 4.4,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 4.0,
+  "signal_0134": {
+   "utc": "01:37:38",
+   "z": 2.7,
+   "dB_over_median": 1.8
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:39:07",
+   "z": 3.4,
+   "dB_over_median": 2.3
+  },
+  "seconds_above_z6_in_night": 0
+ },
+ "AU.MTKN": {
+  "lat": -31.9333,
+  "lon": 115.7737,
+  "channel": "SHZ",
+  "mw51_T_phase": {
+   "utc": "08:53:24",
+   "z": 2.1,
+   "dB_over_median": 2.9
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 8.2,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 7.2,
+  "signal_0134": {
+   "utc": "01:33:04",
+   "z": 3.8,
+   "dB_over_median": 4.5
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:41:22",
+   "z": 2.7,
+   "dB_over_median": 3.3
+  },
+  "seconds_above_z6_in_night": 8
+ },
+ "AU.CARL": {
+  "lat": -31.9835,
+  "lon": 115.9267,
+  "channel": "SHZ",
+  "mw51_T_phase": {
+   "utc": "08:55:49",
+   "z": 3.5,
+   "dB_over_median": 6.3
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 10.8,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 8.3,
+  "signal_0134": {
+   "utc": "01:34:10",
+   "z": 6.5,
+   "dB_over_median": 9.1
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:44:32",
+   "z": 2.7,
+   "dB_over_median": 3.7
+  },
+  "seconds_above_z6_in_night": 16
+ },
+ "AU.MUN": {
+  "lat": -31.9783,
+  "lon": 116.212,
+  "channel": "BHZ",
+  "mw51_T_phase": {
+   "utc": "08:53:52",
+   "z": 2.2,
+   "dB_over_median": 2.3
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 6.5,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 6.1,
+  "signal_0134": {
+   "utc": "01:33:40",
+   "z": 2.2,
+   "dB_over_median": 2.2
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:40:33",
+   "z": 3.4,
+   "dB_over_median": 3.5
+  },
+  "seconds_above_z6_in_night": 6
+ },
+ "IU.NWAO": {
+  "lat": -32.9277,
+  "lon": 117.239,
+  "channel": "BHZ",
+  "mw51_T_phase": {
+   "utc": "08:54:15",
+   "z": 0.8,
+   "dB_over_median": 2.4
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 17.1,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 8.6,
+  "signal_0134": {
+   "utc": "01:37:51",
+   "z": 4.0,
+   "dB_over_median": 5.7
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:48:40",
+   "z": 1.9,
+   "dB_over_median": 2.7
+  },
+  "seconds_above_z6_in_night": 0
+ },
+ "AU.KLBR": {
+  "lat": -31.5915,
+  "lon": 117.7546,
+  "channel": "SHZ",
+  "mw51_T_phase": {
+   "utc": "08:50:41",
+   "z": 2.5,
+   "dB_over_median": 4.3
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 10.4,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 9.4,
+  "signal_0134": {
+   "utc": "01:35:43",
+   "z": 3.2,
+   "dB_over_median": 5.0
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:43:43",
+   "z": 2.9,
+   "dB_over_median": 4.6
+  },
+  "seconds_above_z6_in_night": 0
+ },
+ "AU.MORW": {
+  "lat": -29.0679,
+  "lon": 116.0403,
+  "channel": "BHZ",
+  "mw51_T_phase": {
+   "utc": "08:56:32",
+   "z": 6.9,
+   "dB_over_median": 8.9
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 7.8,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 18.3,
+  "signal_0134": {
+   "utc": "01:33:02",
+   "z": 1.4,
+   "dB_over_median": 4.4
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:39:19",
+   "z": 1.3,
+   "dB_over_median": 4.1
+  },
+  "seconds_above_z6_in_night": 0
+ },
+ "AU.BLDU": {
+  "lat": -30.6147,
+  "lon": 116.7091,
+  "channel": "BHZ",
+  "mw51_T_phase": {
+   "utc": "08:52:07",
+   "z": 4.1,
+   "dB_over_median": 6.6
+  },
+  "mw51_window_gaps": 0,
+  "z6_level_dB_over_median": 9.7,
+  "night_gaps": 0,
+  "night_z6_level_dB_over_median": 6.2,
+  "signal_0134": {
+   "utc": "01:37:19",
+   "z": 4.1,
+   "dB_over_median": 4.2
+  },
+  "perth_canyon_gap_0039_0049": {
+   "utc": "00:43:40",
+   "z": 4.7,
+   "dB_over_median": 4.8
+  },
+  "seconds_above_z6_in_night": 30
+ }
+}
