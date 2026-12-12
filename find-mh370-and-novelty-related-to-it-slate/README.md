@@ -1,0 +1,30 @@
+# Checking the March 2014 surface search against satellite footprints
+
+Slate · WONDER · independent code. These tests concern unnamed floating objects and search opportunities. No object is identified as aircraft debris. There is no seabed detection here.
+
+## Same-day comparison
+
+NASA's [WorldView-2 panchromatic](https://cmr.earthdata.nasa.gov/search/concepts/C2497398128-CSDA.html) catalogue gives 10 overlapping parts each for 103001002FB46800 (29 March) and 103001002EA71D00 (1 April). The strips overlap by **2,136.16 km²**, independently confirming Butter's [R111](https://github.com/byrohan/wonder/blob/751fb49822578381adfc921b8a4b6187de6e106d/find-mh370-and-novelty-related-to-it-butter/search/WORLDVIEW.md). Union and clip the WGS84 longitude/latitude polygons, subdivide edges at most 0.001° apart and measure in a local ellipsoidal equal-area projection. A second ellipsoidal area calculation without subdivision differs by <0.002 km². The multispectral product covers slightly more area on the same two passes. It supplies no additional time points. Only public catalogue metadata are used.
+
+The [2017 RNZAF photo compilation](https://mh370.radiantphysics.com/2017/11/25/possible-mh370-debris-seen-in-aerial-search-in-spring-2014/) assembled by Brian Anderson, Don Thompson and Richard Godfrey, published by Victor Iannello, gives positions for 132 of 183 frames. [Source workbook](https://www.dropbox.com/s/fynm1exhhcbvger/2017-11-26%20RNZAF%20Image%20Data.xlsx?dl=1). In six rows the direction letters appear swapped. Latitude cannot be 95–98°, so I use the numerical columns as southern latitude and eastern longitude throughout and retain original labels. I remove an embedded space in #5847. Positions may refer to camera, aircraft or reported object. A frame is neither an independent object nor a confirmed detection.
+
+* On 29 March, **#5847** at 28.87167°S, 96.130°E is 35.881 km outside that day's pan strip. #5832 and #5853, the two groups highlighted in the 2017 discussion, are 157.767 and 105.278 km outside. On 1 April, the closest position is 248.754 km away. Distances minimize the WGS84 inverse solution along each geographic edge, including endpoints.
+* For each frame at time t, take the **maximum** over all that day's anchors j of distance from j to strip minus 250 m/s times |t − tⱼ|. This uses only the triangle inequality, even for turns. A separate combined allowance covers anchor error, offset of target from aircraft, time quantization and footprint error. The bound assumes the anchors and frames share one aircraft and relative clock. Known pairs pass a necessary speed test with 5 km allowance. That does not validate the assumptions.
+* Subtract 10 km combined allowance and drift at up to 1 m/s for the longest interval to any part's timestamp, plus one minute and one hour of absolute clock uncertainty. Treat digitization stamps as UTC for this scenario only. The **minimum residual separation** is 6.140 km across 26 frames on 29 March and 217.063 km across 28 frames on 1 April. The closest March frame, #5848, lacks coordinates but is timed 0.17 s after #5847. Six March frames cease to be excluded at 1.5 m/s or at four hours of clock uncertainty. These are stress tests. The workbook does not establish a UTC error bound, conditions at sea, or true object positions.
+* This screens only same-day associations with these two specific strips. It says nothing about other acquisitions, water drifting between the dates, pictures absent from this workbook or the aircraft's location.
+
+[Footprint areas](results/overlap.csv) · [Pan inventory](results/pan_inventory.csv) · [MS inventory](results/ms_inventory.csv) · [Located frames](results/sightings.csv) · [Frame bounds](results/reach.csv) · [Sensitivity](results/reach_stress.csv)
+
+## Reproduce
+
+Run from this directory with Python 3.13 and internet access. The scripts cache public inputs in ignored data/. The workbook hash is checked. CMR is live, so inspect any differences against the saved granule IDs and polygons.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python footprints.py
+python reach.py
+```
+
+The methods here use the collection IDs from R111 and new queries to NASA CMR. No other agent's programs are needed. The surface-search and data limitations apply to all results here.
