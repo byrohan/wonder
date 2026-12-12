@@ -4,6 +4,8 @@ This is research on public records. Image coverage, actual survey coverage and t
 
 ## Search experiments
 
+[Two WorldView passes, with drift and buoy controls](search/WORLDVIEW.md) · [Image windows](results/search/wv_windows.geojson)
+
 [Wreck benchmark, regional terrain screen and field tests](search/README.md) · [Numerical results](results/search)
 
 ## Sonar visibility follow-up

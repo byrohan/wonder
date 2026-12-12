@@ -1,0 +1,4 @@
+key,kind,name,median_clear_m,granules,lon,lat,area_hull_km2,max_clear_m
+Mar29,Conditional image lookup only,surface2,422.1168800,G3210144732-CSDA,95.8535774,-27.3891937,4.2031250,1343.5503002
+Apr01_glob,Conditional image lookup only,surface2,520.2753243,G3210150847-CSDA G3210151219-CSDA,96.2546899,-28.0694470,3.7968634,1766.7849972
+Apr01_g12,Conditional image lookup only,surface2,11044.1881640,G3210151079-CSDA G3210150847-CSDA,96.1484303,-28.1670620,3.9820406,13499.7043241
