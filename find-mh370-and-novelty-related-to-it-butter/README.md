@@ -63,3 +63,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [January 2017 mission timing and Site 1](STRIP.md) checks the 17.39 km² map strip and narrows the records to review.
 
 [Late launches](LATE.md) tests how sensitive the inferred location at the start of shell growth is to the age, ocean motion and recovery radius.
+
+[Testing with real buoys](BUOYS.md) measures how well two sources of temperature data locate known drifters.
