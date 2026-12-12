@@ -1,0 +1,50 @@
+from wake import *
+import matplotlib.pyplot as plt
+import matplotlib as mpl
+def chart():
+    a,g=test()
+    q=pd.read_csv('results/argo_region.csv')
+    r=q[q.WMO==1901795].copy()
+    t=(pd.to_datetime(r.time)-pd.Timestamp('2015-02-25'))/pd.Timedelta(days=1)
+    o=ocean(2015)
+    r['oisst_date']=o((np.floor(t),r.lat,r.lon))
+    r['oisst_interp']=o((t-.5,r.lat,r.lon))
+    print(r.round(3).to_string(index=False))
+    export('argo_revisit',r.round(4).to_dict('records'))
+    plt.rcParams.update({'font.size':10,'text.color':'#142f43','axes.spines.right':False,'axes.spines.top':False})
+    fig=plt.figure(figsize=(12.8,6.8),facecolor='#fafffe')
+    fig.text(.05,.921,'A one-day cold patch near Glenda',fontsize=21,weight='bold')
+    fig.text(.05,.866,'NOAA OISST attributes 1.17°C of a 1.22°C fall along the red Movie S1 path to local change. Magnitude varies by product.',fontsize=12)
+    ax=fig.add_axes([.07,.19,.394,.595])
+    lon,lat=np.meshgrid(X,Y)
+    dt=o((3,lat,lon))-o((2,lat,lon))
+    ref=ax.pcolormesh(lon,lat,dt,cmap='RdBu_r',vmin=-1.6,vmax=1.6,shading='nearest')
+    ax.set(xlim=(62.5,71.5),ylim=(-30.5,-23.5),xlabel='Longitude (°E)',ylabel='Latitude (°)')
+    ax.set_aspect(1/np.cos(np.deg2rad(27)))
+    ax.plot(g.LON,g.LAT,'--',color='#152f46',lw=2)
+    st=g[g.day==3].iloc[0]
+    ax.scatter(st.LON,st.LAT,marker='x',s=95,color='#152f46',lw=3,zorder=5)
+    ax.plot(a.lon,a.lat,'-',lw=4,color='white'); ax.plot(a.lon,a.lat,'o-',ms=3,color='#a62418',lw=1.6)
+    ax.scatter(a.lon.iloc[3],a.lat.iloc[3],s=70,c='white',edgecolors='#a62418',lw=2,zorder=5)
+    ax.scatter(r.lon,r.lat,marker='^',s=47,edgecolors='white',c='#001c32',zorder=6)
+    for x,y,label in [(65,-25,'Glenda'),(63,-27.5,'Simulation'),(67.4,-25.7,'28 Feb, 00 UTC'),(68.0,-27.4,'Argo 1901795')]:
+        ax.text(x,y,label,fontsize=9,weight='bold',bbox=dict(boxstyle='round,pad=.18',fc='white',alpha=.84,ec='none'))
+    ax.set_title('27 to 28 February 2015',loc='left',pad=8,weight='bold')
+    cax=fig.add_axes([.098,.106,.342,.021])
+    plt.colorbar(ref,cax=cax,orientation='horizontal',label='NOAA OISST daily difference (°C)')
+    for k,box in enumerate([[.55,.545,.396,.233],[.55,.187,.396,.226]]):
+        ax=fig.add_axes(box)
+        for i,s in enumerate([2012,2013,2014,2016,2017,2015]):
+            w=pd.read_csv('results/wake_changes.csv')
+            w=w[w.year==s]
+            values=w.local if k==0 else w.change.cumsum()
+            ax.plot(w.day,values,'o-',markersize=3,color='#b0c1c3' if s!=2015 else '#a62418',lw=1.3 if s!=2015 else 2.2)
+        ax.grid(axis='y',alpha=.3)
+        ax.set_title(['Local change each day (°C)','Total change along the path (°C)'][k],loc='left',weight='bold',pad=6)
+        ax.set(xlim=(.8,15.2),xticks=[1,3,5,7,9,11,13,15])
+        if k==1:ax.set_xlabel('Days since 25 February')
+    fig.text(.55,.088,'Red shows 2015. Grey shows the same positions and elapsed days',fontsize=10)
+    fig.text(.55,.06,'in 2012, 2013, 2014, 2016 and 2017.',fontsize=10)
+    fig.text(.05,.007,'The path is simulated. Argo observations do not sample the day of the drop. Inputs include NOAA PSL, IBTrACS, Argo GDAC and Herbert V4.',fontsize=9)
+    fig.savefig('results/wake.png',dpi=155)
+if __name__=='__main__':chart()

@@ -57,3 +57,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Forward drift and shell comparison](FLEET.md) runs 11 movement cases from the reference arc to July 2015, including separate numerical tests.
 
 [Blind prediction test](HOLDOUT.md) separates the information about the shell’s growth location from the information about the launch sector.
+
+[Glenda and the red trajectory](WAKE.md) checks a one-day cooling event with two ocean analyses and nearby instruments.
