@@ -60,3 +60,9 @@ If a mirror changes its response, compare input hashes and coordinate ranges bef
 [Registration, chart tests and source files](BAND.md). Restricting R162 to a band on the actual March 29 chart removes the two strongest artificial fits, while still admitting 11 better pairs at depth. Run `python3 band_check.py` for an offline check.
 
 ![Search-band test](results/band.png)
+
+## What changes if objects disperse?
+
+[Simulation and translated controls](CLOUD.md) · [Fresh-draw verification](results/cloud_confirm.csv)
+
+At 50 km tolerance all eight variable-windage settings peak at the southeastern edge of a ±20 NM strip. Extending the strip changes the comparison with artificial photo positions. Run `python3 cloud_check.py` for an offline audit.
