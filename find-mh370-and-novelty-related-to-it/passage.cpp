@@ -49,7 +49,7 @@ struct Fields{
     const int16_t *current;
     const float *wind;
     const double *lat;
-    double frac, extra,cs,sn,offset;
+    double frac, extra,cs,sn,offset,along,left;
     int days;
     int velocity(Vec p,double t,Vec &v) const {
         double x=(p.x-40.125)*4, y=(p.y+53.875)*4;
@@ -63,7 +63,7 @@ struct Fields{
         Vec b=bilinear<int16_t,nx>(base+2*nx*ny,x,y,ok);
         if(!ok) return 2;
         v=lerp(a,b,f-k)*.001;
-        if(frac==0 && extra==0) return 0;
+        if(frac==0 && extra==0 && along==0 && left==0) return 0;
         int j=std::upper_bound(lat,lat+wy,p.y)-lat-1;
         double sx=(p.x-15)/1.875;
         if (!(j>=0 && j<wy-1 && sx>=0 && sx<wx-1)) return 3;
@@ -71,6 +71,8 @@ struct Fields{
         int m=int(4*t);
         const auto *q=wind+2*wx*wy*m;
         Vec w=lerp(bilinear<float,wx>(q,sx,sy,ok),bilinear<float,wx>(q+2*wx*wy,sx,sy,ok),4*t-m);
+        if(along!=0 || left!=0)
+            v=v+Vec{along*w.x-left*w.y,left*w.x+along*w.y};
         double speed=std::sqrt(w.x*w.x+w.y*w.y);
         if(speed>1.e-6){
             double r=frac+extra/speed;
@@ -98,9 +100,9 @@ inline void update(double* out,int i,double t){
 extern "C" int advect(const int16_t *current,const float *wind,const double *lat,
     int days,const double *starts,double *out,int n,int nsteps,double begin,double duration,
     double fraction,double extra,double angle,double rms,uint64_t seed,double offset,
-    int monitor,int subnoise) {
+    int monitor,int subnoise,double along,double left) {
     if(n<=0 || days<=0 || nsteps<=0 || subnoise<1 || subnoise>16 || duration<=0) return -1;
-    Fields fields{current,wind,lat,fraction,extra,std::cos(angle*rad),std::sin(angle*rad),offset,days};
+    Fields fields{current,wind,lat,fraction,extra,std::cos(angle*rad),std::sin(angle*rad),offset,along,left,days};
     double dt=duration/nsteps, seconds=dt*86400.,sigma=rms*1000*std::sqrt(dt/(2*subnoise));
     double limits[]={threshold(50),threshold(100),threshold(200),threshold(300)};
     for(int i=0;i<n;i++){

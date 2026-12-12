@@ -30,6 +30,16 @@ class PassageTests(unittest.TestCase):
         self.assertAlmostEqual(az,70.,delta=.1)
         self.assertAlmostEqual(d,.22*86400.,delta=.02)
 
+    def test_reference_slip(self):
+        self.w[...,0]=10.
+        corr=-.006689-.002251j
+        target=.22*np.exp(1j*np.deg2rad(10.))+corr*10
+        z=simulate([[90.,-35.]],FIRST+timedelta(days=1),'left10z0',1,6,0,
+                   arrays=(self.c,self.w,self.y),slip=corr)
+        az,_,dist=GEOD.inv(90.,-35.,*z[0,:2])
+        self.assertAlmostEqual(az,90-np.angle(target,deg=True),delta=.1)
+        self.assertAlmostEqual(dist,abs(target)*86400,delta=.05)
+
     def test_strict_mask_and_edges(self):
         self.c[:,20,50,1]=32767
         q=self.run_one([[52.7,-48.8],[115.9,-47.],[90.,-41.]])

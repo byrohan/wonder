@@ -6,7 +6,7 @@ from passage import PARAM,origins,simulate,fields,YEARS,FIRST
 from transport import integrate,distance,Velocity,START
 from geo import write_csv
 
-def scipy_model(first,case,days):
+def scipy_model(first,case,days,slip=0j):
     z,frac,extra,angle=PARAM[case]
     current,wind,y=fields(z)
     start=(first-FIRST).days
@@ -20,11 +20,11 @@ def scipy_model(first,case,days):
     def velocity(p,h):
         t=np.column_stack((np.full(len(p),h),p[:,::-1]))
         v=ocean(t)
-        if frac or extra:
+        if frac or extra or slip:
             flow=air(t)
             # Complex rotation, positive angle counterclockwise from downwind.
             w=flow[:,0]+1j*flow[:,1]
-            q=np.exp(1j*np.radians(angle))*(frac+extra/np.maximum(1e-6,abs(w)))*w
+            q=(np.exp(1j*np.radians(angle))*(frac+extra/np.maximum(1e-6,abs(w)))+slip)*w
             v+=np.column_stack((q.real,q.imag))
         return v
     return velocity

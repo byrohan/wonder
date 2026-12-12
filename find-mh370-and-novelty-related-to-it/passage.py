@@ -33,7 +33,7 @@ PARAM={
 EXACT={'north':(94.4541,-33.8739),'south':(87.8279,-37.94154),'example':(92.8,-35.6)}
 LAT=np.arange(28.,40.01,.25)
 LABELS=[f'{v:.2f}S' for v in LAT]+list(EXACT)
-LIB=DATA/'passage.so'
+LIB=DATA/'passage_v2.so'
 
 def compile_lib():
     LIB.parent.mkdir(exist_ok=True)
@@ -49,7 +49,7 @@ def load():
         return np.ctypeslib.ndpointer(dtype=dtype,ndim=n,flags='C_CONTIGUOUS,ALIGNED')
     I,F=ct.c_int,ct.c_double
     fun.argtypes=[arr(np.int16,4),arr(np.float32,4),arr(np.float64,1),I,
-                  arr(np.float64,2),arr(np.float64,2),I,I,F,F,F,F,F,F,ct.c_uint64,F,I,I]
+                  arr(np.float64,2),arr(np.float64,2),I,I,F,F,F,F,F,F,ct.c_uint64,F,I,I,F,F]
     fun.restype=I
     return fun
 
@@ -58,7 +58,7 @@ def fields(z):
     return tuple(np.load(ROOT/f'{name}.npy',mmap_mode='r') for name in (f'current{z}','r2','r2_y'))
 
 def simulate(x,first,model,duration=DAYS,step=6,walk=9.26,seed=508370,
-             start=19.5/60/24,offset=.5,monitor=True,subnoise=1,arrays=None):
+             start=19.5/60/24,offset=.5,monitor=True,subnoise=1,arrays=None,slip=0j):
     z,wind,add,angle=PARAM[model]
     c,w,y=fields(z) if arrays is None else arrays
     days=len(c)
@@ -74,7 +74,7 @@ def simulate(x,first,model,duration=DAYS,step=6,walk=9.26,seed=508370,
         raise ValueError('start data')
     out=np.empty((len(x),len(METRICS)),dtype=np.float64)
     err=load()(c,w,y,days,x,out,len(x),steps,begin,duration,wind,add,angle,walk,
-               seed,offset,int(monitor),subnoise)
+               seed,offset,int(monitor),subnoise,slip.real,slip.imag)
     if err!=0:
         raise ValueError('native integration failure',err)
     return out

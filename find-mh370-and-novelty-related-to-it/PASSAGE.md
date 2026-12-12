@@ -1,5 +1,42 @@
 # Season shifts and a recovery at Réunion
 
+**A flaperon-like drift check favours the northern start over the southern one under the 15 m reference. The same test is weak at locating a source on the arc.** My initial use of unadjusted surface velocities reversed the comparison. A separate fit to drogued observations largely reconciles the two depths. Both the reversals and the controls matter.
+
+![2014 release profiles and north minus south contrasts](results/passage.png)
+
+## Main comparison
+
+Fractions of all starts with **first entry within 200 km of central Réunion on days 400–508**, including trajectories that end after an entry. Two fixed R4 checks use 33.87390°S 94.45410°E and 37.94154°S 87.82790°E. There are 16,384 trials per cell. The ranking measures only conditional transport under each model.
+
+| Current reference | Rotation left | Northern | Southern | N − S (points) | Simulation SE (points) |
+|---|---:|---:|---:|---:|---:|
+| 15 m | 10° | 8.73% | 1.55% | +7.18 | 0.24 |
+| 15 m | 20° | 4.14% | 2.08% | +2.06 | 0.21 |
+| Surface | 10° | 9.60% | 13.09% | −3.49 | 0.29 |
+| Surface | 20° | 4.62% | 7.30% | −2.68 | 0.26 |
+| 15 m adjusted | 10° | 8.60% | 2.20% | +6.40 | 0.25 |
+| 15 m adjusted | 20° | 4.82% | 2.64% | +2.17 | 0.21 |
+| Surface adjusted | 10° | 8.60% | 2.49% | +6.11 | 0.29 |
+| Surface adjusted | 20° | 4.38% | 2.84% | +1.54 | 0.15 |
+
+Standard errors use 16 independent batch differences and measure random simulation noise only. They omit errors in currents, wind, the flaperon response and recovery assumptions. The 15 m reference is closer to the experimental drogue benchmark. Applying the full added drift to surface currents is a deliberate sensitivity case. The reference adjustment below tests that distinction after seeing the reversal.
+
+* **Weak localisation.** The two unadjusted 15 m maxima occur at 34.75°S and 33.25°S. Of 49 strips, 25 and 42 reach at least half the maximum. At the respective peaks the 2014 fractions are 10.41% and 4.46%, below means of **11.39% and 5.39%** in the four shifted years. Only one strip outperforms all four years at 10°, none at 20°. Even maxima chosen using 2014 are not especially strong against season controls. The four adjusted maxima vary from 31.50°S to 35.00°S. None identifies an individual sonar gap.
+* **Timing and scale.** All four adjusted comparisons keep the northern sign for first entries with radii of 50, 100 and 300 km, or starting on day 450. Moving to day 478 at 200 km reduces the 20° differences to just +0.29 and +0.15 points. Counting entries at **any** time changes the raw surface comparisons from negative to +4.02 and +0.29. Recovery on a date does not imply first arrival near that date.
+* **Numerical controls.** Additional four-batch runs at 15 m vary the time step to 3 hours, shift the current time stamp to midnight, halve or double the random walk, or place the strips on the arc itself. All 10 paired differences in 2014 remain positive, ranging from +1.39 to +7.86 points. The centred-strip run leaves fixed-site launches unchanged, repeating the first four batches there.
+* **Attrition.** For example, 9,743 of 16,384 northern paths and 10,901 southern paths in the 10° 15 m case last to day 508. Earlier observations are retained. An exit can prevent a future encounter. Many losses are near masked coastlines, so uniform censoring would be implausible. At 20° the northern path counts for presence from day 400 are 733 by Réunion and 665 by a control 5° farther south. Broad transport can also carry items to nearby latitudes.
+
+## Testing the current reference with drogued buoys
+
+I used an empirical check of the possible double counting of wind. Estimate one linear wind-related difference between each current product and observed motion of buoys with the drogue still attached. This is a change of reference for the added flaperon vector. It cannot measure the leeway of a real aircraft part.
+
+1. Use consecutive 00–00 UTC days with five fixes, a drogue retained beyond the day and a start in 10–45°S, 48–110°E. Compute the WGS84 displacement vector divided by 86,400 s. Trapezoidally average each interpolated current and 10 m wind at the five **observed** positions. Require both current depths valid. Represent east and north components by real and imaginary parts.
+2. Fit the complex scalar `c = sum(conj(wind) * (observed − current)) / sum(abs(wind)^2)` by least squares, without intercept. Days receive equal weight. Exclude all 2014–15 observations and all instruments present in the 2014–15 validation set. Fit on 27,522 days from 241 IDs, assess on 19,118 days from 173 other IDs. Common flows and any contribution of drifters to the gridded product limit independence.
+3. At the surface the fit subtracts 0.669% of wind speed downwind and 0.225% to the left. Held-out RMS vector error falls from 0.1632 to 0.1481 m/s, improving 160 of 173 instruments. At 15 m the adjustment instead adds 0.122% along and 0.022% to the left. RMS changes from 0.14455 to 0.14468 m/s, slightly worse, with 74 of 173 improved. This favours keeping the original 15 m reference as the simplest primary comparison.
+4. Apply the empirical vector at each trajectory step, leaving the separate experimental approximation unchanged. Rerun 2014 for both depths and angles. The reversal disappears for this passage window. This exploratory correction was developed in response to the depth sensitivity. Verification on real buoys tests **daily velocities**. Forecast skill at the 508-day horizon remains unresolved.
+
+[Drifter cross-products](results/drifter_crossproducts.csv) · [Reference fits](results/reference_skill.csv) · [Contrasts](results/passage_contrasts.csv) · [Peak diagnostics](results/passage_peaks.csv) · [Baseline counts](results/passage_base.csv) · [Parameter checks](results/passage_stress.csv) · [Adjusted counts](results/passage_reference.csv)
+
 ## Question
 
 The [ATSB](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf) records the recovery of the flaperon on Réunion on 29 July 2015, 508 days after the disappearance. Would a launch area that sends simulated items close to the island near that date be unusually successful with 2014 weather and currents? Or does it do so in most years? The comparison releases the same set of hypothetical items on March 8 in 2012, 2013, 2014, 2015 and 2016. The four displaced years are a small sensitivity set and can share months of forcing. There are no mystery flights in the control years.
@@ -18,8 +55,10 @@ python3.13 -m venv .venv
 .venv/bin/python history.py --level 15
 .venv/bin/python ncwind.py
 .venv/bin/python pack_history.py
-.venv/bin/python season.py --workers 3
+.venv/bin/python run_passage.py all --packed --workers 3
 ```
+
+For an **offline check** after installing the dependencies, run `python annual_skill.py --audit`, `python current_reference.py --audit` and `python season_summary.py --audit --reference`. These recompute summaries from small committed tables. The full recipe integrates 42,598,400 baseline paths, 10,649,600 stress paths and 3,407,872 adjusted paths (56,655,872 total, plus the separate forecast validation). Matched controls reuse draws. The total is a computation count.
 
 For numerical validation, run `.venv/bin/python ocean.py` **before** packing and then `.venv/bin/python check_passage.py`. The [SciPy comparison](results/passage_checks.csv) uses 208 starts per year and four deterministic models. Changing the interpolation code gives differences below 1 mm at 15 days. Using float32 regional crops from the other Zarr layout gives at most 0.014 m. All 63 overlapping daily crops match at float32 precision at both 0 and 15 m when packed. These checks address units and implementation only.
 
