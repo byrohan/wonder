@@ -1,0 +1,290 @@
+{
+ "ha01_arrival_utc": "2014-03-08T01:34:50",
+ "c_t_km_s": 1.48,
+ "masked_identified_local_signals": true,
+ "bearings": {
+  "300.6": {
+   "T_near3": {
+    "best_stack": 7.69,
+    "best_range_km": 1560,
+    "best_lat": -26.96,
+    "best_lon": 100.64,
+    "best_origin_utc": "03-08 01:17:15",
+    "p_empirical": 0.6872,
+    "control_p95": 10.84,
+    "n_control": 600
+   },
+   "T_island5": {
+    "best_stack": 16.9,
+    "best_range_km": 3800,
+    "best_lat": -13.74,
+    "best_lon": 84.34,
+    "best_origin_utc": "03-08 00:52:02",
+    "p_empirical": 0.0333,
+    "control_p95": 16.4,
+    "n_control": 600
+   },
+   "T_carlsberg4": {
+    "best_stack": 15.91,
+    "best_range_km": 4400,
+    "best_lat": -9.99,
+    "best_lon": 80.37,
+    "best_origin_utc": "03-08 00:45:17",
+    "p_empirical": 0.1231,
+    "control_p95": 16.33,
+    "n_control": 600
+   },
+   "P_near3": {
+    "best_stack": 7.76,
+    "best_range_km": 4060,
+    "best_lat": -12.12,
+    "best_lon": 82.61,
+    "best_origin_utc": "03-08 00:49:06",
+    "p_empirical": 0.411,
+    "control_p95": 9.99,
+    "n_control": 600
+   },
+   "P_island5": {
+    "best_stack": 12.72,
+    "best_range_km": 1360,
+    "best_lat": -28.06,
+    "best_lon": 102.25,
+    "best_origin_utc": "03-08 01:19:31",
+    "p_empirical": 0.1764,
+    "control_p95": 14.07,
+    "n_control": 600
+   },
+   "P_carlsberg4": {
+    "best_stack": 13.15,
+    "best_range_km": 4500,
+    "best_lat": -9.36,
+    "best_lon": 79.71,
+    "best_origin_utc": "03-08 00:44:09",
+    "p_empirical": 0.1198,
+    "control_p95": 14.01,
+    "n_control": 600
+   },
+   "S_near3": {
+    "best_stack": 7.15,
+    "best_range_km": 3260,
+    "best_lat": -17.06,
+    "best_lon": 88.03,
+    "best_origin_utc": "03-08 00:58:07",
+    "p_empirical": 0.6306,
+    "control_p95": 9.97,
+    "n_control": 600
+   },
+   "S_island5": {
+    "best_stack": 12.77,
+    "best_range_km": 1860,
+    "best_lat": -25.29,
+    "best_lon": 98.28,
+    "best_origin_utc": "03-08 01:13:53",
+    "p_empirical": 0.213,
+    "control_p95": 14.27,
+    "n_control": 600
+   },
+   "S_carlsberg4": {
+    "best_stack": 12.21,
+    "best_range_km": 4660,
+    "best_lat": -8.35,
+    "best_lon": 78.67,
+    "best_origin_utc": "03-08 00:42:21",
+    "p_empirical": 0.2529,
+    "control_p95": 14.33,
+    "n_control": 600
+   }
+  },
+  "301.6": {
+   "T_near3": {
+    "best_stack": 7.13,
+    "best_range_km": 260,
+    "best_lat": -33.64,
+    "best_lon": 111.77,
+    "best_origin_utc": "03-08 01:31:54",
+    "p_empirical": 0.8752,
+    "control_p95": 10.81,
+    "n_control": 600
+   },
+   "T_island5": {
+    "best_stack": 15.34,
+    "best_range_km": 3800,
+    "best_lat": -13.33,
+    "best_lon": 84.74,
+    "best_origin_utc": "03-08 00:52:02",
+    "p_empirical": 0.1248,
+    "control_p95": 16.39,
+    "n_control": 600
+   },
+   "T_carlsberg4": {
+    "best_stack": 15.91,
+    "best_range_km": 4420,
+    "best_lat": -9.4,
+    "best_lon": 80.69,
+    "best_origin_utc": "03-08 00:45:03",
+    "p_empirical": 0.1198,
+    "control_p95": 16.3,
+    "n_control": 600
+   },
+   "P_near3": {
+    "best_stack": 6.78,
+    "best_range_km": 4040,
+    "best_lat": -11.82,
+    "best_lon": 83.16,
+    "best_origin_utc": "03-08 00:49:20",
+    "p_empirical": 0.7704,
+    "control_p95": 9.83,
+    "n_control": 600
+   },
+   "P_island5": {
+    "best_stack": 12.72,
+    "best_range_km": 1360,
+    "best_lat": -27.89,
+    "best_lon": 102.4,
+    "best_origin_utc": "03-08 01:19:31",
+    "p_empirical": 0.1897,
+    "control_p95": 14.1,
+    "n_control": 600
+   },
+   "P_carlsberg4": {
+    "best_stack": 13.15,
+    "best_range_km": 4500,
+    "best_lat": -8.89,
+    "best_lon": 80.17,
+    "best_origin_utc": "03-08 00:44:09",
+    "p_empirical": 0.1115,
+    "control_p95": 14.07,
+    "n_control": 600
+   },
+   "S_near3": {
+    "best_stack": 7.15,
+    "best_range_km": 3240,
+    "best_lat": -16.82,
+    "best_lon": 88.52,
+    "best_origin_utc": "03-08 00:58:20",
+    "p_empirical": 0.6339,
+    "control_p95": 9.85,
+    "n_control": 600
+   },
+   "S_island5": {
+    "best_stack": 12.63,
+    "best_range_km": 1860,
+    "best_lat": -25.07,
+    "best_lon": 98.48,
+    "best_origin_utc": "03-08 01:13:53",
+    "p_empirical": 0.2246,
+    "control_p95": 14.43,
+    "n_control": 600
+   },
+   "S_carlsberg4": {
+    "best_stack": 12.95,
+    "best_range_km": 4640,
+    "best_lat": -8.0,
+    "best_lon": 79.27,
+    "best_origin_utc": "03-08 00:42:34",
+    "p_empirical": 0.1398,
+    "control_p95": 13.93,
+    "n_control": 600
+   }
+  },
+  "302.6": {
+   "T_near3": {
+    "best_stack": 7.14,
+    "best_range_km": 1700,
+    "best_lat": -25.78,
+    "best_lon": 99.9,
+    "best_origin_utc": "03-08 01:15:41",
+    "p_empirical": 0.8852,
+    "control_p95": 10.59,
+    "n_control": 600
+   },
+   "T_island5": {
+    "best_stack": 14.14,
+    "best_range_km": 3820,
+    "best_lat": -12.8,
+    "best_lon": 85.02,
+    "best_origin_utc": "03-08 00:51:48",
+    "p_empirical": 0.3827,
+    "control_p95": 16.32,
+    "n_control": 600
+   },
+   "T_carlsberg4": {
+    "best_stack": 14.68,
+    "best_range_km": 5060,
+    "best_lat": -4.8,
+    "best_lon": 77.11,
+    "best_origin_utc": "03-08 00:37:51",
+    "p_empirical": 0.3311,
+    "control_p95": 16.55,
+    "n_control": 600
+   },
+   "P_near3": {
+    "best_stack": 6.74,
+    "best_range_km": 4020,
+    "best_lat": -11.52,
+    "best_lon": 83.71,
+    "best_origin_utc": "03-08 00:49:33",
+    "p_empirical": 0.7854,
+    "control_p95": 9.75,
+    "n_control": 600
+   },
+   "P_island5": {
+    "best_stack": 12.72,
+    "best_range_km": 1360,
+    "best_lat": -27.72,
+    "best_lon": 102.54,
+    "best_origin_utc": "03-08 01:19:31",
+    "p_empirical": 0.2013,
+    "control_p95": 14.07,
+    "n_control": 600
+   },
+   "P_carlsberg4": {
+    "best_stack": 12.54,
+    "best_range_km": 4500,
+    "best_lat": -8.44,
+    "best_lon": 80.64,
+    "best_origin_utc": "03-08 00:44:09",
+    "p_empirical": 0.1947,
+    "control_p95": 13.79,
+    "n_control": 600
+   },
+   "S_near3": {
+    "best_stack": 7.11,
+    "best_range_km": 3240,
+    "best_lat": -16.47,
+    "best_lon": 88.87,
+    "best_origin_utc": "03-08 00:58:20",
+    "p_empirical": 0.629,
+    "control_p95": 9.84,
+    "n_control": 600
+   },
+   "S_island5": {
+    "best_stack": 12.13,
+    "best_range_km": 3980,
+    "best_lat": -11.78,
+    "best_lon": 83.97,
+    "best_origin_utc": "03-08 00:50:00",
+    "p_empirical": 0.3328,
+    "control_p95": 14.47,
+    "n_control": 600
+   },
+   "S_carlsberg4": {
+    "best_stack": 14.25,
+    "best_range_km": 4640,
+    "best_lat": -7.53,
+    "best_lon": 79.75,
+    "best_origin_utc": "03-08 00:42:34",
+    "p_empirical": 0.0366,
+    "control_p95": 13.64,
+    "n_control": 600
+   }
+  }
+ },
+ "arc_crossing": {
+  "range_km": 1572.0,
+  "lat": -26.705,
+  "lon": 100.712,
+  "origin_needed_utc": "03-08 01:17:07",
+  "minutes_after_last_transmission": 57.5
+ }
+}

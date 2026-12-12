@@ -1,0 +1,44 @@
+{
+ "template": "KAAM Z/N/E 1-4 Hz, 30 s from 2 s before the mainshock P onset (07:42:14 UTC)",
+ "cc_median": 0.0,
+ "cc_mad": 0.0337,
+ "threshold_8mad": 0.2697,
+ "detections_in_week": [
+  {
+   "origin_utc": "03-07 07:40:39",
+   "cc": 1.0,
+   "amp_ratio_to_mainshock": 1.0
+  }
+ ],
+ "required_origin_window_utc": [
+  "03-08 00:21:57",
+  "03-08 00:23:27"
+ ],
+ "required_P_window_at_kaam_utc": [
+  "03-08 00:23:32",
+  "03-08 00:25:01"
+ ],
+ "max_cc_in_window": 0.1032,
+ "cc_in_mad_units": 3.06,
+ "p_empirical": 0.6393,
+ "n_control_windows": 6747,
+ "injection_detection_fraction_by_amplitude_ratio": {
+  "0.3": 1.0,
+  "0.2": 1.0,
+  "0.1": 1.0,
+  "0.07": 1.0,
+  "0.05": 1.0,
+  "0.035": 0.65,
+  "0.025": 0.028,
+  "0.017": 0.002,
+  "0.012": 0.0,
+  "0.008": 0.0
+ },
+ "smallest_copy_found_90pct": 0.05,
+ "magnitude_reading": {
+  "mainshock_mb_isc": 4.8,
+  "amplitude_ratio": 0.05,
+  "delta_mb_if_amplitude_scales_as_mb": 1.3,
+  "note": "1-4 Hz amplitude falls more slowly than mb for small events (corner frequency), so the true limit is somewhat lower than mainshock mb minus this delta; treat it as conservative."
+ }
+}

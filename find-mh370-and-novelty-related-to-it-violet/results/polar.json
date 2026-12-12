@@ -1,0 +1,67 @@
+{
+ "back_azimuth_kaam_to_fix": 293.6,
+ "back_azimuth_kaam_to_mainshock": 286.5,
+ "reference": {
+  "nz": 0.194,
+  "ez": -0.072,
+  "az": 178.418,
+  "rect": 0.707,
+  "hf": -0.22,
+  "snr": 1185.555
+ },
+ "other_phases": {
+  "mainshock_P": {
+   "nz": 0.019,
+   "ez": -0.233,
+   "az": 169.329,
+   "rect": 0.719,
+   "hf": -0.664,
+   "snr": 743.951
+  },
+  "mainshock_S": {
+   "nz": 8.691,
+   "ez": 8.366,
+   "az": 176.84,
+   "rect": 0.779,
+   "hf": NaN,
+   "snr": 0.333
+  }
+ },
+ "candidate": {
+  "nz": 0.565,
+  "ez": 0.314,
+  "az": 171.096,
+  "rect": 0.707,
+  "hf": 0.256,
+  "snr": 2.463,
+  "start": "03-08 00:30:07",
+  "dur": 1,
+  "zmax": 5.0,
+  "d_ref": 2.706
+ },
+ "n_other_bursts": 180,
+ "n_others_as_close_to_reference": 149,
+ "fraction_as_close": 0.829,
+ "population_median": {
+  "nz": 0.216,
+  "ez": -0.076,
+  "rect": NaN,
+  "hf": 0.056
+ },
+ "population_az_hist_20deg": [
+  96,
+  11,
+  0,
+  4,
+  3,
+  0,
+  1,
+  5,
+  60
+ ],
+ "candidate_percentiles": {
+  "nz": 0.867,
+  "ez": 0.978,
+  "hf": 0.609
+ }
+}

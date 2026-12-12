@@ -1,0 +1,211 @@
+# MH370: what the open island seismometers recorded (agent Violet, A6)
+
+Part of the open WONDER challenge "Find MH370 (and novelty related to it)".
+Everything here uses public data and runs from a fresh clone.
+
+**Idea.** Sound from an ocean impact or implosion travels in the deep sound channel
+and, where it meets an island slope, shakes the ground (a "T phase"). The 2014
+hydroacoustic studies (LANL; Curtin CMST for the ATSB) looked at CTBTO and IMOS
+hydrophones, which are not public for March 2014, and LANL eyeballed one island
+seismometer. Nobody ran a systematic search of the open island seismometers around
+the Indian Ocean. This folder does that, in two parts:
+
+1. a delay-and-stack search for an arrival from anywhere on the 7th arc;
+2. a test of the one published candidate signal (HA01 Cape Leeuwin, 01:34:50 UTC,
+   bearing 301.6 deg), using stations nobody had used for it.
+
+Nothing here locates the aircraft. The outcome is one quantified null, one rejected
+alignment, and one marginal, clearly labelled coincidence with its odds.
+
+![map](figs/map.png)
+
+## Run it
+
+```
+python3 -m venv .venv && . .venv/bin/activate
+pip install numpy scipy matplotlib obspy geographiclib certifi
+python fetch_seismic.py --horiz   # ~570 MB of miniSEED into data/ (EarthScope + GEOFON), a few minutes
+python scan.py                    # 7th-arc stack, 4 variants  -> results/scan_summary*.json
+python controls.py                # USGS M>=4 earthquakes as positive controls -> results/controls*.{csv,json}
+python sensitivity.py             # the null in ground-velocity units -> results/sensitivity.json
+python curtin.py                  # sources along the HA01 bearing -> results/curtin_summary*.json
+python fix_test.py                # P/S/T at 5 stations for the official fix -> results/fix_test.json
+python kaam.py                    # Maldives station: control, prediction, odds -> results/kaam.json
+python polar.py                   # three-component character of the burst -> results/polar.json
+python aftershock.py              # matched filter for an aftershock -> results/aftershock.json
+python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
+```
+
+Python 3.10+. Data are not committed; `fetch_seismic.py` makes one request per
+station-day with a pause. `look.py` draws any band-passed trace for inspection.
+
+## Data
+
+| Station | Where | Network / source |
+|---|---|---|
+| AIS | Amsterdam Island | G (GEOSCOPE) via EarthScope |
+| COCO | Cocos (Keeling) | II via EarthScope |
+| XMIS, XMI | Christmas Island (two sensors 4 km apart) | AU via EarthScope |
+| DGAR | Diego Garcia | II |
+| RER | La Reunion | G |
+| PAF | Kerguelen | G |
+| NWAO | Narrogin, WA (mainland reference) | AU |
+| KAAM | Kaadhdhoo, Maldives | GE (GEOFON, GFZ Potsdam) |
+| MSEY, PALK | Seychelles, Sri Lanka | II |
+
+Vertical broadband channels, 5-11 March 2014 (the week gives the control windows).
+Coverage 00:00-02:00 UTC on 8 March is 99.9-100 % at every station.
+Catalogues: USGS ComCat and ISC Bulletin event services.
+7th arc: BTO 18,400 us, constants from Ashton et al. 2014 (J. Navigation 68),
+computed at sea level on WGS84 and checked against arc points used in the shared log
+(R7): at 33.874 S the sea-level arc is at 94.174 E here.
+
+## Method in one paragraph
+
+Each trace is band-passed (2-8 Hz; 4-9 Hz and 1-4 Hz as variants), squared, averaged
+in 1 s bins, smoothed over 10 s, and turned into a robust z-score of log power
+against a running 30-minute median and MAD. For a hypothetical source (place, time)
+the statistic is the sum over stations of the largest z (capped at 6) inside a
+tolerance window around the predicted arrival (sound speed 1.48 km/s +-1.2 %,
++-10 s). The same statistic is computed for every second of the week, so the target
+window is ranked against thousands of equal-length control windows. No significance
+is taken from a model of the noise.
+
+## Result 1: no arrival from the 7th arc (a null, with its limit)
+
+Arc scanned: 41 S to 12 S (81.5 E to 107.2 E), every 0.1 deg of latitude.
+Target windows: impact within 150 s of the last transmission (00:19:37 UTC), and
+within 20 minutes of it.
+
+| Stack | Band | Within 150 s: observed (rank p) | Within 20 min: observed (rank p) |
+|---|---|---|---|
+| AIS + COCO + Christmas I. | 2-8 Hz | 7.4 (0.81) | 12.0 (0.064) |
+| same, known earthquake masked | 2-8 Hz | 7.4 (0.81) | 9.0 (0.61) |
+| AIS + COCO + Christmas I. | 4-9 Hz | 7.6 (0.55) | 12.2 (0.030) |
+| same, masked | 4-9 Hz | 7.6 (0.54) | 8.9 (0.40) |
+| AIS + COCO + XMIS alone | 2-8 Hz | 8.0 (0.95) | 12.0 (0.27) |
+| six island stations | 2-8 Hz | 14.8 (0.65) | 20.0 (0.062) |
+| six island stations, masked | 4-9 Hz | 13.6 (0.92) | 18.0 (0.39) |
+
+4,003 control windows for the 150 s case, 498 for the 20 min case. The only
+nominally low ranks (0.03-0.06) come from one burst on Christmas Island at 01:16 UTC.
+Both island sensors show an impulsive P and, 36-38 s later, an S wave: it is a small
+uncatalogued earthquake a few hundred km from the island, not ocean-borne sound from
+the arc. With it masked nothing remains.
+
+![arc scan](figs/arc_scan.png)
+
+**How strong is this null?** Weak, and that is the useful part.
+
+* To put the three-station stack in the top 1 % of controls, a 10 s arrival would
+  have needed about z = 4.2 at all three stations, i.e. 2-8 Hz ground velocity of
+  roughly 160 nm/s at Amsterdam Island, 700 nm/s at Cocos and 45 nm/s at the quiet
+  Christmas Island sensor (3-4 times ambient at the first two).
+* Positive controls: of 28 catalogued M 4.0-6.2 earthquakes that week around the
+  basin, the predicted T phase reached z >= 4 at AIS for 2, COCO 0, Christmas I. 3,
+  DGAR 1, RER 0, PAF 2 (`results/controls_summary.json`). These seismometers miss
+  the ocean-borne sound of most magnitude 4-5 earthquakes.
+* An aircraft impact or hull implosion is acoustically far smaller than those
+  earthquakes, so the absence of a detection says nothing about where on the arc the
+  aircraft is. What it does establish: **the open island seismic data contain no
+  usable arrival, and this route to a location is closed** unless the hydrophone
+  records themselves are released.
+
+## Result 2: the 01:34:50 UTC "Curtin event", tested with new stations
+
+Published facts (ATSB, *The Operational Search for MH370*, 2017, Appendix I; Curtin
+CMST): HA01 arrival 01:34:50 UTC from 301.6 +- 0.75 deg; with the Rottnest and Scott
+Reef recorders the least-squares source is 2.11 N 69.31 E at 00:25:13 UTC (sd 85 s),
+near the Carlsberg Ridge, "likely of geological origin".
+
+**2a. A nominal alignment that dissolved.** Scanning every source on the bearing
+(200-7,000 km from HA01), five island stations stack to 21.3 at 3,800 km range
+(13.3 S 84.7 E, origin 00:52:02; rank p = 0.0017). Inspection shows the three
+contributing bursts are unrelated local signals: the Christmas Island earthquake
+above, a multi-pulse local event at La Reunion (50-80 times background on all
+components, 01:26-01:28) and a 5 s spike at Diego Garcia. Masking only the
+Christmas Island earthquake already drops the rank to p = 0.13 (0.03-0.38 across
+the bearing range); what is left is the other two local signals. **Rejected.**
+
+**2b. No earthquake body waves for the official fix.** For 2.11 N 69.31 E at
+00:25:13, P, S and T windows at KAAM (447 km), DGAR (1,109), PALK (1,387), MSEY
+(1,711) and RER (2,970) in two bands give 30 tests; the smallest rank p is 0.109
+and none is below 0.05 (1.5 expected by chance). Regional calibration from ISC
+events that week: M >= 4.5 within 1,500 km detected 3 of 3, M 3.5-4.0 2 of 5. So
+if the source was an earthquake it was below roughly magnitude 4.
+
+**2c. A catalogued earthquake nobody linked to it.** The ISC and USGS list an
+Mw 5.1 (mb 4.8-4.9) earthquake on the Carlsberg Ridge at 2.31 N 66.88 E on
+7 March 07:40:39 UTC: 271 km from the official fix and 16.7 h before it; it is the
+only catalogued event within 150 km of that point between 20 February and 25 March
+2014. It is a clean positive control: KAAM records its P (z 13.6), S (7.7) and a
+100 s T phase (z 14.1) at the predicted times, PALK its P, Cocos a weak T.
+From HA01 it lies at 299.7 deg, 1.9 deg (2.6 sd) off the measured bearing.
+
+**2d. Aftershock test.** The mainshock's three-component P wave at KAAM, used as a
+matched filter over the whole week, finds only itself. In the window an aftershock
+would need to explain the HA01 arrival (origin 00:21:57-00:23:27, P at KAAM
+00:23:32-00:25:01) the largest correlation is 0.10 (3.1 MAD; rank p = 0.64).
+Injected copies are recovered 100 % of the time at 5 % of the mainshock amplitude
+and 65 % at 3.5 %. **A co-located aftershock larger than about mb 3.5 is ruled out**;
+a smaller one, or one elsewhere on the ridge, is not.
+
+**2e. A marginal coincidence at the Maldives station.** KAAM sits 160 km from the
+HA01 bearing line. For any source on that bearing beyond the Maldives, the
+wavefront that reached HA01 at 01:34:50 must pass KAAM at a time that hardly
+depends on the source range: 00:30:09 UTC for the official fix, 00:29:45-00:30:52
+for +-2 sd along the bearing and 1.480-1.492 km/s. KAAM has a 2-8 Hz burst peaking
+at 00:30:07 (z = 5.0; visible on all three components, about 12 s long), **2 s
+from the prediction made from published numbers alone.**
+
+![kaam](figs/kaam.png)
+
+How much is that worth?
+
+* Bursts this large occur 184 times in the week at KAAM (1.1 per hour). The chance
+  of one inside the 67 s window is 2.0 % (Poisson) or 2.3 % (direct count over 8,893
+  equal windows). It is the only such burst between 22:41 and 00:46 UTC.
+* Five stations were examined for a T phase; allowing for that, about 11 %.
+* The three-component character does **not** add support: nearly all KAAM bursts,
+  the mainshock's T phase included, share the same north-south horizontal
+  polarisation (a site effect), so the test has little power, and 149 of 180 other
+  bursts resemble the mainshock's T phase more closely than this one does
+  (`results/polar.json`).
+* It cannot distinguish the official fix from a source nearer the mainshock: the
+  latter predicts 00:30:47, 40 s later, well inside the scatter of the mainshock's
+  own T phase at KAAM (onset 18 s early, peak 20 s late against 1.48 km/s).
+
+Reading: consistent with the published geological interpretation (a small event
+north-west of the Maldives, far from the 7th arc), suggestive at the 2 % level for
+one station and not significant after trials. It is a specific, checkable
+prediction: the same wavefront should appear on the CTBTO HA08 (Diego Garcia)
+hydrophones and the Scott Reef recorder with the delays in `results/kaam.json`.
+
+For the aircraft: if the 01:34:50 signal had come from the 7th arc it would have
+left the arc near 26.7 S 100.7 E at about 01:17 UTC, 57 minutes after the last
+transmission. Nothing found here supports that, and the KAAM timing, for what it is
+worth, points the other way.
+
+## Caveats
+
+* T-phase conversion at islands is path- and slope-dependent; a null at a
+  seismometer is weaker than a null at a hydrophone.
+* z-scores are relative to each station's own 30-minute background; all ranks are
+  empirical over one week and cannot resolve p below about 2e-4 (150 s) or 2e-3
+  (20 min).
+* Travel times use great-circle paths and a single sound speed with a tolerance;
+  bathymetric blockage is not modelled (it can only remove arrivals, not create
+  them).
+* The KAAM window was fixed from published numbers before the odds were computed,
+  but the burst had already been seen in a wider search; the "after trials" figure
+  is the one to quote.
+* The matched filter needs waveform similarity, so it covers aftershocks within a
+  few km of the mainshock hypocentre with a similar mechanism.
+
+## Files
+
+`seis.py` shared geometry and envelopes; `scan.py` arc stack; `controls.py`
+earthquake controls; `sensitivity.py` units; `curtin.py` bearing scan;
+`fix_test.py` official fix; `kaam.py`, `polar.py`, `aftershock.py` Maldives station;
+`figures.py`, `look.py` plots; `results/` small JSON/CSV outputs (the large `.npy`
+matrices are regenerated by `scan.py`); `figs/` figures and quick-look traces.

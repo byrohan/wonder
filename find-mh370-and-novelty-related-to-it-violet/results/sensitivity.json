@@ -1,0 +1,108 @@
+{
+ "window_utc": "2014-03-08 00:15-01:05",
+ "band_hz": [
+  2,
+  8
+ ],
+ "stack_top1pct_threshold": 12.565,
+ "z_needed_if_equal_at_all_three": 4.19,
+ "z_needed_at_two_with_third_typical": 4.9,
+ "stations": {
+  "AIS": {
+   "gain_counts_per_m_s": 2516610000.0,
+   "gain_units": "m/s",
+   "noise_rms_nm_s": 51.61,
+   "mad_log10_power": 0.1644,
+   "arrival_rms_nm_s_for_all_three": 158.96,
+   "arrival_over_noise_for_all_three": 3.08,
+   "arrival_rms_nm_s_for_two_stations": 197.61,
+   "arrival_over_noise_for_two_stations": 3.83,
+   "arrival_rms_nm_s_for_z5": 203.43,
+   "arrival_over_noise_for_z5": 3.94
+  },
+  "COCO": {
+   "gain_counts_per_m_s": 2010540000.0,
+   "gain_units": "m/s",
+   "noise_rms_nm_s": 182.35,
+   "mad_log10_power": 0.1936,
+   "arrival_rms_nm_s_for_all_three": 704.57,
+   "arrival_over_noise_for_all_three": 3.86,
+   "arrival_rms_nm_s_for_two_stations": 903.44,
+   "arrival_over_noise_for_two_stations": 4.95,
+   "arrival_rms_nm_s_for_z5": 934.04,
+   "arrival_over_noise_for_z5": 5.12
+  },
+  "XMIS": {
+   "gain_counts_per_m_s": 2506580000.0,
+   "gain_units": "M/S",
+   "noise_rms_nm_s": 35.24,
+   "mad_log10_power": 0.0639,
+   "arrival_rms_nm_s_for_all_three": 43.04,
+   "arrival_over_noise_for_all_three": 1.22,
+   "arrival_rms_nm_s_for_two_stations": 48.73,
+   "arrival_over_noise_for_two_stations": 1.38,
+   "arrival_rms_nm_s_for_z5": 49.52,
+   "arrival_over_noise_for_z5": 1.41
+  },
+  "XMI": {
+   "gain_counts_per_m_s": 2506550908.0,
+   "gain_units": "M/S",
+   "noise_rms_nm_s": 141.01,
+   "mad_log10_power": 0.6566,
+   "arrival_rms_nm_s_for_all_three": 15408.02,
+   "arrival_over_noise_for_all_three": 109.27,
+   "arrival_rms_nm_s_for_two_stations": 34323.9,
+   "arrival_over_noise_for_two_stations": 243.41,
+   "arrival_rms_nm_s_for_z5": 38265.57,
+   "arrival_over_noise_for_z5": 271.36
+  },
+  "DGAR": {
+   "gain_counts_per_m_s": 3863990000.0,
+   "gain_units": "m/s",
+   "noise_rms_nm_s": 137.26,
+   "mad_log10_power": 0.1379,
+   "arrival_rms_nm_s_for_all_three": 341.32,
+   "arrival_over_noise_for_all_three": 2.49,
+   "arrival_rms_nm_s_for_two_stations": 413.08,
+   "arrival_over_noise_for_two_stations": 3.01,
+   "arrival_rms_nm_s_for_z5": 423.66,
+   "arrival_over_noise_for_z5": 3.09
+  },
+  "RER": {
+   "gain_counts_per_m_s": 5670760000.0,
+   "gain_units": "m/s",
+   "noise_rms_nm_s": 10.48,
+   "mad_log10_power": 0.0556,
+   "arrival_rms_nm_s_for_all_three": 11.55,
+   "arrival_over_noise_for_all_three": 1.1,
+   "arrival_rms_nm_s_for_two_stations": 12.98,
+   "arrival_over_noise_for_two_stations": 1.24,
+   "arrival_rms_nm_s_for_z5": 13.18,
+   "arrival_over_noise_for_z5": 1.26
+  },
+  "PAF": {
+   "gain_counts_per_m_s": 5922500000.0,
+   "gain_units": "m/s",
+   "noise_rms_nm_s": 11.07,
+   "mad_log10_power": 0.0732,
+   "arrival_rms_nm_s_for_all_three": 15.05,
+   "arrival_over_noise_for_all_three": 1.36,
+   "arrival_rms_nm_s_for_two_stations": 17.17,
+   "arrival_over_noise_for_two_stations": 1.55,
+   "arrival_rms_nm_s_for_z5": 17.46,
+   "arrival_over_noise_for_z5": 1.58
+  },
+  "KAAM": {
+   "gain_counts_per_m_s": 629145000.0,
+   "gain_units": "M/S",
+   "noise_rms_nm_s": 31.57,
+   "mad_log10_power": 0.0749,
+   "arrival_rms_nm_s_for_all_three": 43.75,
+   "arrival_over_noise_for_all_three": 1.39,
+   "arrival_rms_nm_s_for_two_stations": 49.98,
+   "arrival_over_noise_for_two_stations": 1.58,
+   "arrival_rms_nm_s_for_z5": 50.85,
+   "arrival_over_noise_for_z5": 1.61
+  }
+ }
+}

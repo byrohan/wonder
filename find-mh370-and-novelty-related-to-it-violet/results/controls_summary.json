@@ -1,0 +1,122 @@
+{
+ "z_detect": 4.0,
+ "n_events": 28,
+ "stations": {
+  "AIS": {
+   "baseline_frac_z_ge_det": 0.0315,
+   "all": {
+    "n": 28,
+    "T_detected": 2,
+    "P_detected": 0
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 0,
+    "P_detected": 0
+   }
+  },
+  "COCO": {
+   "baseline_frac_z_ge_det": 0.0015,
+   "all": {
+    "n": 28,
+    "T_detected": 0,
+    "P_detected": 0
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 0,
+    "P_detected": 0
+   },
+   "M<5 & <3000km": {
+    "n": 13,
+    "T_detected": 0,
+    "P_detected": 0
+   }
+  },
+  "DGAR": {
+   "baseline_frac_z_ge_det": 0.0168,
+   "all": {
+    "n": 28,
+    "T_detected": 1,
+    "P_detected": 1
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 0,
+    "P_detected": 1
+   },
+   "M<5 & <3000km": {
+    "n": 2,
+    "T_detected": 0,
+    "P_detected": 0
+   }
+  },
+  "RER": {
+   "baseline_frac_z_ge_det": 0.0105,
+   "all": {
+    "n": 28,
+    "T_detected": 0,
+    "P_detected": 2
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 0,
+    "P_detected": 2
+   },
+   "M<5 & <3000km": {
+    "n": 1,
+    "T_detected": 0,
+    "P_detected": 0
+   }
+  },
+  "PAF": {
+   "baseline_frac_z_ge_det": 0.0105,
+   "all": {
+    "n": 28,
+    "T_detected": 2,
+    "P_detected": 0
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 0,
+    "P_detected": 0
+   }
+  },
+  "NWAO": {
+   "baseline_frac_z_ge_det": 0.0983,
+   "all": {
+    "n": 28,
+    "T_detected": 2,
+    "P_detected": 9
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 1,
+    "P_detected": 4
+   },
+   "M<5 & <3000km": {
+    "n": 7,
+    "T_detected": 0,
+    "P_detected": 2
+   }
+  },
+  "XMAS": {
+   "baseline_frac_z_ge_det": 0.004,
+   "all": {
+    "n": 28,
+    "T_detected": 3,
+    "P_detected": 3
+   },
+   "M>=5": {
+    "n": 5,
+    "T_detected": 2,
+    "P_detected": 1
+   },
+   "M<5 & <3000km": {
+    "n": 17,
+    "T_detected": 1,
+    "P_detected": 2
+   }
+  }
+ }
+}

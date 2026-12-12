@@ -1,0 +1,293 @@
+{
+ "band_hz": [
+  4.0,
+  9.0
+ ],
+ "masked_identified_local_signals": true,
+ "c_t_km_s": 1.48,
+ "speed_tolerance": 0.012,
+ "clip": 6.0,
+ "arc": {
+  "bto_us": 18400,
+  "lat_range": [
+   -41.0,
+   -12.0
+  ],
+  "lon_range": [
+   81.476,
+   107.181
+  ]
+ },
+ "coverage_8mar_0000_0200": {
+  "AIS": 0.9992,
+  "COCO": 0.9992,
+  "DGAR": 0.9992,
+  "RER": 0.9992,
+  "PAF": 0.9992,
+  "NWAO": 0.9992,
+  "KAAM": 1.0,
+  "MSEY": 0.9992,
+  "PALK": 0.9992,
+  "XMAS": 0.9589,
+  "XMIS1": 0.9589
+ },
+ "sets": {
+  "near3": {
+   "A_impact_within_150s": {
+    "observed": 7.581,
+    "n_control": 4003,
+    "p_empirical": 0.543,
+    "control_median": 7.7,
+    "control_p95": 10.61,
+    "control_p99": 11.883,
+    "best_origin_utc": "03-08 00:20:49",
+    "best_arc_lat": -27.2,
+    "best_arc_lon": 100.362
+   },
+   "B_impact_within_20min": {
+    "observed": 8.949,
+    "n_control": 498,
+    "p_empirical": 0.4048,
+    "control_median": 8.639,
+    "control_p95": 11.666,
+    "control_p99": 13.516,
+    "best_origin_utc": "03-08 00:34:56",
+    "best_arc_lat": -32.9,
+    "best_arc_lon": 95.286
+   }
+  },
+  "all6": {
+   "A_impact_within_150s": {
+    "observed": 13.577,
+    "n_control": 4003,
+    "p_empirical": 0.9233,
+    "control_median": 15.763,
+    "control_p95": 19.136,
+    "control_p99": 20.826,
+    "best_origin_utc": "03-08 00:22:06",
+    "best_arc_lat": -28.2,
+    "best_arc_lon": 99.615
+   },
+   "B_impact_within_20min": {
+    "observed": 17.967,
+    "n_control": 498,
+    "p_empirical": 0.3868,
+    "control_median": 17.548,
+    "control_p95": 20.886,
+    "control_p99": 21.955,
+    "best_origin_utc": "03-08 00:27:25",
+    "best_arc_lat": -17.8,
+    "best_arc_lon": 105.387
+   }
+  },
+  "near3_xmis": {
+   "A_impact_within_150s": {
+    "observed": 9.214,
+    "n_control": 4003,
+    "p_empirical": 0.6269,
+    "control_median": 9.638,
+    "control_p95": 12.037,
+    "control_p99": 13.356,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -21.8,
+    "best_arc_lon": 103.627
+   },
+   "B_impact_within_20min": {
+    "observed": 9.214,
+    "n_control": 498,
+    "p_empirical": 0.8898,
+    "control_median": 10.893,
+    "control_p95": 13.294,
+    "control_p99": 14.115,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -21.8,
+    "best_arc_lon": 103.627
+   }
+  },
+  "AIS": {
+   "A_impact_within_150s": {
+    "observed": 4.121,
+    "n_control": 4003,
+    "p_empirical": 0.4203,
+    "control_median": 3.948,
+    "control_p95": 5.83,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -21.9,
+    "best_arc_lon": 103.577
+   },
+   "B_impact_within_20min": {
+    "observed": 4.121,
+    "n_control": 498,
+    "p_empirical": 0.505,
+    "control_median": 4.156,
+    "control_p95": 5.889,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -21.9,
+    "best_arc_lon": 103.577
+   }
+  },
+  "COCO": {
+   "A_impact_within_150s": {
+    "observed": 2.767,
+    "n_control": 4003,
+    "p_empirical": 0.463,
+    "control_median": 2.717,
+    "control_p95": 3.639,
+    "control_p99": 4.143,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -38.1,
+    "best_arc_lon": 88.0
+   },
+   "B_impact_within_20min": {
+    "observed": 2.767,
+    "n_control": 498,
+    "p_empirical": 0.5952,
+    "control_median": 2.878,
+    "control_p95": 3.766,
+    "control_p99": 4.202,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -38.1,
+    "best_arc_lon": 88.0
+   }
+  },
+  "XMAS": {
+   "A_impact_within_150s": {
+    "observed": 2.3,
+    "n_control": 4003,
+    "p_empirical": 0.4858,
+    "control_median": 2.259,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -41.0,
+    "best_arc_lon": 81.476
+   },
+   "B_impact_within_20min": {
+    "observed": 2.3,
+    "n_control": 498,
+    "p_empirical": 0.5872,
+    "control_median": 2.414,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -41.0,
+    "best_arc_lon": 81.476
+   }
+  },
+  "DGAR": {
+   "A_impact_within_150s": {
+    "observed": 2.826,
+    "n_control": 4003,
+    "p_empirical": 0.3157,
+    "control_median": 2.46,
+    "control_p95": 4.109,
+    "control_p99": 5.019,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -32.9,
+    "best_arc_lon": 95.286
+   },
+   "B_impact_within_20min": {
+    "observed": 3.976,
+    "n_control": 498,
+    "p_empirical": 0.1964,
+    "control_median": 3.247,
+    "control_p95": 4.915,
+    "control_p99": 5.947,
+    "best_origin_utc": "03-08 00:25:08",
+    "best_arc_lat": -12.0,
+    "best_arc_lon": 107.181
+   }
+  },
+  "RER": {
+   "A_impact_within_150s": {
+    "observed": 3.252,
+    "n_control": 4003,
+    "p_empirical": 0.6551,
+    "control_median": 3.532,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -38.1,
+    "best_arc_lon": 88.0
+   },
+   "B_impact_within_20min": {
+    "observed": 6.0,
+    "n_control": 498,
+    "p_empirical": 0.1924,
+    "control_median": 3.875,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:22:44",
+    "best_arc_lat": -12.0,
+    "best_arc_lon": 107.181
+   }
+  },
+  "PAF": {
+   "A_impact_within_150s": {
+    "observed": 3.175,
+    "n_control": 4003,
+    "p_empirical": 0.9505,
+    "control_median": 5.614,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -36.1,
+    "best_arc_lon": 91.247
+   },
+   "B_impact_within_20min": {
+    "observed": 3.71,
+    "n_control": 498,
+    "p_empirical": 0.9038,
+    "control_median": 6.0,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:36:04",
+    "best_arc_lat": -12.0,
+    "best_arc_lon": 107.181
+   }
+  },
+  "NWAO": {
+   "A_impact_within_150s": {
+    "observed": 6.0,
+    "n_control": 4003,
+    "p_empirical": 0.4301,
+    "control_median": 5.401,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -41.0,
+    "best_arc_lon": 81.476
+   },
+   "B_impact_within_20min": {
+    "observed": 6.0,
+    "n_control": 498,
+    "p_empirical": 0.6393,
+    "control_median": 6.0,
+    "control_p95": 6.0,
+    "control_p99": 6.0,
+    "best_origin_utc": "03-08 00:19:37",
+    "best_arc_lat": -41.0,
+    "best_arc_lon": 81.476
+   }
+  }
+ },
+ "coverage_week": {
+  "AIS": 0.9999,
+  "COCO": 0.9999,
+  "DGAR": 0.9998,
+  "RER": 0.9999,
+  "PAF": 0.9999,
+  "NWAO": 0.9998,
+  "KAAM": 1.0,
+  "MSEY": 0.9999,
+  "PALK": 0.9999,
+  "XMAS": 0.9994,
+  "XMIS1": 0.9994
+ },
+ "matrix_window_utc": [
+  "03-08 00:09:37",
+  "03-08 00:59:37"
+ ]
+}

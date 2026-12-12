@@ -1,0 +1,299 @@
+{
+ "positive_control_mw5.1_carlsberg_2014-03-07T07:40:39": {
+  "KAAM": {
+   "dist_km": 709,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:42:12",
+    "z_max": 6.8,
+    "at_utc": "03-07 07:42:16"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:42:12",
+    "z_max": 13.6,
+    "at_utc": "03-07 07:42:17"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:43:26",
+    "z_max": 5.7,
+    "at_utc": "03-07 07:43:25"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:43:26",
+    "z_max": 7.7,
+    "at_utc": "03-07 07:43:26"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 07:48:38",
+    "z_max": 8.9,
+    "at_utc": "03-07 07:48:58"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 07:48:38",
+    "z_max": 14.1,
+    "at_utc": "03-07 07:48:58"
+   }
+  },
+  "PALK": {
+   "dist_km": 1628,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:44:05",
+    "z_max": 7.8,
+    "at_utc": "03-07 07:44:18"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:44:05",
+    "z_max": 5.7,
+    "at_utc": "03-07 07:44:18"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:46:49",
+    "z_max": 1.9,
+    "at_utc": "03-07 07:46:31"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:46:49",
+    "z_max": 1.2,
+    "at_utc": "03-07 07:46:33"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 07:58:59",
+    "z_max": 1.2,
+    "at_utc": "03-07 07:58:55"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 07:58:59",
+    "z_max": 1.8,
+    "at_utc": "03-07 07:59:19"
+   }
+  },
+  "DGAR": {
+   "dist_km": 1241,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:43:18",
+    "z_max": 0.9,
+    "at_utc": "03-07 07:43:22"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:43:18",
+    "z_max": 5.4,
+    "at_utc": "03-07 07:43:34"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:45:24",
+    "z_max": 1.3,
+    "at_utc": "03-07 07:45:08"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:45:24",
+    "z_max": 1.5,
+    "at_utc": "03-07 07:45:34"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 07:54:37",
+    "z_max": 2.9,
+    "at_utc": "03-07 07:55:09"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 07:54:37",
+    "z_max": 2.3,
+    "at_utc": "03-07 07:55:24"
+   }
+  },
+  "MSEY": {
+   "dist_km": 1485,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:43:48",
+    "z_max": 2.7,
+    "at_utc": "03-07 07:43:53"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:43:48",
+    "z_max": 3.3,
+    "at_utc": "03-07 07:43:53"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:46:17",
+    "z_max": 3.8,
+    "at_utc": "03-07 07:46:15"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:46:17",
+    "z_max": 4.4,
+    "at_utc": "03-07 07:46:15"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 07:57:22",
+    "z_max": 5.0,
+    "at_utc": "03-07 07:56:43"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 07:57:22",
+    "z_max": 2.6,
+    "at_utc": "03-07 07:56:48"
+   }
+  },
+  "RER": {
+   "dist_km": 2868,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:46:09",
+    "z_max": 2.1,
+    "at_utc": "03-07 07:46:24"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:46:09",
+    "z_max": 2.0,
+    "at_utc": "03-07 07:45:59"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:50:39",
+    "z_max": 1.7,
+    "at_utc": "03-07 07:51:04"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:50:39",
+    "z_max": 0.9,
+    "at_utc": "03-07 07:50:51"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 08:12:57",
+    "z_max": 2.6,
+    "at_utc": "03-07 08:11:59"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 08:12:57",
+    "z_max": 1.4,
+    "at_utc": "03-07 08:12:33"
+   }
+  },
+  "COCO": {
+   "dist_km": 3681,
+   "P_2-8Hz": {
+    "predicted_utc": "03-07 07:47:14",
+    "z_max": 1.2,
+    "at_utc": "03-07 07:47:28"
+   },
+   "P_1-4Hz": {
+    "predicted_utc": "03-07 07:47:14",
+    "z_max": 1.8,
+    "at_utc": "03-07 07:47:26"
+   },
+   "S_2-8Hz": {
+    "predicted_utc": "03-07 07:52:34",
+    "z_max": 0.7,
+    "at_utc": "03-07 07:52:46"
+   },
+   "S_1-4Hz": {
+    "predicted_utc": "03-07 07:52:34",
+    "z_max": 1.1,
+    "at_utc": "03-07 07:52:28"
+   },
+   "T_2-8Hz": {
+    "predicted_utc": "03-07 08:22:06",
+    "z_max": 3.1,
+    "at_utc": "03-07 08:22:06"
+   },
+   "T_1-4Hz": {
+    "predicted_utc": "03-07 08:22:06",
+    "z_max": 4.8,
+    "at_utc": "03-07 08:22:06"
+   }
+  }
+ },
+ "mainshock_vs_fix": {
+  "bearing_from_ha01": 299.66,
+  "range_from_ha01_km": 6420,
+  "km_from_official_fix": 271,
+  "hours_before_fix_origin": 16.74
+ },
+ "prediction": {
+  "at_official_fix_utc": "03-08 00:30:09",
+  "fix_on_bearing": [
+   2.1,
+   69.38
+  ],
+  "kaam_dist_km": 440,
+  "window_utc": [
+   "03-08 00:29:45",
+   "03-08 00:30:52"
+  ],
+  "window_s": 67,
+  "table": [
+   {
+    "range_km": 5000,
+    "lat": -5.69,
+    "lon": 76.98,
+    "kaam_dist_km": 814,
+    "kaam_arrival_utc": "03-08 00:47:53"
+   },
+   {
+    "range_km": 5400,
+    "lat": -3.11,
+    "lon": 74.45,
+    "kaam_dist_km": 430,
+    "kaam_arrival_utc": "03-08 00:39:05"
+   },
+   {
+    "range_km": 5800,
+    "lat": -0.53,
+    "lon": 71.94,
+    "kaam_dist_km": 163,
+    "kaam_arrival_utc": "03-08 00:31:36"
+   },
+   {
+    "range_km": 6000,
+    "lat": 0.77,
+    "lon": 70.68,
+    "kaam_dist_km": 259,
+    "kaam_arrival_utc": "03-08 00:30:26"
+   },
+   {
+    "range_km": 6207,
+    "lat": 2.1,
+    "lon": 69.38,
+    "kaam_dist_km": 440,
+    "kaam_arrival_utc": "03-08 00:30:09"
+   },
+   {
+    "range_km": 6600,
+    "lat": 4.64,
+    "lon": 66.9,
+    "kaam_dist_km": 818,
+    "kaam_arrival_utc": "03-08 00:29:59"
+   },
+   {
+    "range_km": 7000,
+    "lat": 7.21,
+    "lon": 64.36,
+    "kaam_dist_km": 1213,
+    "kaam_arrival_utc": "03-08 00:29:55"
+   },
+   {
+    "range_km": 7400,
+    "lat": 9.77,
+    "lon": 61.79,
+    "kaam_dist_km": 1610,
+    "kaam_arrival_utc": "03-08 00:29:53"
+   }
+  ]
+ },
+ "kaam_observation": {
+  "z_max": 5.01,
+  "at_utc": "03-08 00:30:07",
+  "seconds_from_fix_prediction": -2.2,
+  "threshold": 5.0,
+  "bursts_in_week": 184,
+  "rate_per_hour": 1.1,
+  "p_chance_in_window": 0.0205,
+  "local_rate_per_hour_prev_24h": 0.75,
+  "p_chance_local_rate": 0.0141,
+  "p_empirical_equal_windows": 0.0234,
+  "n_control_windows": 8893,
+  "stations_examined_for_T": 5,
+  "p_after_5_station_trials": 0.112
+ },
+ "if_source_at_mainshock_epicentre": {
+  "kaam_arrival_utc": "03-08 00:30:47",
+  "mismatch_with_burst_s": -40,
+  "bearing_mismatch_deg": 1.94
+ }
+}
