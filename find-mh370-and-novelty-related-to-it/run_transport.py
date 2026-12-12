@@ -41,3 +41,4 @@ if __name__=='__main__':
         manifest(False)
         run('validation.py','--march8')
         run('validation.py')
+        run('buoy_score.py')
