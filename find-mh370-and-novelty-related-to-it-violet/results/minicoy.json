@@ -1,0 +1,181 @@
+{
+ "mnc_coverage_week": 0.9488,
+ "mnc_coverage_8mar_0000_0200": 0.9992,
+ "positive_control_mw5.1": {
+  "dist_km": 951,
+  "P_2-8Hz": {
+   "predicted_utc": "03-07 07:42:42",
+   "z_max": null,
+   "window_coverage": 0.0
+  },
+  "P_4-16Hz": {
+   "predicted_utc": "03-07 07:42:42",
+   "z_max": null,
+   "window_coverage": 0.0
+  },
+  "S_2-8Hz": {
+   "predicted_utc": "03-07 07:44:19",
+   "z_max": null,
+   "window_coverage": 0.0
+  },
+  "S_4-16Hz": {
+   "predicted_utc": "03-07 07:44:19",
+   "z_max": null,
+   "window_coverage": 0.0
+  },
+  "T_2-8Hz": {
+   "predicted_utc": "03-07 07:51:21",
+   "z_max": 18.5,
+   "at_utc": "03-07 07:52:24",
+   "window_coverage": 0.24
+  },
+  "T_4-16Hz": {
+   "predicted_utc": "03-07 07:51:21",
+   "z_max": 36.8,
+   "at_utc": "03-07 07:52:24",
+   "window_coverage": 0.24
+  },
+  "T_coda_after_gap": {
+   "2-8Hz": {
+    "z_max": 18.8,
+    "at_utc": "03-07 07:56:44"
+   },
+   "4-16Hz": {
+    "z_max": 36.8,
+    "at_utc": "03-07 07:53:15"
+   }
+  }
+ },
+ "official_fix_at_mnc": {
+  "mnc_dist_km": 796,
+  "predicted_utc": "03-08 00:34:08",
+  "window_utc": [
+   "03-08 00:30:31",
+   "03-08 00:38:37"
+  ],
+  "window_s": 486,
+  "sensitivity_s_per_100km": -84.5,
+  "2-8Hz": {
+   "z_max": 6.82,
+   "at_utc": "03-08 00:36:22",
+   "p_empirical": 0.3568,
+   "n_control": 1179
+  },
+  "4-16Hz": {
+   "z_max": 1.13,
+   "at_utc": "03-08 00:37:25",
+   "p_empirical": 0.9966,
+   "n_control": 1179
+  }
+ },
+ "mnc_bursts_0020_0045_z4": [
+  {
+   "band": "2-8Hz",
+   "start_utc": "03-08 00:25:39",
+   "dur_s": 18,
+   "z_max": 6.1,
+   "implied_range_km": 7491
+  },
+  {
+   "band": "2-8Hz",
+   "start_utc": "03-08 00:28:22",
+   "dur_s": 21,
+   "z_max": 6.2,
+   "implied_range_km": 6777
+  },
+  {
+   "band": "2-8Hz",
+   "start_utc": "03-08 00:36:05",
+   "dur_s": 26,
+   "z_max": 6.8,
+   "implied_range_km": 6077
+  }
+ ],
+ "mnc_bursts_z5_by_utc_hour_2-8Hz": [
+  6,
+  2,
+  1,
+  7,
+  6,
+  3,
+  3,
+  3,
+  2,
+  2,
+  6,
+  5,
+  5,
+  12,
+  6,
+  7,
+  3,
+  4,
+  3,
+  0,
+  1,
+  0,
+  2,
+  1
+ ],
+ "mnc_bursts_z5_0015_0045_each_day": {
+  "03-05": 0,
+  "03-06": 0,
+  "03-07": 0,
+  "03-08": 3,
+  "03-09": 0,
+  "03-10": 0,
+  "03-11": 0
+ },
+ "mnc_bursts_per_hour_week_z5": {
+  "2-8Hz": 0.56,
+  "4-16Hz": 1.09
+ },
+ "joint_kaam_mnc_along_bearing": {
+  "2-8Hz": {
+   "observed": 11.01,
+   "best_range_km": 6040,
+   "best_lat": 1.03,
+   "best_lon": 70.43,
+   "kaam_time_utc": "03-08 00:30:21",
+   "mnc_time_utc": "03-08 00:36:39",
+   "p_fraction_of_week": 0.0145,
+   "control_p95": 9.62,
+   "p_same_hour_other_days": {
+    "p": 0.0001,
+    "n_days": 5,
+    "day_maxima": [
+     9.2,
+     9.48,
+     8.41,
+     10.61,
+     10.69
+    ]
+   },
+   "mnc_only_observed": 6.0,
+   "mnc_only_p": 0.4167
+  },
+  "4-16Hz": {
+   "observed": 8.46,
+   "best_range_km": 6680,
+   "best_lat": 5.16,
+   "best_lon": 66.39,
+   "kaam_time_utc": "03-08 00:29:58",
+   "mnc_time_utc": "03-08 00:29:02",
+   "p_fraction_of_week": 0.2239,
+   "control_p95": 9.95,
+   "p_same_hour_other_days": {
+    "p": 0.2178,
+    "n_days": 5,
+    "day_maxima": [
+     9.2,
+     9.48,
+     9.4,
+     12.0,
+     12.0
+    ]
+   },
+   "mnc_only_observed": 3.44,
+   "mnc_only_p": 0.826
+  }
+ }
+}

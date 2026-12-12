@@ -1,0 +1,305 @@
+{
+ "AF447": {
+  "stations": {
+   "ASCN": {
+    "dist_km": 2172,
+    "travel_s": 1467,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "SACV": {
+    "dist_km": 1522,
+    "travel_s": 1028,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "SHEL": {
+    "dist_km": 3448,
+    "travel_s": 2330,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "MACI": {
+    "dist_km": 3161,
+    "travel_s": 2136,
+    "coverage": 0.865,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "RCBR": {
+    "dist_km": 1149,
+    "travel_s": 776,
+    "coverage": 0.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   }
+  },
+  "windows": {
+   "impact_known_to_seconds": {
+    "stack_observed": 8.96,
+    "p_empirical": 0.1214,
+    "n_control": 8480,
+    "control_p99": 12.44,
+    "max_possible": 24.0,
+    "best_origin_utc": "2009-06-01 02:14:13",
+    "stations": {
+     "ASCN": {
+      "z_max": 2.4,
+      "p_empirical": 0.2022,
+      "tolerance_s": 30,
+      "arrival_utc": "2009-06-01 02:38:40",
+      "implied_origin_utc": "2009-06-01 02:14:13"
+     },
+     "SACV": {
+      "z_max": 2.2,
+      "p_empirical": 0.2102,
+      "tolerance_s": 20,
+      "arrival_utc": "2009-06-01 02:31:21",
+      "implied_origin_utc": "2009-06-01 02:14:13"
+     },
+     "SHEL": {
+      "z_max": 4.36,
+      "p_empirical": 0.0157,
+      "tolerance_s": 40,
+      "arrival_utc": "2009-06-01 02:53:03",
+      "implied_origin_utc": "2009-06-01 02:14:13"
+     },
+     "MACI": {
+      "z_max": 0.0,
+      "p_empirical": 1.0,
+      "tolerance_s": 35,
+      "arrival_utc": "2009-06-01 02:49:49",
+      "implied_origin_utc": "2009-06-01 02:14:13"
+     }
+    }
+   }
+  }
+ },
+ "SANJUAN": {
+  "stations": {
+   "EFI": {
+    "dist_km": 629,
+    "travel_s": 425,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "HOPE": {
+    "dist_km": 1877,
+    "travel_s": 1268,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "TRIS": {
+    "dist_km": 4012,
+    "travel_s": 2711,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "ASCN": {
+    "dist_km": 6045,
+    "travel_s": 4084,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   },
+   "SHEL": {
+    "dist_km": 5987,
+    "travel_s": 4045,
+    "coverage": 1.0,
+    "fetch": [
+     "cached",
+     "cached",
+     "cached"
+    ]
+   }
+  },
+  "windows": {
+   "ctbto_1351_pm90s": {
+    "stack_observed": 16.52,
+    "p_empirical": 0.0891,
+    "n_control": 1402,
+    "control_p99": 19.38,
+    "max_possible": 30.0,
+    "best_origin_utc": "2017-11-15 13:50:51",
+    "stations": {
+     "EFI": {
+      "z_max": 2.63,
+      "p_empirical": 0.2024,
+      "tolerance_s": 15,
+      "arrival_utc": "2017-11-15 13:58:31",
+      "implied_origin_utc": "2017-11-15 13:51:26"
+     },
+     "HOPE": {
+      "z_max": 4.25,
+      "p_empirical": 0.5039,
+      "tolerance_s": 25,
+      "arrival_utc": "2017-11-15 14:11:24",
+      "implied_origin_utc": "2017-11-15 13:50:16",
+      "burst_peak_utc": "2017-11-15 14:11:49",
+      "z_raw": 4.3,
+      "origin_implied_by_burst_utc": "2017-11-15 13:50:41",
+      "bursts_this_large_in_3_days": 714,
+      "amplitude": {
+       "signal_rms_nm_s": 29.0,
+       "noise_rms_nm_s": 7.3,
+       "peak_nm_s": 84.1
+      }
+     },
+     "TRIS": {
+      "z_max": 3.28,
+      "p_empirical": 0.2659,
+      "tolerance_s": 45,
+      "arrival_utc": "2017-11-15 14:34:41",
+      "implied_origin_utc": "2017-11-15 13:49:30"
+     },
+     "ASCN": {
+      "z_max": 1.75,
+      "p_empirical": 0.8489,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:59:41",
+      "implied_origin_utc": "2017-11-15 13:51:37"
+     },
+     "SHEL": {
+      "z_max": 6.0,
+      "p_empirical": 0.0257,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:57:38",
+      "implied_origin_utc": "2017-11-15 13:50:13",
+      "burst_peak_utc": "2017-11-15 14:58:45",
+      "z_raw": 11.5,
+      "origin_implied_by_burst_utc": "2017-11-15 13:51:20",
+      "bursts_this_large_in_3_days": 18,
+      "amplitude": {
+       "signal_rms_nm_s": 104.7,
+       "noise_rms_nm_s": 20.7,
+       "peak_nm_s": 457.6
+      }
+     }
+    }
+   },
+   "navy_1331_pm150s": {
+    "stack_observed": 14.8,
+    "p_empirical": 0.3187,
+    "n_control": 840,
+    "control_p99": 19.64,
+    "max_possible": 30.0,
+    "best_origin_utc": "2017-11-15 13:33:15",
+    "stations": {
+     "EFI": {
+      "z_max": 2.87,
+      "p_empirical": 0.1843,
+      "tolerance_s": 15,
+      "arrival_utc": "2017-11-15 13:40:20",
+      "implied_origin_utc": "2017-11-15 13:33:15"
+     },
+     "HOPE": {
+      "z_max": 3.16,
+      "p_empirical": 0.805,
+      "tolerance_s": 25,
+      "arrival_utc": "2017-11-15 13:52:20",
+      "implied_origin_utc": "2017-11-15 13:31:12"
+     },
+     "TRIS": {
+      "z_max": 2.71,
+      "p_empirical": 0.6029,
+      "tolerance_s": 45,
+      "arrival_utc": "2017-11-15 14:13:41",
+      "implied_origin_utc": "2017-11-15 13:28:30"
+     },
+     "ASCN": {
+      "z_max": 6.0,
+      "p_empirical": 0.0832,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:41:03",
+      "implied_origin_utc": "2017-11-15 13:32:59"
+     },
+     "SHEL": {
+      "z_max": 2.61,
+      "p_empirical": 0.5838,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:37:50",
+      "implied_origin_utc": "2017-11-15 13:30:25"
+     }
+    }
+   },
+   "all_published_1320_1410": {
+    "stack_observed": 16.52,
+    "p_empirical": 0.6829,
+    "n_control": 81,
+    "control_p99": 21.14,
+    "max_possible": 30.0,
+    "best_origin_utc": "2017-11-15 13:50:51",
+    "stations": {
+     "EFI": {
+      "z_max": 2.94,
+      "p_empirical": 0.7683,
+      "tolerance_s": 15,
+      "arrival_utc": "2017-11-15 13:42:54",
+      "implied_origin_utc": "2017-11-15 13:35:49"
+     },
+     "HOPE": {
+      "z_max": 6.0,
+      "p_empirical": 0.9878,
+      "tolerance_s": 25,
+      "arrival_utc": "2017-11-15 13:56:20",
+      "implied_origin_utc": "2017-11-15 13:35:12"
+     },
+     "TRIS": {
+      "z_max": 4.49,
+      "p_empirical": 0.4634,
+      "tolerance_s": 45,
+      "arrival_utc": "2017-11-15 14:52:15",
+      "implied_origin_utc": "2017-11-15 14:07:04"
+     },
+     "ASCN": {
+      "z_max": 6.0,
+      "p_empirical": 0.4024,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:41:03",
+      "implied_origin_utc": "2017-11-15 13:32:59"
+     },
+     "SHEL": {
+      "z_max": 6.0,
+      "p_empirical": 0.2073,
+      "tolerance_s": 60,
+      "arrival_utc": "2017-11-15 14:57:38",
+      "implied_origin_utc": "2017-11-15 13:50:13"
+     }
+    }
+   }
+  }
+ }
+}

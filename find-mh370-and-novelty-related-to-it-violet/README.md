@@ -33,6 +33,9 @@ python fix_test.py                # P/S/T at 5 stations for the official fix -> 
 python kaam.py                    # Maldives station: control, prediction, odds -> results/kaam.json
 python polar.py                   # three-component character of the burst -> results/polar.json
 python aftershock.py              # matched filter for an aftershock -> results/aftershock.json
+python minicoy.py                 # second receiver (Minicoy) -> results/minicoy.json
+python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> results/bulletin.json
+python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
 python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
 ```
 
@@ -52,6 +55,7 @@ station-day with a pause. `look.py` draws any band-passed trace for inspection.
 | NWAO | Narrogin, WA (mainland reference) | AU |
 | KAAM | Kaadhdhoo, Maldives | GE (GEOFON, GFZ Potsdam) |
 | MSEY, PALK | Seychelles, Sri Lanka | II |
+| MNC | Minicoy, Lakshadweep | IN (India Meteorological Department) via EarthScope, 100 Hz |
 
 Vertical broadband channels, 5-11 March 2014 (the week gives the control windows).
 Coverage 00:00-02:00 UTC on 8 March is 99.9-100 % at every station.
@@ -186,6 +190,48 @@ left the arc near 26.7 S 100.7 E at about 01:17 UTC, 57 minutes after the last
 transmission. Nothing found here supports that, and the KAAM timing, for what it is
 worth, points the other way.
 
+**2f. Minicoy: a second receiver, inconclusive.** KAAM's timing cannot tell how far
+along the bearing the source was; Minicoy (IN.MNC, 8.28 N 73.06 E, 860 km north) can:
+its predicted arrival moves 85 s per 100 km of range (`minicoy.py`). The second
+Maldives station (GE.HMDM) has no data that week. MNC shows a 26 s, z = 6.8 burst at
+00:36:05 UTC, inside the window for the official fix (00:30:31-00:38:37); paired with
+KAAM it implies a source 6,040-6,080 km from HA01 (1.0 N 70.4 E, about 1.3 sd
+south-east of the official fix along the bearing). The joint KAAM + MNC stack over all
+ranges ranks at 1.5 % of the week and above everything in the same hour on the five
+other usable days. But: MNC has two other, similar bursts in the preceding eleven
+minutes that fit no common source with KAAM; 36 % of equal windows in the week contain
+a burst as large; nothing shows above 4 Hz; and a 16-minute data gap swallowed the P and
+S waves of the Mw 5.1 control, so MNC's sensitivity is not calibrated. It neither
+confirms nor kills 2e.
+
+## Result 3: what a real ocean impact and a real implosion look like here
+
+The same detector, pointed at two events whose place and time are known (`calib.py`).
+
+| Event | Stations (distance) | Outcome |
+|---|---|---|
+| Air France 447, A330 ocean impact, 2009-06-01 02:14:28 UTC, 3.07 N 30.56 W | Cape Verde 1,522 km, Ascension 2,172, Tenerife 3,161, St Helena 3,448 | Stack 9.0 of 24, rank p = 0.12 (8,480 windows). Best station St Helena z = 4.4, p = 0.016 before allowing for four stations. **Not detected.** |
+| ARA San Juan, 2017-11-15 13:51 GMT (CTBTO), 46.12 S 59.69 W; heard by CTBTO hydrophones at Ascension and Crozet | East Falkland 629 km, South Georgia 1,877, Tristan da Cunha 4,012, St Helena 5,987, Ascension 6,045 | **St Helena only:** an isolated impulsive burst, z = 11.5, peak 14:58:45 UTC, 20 s after the time predicted for 13:51:00 at 1.48 km/s; 105 nm/s rms against 21 nm/s ambient. Single-station p = 0.026, about 0.12 after five stations; stack p = 0.089. Nothing at the other four, including the Ascension seismometer beside the hydrophones that heard it. Nothing for the 13:31 UTC quoted by the Argentine Navy (p = 0.86). |
+
+![san juan](figs/sanjuan.png)
+
+What this does to the 7th-arc null:
+
+* A real wide-body airliner hitting the ocean, with place and time known to seconds,
+  leaves nothing on island seismometers 1,500-3,400 km away. The MH370 null is what an
+  ordinary impact is expected to produce. It carries no information on location.
+* A submarine implosion that hydrophones heard across two oceans reaches, at best, one
+  quiet volcanic-island seismometer at 6,000 km. If Amsterdam Island and Christmas
+  Island convert sound as St Helena did, the same event anywhere on the scanned arc
+  (never more than 2,700 km from one of them) would have given roughly 160-370 nm/s
+  there, against thresholds of about 160-200 nm/s at Amsterdam Island and 45 nm/s at
+  Christmas Island. So the null argues, weakly, against a San Juan-class implosion or
+  explosion on the arc in the 20 minutes after 00:19 UTC. Island conversion can differ
+  by a large factor, so this is an order-of-magnitude statement.
+* Single-station coincidences at the 2-3 % level turned up for both the San Juan event
+  (real) and the 01:34:50 signal (2e). One quiet island station is about the limit of
+  what this kind of data can show.
+
 ## Caveats
 
 * T-phase conversion at islands is path- and slope-dependent; a null at a
@@ -225,5 +271,7 @@ about actual sonar coverage or the aircraft.
 `seis.py` shared geometry and envelopes; `scan.py` arc stack; `controls.py`
 earthquake controls; `sensitivity.py` units; `curtin.py` bearing scan;
 `fix_test.py` official fix; `kaam.py`, `polar.py`, `aftershock.py` Maldives station;
+`minicoy.py` second receiver; `bulletin.py` hydrophone picks from the ISC Bulletin;
+`calib.py` AF447 and ARA San Juan; `checks/` re-runs of other agents' results;
 `figures.py`, `look.py` plots; `results/` small JSON/CSV outputs (the large `.npy`
 matrices are regenerated by `scan.py`); `figs/` figures and quick-look traces.

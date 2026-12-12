@@ -21,7 +21,7 @@ DEFAULT_WS = "https://service.earthscope.org/fdsnws/station/1/query"
 NAMES = ["AIS", "COCO", "XMIS", "XMI", "DGAR", "RER", "PAF", "KAAM"]
 
 
-def gain(net, sta, loc, cha):
+def gain(net, sta, loc, cha, t0="2014-03-08T00:00:00", t1="2014-03-08T02:00:00"):
     """Counts per (m/s) from the channel-level text response."""
     try:
         import certifi
@@ -29,7 +29,7 @@ def gain(net, sta, loc, cha):
     except ImportError:
         ctx = ssl.create_default_context()
     url = (f"{STATION_WS.get(net, DEFAULT_WS)}?net={net}&sta={sta}&loc={loc}&cha={cha}&level=channel"
-           "&format=text&starttime=2014-03-08T00:00:00&endtime=2014-03-08T02:00:00")
+           f"&format=text&starttime={t0}&endtime={t1}")
     req = urllib.request.Request(url, headers={"User-Agent": "wonder-mh370-seismic/1.0"})
     txt = urllib.request.urlopen(req, timeout=60, context=ctx).read().decode()
     row = [l for l in txt.splitlines() if l and not l.startswith("#")][0].split("|")

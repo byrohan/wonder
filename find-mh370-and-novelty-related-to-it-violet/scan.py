@@ -37,6 +37,7 @@ STATIONS = {
     "KAAM": ("GE", "KAAM", "--", "BHZ", 0.49264, 72.994858),
     "MSEY": ("II", "MSEY", "00", "BHZ", -4.6737, 55.4792),
     "PALK": ("II", "PALK", "10", "BHZ", 7.2728, 80.7022),
+    "MNC": ("IN", "MNC", "--", "HHZ", 8.281517, 73.059799),
 }
 # fuel-feasible part of the arc; south of ~41 S the arc curls west beyond any range estimate
 ARC_LAT = (-41.0, -12.0)

@@ -37,6 +37,8 @@ STATIONS = [
     ("GE", "KAAM", "--", "BHZ", ("BHN", "BHE"), 0.49264, 72.994858, "Kaadhehdhoo, Maldives (GEOFON)"),
     ("II", "MSEY", "00", "BHZ", ("BH1", "BH2"), -4.6737, 55.4792, "Mahe, Seychelles"),
     ("II", "PALK", "10", "BHZ", ("BH1", "BH2"), 7.2728, 80.7022, "Pallekele, Sri Lanka"),
+    # second, range-sensitive receiver for the HA01 signal (GE.HMDM, north Maldives, has no data that week)
+    ("IN", "MNC", "--", "HHZ", ("HHN", "HHE"), 8.281517, 73.059799, "Minicoy, Lakshadweep (IMD, via EarthScope)"),
 ]
 # GEOFON hosts its own network; everything else comes from EarthScope
 BASES = {"GE": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query"}
