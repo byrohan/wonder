@@ -50,3 +50,7 @@ python water_plot.py
 ```
 
 If a mirror changes its response, compare input hashes and coordinate ranges before interpreting any difference. Figures use Matplotlib and can differ slightly by platform. Measurements are in CSV files.
+
+## A common-origin test for the March 29 photo groups
+
+[Paired trajectory fits, control targets and instructions](PAIR.md). The photo groups can be fitted closely with tuned wind response. The best near-15 m fit in one current product misses by hundreds of kilometres in the other. A fixed-parameter comparison also admits many artificial targets. Run `python3 pair_check.py` for an offline audit.
