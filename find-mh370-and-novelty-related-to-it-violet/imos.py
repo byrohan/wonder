@@ -9,6 +9,7 @@ downloaded whole.
     python imos.py list            # write results/imos_listing.json
     python imos.py                 # analysis -> results/imos.json, figs/imos_*.png
     python imos.py portland        # a full day of Portland logger 3275 (~190 MB) -> results/imos_portland.json
+    python imos.py mainshock       # size check against the Mw 5.1 quake (after repeat.py) -> results/imos_mainshock.json
 """
 import datetime as dt
 import io
@@ -461,5 +462,111 @@ if __name__ == "__main__" and not sys.argv[1:]:
     figure(r)
     print(json.dumps({k: v for k, v in o.items() if k not in ("arc_scan", "companion_check")}, indent=1))
 
+def mainshock():
+    """Is the Maldives burst the right size? The Mw 5.1 Carlsberg Ridge quake of 7 March 2014 as a yardstick.
+
+    Its T phase was recorded by Perth Canyon logger 3376 (recording from about 08:50:04 UTC) and by the
+    Maldives seismometer KAAM. If the 01:33:44 signal at Perth Canyon and the 00:30:07 burst at KAAM are the
+    same event, the quake must outshine it by the same factor at both places.
+    """
+    from scipy.signal import butter, sosfiltfilt
+    (DATA / "PC3376_0307").mkdir(parents=True, exist_ok=True)
+    f = DATA / "PC3376_0307" / "5319882A.DAT"
+    if not f.exists():
+        f.write_bytes(urllib.request.urlopen(BUCKET + "PAPCA/3376/20140307/raw/5319882A.DAT", timeout=300, context=CTX).read())
+
+    def power(logger, name):
+        e = sosfiltfilt(butter(4, (5, 15), "bandpass", fs=FS2, output="sos"), low(logger, name)) ** 2
+        n = len(e) // int(FS2)
+        p = e[:n * int(FS2)].reshape(n, int(FS2)).mean(axis=1)[2:-2]
+        return p, np.convolve(p, np.ones(10) / 10, mode="valid")
+
+    out = {}
+    p, sm = power("PC3376_0307", "5319882A.DAT")
+    k = int(np.argmax(sm))
+    bg = float(np.median(p[:60]))
+    start = dt.datetime(2014, 3, 7, 8, 49, 46) + dt.timedelta(seconds=18)       # file-name clock + the 18 s offset this logger has on 8 March
+    out["mw51_at_perth_canyon_3376"] = dict(recording_start_utc_approx=str(start), peak_10s_window_starts_s=k + 2,
+                                            peak_utc_approx=str(start + dt.timedelta(seconds=k + 2 + 5)),
+                                            peak_over_background_dB=round(10 * float(np.log10(sm[k] / bg)), 1),
+                                            dB_rel_background_20s_steps=[round(10 * float(np.log10(p[j:j + 20].mean() / bg)), 1) for j in range(0, len(p) - 20, 20)])
+    st = start_times("PC3315")
+    name = max((n for n, t in st.items() if t <= dt.datetime(2014, 3, 8, 1, 33, 44)), key=lambda n: st[n])
+    q, sq = power("PC3315", name)
+    i = int((dt.datetime(2014, 3, 8, 1, 33, 44) - st[name]).total_seconds()) - 2
+    k2 = i - 15 + int(np.argmax(sq[i - 15:i + 15]))
+    bg2 = float(np.median(q[:i - 20]))
+    out["signal_0133_at_perth_canyon_3315"] = dict(peak_utc=str(st[name] + dt.timedelta(seconds=k2 + 2 + 5)),
+                                                   peak_over_background_dB=round(10 * float(np.log10(sq[k2] / bg2)), 1))
+    # same units: identical gain settings; hydrophone sensitivities -196.0 (3376) and -197.8 (3315) dB re V^2/uPa^2
+    ex1 = (sm[k] - bg) / 10 ** (-19.60)
+    ex2 = (sq[k2] - bg2) / 10 ** (-19.78)
+    ratio_h = float(ex1 / ex2)
+    out["hydrophone_ratio_mw51_over_0133_signal"] = dict(power=round(ratio_h, 1), dB=round(10 * float(np.log10(ratio_h)), 1))
+    rep = json.loads((RES / "repeat.json").read_text())
+    rk = next(v for k_, v in rep.items() if k_.startswith("2014-03-07"))["kaam_T_peak_power_over_2014_burst"]
+    out["kaam_ratio_mw51_over_burst"] = dict(power=rk, dB=round(10 * float(np.log10(rk)), 1), source="results/repeat.json")
+    out["difference_dB_kaam_minus_hydrophone"] = round(10 * float(np.log10(rk / ratio_h)), 1)
+    out["hydrophone_minus_ha01_pick_s"] = dict(
+        mw51=round((dt.datetime(2014, 3, 7, 8, 52, 48, 200000) - (start + dt.timedelta(seconds=k + 2 + 5))).total_seconds(), 1),
+        signal_2014=66.0, note="HA01: mean IDC pick 08:52:48.2 for the quake, 01:34:50 (Curtin) for the signal; Perth Canyon: 10 s peak and 01:33:44")
+    out["same_band_comparison"] = same_band()
+    (RES / "imos_mainshock.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
+def same_band():
+    """The quake-to-signal power ratio at KAAM and at Perth Canyon, measured in the same frequency bands."""
+    from obspy import read
+    from scipy.signal import butter, sosfiltfilt
+    import repeat
+
+    def kaam_power(t0, t1, band):
+        st = read(str(repeat.fetch(t0, t1)))
+        st.merge(fill_value=0)
+        tr = st[0]
+        tr.detrend("demean")
+        tr.filter("bandpass", freqmin=band[0], freqmax=band[1], corners=4, zerophase=True)
+        fs = int(round(tr.stats.sampling_rate))
+        n = len(tr.data) // fs
+        p = (tr.data[:n * fs].astype(float) ** 2).reshape(n, fs).mean(axis=1)
+        return tr.stats.starttime.datetime, p, np.convolve(p, np.ones(10) / 10, mode="same")
+
+    def hyd_power(logger, name, band):
+        e = sosfiltfilt(butter(4, band, "bandpass", fs=FS2, output="sos"), low(logger, name)) ** 2
+        n = len(e) // int(FS2)
+        p = e[:n * int(FS2)].reshape(n, int(FS2)).mean(axis=1)[2:-2]
+        return p, np.convolve(p, np.ones(10) / 10, mode="valid")
+
+    out = {}
+    st = start_times("PC3315")
+    name = max((n for n, t in st.items() if t <= dt.datetime(2014, 3, 8, 1, 33, 44)), key=lambda n: st[n])
+    for band in ((2, 8), (3, 9), (5, 9)):
+        s, p, sm = kaam_power(dt.datetime(2014, 3, 7, 7, 10, 39), dt.datetime(2014, 3, 7, 8, 25, 39), band)
+        k = int((dt.datetime(2014, 3, 7, 7, 48, 58) - s).total_seconds())
+        kk = k - 40 + int(np.argmax(sm[k - 40:k + 40]))
+        s2, p2, sm2 = kaam_power(dt.datetime(2014, 3, 7, 23, 30), dt.datetime(2014, 3, 8, 1, 30), band)
+        j = int((dt.datetime(2014, 3, 8, 0, 30, 7) - s2).total_seconds())
+        jj = j - 8 + int(np.argmax(sm2[j - 8:j + 8]))
+        rk = (sm[kk] - np.median(p)) / (sm2[jj] - np.median(p2))
+        lp = np.log10(sm2 + 1e-30)
+        zb = (lp[jj] - np.median(lp)) / (1.4826 * np.median(np.abs(lp - np.median(lp))))
+        hp, hs = hyd_power("PC3376_0307", "5319882A.DAT", band)
+        exh = (hs.max() - np.median(hp[:60])) / 10 ** (-19.60)
+        q, sq = hyd_power("PC3315", name, band)
+        i = int((dt.datetime(2014, 3, 8, 1, 33, 44) - st[name]).total_seconds()) - 2
+        k2 = i - 15 + int(np.argmax(sq[i - 15:i + 15]))
+        bg = np.median(q[:i - 20])
+        rh = exh / ((sq[k2] - bg) / 10 ** (-19.78))
+        out[f"{band[0]}-{band[1]}Hz"] = dict(kaam_ratio_dB=round(10 * float(np.log10(rk)), 1), kaam_burst_z=round(float(zb), 1),
+                                             hydrophone_ratio_dB=round(10 * float(np.log10(rh)), 1),
+                                             hydrophone_0133_peak_over_bg_dB=round(10 * float(np.log10(sq[k2] / bg)), 1),
+                                             kaam_minus_hydrophone_dB=round(10 * float(np.log10(rk / rh)), 1))
+    return out
+
+
 if __name__ == "__main__" and sys.argv[1:] == ["portland"]:
     portland()
+
+if __name__ == "__main__" and sys.argv[1:] == ["mainshock"]:
+    mainshock()

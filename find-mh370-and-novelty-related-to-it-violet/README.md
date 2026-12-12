@@ -39,6 +39,7 @@ python calib.py                   # AF447 and ARA San Juan through the same dete
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
 python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
+python imos.py mainshock          # size and timing check against the Mw 5.1 quake -> results/imos_mainshock.json
 python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
 ```
 
@@ -242,6 +243,22 @@ source was smaller still. Either way it is far below anything the IDC locates th
 (its smallest T-associated events that fortnight were mb/MS 3.2-3.7).
 
 ![repeat](figs/repeat.png)
+
+**2i. Is the Maldives burst the right size?** The Mw 5.1 quake of 7 March is a
+yardstick recorded at both ends: at KAAM, and by Perth Canyon logger 3376, whose
+recording from 08:50:04 UTC caught its T phase (peak 08:51:49, 41 dB above
+background at 5-15 Hz; `python imos.py mainshock`). If the 01:33:44 signal at Perth
+Canyon and the 00:30:07 burst at KAAM are one event, the quake must outshine it by
+the same factor at both places. In 5-9 Hz, the one band both instruments pass
+cleanly, it does: 29.4 dB at KAAM, 28.5 dB at Perth Canyon. In wider bands that
+reach below the hydrophone's 8 Hz filter the two differ by 7 dB (2-8 Hz: 37.3 against
+30.4; 3-9 Hz: 35.7 against 29.1). So the signal the hydrophones heard should appear
+at KAAM just at its detection limit (z about 4-5), which is what the burst is. This
+removes the objection that a real arrival ought to have been obvious; it adds little
+to the odds, because any threshold-level burst would pass. The same recording gives
+a timing check: the quake peaks at Perth Canyon 59 s before its HA01 pick, the 2014
+signal 66 s before; the 7 s difference is what 1.9 deg more bearing predicts
+(3.8 s per degree), so the signal did not come from the Mw 5.1's own epicentre.
 
 ## Result 3: what a real ocean impact and a real implosion look like here
 

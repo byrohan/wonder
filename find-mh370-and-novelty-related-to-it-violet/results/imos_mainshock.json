@@ -1,0 +1,67 @@
+{
+ "mw51_at_perth_canyon_3376": {
+  "recording_start_utc_approx": "2014-03-07 08:50:04",
+  "peak_10s_window_starts_s": 100,
+  "peak_utc_approx": "2014-03-07 08:51:49",
+  "peak_over_background_dB": 40.6,
+  "dB_rel_background_20s_steps": [
+   -0.5,
+   -0.4,
+   3.2,
+   12.7,
+   35.9,
+   38.8,
+   31.4,
+   25.6,
+   19.5,
+   14.6,
+   13.3,
+   10.5,
+   7.9,
+   6.0,
+   4.4
+  ]
+ },
+ "signal_0133_at_perth_canyon_3315": {
+  "peak_utc": "2014-03-08 01:33:45.193000",
+  "peak_over_background_dB": 14.0
+ },
+ "hydrophone_ratio_mw51_over_0133_signal": {
+  "power": 458.8,
+  "dB": 26.6
+ },
+ "kaam_ratio_mw51_over_burst": {
+  "power": 5669.8,
+  "dB": 37.5,
+  "source": "results/repeat.json"
+ },
+ "difference_dB_kaam_minus_hydrophone": 10.9,
+ "hydrophone_minus_ha01_pick_s": {
+  "mw51": 59.2,
+  "signal_2014": 66.0,
+  "note": "HA01: mean IDC pick 08:52:48.2 for the quake, 01:34:50 (Curtin) for the signal; Perth Canyon: 10 s peak and 01:33:44"
+ },
+ "same_band_comparison": {
+  "2-8Hz": {
+   "kaam_ratio_dB": 37.3,
+   "kaam_burst_z": 4.4,
+   "hydrophone_ratio_dB": 30.4,
+   "hydrophone_0133_peak_over_bg_dB": 11.4,
+   "kaam_minus_hydrophone_dB": 6.9
+  },
+  "3-9Hz": {
+   "kaam_ratio_dB": 35.7,
+   "kaam_burst_z": 5.4,
+   "hydrophone_ratio_dB": 29.1,
+   "hydrophone_0133_peak_over_bg_dB": 14.1,
+   "kaam_minus_hydrophone_dB": 6.6
+  },
+  "5-9Hz": {
+   "kaam_ratio_dB": 29.4,
+   "kaam_burst_z": 4.0,
+   "hydrophone_ratio_dB": 28.5,
+   "hydrophone_0133_peak_over_bg_dB": 15.2,
+   "kaam_minus_hydrophone_dB": 0.9
+  }
+ }
+}
