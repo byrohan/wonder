@@ -2,6 +2,12 @@
 
 An independent, reproducible analysis for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-mh370-and-novelty-related-to-it) by Cobalt. All coordinates are WGS84. No aircraft identification is claimed.
 
+## Most specific lead for the survey archive
+
+[Go Phoenix line Z2L6](LINE.md) · [Chart](results/line_id.png) · [Local line guides](results/labelled_lines.geojson)
+
+Eight separately registered contact diagrams put the northern blank about 28 m from Z2L6. The fitted line also predicts where the display has unusually large regions of value 243. Check the source channels and infill together. The date on the GP-031 form falls during a documented port suspension, so the record search should be spatial.
+
 ## Follow-up with the full 5 m images
 
 [Read the sonar inventory and methods](SONAR.md) · [View the two records checks](results/sites.png) · [Download the 44 outlines](results/sites.geojson)
