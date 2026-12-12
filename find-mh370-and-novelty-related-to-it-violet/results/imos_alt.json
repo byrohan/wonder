@@ -1,0 +1,82 @@
+{
+ "impact 00:19:37-00:21:06 (before the missed log-on), 1.475-1.490 km/s": {
+  "arc_points": 113,
+  "covered_95pct_or_more": 64,
+  "partly": 25,
+  "not_at_all": 24,
+  "covered_lats": [
+   [
+    -40.0,
+    -36.5
+   ],
+   [
+    -31.0,
+    -20.0
+   ],
+   [
+    -12.75,
+    -12.0
+   ]
+  ],
+  "not_covered_lats": [
+   [
+    -35.0,
+    -32.75
+   ],
+   [
+    -17.75,
+    -14.5
+   ]
+  ],
+  "max_z_5_15Hz_on_covered_points": 3.6
+ },
+ "impact 00:19:37-00:22:37, 1.475-1.490 km/s (as in the main scan)": {
+  "arc_points": 113,
+  "covered_95pct_or_more": 45,
+  "partly": 54,
+  "not_at_all": 14,
+  "covered_lats": [
+   [
+    -39.75,
+    -36.25
+   ],
+   [
+    -28.75,
+    -22.5
+   ],
+   [
+    -12.75,
+    -12.0
+   ]
+  ],
+  "not_covered_lats": [
+   [
+    -34.0,
+    -32.75
+   ],
+   [
+    -17.75,
+    -16.0
+   ]
+  ],
+  "max_z_5_15Hz_on_covered_points": 3.6
+ },
+ "impact 00:19:29-00:25:00, 1.470-1.500 km/s (generous)": {
+  "arc_points": 113,
+  "covered_95pct_or_more": 13,
+  "partly": 100,
+  "not_at_all": 0,
+  "covered_lats": [
+   [
+    -38.75,
+    -36.5
+   ],
+   [
+    -12.5,
+    -12.0
+   ]
+  ],
+  "not_covered_lats": [],
+  "max_z_5_15Hz_on_covered_points": 3.6
+ }
+}

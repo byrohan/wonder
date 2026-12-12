@@ -617,6 +617,48 @@ def sites():
             print("   ", k, x)
 
 
+def alt():
+    """Arc coverage under other assumptions, with the two Perth Canyon loggers (3 km apart, staggered
+    schedules) treated as one receiver. For each arc point: the fraction of the arrival window during which
+    at least one of them was recording, and the largest 1 s excursion either heard."""
+    import seis
+    recs = {k: recordings(k) for k in ("PC3315", "PC3376")}
+    lats, lons = seis.arc_points(-40, -12, 0.25)
+    cases = {"impact 00:19:37-00:21:06 (before the missed log-on), 1.475-1.490 km/s": ((0, 19, 37), (0, 21, 6), 1.475, 1.490),
+             "impact 00:19:37-00:22:37, 1.475-1.490 km/s (as in the main scan)": ((0, 19, 37), (0, 22, 37), 1.475, 1.490),
+             "impact 00:19:29-00:25:00, 1.470-1.500 km/s (generous)": ((0, 19, 29), (0, 25, 0), 1.470, 1.500)}
+    out = {}
+    for name, (h0, h1, cmin, cmax) in cases.items():
+        imp0, imp1 = dt.datetime(2014, 3, 8, *h0), dt.datetime(2014, 3, 8, *h1)
+        full, part, none, zs = [], [], [], []
+        for la, lo in zip(lats, lons):
+            d = seis.dist_km(la, lo, LOGGERS["PC3315"][3], LOGGERS["PC3315"][4])
+            a, b = imp0 + dt.timedelta(seconds=d / cmax), imp1 + dt.timedelta(seconds=d / cmin)
+            n = int((b - a).total_seconds())
+            cov, zmax = np.zeros(n, bool), None
+            for k in recs:
+                for t0, rec in recs[k]:
+                    m = len(rec["5-15Hz"])
+                    i0, i1 = max(2, int((a - t0).total_seconds())), min(m - 2, int((b - t0).total_seconds()) + 1)
+                    if i1 > i0:
+                        j0 = int((t0 - a).total_seconds()) + i0
+                        cov[max(0, j0):max(0, j0 + i1 - i0)] = True
+                        z = float(np.nanmax(rec["5-15Hz"][i0:i1]))
+                        zmax = z if zmax is None else max(zmax, z)
+            f = float(cov.mean())
+            (full if f >= 0.95 else part if f > 0 else none).append(float(la))
+            if f >= 0.95:
+                zs.append(zmax)
+        out[name] = dict(arc_points=len(lats), covered_95pct_or_more=len(full), partly=len(part), not_at_all=len(none),
+                         covered_lats=_ranges(full), not_covered_lats=_ranges(none),
+                         max_z_5_15Hz_on_covered_points=round(max(zs), 1) if zs else None)
+    (RES / "imos_alt.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["alt"]:
+    alt()
+
 if __name__ == "__main__" and sys.argv[1:] == ["sites"]:
     sites()
 

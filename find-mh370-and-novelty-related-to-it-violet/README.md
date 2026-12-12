@@ -55,6 +55,7 @@ python repeat.py                  # 2013 earthquake near the fix as a travel-tim
 python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
 python repeat.py table            # the same delay for every nearby quake with HA01 picks -> results/repeat_table.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
+python imos.py alt                # arc coverage under other assumptions -> results/imos_alt.json
 python imos.py sites              # the three flagged seabed sites, recorder by recorder -> results/imos_sites.json
 python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
 python imos.py mainshock          # size and timing check against the Mw 5.1 quake -> results/imos_mainshock.json
@@ -379,6 +380,20 @@ format and measures 1 s levels in 5-15 and 15-60 Hz.
   not deployed that morning: Kangaroo Island starts on 2014-12-09, the Pilbara
   logger has a gap from 2013-10-16 to 2014-08-11, and the Kimberley deployment after
   Scott Reef 3250 starts on 2014-08-19.
+
+**The same scan under other assumptions** (`python imos.py alt`). The two Perth
+Canyon loggers are 3 km apart and record on staggered schedules, so together they
+listen for about 10 minutes in every 15. Treated as one receiver:
+
+| assumption | arc points covered (of 113) | covered latitudes | never covered | loudest second on covered points |
+|---|---|---|---|---|
+| impact 00:19:37-00:21:06 (before the missed log-on), 1.475-1.490 km/s | 64 | 40.0-36.5 S, 31.0-20.0 S, 12.75-12.0 S | 35.0-32.75 S, 17.75-14.5 S | z 3.6 |
+| impact 00:19:37-00:22:37, same speeds (main scan) | 45 | 39.75-36.25 S, 28.75-22.5 S, 12.75-12.0 S | 34.0-32.75 S, 17.75-16.0 S | z 3.6 |
+| impact 00:19:29-00:25:00, 1.470-1.500 km/s | 13 | 38.75-36.5 S, 12.5-12.0 S | none (all partly) | z 3.6 |
+
+Under every assumption the stretch around 33-35 S, which holds the Site 1 strip and
+the Z2L6 blank, is the part Perth Canyon did not hear, and 36.5-38.75 S is the part
+it always heard.
 
 **The three flagged seabed sites** (`python imos.py sites`, impact 00:19:37-00:22:37 UTC):
 
