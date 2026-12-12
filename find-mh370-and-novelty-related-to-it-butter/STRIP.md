@@ -37,3 +37,13 @@ Run from the [README](README.md) environment. The time and chart checks are smal
 .venv/bin/python sea.py
 .venv/bin/python stripcheck.py
 ```
+
+## Is the entire strip inside the later tasking band?
+
+**Yes for two representations of the GA reference curve.** The [ATSB operational report, printed p. 77](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf#page=86) describes December 2016 AUV work within 25 nautical miles west of the seventh arc between 34.7°S and 36.1°S, in addition to filling sonar gaps. This is a task description, without a guarantee every part of that band was covered. Use the GA survey reference rather than modelling where MH370 flew. The 20 nautical mile comparison comes from the approximate earlier northwest block boundary as checked in [LINES.md](LINES.md).
+
+* Use 349 equally spaced points on the strip axis in WGS84 / UTM 46S. Maximum step 99.92 m. Any point in the flat-ended rectangle is within 255 m in the projection of at least one axis point. Allow **260 m** on the ground including projection scale. Distance to the reference polyline can change by no more than the distance moved. The latitude interval also remains inside the stated band even after adding 0.0025° per end.
+* Minimise distance on each candidate WGS84 geodesic segment. All points in the rectangle are bracketed by **20.606–20.891 nautical miles** northwest of the GA polyline, or by **20.647–20.942** on a smooth interpolation. This leaves at least 1.12 km to 20 NM and 7.51 km to 25 NM on the two representations tested. Neither margin includes uncertainty in the definition of the operative survey reference or the actual areas assigned. This is a geometric test of a fixed rectangle. The 2018 map uncertainty described above still applies.
+* My own remeasurement of R49 puts the endpoints at stations 25.102 and 59.873 km on the straight northwest edge of 13A, and 1.174 and 1.176 km to its northwest. FE0194 is 2.109 km northwest of the chord, FE0196 is 5.594 km southeast. The supplied shapefile filenames locate the two missions. **Prioritise the final Equator AUV records** including adjacent sorties and gap classifications on both sides. Do not infer coverage by restricting queries to the original 20 NM band.
+
+Run `.venv/bin/python edge.py` with the [README](README.md) requirements, no sonar download. [Coordinates and filenames](results/strip_grid.csv) · [Bounds](results/strip_distances.csv) · [GA arc](https://services1.arcgis.com/wfNKYeHsOyaFyPw3/arcgis/rest/services/7thArc_SingleLine/FeatureServer/0) · [R28 corners](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/results/a_block_corners.csv)
