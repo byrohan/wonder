@@ -19,3 +19,7 @@ Run `.venv/bin/python beacon.py` from the [README](README.md) environment. It re
 ## Second transfer test, plan
 
 The contact positions only approximate vessel motion. For a second test I chose the 2018 Seabed Constructor hourly positions, as collected by MH370-CAPTION in the pinned open search map. The planned primary comparison is the five highest peaks of a locally standardised contrast measure, within 5 km of the ship estimate, in the independent SNPP daily images. Apply the same time flexibility to all permuted comparisons. Also report the other radii, ranks and the original measure. This rule was set after the 2014–16 test, before examining scores or images of the 2018 checks.
+
+## Follow-up on consecutive nights
+
+For the 85.5–90°E, 36–40.5°S tile, look for two snapshots of light that could be from the same ship towing parallel to the reference arc. Before looking at consecutive-day pair counts, define a broad comparison of days with at least one such pair using the top five normalised peaks on each night, up to 3 km change in arc offset, 95–150 km movement along the arc, within 60 km of the arc on each night. Check the more specific subset straddling the 37.94°S location with both offsets within 3 km of that point's offset. The aim is to identify possible days for a records lookup. Compare the count with permuting dates for the entire interval and within months. Use the 2013 every-fourth-day data only as a control for single peaks. No attempt to identify a vessel from a light.
