@@ -1,0 +1,14 @@
+# Search audit | experiment log
+
+All commands are run as Python modules in the parent folder, such as `python -m search.spots`. The code reads the four public files from sea.py. Cached work goes in cache/search. Tables for review go in results/search.
+
+## First test, fixed before scoring
+
+Can a survey-wide image screen recover the *positions* of confirmed wrecks or investigated contacts? The field is in the public 5 m product. The screen will not see labels or positions during scoring. This is algorithmic separation only. The analyst has seen contact examples and their central display values in prior work, including the FE0019 record. There are no hidden test labels provided by a third party.
+
+* A tile is 20 by 20 source pixels, about 100 m across. Require full population with display codes 1 through 255. At offsets of two and four pixels, seek bright or dark extrema relative to both opposing samples, on two orthogonal axes. For each polarity take the largest of the weaker axis contrasts over the two distances. This suppresses simple ramps and straight stripes. Take a spatially spread response by collecting the maximum in each of sixteen 5 by 5 subtiles and using the fourth largest. Equal weights for both polarities combined by maximum, since display inversion is possible.
+* Primary score is the ratio (after adding 5 to each response) of this fourth extreme to a local geometric mean in the surrounding 11 by 11 tiles, omitting the centre 3 by 3. Require at least 20 background tiles. Also retain the brightest single extreme and a simple intensity-gradient comparator. Do not replace the primary metric with whichever happens to work best. Test both the origin grid and one displaced ten pixels in each direction.
+* Report rank of the maximum response within 150 m against equivalent placements in the same product 2 to 8 km away, matching the number of contributing tiles as closely as possible. Report a broader radius only as a sensitivity test. Use the public release's contact catalogue separately from scoring. FE0019 is the primary known wreck example. Check other wreck identities against published documentation before using them. Do not infer wreck identity from ratings or descriptive resemblance. The contact catalogue also includes rocks and other objects explicitly cleared by the search.
+* A pass at the 99th local percentile is only a diagnostic. A technique that fails at the known wreck or also routinely highlights the background cannot identify wreckage. Even passing is insufficient evidence to reverse a professional classification. No position in this research is a confirmed MH370 contact.
+
+Other studies will evaluate terrain occlusion, survey overlap, satellite acquisition and drift, with separate controls. No field likelihood will be assigned unless independently calibrated.
