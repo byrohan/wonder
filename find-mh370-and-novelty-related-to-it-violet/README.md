@@ -30,6 +30,14 @@ Nothing here locates the aircraft. In short:
   relative size match what a Maldives seismometer recorded on 8 March 2014.
 * Two side leads were raised and rejected with public data: a burst at Minicoy and
   a burst at the Portland hydrophone that mapped to 33-35 S on the arc.
+* The public hydrophone audio of that night (IMOS) shows where anyone was
+  listening: the two Perth Canyon loggers heard 40-36.5 S and 31-20 S on the arc and
+  recorded nothing; they were between recordings when sound from 35-32.75 S would
+  have arrived, and no other public instrument fills that gap. Silence there bounds
+  only loud events (about a magnitude 3-4 ridge earthquake).
+
+Results on the challenge log: R53, R54, R55, R64, R65, R71, R72, R82, R85, R86, R90,
+R93, R94, R95, R96 (a correction to R71 and R90), R97.
 
 ![map](figs/map.png)
 
