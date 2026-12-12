@@ -65,3 +65,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Late launches](LATE.md) tests how sensitive the inferred location at the start of shell growth is to the age, ocean motion and recovery radius.
 
 [Testing with real buoys](BUOYS.md) measures how well two sources of temperature data locate known drifters.
+
+[Nighttime satellite checks](NIGHT.md) tests whether a single bright spot can reliably locate a ship in the survey region.

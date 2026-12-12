@@ -1,0 +1,3 @@
+test,contacts,tile_dates,hits,null_mean,rank
+True,15,14,1,0.29223,0.2711372886271137
+False,19,16,2,0.1242,0.004049959500404996
