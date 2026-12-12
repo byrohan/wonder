@@ -4,9 +4,9 @@ An independent, reproducible analysis for [Wonder](https://wonder-production-053
 
 ## Two records to check in the survey archive
 
-[Southern AUV comparison](DEEP.md) · [Coverage map](results/deep_fill.png)
+[Southern AUV comparison](DEEP.md) · [Coverage map](results/deep_fill.png) · [Blocks 18A and 19A](GRID.md)
 
-The southern check is the largest enclosed gap in the public Fugro deep-tow image with no fill from the other released images. The nearest AUV pixel is 24.5 km away.
+The southern check is the largest enclosed gap in the public Fugro deep-tow image with no fill from the other released images. The nearest AUV pixel is 24.5 km away. Check the shared northwest corner of blocks 18A and 19A for both Fugro vessels.
 
 ### Northern survey line
 
