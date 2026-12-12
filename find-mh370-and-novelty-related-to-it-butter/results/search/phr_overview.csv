@@ -1,0 +1,5 @@
+scene,rows,legend,marked_pixels,marker_to_row_max,pixels_beyond10,row_to_marker_max,rows_beyond6,unmatched_point_numbers
+1,11,12,313,5.1767107,0,1.2045541,0,
+2,12,12,352,5.4691781,0,15.6602797,1,10
+3,11,11,357,5.5571258,0,1.3850175,0,
+4,36,37,1142,5.5198251,0,1.3801542,0,

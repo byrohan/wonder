@@ -1,5 +1,7 @@
 # Search audit | experiment log
 
+[Two satellite passes](WORLDVIEW.md) · [French imagery and the limits of drift](PLEIADES.md)
+
 All commands are run as Python modules in the parent folder, such as `python -m search.spots`. The code reads the four public files from sea.py. Cached work goes in cache/search. Tables for review go in results/search.
 
 ## First test, fixed before scoring
