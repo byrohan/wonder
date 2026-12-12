@@ -8,8 +8,8 @@ from scipy.stats import qmc
 from grid import GEOD
 METRICS='nominal low high envelope slant short smooth_slant cross both'.split()
 K=32
-def build():
-    lib=D/'fields.so'
+def build(libname='fields.so'):
+    lib=D/libname
     subprocess.run(['c++','-std=c++17','-O3','-shared','-fPIC','search/fields.cpp','-o',str(lib)],check=True)
     f=ct.CDLL(str(lib.resolve())).trials
     f.argtypes=[ct.c_void_p,ct.c_int,ct.c_double,ct.c_double,ct.c_void_p,ct.c_int,ct.c_int,ct.c_double,ct.c_void_p]
