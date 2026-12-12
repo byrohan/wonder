@@ -62,3 +62,7 @@ The script fetches only the needed GeoJSON at a pinned commit to ignored `data/`
 [Read the forward-drift comparison](DRIFT.md) · [View conditional profiles](results/conditional.png)
 
 The 12 highest-rated objects and a control matched to their four images have almost the same transport profile. Giving the images different weights changes it substantially. The linked analysis includes 39.9 million simulated trajectories, alternate models, deterministic checks and a quick test from aggregate scores.
+
+## Réunion passage experiment
+
+[Five matched release years and validation methods](PASSAGE.md). This experiment compares near passages in the actual drift period and in four other periods. An approach to an island is only a proxy for transport. Operational search decisions need independent evidence.
