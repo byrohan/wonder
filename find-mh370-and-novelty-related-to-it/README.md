@@ -54,3 +54,5 @@ The script fetches only the needed GeoJSON at a pinned commit to ignored `data/`
 ## Satellite-object analysis
 
 [Scene-conditioned pair counts and sensitivity](SATELLITE.md) examine the dependence of ratings among the 70 objects of interest identified on 23 March. This analysis needs `drift-requirements.txt`. In a sonar-only environment use `python -m unittest test_topology test_sonar test_inventory` instead of full test discovery.
+
+* `python check_acceleration.py` enumerates the four coupled startup-offset vertices in R8, producing [conditional changes](results/acceleration.csv) of 112–250 Hz or 0.4134–0.9228 g mean downward acceleration under those bounds. With the wider timing-independent nuisance settings the range extends to 0.3566–0.9796 g. [Holland](https://arxiv.org/html/1702.02432) derives estimates from earlier log-ons. Extending them to the terminal event is an assumption. Neither a trajectory nor an aircraft load is measured here.
