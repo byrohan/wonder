@@ -73,3 +73,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Surface tracks through 12 December 2026](TRIPS.md) compares the three locations with eight trips and tests what can be excluded during gaps in the position record.
 
 [ATSB Figure 65 compared with the AUV visualisation](FIGURE65.md) weakens the case for treating the Site 1 rectangle as unsearched.
+
+[Archive catalogue and contact-report keys](ARCHIVE.md) identifies the original names for the records check. Run `.venv/bin/python packet.py` for the three WGS84 verification footprints in [GeoJSON](results/MH370-records.geojson) or [KML](results/MH370-records.kml). They are geographic queries. In particular the chart reconciliation area has positive survey markings. No aircraft location or previously unsearched seabed is claimed.
