@@ -59,3 +59,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Blind prediction test](HOLDOUT.md) separates the information about the shell’s growth location from the information about the launch sector.
 
 [Glenda and the red trajectory](WAKE.md) checks a one-day cooling event with two ocean analyses and nearby instruments.
+
+[January 2017 mission timing and Site 1](STRIP.md) checks the 17.39 km² map strip and narrows the records to review.

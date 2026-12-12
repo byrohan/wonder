@@ -1,0 +1,13 @@
+query,min_or_bound_m,censored,lon,lat,value,layer
+axis,2500,True,,,,auv
+rectangle,2500,True,,,,auv
+FE0194,7933.757,False,92.80479785700001,-34.74741986400001,250,auv
+axis,486.005,False,92.56143383816351,-34.858484214719205,223,tow
+rectangle,236.005,False,92.56143383816351,-34.858484214719205,223,tow
+FE0194,1478.604,False,92.78253477601346,-34.690901754947234,236,tow
+axis,2500,True,,,,dhj
+rectangle,2500,True,,,,dhj
+FE0194,9000,True,,,,dhj
+axis,2500,True,,,,gp
+rectangle,2500,True,,,,gp
+FE0194,9000,True,,,,gp
