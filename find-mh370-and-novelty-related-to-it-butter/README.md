@@ -47,3 +47,7 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 ## Which records cover the southern site?
 
 [The 22NW test](LINES.md) uses contact filenames to infer a planned survey line. Run `.venv/bin/python lines.py` for the small-data analysis and `.venv/bin/python band.py` after the sonar download for the figure.
+
+## Independent marine evidence
+
+[Audit of the public barnacle drift experiment](LEPAS.md). This uses separate data from the sonar research. See the linked file for download sizes, attribution and checks. A C++17 compiler is required for fast time-series comparisons.
