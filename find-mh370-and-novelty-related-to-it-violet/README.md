@@ -461,6 +461,10 @@ The selection is now fixed by rule (40 nearest in time plus every event within
 700 km of the fix), the bearing correction uses the median, and the numbers in 2g
 and 2k are from that version. The 2013 quake's picks, the timing match and the
 bearing wedge did not change; the mean bias and its scatter did (one bad pick).
+The ISC server sometimes cuts a reply short. `bulletin.py` retries six times, never
+caches a short reply, and lists any that stayed short under
+`incomplete_replies_this_run` in `results/bulletin.json`; that list must be empty
+for the numbers to be final (run it again if not).
 
 ## Where this leaves things
 

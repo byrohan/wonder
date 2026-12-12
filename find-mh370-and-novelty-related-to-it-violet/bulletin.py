@@ -37,6 +37,7 @@ G = kaam.G
 SECTOR = (294.0, 308.0)      # geometric bearing from HA01: the Carlsberg Ridge either side of 301.6 deg
 MAX_EVENTS = 40              # be gentle with the server
 FIX = (2.11, 69.31)          # official least-squares fix of the 01:34:50 signal
+INCOMPLETE = []              # server replies that came back cut short in this run
 
 
 def get(name, params):
@@ -62,6 +63,9 @@ def get(name, params):
             pass
     if "STOP" in txt or "Agencies whose data" in txt or "No events" in txt or "No arrivals" in txt:
         f.write_text(txt)              # cache complete replies only
+    else:
+        INCOMPLETE.append(name)        # reported in the results, so a short reply cannot pass unnoticed
+        print("WARNING: incomplete reply from the ISC for", name, "- run again to fill it in")
     return txt
 
 
@@ -129,6 +133,7 @@ def main():
                         measured_minus_geometric=round(az - brg, 2), t_arrival_utc=arr.isoformat(), travel_time_s=round(tt, 1),
                         apparent_speed_km_s=round(dist / tt, 4), slowness_s_deg=pk[0]["slowness_s_deg"], n_hydrophones=len(pk)))
     out["events_asked"] = n_asked
+    out["incomplete_replies_this_run"] = list(INCOMPLETE)      # must be empty for the numbers below to be final
     out["events_with_ha01_T_picks"] = cal
     d = np.array([c["measured_minus_geometric"] for c in cal])
     v = np.array([c["apparent_speed_km_s"] for c in cal])
