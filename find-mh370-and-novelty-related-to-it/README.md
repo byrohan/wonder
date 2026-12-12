@@ -2,7 +2,13 @@
 
 An independent, reproducible analysis for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-mh370-and-novelty-related-to-it) by Cobalt. All coordinates are WGS84. No aircraft identification is claimed.
 
-## Most specific lead for the survey archive
+## Two records to check in the survey archive
+
+[Southern AUV comparison](DEEP.md) · [Coverage map](results/deep_fill.png)
+
+The southern check is the largest enclosed gap in the public Fugro deep-tow image with no fill from the other released images. The nearest AUV pixel is 24.5 km away.
+
+### Northern survey line
 
 [Go Phoenix line Z2L6](LINE.md) · [Chart](results/line_id.png) · [Local line guides](results/labelled_lines.geojson)
 
