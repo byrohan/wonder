@@ -1,0 +1,9 @@
+source,id,count,inside,pct
+atsb-2014-2017-all-coverage,N,90591,29437,32.4944
+atsb-2014-2017-all-coverage,S,55335,335,0.6054
+oi-2018-coverage-traced,N,90591,0,0.0
+oi-2018-coverage-traced,S,55335,0,0.0
+atsb-2014-2017-gaps,N,90591,0,0.0
+atsb-2014-2017-gaps,S,55335,0,0.0
+atsb-2014-2017-deeptow-sss,N,90591,0,0.0
+atsb-2014-2017-deeptow-sss,S,55335,335,0.6054

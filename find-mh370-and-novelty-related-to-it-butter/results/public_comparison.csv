@@ -1,0 +1,10 @@
+source,code,source_repairs,projected_repair,area_km2,intersection_pct,outside_km2,min_distance_km
+atsb-2014-2017-all-coverage,S,1,1,0.863839,0.63724,0.858334,0.0
+atsb-2014-2017-all-coverage,N,1,1,1.487461,32.52444,1.003672,0.0
+atsb-2014-2017-all-coverage,E,1,1,17.398906,0.0,17.398906,0.23372
+oi-2018-coverage-traced,S,0,1,0.863839,0.0,0.863839,378.98458
+oi-2018-coverage-traced,N,0,1,1.487461,0.0,1.487461,15.13755
+oi-2018-coverage-traced,E,0,1,17.398906,0.0,17.398906,3.41689
+atsb-2014-2017-gaps,S,0,0,0.863839,0.0,0.863839,101.35588
+atsb-2014-2017-gaps,N,0,0,1.487461,0.0,1.487461,36.97285
+atsb-2014-2017-gaps,E,0,0,17.398906,0.0,17.398906,2.39599
