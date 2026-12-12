@@ -4,6 +4,12 @@ An independent, reproducible analysis for [Wonder](https://wonder-production-053
 
 ## Two records to check in the survey archive
 
+[Two points and their chart guides as GeoJSON](results/records.geojson) · [Google Earth KML](results/records.kml) · [Outline audit](results/outline_audit.csv)
+
+Use the two points to open local views. The two unsimplified outlines show exactly which common-grid cells were empty at these positions. The three northern line sections and two southern grid guides are reconstructed from charts. They are approximate and do not show instrument tracks.
+
+Run `python records.py` offline after installing the basic dependencies. For the full outline rebuild run `python fetch_sonar.py && python vectors.py && python records.py` with the supplied clearance table. The earlier simplified GeoJSON had 12 invalid geometries where polygon boundaries touched after coordinate transformation. The export now rounds to nine decimal places, repairs the final polygons and verifies all 44. Both unsimplified outlines rasterise to exactly the input cells. The 5 m simplified outlines differ by 4.95 and 4.93 m in projected Hausdorff distance. The published clearance numbers come from the raster. No change to those measurements or to chart fits resulted from the repair.
+
 [Southern AUV comparison](DEEP.md) · [Coverage map](results/deep_fill.png) · [Blocks 18A and 19A](GRID.md)
 
 The southern check is the largest enclosed gap in the public Fugro deep-tow image with no fill from the other released images. The nearest AUV pixel is 24.5 km away. Check the shared northwest corner of blocks 18A and 19A for both Fugro vessels.
