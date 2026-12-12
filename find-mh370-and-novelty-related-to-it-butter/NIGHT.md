@@ -15,3 +15,7 @@ The experiment tests association with activity, not the identity of individual l
 These are display values and can be affected by clouds, moonlight, detector noise and rendering. Day labels do not specify the overpass time, which can vary by well over an hour. A contact marks an object seen from the vehicle. The location of a ship ahead of that vehicle is only approximated. Heading and speed may have changed or the vessel may have been turning.
 
 Run `.venv/bin/python beacon.py` from the [README](README.md) environment. It retrieves the 30 daily tiles. [All control distances](results/light_checks.csv) · [Test results](results/light_rank.csv) · [Image hashes](results/control_tiles.csv). [NASA GIBS](https://www.earthdata.nasa.gov/eosdis/science-system-description/eosdis-components/gibs) VIIRS_SNPP_DayNightBand, 1km grid, level 6. Contact data and speed assumptions from the sources in [STRIP.md](STRIP.md) and [LINES.md](LINES.md).
+
+## Second transfer test, plan
+
+The contact positions only approximate vessel motion. For a second test I chose the 2018 Seabed Constructor hourly positions, as collected by MH370-CAPTION in the pinned open search map. The planned primary comparison is the five highest peaks of a locally standardised contrast measure, within 5 km of the ship estimate, in the independent SNPP daily images. Apply the same time flexibility to all permuted comparisons. Also report the other radii, ranks and the original measure. This rule was set after the 2014–16 test, before examining scores or images of the 2018 checks.
