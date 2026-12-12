@@ -1,0 +1,170 @@
+{
+ "Site 1 strip centre (R38)": {
+  "lat": -34.867,
+  "lon": 92.542,
+  "loggers": {
+   "PC3315": {
+    "dist_km": 2112,
+    "arrival_window_utc": [
+     "00:43:14",
+     "00:46:28"
+    ],
+    "fraction_recorded": 0.44,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 2.3
+   },
+   "PC3376": {
+    "dist_km": 2114,
+    "arrival_window_utc": [
+     "00:43:15",
+     "00:46:30"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "SR3250": {
+    "dist_km": 3581,
+    "arrival_window_utc": [
+     "00:59:40",
+     "01:03:04"
+    ],
+    "fraction_recorded": 0.96,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 15.5
+   },
+   "PO3274": {
+    "dist_km": 4321,
+    "arrival_window_utc": [
+     "01:07:56",
+     "01:11:26"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "PO3275": {
+    "dist_km": 4319,
+    "arrival_window_utc": [
+     "01:07:55",
+     "01:11:24"
+    ],
+    "fraction_recorded": 0.63,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 12.1
+   }
+  }
+ },
+ "blank near Go Phoenix Z2L6": {
+  "lat": -33.8739,
+  "lon": 94.4541,
+  "loggers": {
+   "PC3315": {
+    "dist_km": 1933,
+    "arrival_window_utc": [
+     "00:41:14",
+     "00:44:27"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "PC3376": {
+    "dist_km": 1934,
+    "arrival_window_utc": [
+     "00:41:15",
+     "00:44:28"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "SR3250": {
+    "dist_km": 3373,
+    "arrival_window_utc": [
+     "00:57:20",
+     "01:00:43"
+    ],
+    "fraction_recorded": 0.28,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 11.3
+   },
+   "PO3274": {
+    "dist_km": 4195,
+    "arrival_window_utc": [
+     "01:06:32",
+     "01:10:00"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "PO3275": {
+    "dist_km": 4193,
+    "arrival_window_utc": [
+     "01:06:30",
+     "01:09:59"
+    ],
+    "fraction_recorded": 1.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 12.1
+   }
+  }
+ },
+ "southern sonar blank": {
+  "lat": -37.94,
+  "lon": 87.83,
+  "loggers": {
+   "PC3315": {
+    "dist_km": 2563,
+    "arrival_window_utc": [
+     "00:48:17",
+     "00:51:34"
+    ],
+    "fraction_recorded": 0.56,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 3.6
+   },
+   "PC3376": {
+    "dist_km": 2565,
+    "arrival_window_utc": [
+     "00:48:18",
+     "00:51:35"
+    ],
+    "fraction_recorded": 0.46,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": 0.8
+   },
+   "SR3250": {
+    "dist_km": 4115,
+    "arrival_window_utc": [
+     "01:05:38",
+     "01:09:06"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": true,
+    "max_z_5_15Hz": null
+   },
+   "PO3274": {
+    "dist_km": 4609,
+    "arrival_window_utc": [
+     "01:11:10",
+     "01:14:41"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   },
+   "PO3275": {
+    "dist_km": 4607,
+    "arrival_window_utc": [
+     "01:11:08",
+     "01:14:40"
+    ],
+    "fraction_recorded": 0.0,
+    "path_crosses_land": false,
+    "max_z_5_15Hz": null
+   }
+  }
+ }
+}

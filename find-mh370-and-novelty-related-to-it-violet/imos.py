@@ -582,6 +582,44 @@ def same_band():
     return out
 
 
+SITES = {"Site 1 strip centre (R38)": (-34.867, 92.542),
+         "blank near Go Phoenix Z2L6": (-33.8739, 94.4541),
+         "southern sonar blank": (-37.94, 87.83)}
+
+
+def sites():
+    """For the seabed sites other agents flagged: which public recorder was listening when sound from an
+    impact there (00:19:37-00:22:37 UTC, 1.475-1.490 km/s) would have arrived, and what it heard."""
+    import seis
+    recs = {k: recordings(k) for k in LOGGERS}
+    imp0, imp1 = dt.datetime(2014, 3, 8, 0, 19, 37), dt.datetime(2014, 3, 8, 0, 22, 37)
+    out = {}
+    for name, (la, lo) in SITES.items():
+        row = {}
+        for k, v in LOGGERS.items():
+            d = seis.dist_km(la, lo, v[3], v[4])
+            a, b = imp0 + dt.timedelta(seconds=d / 1.490), imp1 + dt.timedelta(seconds=d / 1.475)
+            cov, zmax = 0.0, None
+            for t0, rec in recs[k]:
+                n = len(rec["5-15Hz"])
+                i0, i1 = max(2, int((a - t0).total_seconds())), min(n - 2, int((b - t0).total_seconds()) + 1)
+                if i1 > i0:
+                    cov += (i1 - i0) / (b - a).total_seconds()
+                    m = float(np.nanmax(rec["5-15Hz"][i0:i1]))
+                    zmax = m if zmax is None else max(zmax, m)
+            row[k] = dict(dist_km=round(d), arrival_window_utc=[str(a)[11:19], str(b)[11:19]], fraction_recorded=round(min(cov, 1.0), 2),
+                          path_crosses_land=bool(crosses_land(v[3], v[4], la, lo)), max_z_5_15Hz=None if zmax is None else round(zmax, 1))
+        out[name] = dict(lat=la, lon=lo, loggers=row)
+    (RES / "imos_sites.json").write_text(json.dumps(out, indent=1))
+    for name, r in out.items():
+        print(name)
+        for k, x in r["loggers"].items():
+            print("   ", k, x)
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["sites"]:
+    sites()
+
 if __name__ == "__main__" and sys.argv[1:] == ["portland"]:
     portland()
 

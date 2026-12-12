@@ -55,6 +55,7 @@ python repeat.py                  # 2013 earthquake near the fix as a travel-tim
 python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
 python repeat.py table            # the same delay for every nearby quake with HA01 picks -> results/repeat_table.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
+python imos.py sites              # the three flagged seabed sites, recorder by recorder -> results/imos_sites.json
 python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
 python imos.py mainshock          # size and timing check against the Mw 5.1 quake -> results/imos_mainshock.json
 python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
@@ -378,6 +379,18 @@ format and measures 1 s levels in 5-15 and 15-60 Hz.
   not deployed that morning: Kangaroo Island starts on 2014-12-09, the Pilbara
   logger has a gap from 2013-10-16 to 2014-08-11, and the Kimberley deployment after
   Scott Reef 3250 starts on 2014-08-19.
+
+**The three flagged seabed sites** (`python imos.py sites`, impact 00:19:37-00:22:37 UTC):
+
+| site | Perth Canyon (3315 + 3376) | Scott Reef | Portland 3275 |
+|---|---|---|---|
+| southern sonar blank, 37.94 S 87.83 E | arrival 00:48:17-00:51:35, recorded 56 % + 46 % (the two loggers hand over; about 10 s missed), max z 3.6: nothing | path crosses land | not recording |
+| Site 1 strip centre, 34.867 S 92.542 E | arrival 00:43:14-00:46:28, only the last 44 % recorded (impacts after about 00:21:12), max z 2.3 | recorded, but full of local impulses | 63 % recorded; the rejected 01:08:02 burst |
+| blank near Go Phoenix Z2L6, 33.874 S 94.454 E | arrival 00:41:14-00:44:27, not recorded at all | 28 % recorded, local impulses | fully recorded; the rejected 01:08:02 burst |
+
+So the public audio has a clean listen only for the southern blank, and it is silent
+there (with the loudness caveat above). The two northern sites fall in the Perth
+Canyon recording gap for any impact before the missed log-on at 00:21:06.
 
 **The Portland burst in more detail** (`python imos.py portland`).
 It is a 6 s train of pulses, 14-16 dB above background from 3 to 15 Hz, 9 dB at
