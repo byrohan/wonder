@@ -55,3 +55,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Reconstructing Movie S1](MOVIE.md) recovers visible map positions and checks their temperature histories using a separate ocean product. Run `.venv/bin/python recover.py`.
 
 [Forward drift and shell comparison](FLEET.md) runs 11 movement cases from the reference arc to July 2015, including separate numerical tests.
+
+[Blind prediction test](HOLDOUT.md) separates the information about the shell’s growth location from the information about the launch sector.
