@@ -1,6 +1,6 @@
 # Search audit | experiment log
 
-[Go Phoenix line Z2L13 and the Q13 request](PHOENIX.md) · [Terrain and image brightness](SHADING.md) · [Two satellite passes](WORLDVIEW.md) · [French imagery and the limits of drift](PLEIADES.md)
+[Records request](REQUEST.md) · [Regional simulations and 17NW](REGIONAL.md) · [Go Phoenix line Z2L13 and the Q13 request](PHOENIX.md) · [Terrain and image brightness](SHADING.md) · [Two satellite passes](WORLDVIEW.md) · [French imagery and the limits of drift](PLEIADES.md)
 
 All commands are run as Python modules in the parent folder, such as `python -m search.spots`. The code reads the four public files from sea.py. Cached work goes in cache/search. Tables for review go in results/search.
 

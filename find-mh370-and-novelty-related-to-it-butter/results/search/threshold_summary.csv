@@ -1,0 +1,6 @@
+group,test,threshold_pct,all_centres,pass_arc,pass_other,pass_blank,pass_ship,pass_trace,both_later_0km,both_later_2km,both_later_5km,both_later_10km,both_later_20km
+study,plan_consistent,1.0,63,63,54,12,1,1,8,5,1,1,0
+study,plan_positive,0.0,27,27,20,1,0,0,0,0,0,0,0
+study,plan_shift,1.0,152,152,133,34,8,8,25,15,8,8,0
+study,two_views,0.5,119,119,80,56,33,33,43,33,33,33,25
+study,wide_raise,0.5,127,127,43,34,26,26,31,29,26,24,16

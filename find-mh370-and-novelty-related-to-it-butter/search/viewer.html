@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MH370 · Sonar records atlas</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102f42;--sub:#415e6e;--teal:#00695f;--rule:#ccdbdb;--sea:#061f32;--on:#f7fbfa}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#edf3f3;color:var(--ink);margin:0}
+main{margin:auto;max-width:1240px;padding:25px 35px}
+header,.toolbar,nav,.switch{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;align-items:flex-end}
+h1,h2,p{margin:0}
+h1{font-weight:710;font-size:clamp(25px,3.4vw,37px);line-height:1.14;letter-spacing:-1.25px}
+.over{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.65px;color:var(--teal);margin-bottom:6px}
+.status{background:#fdf1d8;color:#7f4610;font-weight:630;padding:6px 12px;font-size:13px;border-radius:4px}
+button{font:inherit;font-weight:600;font-size:14px;cursor:pointer;background:white;color:var(--sub);border:1px solid var(--rule);padding:9px 14px;border-radius:6px;transition:none}
+button:hover{background:#dcece9}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e38e28;outline-offset:2px}
+nav{gap:6px;margin:23px 0 15px}
+nav button{flex:auto;padding:9px 10px}
+nav small{font:12px ui-monospace,monospace;opacity:.78;margin-right:6px}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+article{display:grid;grid-template-columns:minmax(390px,1.52fr) minmax(350px,1fr);border-radius:12px;overflow:hidden;box-shadow:0 6px 26px #112b390d;background:white;border:1px solid #d0dfe1}
+section{background:#09283c;color:#d3e6eb;padding:14px 18px}
+.toolbar{gap:6px;padding-bottom:13px}
+.toolbar button{border-color:#426071;color:#d3e6eb;background:transparent;font-weight:540;padding:6px 11px;font-size:13px}
+.toolbar button[aria-pressed=true]{background:#cff6e8;color:#0c403e;border-color:#cff6e8}
+.toolbar button:hover{border-color:#eee}
+#scene{position:relative;aspect-ratio:1;background:#041b2f;isolation:isolate;overflow:hidden;margin:0 auto;max-width:min(75vh,740px);cursor:crosshair}
+img,svg{position:absolute;display:block;inset:0;width:100%;height:100%;user-select:none}
+#map{font:600 24px -apple-system,BlinkMacSystemFont,sans-serif}
+#pointer,#scale{position:absolute;bottom:12px;left:12px;background:#041b2fe6;color:#fff;font:12px/1.5 ui-monospace,monospace;padding:4px 8px;pointer-events:none}
+#scale{padding-left:0;padding-right:0;left:auto;right:12px;text-align:center;font-weight:600}
+#scale:before{content:"";height:5px;border:2px solid white;border-top:none;display:block}
+#north{position:absolute;top:10px;right:12px;color:white;background:#041b2fe6;padding:5px 9px;font-weight:640;font-size:13px;text-align:center}
+#legend{font-size:13px;line-height:1.45;margin:12px 0 2px}
+.switch{margin:10px 0 0;font-size:13px;color:#e0eded}
+input{accent-color:#78e2cc;vertical-align:middle;margin:0 5px 3px 0}
+aside{padding:clamp(22px,2.8vw,36px);font-size:16px}
+h2{font-size:clamp(24px,2.35vw,31px);line-height:1.12;letter-spacing:-.7px}
+#coord{font:600 15px/1.4 ui-monospace,monospace;color:var(--sub);margin:14px 0 17px}
+#outline{font-size:14px;color:#485f69;padding:12px 0 18px;border-top:1px solid var(--rule)}
+#outline:before{content:"";display:inline-block;width:18px;height:8px;border:2px solid #97640e;margin-right:9px;vertical-align:baseline;background:#ffedb6}
+#action{border-left:3px solid var(--teal);background:#eef7f5;padding:14px 16px;margin-top:19px;font-size:15px}
+#action strong{display:block;color:var(--teal);margin-bottom:3px}
+#score{font-size:13px;color:var(--sub);margin-top:18px}
+.row{display:flex;align-items:center;gap:7px;justify-content:space-between;line-height:1.8;font-size:14px}
+.row span{width:117px}.row b{text-align:right;width:62px;font-variant-numeric:tabular-nums;color:var(--ink)}
+meter{flex:1;min-width:40px;accent-color:var(--teal)}
+details{border-top:1px solid var(--rule);margin-top:20px;padding:12px 0 0;color:var(--sub);font-size:14px}
+details p{margin-top:9px}
+summary{cursor:pointer;color:var(--teal);font-weight:640}
+footer{margin:20px 0 0;color:var(--sub);font-size:12.5px;max-width:1030px}
+a{color:var(--teal);text-underline-offset:2px}
+[hidden]{display:none!important}
+@media(max-width:860px){main{padding:18px}article{display:block}#scene{max-width:100%}aside{padding:24px}nav button{padding:7px 9px;font-size:13px}}
+@media(max-width:480px){main{padding:13px}section{padding:11px}aside{padding:20px}.toolbar{gap:4px}.toolbar button{font-size:12px;padding:6px 8px}#pointer,#scale{font-size:10px;bottom:7px;padding:3px 5px}#pointer{left:7px}#scale{padding-left:0;padding-right:0;right:7px}#north{padding:3px 6px;font-size:12px}#map{font-size:25px}nav{margin-top:14px}}
+</style></head>
+<body><main>
+<header><div><div class="over">Southern Indian Ocean &nbsp; / &nbsp; 12 December 2026</div><h1>MH370 &nbsp;·&nbsp; Sonar records atlas</h1></div><p class="status">Archive checks only &nbsp;·&nbsp; No aircraft identified</p></header>
+<nav id="nav" aria-label="Select a case"></nav>
+<article>
+<section>
+<div class="toolbar" id="modes" aria-label="Map layers">
+<button data-mode="sonar">Sonar</button><button data-mode="terrain">Terrain</button><button data-mode="coverage">Products</button><button data-mode="region">Region</button>
+</div>
+<div id="scene"><img alt="" id="img"><img alt="" id="mask">
+<svg viewBox="0 0 1000 1000" id="map" role="img" aria-label="North-up map"></svg>
+<div id="pointer"></div><div id="scale"></div><div id="north">▲<br>N</div></div>
+<p id="legend"></p>
+<div class="switch" id="toggles"><label><input type="checkbox" id="showArea" checked>Outline</label><label id="lines"><input type="checkbox" id="showPlan" checked>Planned lines</label></div>
+</section>
+<aside aria-live="polite"><div id="kind" class="over"></div>
+<h2 id="title"></h2><div id="coord"></div><p id="outline"></p><p id="body"></p>
+<div id="score"></div><div id="action"><strong>What to check</strong><span id="request"></span></div>
+<details><summary>How to read these maps</summary>
+<p>The yellow outline marks a records window, a blank in a public image or a simulated centre range. Dashed lines indicate modelled positions. “Infill?” is an example 850 m from the estimated tow line. Actual tracks may differ.</p>
+<p>Sonar shows a single released image. Dark areas can reflect material, terrain, processing or missing values. Products counts public images with values at each sampled location. One product can combine multiple passes. Neither layer measures detection confidence.</p>
+<p>Terrain is shaded from the public depth model. The colour range changes for each site. Features smaller than roughly 120 m can be lost. Each detailed map uses local WGS84 metres, north up. Pointer coordinates are approximate.</p>
+<p>The 2022 review concluded that a debris field in the reviewed area was highly unlikely. The Q13 outline comes from an approximate tracing and assumptions about range. Only original survey records can establish its status.</p>
+</details>
+<details><summary>How the simulation works</summary>
+<p>Each experiment puts 32 synthetic points one metre above the bed in a 200 × 200 m field. Its centre moves within 100 m. The percentages count layouts with every straight path to those points obstructed by terrain. They do not measure aircraft likelihood or the chance that sonar operators missed an object.</p>
+<p>The reference case varies position and heading of parallel lines with a 1 km horizontal reach at 150 m above the bottom. The fitted Go Phoenix tests use reconstructed lines, then a common shift up to 150 m and rotation up to 2°. For 17NW and 24NW, the fitted lines sample survey plans consistent with numbered contacts, with a 150 m shift allowance and up to 5° rotation. A cross pass adds a perpendicular grid. Infill adds lines halfway between the original ones. Raised path allows the vehicle to clear nearby ridges. Larger field means 600 × 200 m.</p>
+</details></aside></article>
+<footer>Adapted from Geoscience Australia Phase 1 bathymetry and Phase 2 sonar. Governments of Australia, Malaysia and the People’s Republic of China, 2018, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Public display values, resampled for this atlas. Original tracing by Pink, early line work by Cobalt. Wonder / Butter, independent analysis.
+<a href="https://www.atsb.gov.au/sites/default/files/2024-02/mh370-data-review-2022-final-report-v2.pdf#page=8">2022 review</a> ·
+<a href="https://github.com/byrohan/wonder/tree/main/find-mh370-and-novelty-related-to-it-butter/search">Methods and data</a>.</footer>
+</main>
+<script id="data" type="application/json">/*INSERT_DATA*/</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),{sites,region}=JSON.parse($('data').textContent);
+let index=0,mode='sonar';
+const path=arr=>'M'+arr.map(v=>v.join(' ')).join('L');
+const coord=(x,y)=>Math.abs(y).toFixed(5)+'°S  '+x.toFixed(5)+'°E';
+const areaColor='#ffda64';
+function plotRegion(){
+ let s='<rect width="1000" height="1000" fill="#072235"/>';
+ for(const [txt,pts] of region.grid){
+  s+='<path d="'+path(pts)+'" stroke="#38536b" stroke-width="1.8" fill="none"/><text x="42" y="'+(pts[8][1]-(txt==='40°S'?78:23))+'" fill="#8aadc5">'+txt+'</text>';
+ }
+ region.arcs.forEach((line,j)=>s+='<path d="'+path(line)+'" stroke="'+(j?'#8cb1bd':'#88e5cf')+'" stroke-width="3" fill="none"/>');
+ const offsets=[[18,42],[59,46],[-8,-80],[48,56],[-48,-24],[35,38],[-50,-13],[35,38],[31,51]];
+ region.points.forEach(([x,y],j)=>{
+  const [dx,dy]=offsets[j],color=j===index?areaColor:'#f7fbff';
+  s+='<g fill="'+color+'"><circle cx="'+x+'" cy="'+y+'" r="'+(j===index?13:7)+'" stroke="#042234" stroke-width="2"/><path d="M'+x+' '+y+'l'+dx*.82+' '+dy*.82+'" fill="none" stroke="'+color+'" stroke-width="1.8"/><text x="'+(x+dx)+'" y="'+(y+dy)+'" text-anchor="'+(j===2?'middle':dx>0?'start':'end')+'" dominant-baseline="middle">'+(j+1)+' '+sites[j].label+'</text></g>';
+ });
+ return s;
+}
+function draw(){
+ let p=sites[index],r=mode==='region',html='';
+ for(const a of $('nav').children)a.setAttribute('aria-pressed',a.value==index);
+ for(const a of $('modes').children)a.setAttribute('aria-pressed',a.dataset.mode===mode);
+ for(const id of ['kind','title','outline','body','request'])$(id).textContent=p[id];
+ $('coord').textContent=coord(p.lon,p.lat);$('pointer').textContent=r?'WGS84':$('coord').textContent;
+ $('img').hidden=r;$('mask').hidden=mode!=='sonar';$('toggles').hidden=r;$('lines').hidden=!p.plan.length;
+ if(!r){$('img').src=p[mode];$('mask').src=p.mask}
+ let length=r?200000:p.size>6000?2000:1000;
+ $('scale').style.width=(length/(r?1150000:p.size)*100)+'%';$('scale').textContent=(length/1000)+' km';
+ $('legend').textContent={sonar:p.layer+'   ·   Public image values from dark to light. Navy marks missing pixels.',terrain:'Seabed depth   ·   Light = '+p.dlo.toLocaleString('en')+' m, dark = '+p.dhi.toLocaleString('en')+' m. Shading highlights slopes.',coverage:'Navy = no public product. Blue = one product. Mint = two or more. These counts do not establish how many passes were made.',region:'Selected case in yellow. The two seventh-arc estimates lie very close together at this scale. Neither gives a flight path.'}[mode];
+ if(r)html=plotRegion();
+ else{
+ if($('showPlan').checked)for(const [n,a,b,lab] of p.plan){
+ const d=path([a,b]);
+ html+='<path d="'+d+'" stroke="#05283a" stroke-width="5" opacity=".7"/><path d="'+d+'" stroke="#e7f8f9" stroke-width="3.2" stroke-dasharray="13 9"/><g transform="translate('+lab.join(' ')+')"><rect fill="#042439" x="-57" y="-21" width="114" height="42" rx="4"/><text fill="#fff" text-anchor="middle" y="8">'+(typeof n==="number"?"Z2L"+n:n)+'</text></g>';
+ }
+ if($('showArea').checked){
+ const d=p.shapes.map(path).join(' ');
+ html+='<path d="'+d+'" stroke="#3b2a0a" stroke-width="8" fill="none" stroke-linejoin="round"/><path d="'+d+'" stroke="'+areaColor+'" stroke-width="4" fill="#ffcd3e" fill-rule="evenodd" fill-opacity=".18" stroke-linejoin="round"/>';
+ }
+ }
+ $('map').innerHTML=html;$('map').setAttribute('aria-label',(r?'Region':p.label+', '+mode)+' · '+$('legend').textContent);
+ $('score').hidden=!p.metrics;
+ if(p.metrics)$('score').innerHTML='<b>Simulated fields fully obscured</b>'+p.metrics.map(([label,val])=>'<div class="row"><span>'+label+'</span><meter min="0" max="100" value="'+val+'"></meter><b>'+(val===0?'0':val.toFixed(2))+'%</b></div>').join('')+'16,384 layouts per case. These tests measure geometric obstruction only.';
+}
+for(const [i,p] of sites.entries()){
+ const b=document.createElement('button');b.innerHTML='<small>0'+(i+1)+'</small>'+p.label;b.value=i;b.onclick=()=>{index=i;draw()};$('nav').append(b)
+}
+for(const b of $('modes').children)b.onclick=()=>{mode=b.dataset.mode;draw()};
+$('showPlan').onchange=$('showArea').onchange=draw;
+$('scene').onpointermove=e=>{
+ if(mode==='region')return;
+ const r=$('scene').getBoundingClientRect(),t=sites[index].coords;
+ const [x,y]=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height].map(s=>Math.min(7.99999,Math.max(s*8,0)));
+ const a=Math.floor(x),b=Math.floor(y),h=x-a,k=y-b;
+ const q=[0,1].map(j=>((1-h)*t[b][a][j]+h*t[b][a+1][j])*(1-k)+((1-h)*t[b+1][a][j]+h*t[b+1][a+1][j])*k);
+ $('pointer').textContent=coord(...q);
+};
+$('scene').onpointerleave=()=>{if(mode!=='region')$('pointer').textContent=$('coord').textContent};
+draw();
+</script></body></html>

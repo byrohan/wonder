@@ -1,0 +1,15 @@
+{
+ "key": "V5448-06589",
+ "lat": -36.843211738254105,
+ "lon": 89.8649906562856,
+ "row": 5448,
+ "col": 6589,
+ "dx": 120.1866359043154,
+ "dy": 119.67093782723028,
+ "az_rad": 0.896316974424315,
+ "ref_nw_m": 23982.147820483966,
+ "description": "Elevation in metres, increasing columns east, increasing rows south. Native grid positions relative to centre [40,40]. No-data values are nan.",
+ "credit": "Cropped and reformatted from Geoscience Australia Phase 1 bathymetry on behalf of the governments of Australia, Malaysia and the People's Republic of China. CC BY 4.0.",
+ "licence": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://dev.ecat.ga.gov.au/geonetwork/srv/api/records/d887e71a-71dc-4851-94a9-920f7b7cc7e5"
+}
