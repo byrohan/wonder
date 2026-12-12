@@ -27,3 +27,19 @@ After fetching the data, run `.venv/bin/python native.py`. The [area table](resu
 There are 34,460 enclosed components totalling 28,921,530 pixels. Of these, 186,461 remain uncovered by the other three delivered images. The southern region at 37.94154°S, 87.82790°E is seventh by area at 0.863802 km² and the largest with no other fill. All 34,228 centres are empty. The other 16 of the 17 largest have at least 99.92% AUV support. Relative to that point, the nearest AUV sample is 24,500.01 m away. A different deep-tow zero is 24,766.02 m away. The code checks that the exclusion box used for the latter removes the focal component alone. These distances are between the specified reference point and released pixel centres, without vehicle-position uncertainty.
 
 This independently checks [Cobalt's R27](https://github.com/byrohan/wonder/blob/8cf13ed56b1c6d4572b82f786dd86c66c9341dd5/find-mh370-and-novelty-related-to-it/DEEP.md). All raw data credits above apply. Neither absence nor presence in a visualisation product determines operational coverage.
+
+## The missing Discovery record in block 18A
+
+Run `.venv/bin/python blocks.py` after installing the requirements, even without the image download. [All 43 contacts](results/blocks.csv) are included. Distances to the reconstructed A polygons are in metres. Only blocks 10A through 20A have both ends available. An empty source block means the basename does not have the tested prefix.
+
+The official ArcGIS shapefile has 31 acoustic basenames beginning with a file number, block and SSS. One differs from its `BLOCK_NO`. **FD0215_2R_AUV** at 37.625672°S, 88.626472°E has the field 17A and this source name in the Swing 5, 15NW directory.
+
+```
+01212_18A_SSS_20150415_000002_Discovery_Intrepid_GA4428_P_USBL_compressed.xtf
+```
+
+The contact is 12.50 km inside the fitted 18A boundary and 23.56 km outside 17A. Connect each block's four chart corners by straight segments in either UTM 45S or a local azimuthal equidistant projection. At this contact the nearer margin changes by less than a metre. This precision does not apply to the source chart. Moving its corners 3 km would leave the assignment unchanged. The graphic and database labels could encode different conventions.
+
+This qualifies [R29](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/GRID.md). Filtering deep-tow contacts by that field gives six Equator records in 18A, as reported. Spatial selection adds one Discovery record. Two AUV records in the polygon are separate. This supports retaining both vessels in the records search. FD0215 is **78.60 km** from the southern blank. Do not infer the vessel there from this point. HH0024 has a separate position versus label mismatch but no comparable block token in its acoustic filename.
+
+Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/home/item.html?id=7b6fb4c4b44849cfaffcb4805513532e) and [Cobalt's R28 chart vertices](https://github.com/byrohan/wonder/blob/59a87ee46efd43f0f5c03d4eadfda9a098b1efb5/find-mh370-and-novelty-related-to-it/results/a_block_corners.csv), read at pinned hashes. Both the DBF coordinate pair and the shapefile geometry agree to 5 cm in numeric value. They are redundant fields, not independent observations. The positions and labels in the table are derived from the public records, with the public source basename retained for lookup.
