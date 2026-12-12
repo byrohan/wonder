@@ -39,7 +39,7 @@ inline double distance_km(double x,double y) {
 extern "C" void simulate(int n, int sub, uint64_t seed, double sigma,double tau,
                          const float* flow,const float* sst,const double* scale,
                          const double* launch,float* output,float* temperatures,
-                         int keepall, float* checkpoints){
+                         int keepall, float* checkpoints, int startday){
     const double rho=tau>0?std::exp(-1/tau):0.;
     const double mag=sigma*std::sqrt(1-rho*rho);
     std::normal_distribution<double> normal;
@@ -52,7 +52,7 @@ extern "C" void simulate(int n, int sub, uint64_t seed, double sigma,double tau,
         double xs[tail],ys[tail];
         int failure=0,day=0,first200=999;
         double near=2000,daynear=0;
-        for(day=0;day<=days;day++){
+        for(day=startday;day<=days;day++){
             if(day>=days-tail+1){xs[day-days+tail-1]=x;ys[day-days+tail-1]=y;}
             if(keepall){
                 const int k=2*(p*(days+1)+day);
@@ -60,7 +60,7 @@ extern "C" void simulate(int n, int sub, uint64_t seed, double sigma,double tau,
                 checkpoints[k+1]=float(-49.875+.25*y);
             }
             if(day==days)break;
-            if(day>0){u=rho*u+mag*normal(rng);v=rho*v+mag*normal(rng);}
+            if(day>startday){u=rho*u+mag*normal(rng);v=rho*v+mag*normal(rng);}
             for(int h=0;h<sub;h++){
                 Stepper s={flow+int64_t(day*sub+h)*cells*2,scale,u,v};
                 double dx,dy;
@@ -81,8 +81,8 @@ extern "C" void simulate(int n, int sub, uint64_t seed, double sigma,double tau,
         z[4]=float(first200);z[5]=float(near);z[6]=float(daynear);
         z[7]=z[8]=std::numeric_limits<float>::quiet_NaN();
         if(!failure && (keepall||near<405.)){
-            z[7]=float(40.125+.25*xs[39]);z[8]=float(-49.875+.25*ys[39]);
-            for(int k=0;k<tail;k++){
+            if(startday<=354){z[7]=float(40.125+.25*xs[39]);z[8]=float(-49.875+.25*ys[39]);}
+            for(int k=std::max(0,startday-315);k<tail;k++){
                 double xx=xs[k],yy=ys[k];
                 int i=int(xx),j=int(yy);
                 temperatures[p*tail+k]=float(interp<1>(sst+k*cells,i,j,xx-i,yy-j));

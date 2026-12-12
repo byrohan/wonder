@@ -61,3 +61,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Glenda and the red trajectory](WAKE.md) checks a one-day cooling event with two ocean analyses and nearby instruments.
 
 [January 2017 mission timing and Site 1](STRIP.md) checks the 17.39 km² map strip and narrows the records to review.
+
+[Late launches](LATE.md) tests how sensitive the inferred location at the start of shell growth is to the age, ocean motion and recovery radius.

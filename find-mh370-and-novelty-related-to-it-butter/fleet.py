@@ -111,18 +111,19 @@ def kernel():
     path.unlink()
     d=np.ctypeslib.ndpointer('f8',flags='C_CONTIGUOUS')
     s=np.ctypeslib.ndpointer('f4',flags='C_CONTIGUOUS')
-    sim.argtypes=[ct.c_int,ct.c_int,ct.c_uint64,ct.c_double,ct.c_double,s,s,d,d,s,s,ct.c_int,s]
+    sim.argtypes=[ct.c_int,ct.c_int,ct.c_uint64,ct.c_double,ct.c_double,s,s,d,d,s,s,ct.c_int,s,ct.c_int]
     sim.restype=None
     return sim
 
-def runbatch(fields,launch,base,sd,tau,keep=False):
+def runbatch(fields,launch,base,sd,tau,keep=False,startday=0):
+    assert 0<=startday<=508
     f,s,k=fields
     assert f.shape[1:]==(176,288,2) and len(f)%508==0 and k.shape==(176,2) and s.shape==(194,176,288)
     assert launch.shape==(len(launch),2)
     output=np.zeros((len(launch),9),'f4')
     temp=np.full((len(launch),194),np.nan,'f4')
     cp=np.full((len(launch),509,2) if keep else (1,),np.nan,'f4')
-    kernel()(len(launch),len(f)//508,base,sd,tau,f,s,k,launch,output,temp,int(keep),cp)
+    kernel()(len(launch),len(f)//508,base,sd,tau,f,s,k,launch,output,temp,int(keep),cp,startday)
     return output,temp,cp
 
 def run(name,n=8192,year=2014,threads=6,seed=31003,sub=4,centre=.5):
