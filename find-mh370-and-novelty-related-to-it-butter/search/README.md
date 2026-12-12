@@ -32,3 +32,38 @@ The first aggregate data indicate higher screen values in the overlap between de
 The [reference search](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf#page=98) used an actual shipwreck with mostly low objects. It reported detection of a low 200 × 200 m field on benign bottom. A shipwreck is an imperfect analogue. Primary simulation uses 32 one-metre-high samples in a 200 × 200 m square centred up to 100 m radially from each query, with a common orientation and a common set of survey lines. The denominator is all valid fields. Count strict total geometric obstruction, and separately 26 or more of 32 samples blocked. This latter threshold is a visibility stress scenario only. Neither measures detection probability or a real aircraft debris distribution. Require multiple controls, a secondary line angle, a smoother alternative vehicle altitude and range sensitivity. Compare the original four known shipwreck locations, earlier queries and nearby sites as controls. Investigate *why* the terrain is hard to see, including whether the DEM or survey residuals indicate an artefact. Do not infer unsearched seabed from an obstruction. More than one survey may live in each public product.
 
 The 107 test centres in seeds.csv are selected from one-product sites with full ray support in their 200 m neighbourhood, within a preliminary 25 NM of both reference arcs. They include multiple perspectives and latitude bands. The selections are separated within each selection method, not between methods. H numbers are permanent keys, not ranks. A straight ray has no minimum range here, approximating perfect nadir fill. Reach is normally horizontal. The 1700 m spacing and 1000 m useful range are motivated by the later Fugro plan ([ATSB p. 223](https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=223)). They are common counterfactual geometry throughout, including other operators with different settings, not assertions about particular runs.
+
+### Terrain results and limits
+
+* In [the regional calculation](../results/search/association.csv), 42,238 eligible Fugro deep-tow grid centres met a 10/85 cutoff at the reference orientation. 57.79% had an AUV display value versus 13.32% of other eligible centres. This is expected to some degree since repeat surveys targeted complex terrain. Keeping at least five controls in the same 40 × 40 cell box, slope bin and local relief bin retained 29,363. The [standardised comparison](../results/search/matched.csv) shrank to 58.58% against 52.97%. Turning the line 90° still yielded a 2.55 point difference on its own matched subset. Go Phoenix showed no such directional advantage. Samples are spatially dependent. Neither exercise can calibrate detection.
+* The field experiments sweep 1,196,032 placements per layout across 146 locations, including 107 selected centres. The [reference table](../results/search/fields_box.csv) uses four scrambled Sobol replicates of 2048 fields, each with independent uniform dimensions for the line phase, a heading within ±15° of the local arc tangent, field centre within a 100 m disk, rotation and point positions. Both adjacent lines share one layout and they see the same 32 points. A second grid rotated 90° gets an independent phase. For each ray, sample bilinear heights at intervals ≤5 m. No change is made to the underlying DEM resolution. Discard placements without terrain for both grids or either altitude test. Compare counts across the four scrambles for numerical variability only. Observational uncertainty is much greater.
+* The envelope increases survey altitude if a floor sample within 1 km along track would otherwise require more than 10% grade to maintain 150 m clearance. The samples are every 50 m. This sensitivity test can put a vehicle unrealistically high. Approximate limits on slant and horizontal reach are separate variants. Additional layouts change spacing (1600/1800), rotation of a second grid (parallel, half-spacing shift), scatter width (80 × 80 or 600 × 200), target heights (5 m, mixed and mostly 25 cm), or site error (350 m disk). See [code](fields.py). A source above the vehicle and behind relief can also be obscured, so the mechanism need not be a trench.
+* H003 at 38.36329°S, 88.28979°E is a strong **directional** test. With all 8192 placements valid, all 32 points were blocked in 2438 cases under reference geometry, 371 under the envelope and only 8 when allowing a perpendicular second grid. Extending the field to 600 × 200 m cuts the original 29.76% to 3.75%. An AUV display pixel is just 263.5 m from this point. H010 at 36.4789°S, 90.2126°E changes from 22.34% to 17.79% under the envelope and zero total blocks after a perpendicular grid. It lies 21.68 NM from the GA arc and 19.65 NM from the second arc. The [native check](../results/search/native.csv) found no second product within 1500 m. At H005 near 34.528°S, 93.817°E the corresponding percentages were 22.91, 10.40 and 1.25. Check later survey records here, particularly the 2018 voyage.
+* The earlier T1 and T2 contrast candidates, S and N blanks and all 27 sample locations along L1–L3 show zero complete blocks in the reference test. That does not resolve a hardware, track, classification or data release issue. Real alternate passes inside one product can defeat even a high modelled obstruction. Operational teams mapped shadow gaps, excessive altitude and other problems and undertook infill ([ATSB pp. 95–97](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf#page=95)). None of these positions warrants a new underwater search on this evidence alone.
+* The [field checks](../results/search/field_checks.csv) include an independent reconstruction for 80 real placements and 16 synthetic ones, plus a step-size test. The tighter half-metre ray test changed the all-blocked result in 2/512 wide fields at H003. That exceeds the precision implied by reporting percentages to two decimal places. Use these numbers for reproduction, not physical precision.
+
+### Run
+
+Use Python 3.13, pip, curl and a C++17 compiler. Run from the parent of this search directory. The first command group fetches and verifies the original four display rasters. It requires about 15 GB free while unpacking. The second group also uses regional bathymetry and additional pinned metadata. Do not unpack duplicate copies in a second directory if disk space is limited.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python sea.py
+python -m search.spots
+python -m search.benchmark
+python -m search.check_spots
+
+python -m search.terrain_grid
+python -m search.horizon
+python -m search.test_horizon
+python -m search.calibrate
+python -m search.shortlist
+python -m search.fields
+python -m search.check_fields
+python -m search.support
+python -m search.panels
+```
+
+Public [Phase 1 bathymetry](https://dev.ecat.ga.gov.au/geonetwork/srv/api/records/d887e71a-71dc-4851-94a9-920f7b7cc7e5) and [Phase 2 sonar visualisation](https://doi.org/10.4225/25/5b0cd3b139def) from Geoscience Australia on behalf of the governments of Australia, Malaysia and the People's Republic of China. Adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These are independent calculations. The original contributors do not endorse these findings. See [previous audit](../VISIBILITY.md) for data provenance including Pink, Cobalt, Lilani and the surface track records. No raw raster is redistributed.

@@ -2,6 +2,10 @@
 
 This is research on public records. Image coverage, actual survey coverage and the probability of detecting aircraft debris are different quantities. No result here identifies the aircraft.
 
+## Search experiments
+
+[Wreck benchmark, regional terrain screen and field tests](search/README.md) · [Numerical results](results/search)
+
 ## Sonar visibility follow-up
 
 [Lower-detection strip and four-layer contrast audit](VISIBILITY.md) · [Brief](results/visibility/MH370-sonar-visibility.pdf) · [Verification polygons](results/visibility/visibility.geojson)
