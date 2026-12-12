@@ -75,3 +75,9 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [ATSB Figure 65 compared with the AUV visualisation](FIGURE65.md) weakens the case for treating the Site 1 rectangle as unsearched.
 
 [Archive catalogue and contact-report keys](ARCHIVE.md) identifies the original names for the records check. Run `.venv/bin/python packet.py` for the three WGS84 verification footprints in [GeoJSON](results/MH370-records.geojson) or [KML](results/MH370-records.kml). They are geographic queries. In particular the chart reconciliation area has positive survey markings. No aircraft location or previously unsearched seabed is claimed.
+
+## Brief for records holders
+
+[Four-page verification brief](results/MH370-coverage-brief.pdf) · [GeoJSON](results/MH370-records.geojson) · [KML](results/MH370-records.kml). Either geographic format contains all three lookups. S and N are the interior blanks. E checks a coverage discrepancy, with positive chart evidence of survey activity. The request is to compare these areas with actual accepted swaths, not to send a ship. See [ARCHIVE.md](ARCHIVE.md) for the conversion checks and tests of image position errors.
+
+To regenerate the document from the committed figures, install `reportlab==5.1.3` in the environment and run `.venv/bin/python brief.py`. To regenerate the three maps first, install PyMuPDF and run `sea.py`, `map65.py` and `maps.py` with that environment. The first two map panels reproject and contrast-adjust public imagery credited above. The third uses positions extracted from the ATSB plot and a spatial index of positive pixels in the released autonomous vehicle layer.
