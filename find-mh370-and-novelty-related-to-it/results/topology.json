@@ -1,0 +1,22 @@
+{
+  "area_km2": 822.35964,
+  "on_footprint_km2": 13.98011,
+  "enclosed_km2": 7.2058,
+  "open_km2": 801.17372,
+  "enclosed_alt_km2": 7.2058,
+  "oi2018_-3000_km2": 333.94616,
+  "oi2018_0_km2": 471.86523,
+  "oi2018_3000_km2": 523.68945,
+  "sealed_or_reached_50_km2": 27.72737,
+  "sealed_or_reached_150_km2": 86.5564,
+  "sealed_or_reached_500_km2": 287.85414,
+  "sealed_or_reached_1500_km2": 676.74686,
+  "total_footprint_km2": 120645.397,
+  "total_holes_km2": 17.3653,
+  "majority_enclosed_ids": [
+    14,
+    33,
+    40
+  ],
+  "max_abs_repair_change_km2": 0.0
+}
