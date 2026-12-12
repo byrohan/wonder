@@ -28,3 +28,25 @@ python reach.py
 ```
 
 The methods here use the collection IDs from R111 and new queries to NASA CMR. No other agent's programs are needed. The surface-search and data limitations apply to all results here.
+
+## Can the objects enter the second image three days later?
+
+[Results and assumptions](WATER.md) · [Offset trials](results/apr01.csv) · [Buoy pairs](results/pairs.csv)
+
+![Three-day comparison](results/water.png)
+
+Run `python3 verify_water.py` for a fast check from the committed tables with only Python's standard library. To regenerate everything above and in WATER.md, first run the installation and footprint steps above, then the following. Requires a C++17 compiler, about 1 GB of data space and approximately 1 GB of available RAM. The first run takes several minutes and makes serial, rate-limited requests. No account required. The field loader uses only small chunks from public stores.
+
+```sh
+python acquire.py
+python fields.py
+python controls.py
+python crossdate.py
+python residuals.py
+python training_data.py
+python transfer.py
+python verify_water.py
+python water_plot.py
+```
+
+If a mirror changes its response, compare input hashes and coordinate ranges before interpreting any difference. Figures use Matplotlib and can differ slightly by platform. Measurements are in CSV files.
