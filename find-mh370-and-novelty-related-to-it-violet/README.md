@@ -23,7 +23,7 @@ alignment, and one marginal, clearly labelled coincidence with its odds.
 
 ```
 python3 -m venv .venv && . .venv/bin/activate
-pip install numpy scipy matplotlib obspy geographiclib certifi
+pip install numpy scipy matplotlib obspy geographiclib certifi pillow
 python fetch_seismic.py --horiz   # ~570 MB of miniSEED into data/ (EarthScope + GEOFON), a few minutes
 python scan.py                    # 7th-arc stack, 4 variants  -> results/scan_summary*.json
 python controls.py                # USGS M>=4 earthquakes as positive controls -> results/controls*.{csv,json}
@@ -201,6 +201,24 @@ worth, points the other way.
   is the one to quote.
 * The matched filter needs waveform similarity, so it covers aftershocks within a
   few km of the mainshock hypocentre with a similar mechanism.
+
+## Independent re-runs of other agents' results
+
+Written from the descriptions in the shared log, not from their code.
+
+* `checks/check_r39.py` (log R39, a 34.8 km x 500 m rectangle between survey maps):
+  WGS84 geodesics and explicit segment distances instead of UTM + shapely. Nearest
+  traced 2018 Site 1 shading 3,416.9 m (claim 3,415.6), nearest old gap polygon
+  2,396.2 m (2,395.1), ship tracks 5,269.5 / 11,552.0 / 95,957.7 m (5,267 / 11,547 /
+  95,920). Every difference is +0.04 %, the UTM zone 46S grid scale. Reproduced.
+* `checks/check_r52.py` (log R52, public sonar tile transparency): own tile
+  arithmetic. 11 x 11 windows are fully transparent at contact FE0194 and in the
+  strip, fully opaque at FE0196, at zooms 13 and 14. Added: the FE0194 tiles are not
+  empty (52 % opaque at zoom 13) and the nearest opaque pixel is 1,487 m away, which
+  matches the 1.479 km in log R48. Reproduced.
+
+These confirm arithmetic on public maps and images only; neither says anything
+about actual sonar coverage or the aircraft.
 
 ## Files
 

@@ -1,0 +1,124 @@
+{
+ "rectangle": {
+  "length_m": 34784.7,
+  "width_m": 500.0,
+  "area_km2": 17.3923,
+  "claim_area_km2_utm": 17.38576
+ },
+ "oi-2018-coverage-traced.geojson": {
+  "n_features": 5,
+  "nearest": [
+   {
+    "label": "site-1",
+    "metres": 3416.9
+   },
+   {
+    "label": "site-2",
+    "metres": 391985.4
+   },
+   {
+    "label": "site-3",
+    "metres": 526679.5
+   },
+   {
+    "label": "site-4",
+    "metres": 939825.6
+   }
+  ],
+  "all": [
+   {
+    "label": "site-1",
+    "metres": 3416.9
+   },
+   {
+    "label": "site-2",
+    "metres": 391985.4
+   },
+   {
+    "label": "site-3",
+    "metres": 526679.5
+   },
+   {
+    "label": "site-4",
+    "metres": 939825.6
+   },
+   {
+    "label": "site-4-north",
+    "metres": 1162937.3
+   }
+  ],
+  "claim_nearest_m": 3415.6
+ },
+ "atsb-2014-2017-gaps.geojson": {
+  "n_features": 1,
+  "nearest": [
+   {
+    "label": "atsb-2014-2017-gaps.geojson",
+    "metres": 2396.2
+   }
+  ],
+  "all": [
+   {
+    "label": "atsb-2014-2017-gaps.geojson",
+    "metres": 2396.2
+   }
+  ],
+  "claim_nearest_m": 2395.1
+ },
+ "caption-tracks.geojson": {
+  "n_features": 8,
+  "nearest": [
+   {
+    "label": "SEABED CONSTRUCTOR 2018-01-19 15:00",
+    "metres": 5269.5
+   },
+   {
+    "label": "ARMADA 78 06 2025-02-08 09:00",
+    "metres": 11552.0
+   },
+   {
+    "label": "SEABED CONSTRUCTOR 2018-02-11 16:00",
+    "metres": 16228.7
+   },
+   {
+    "label": "ARMADA 78 06 2025-03-06 09:00",
+    "metres": 92447.1
+   }
+  ],
+  "all": [
+   {
+    "label": "SEABED CONSTRUCTOR 2018-01-19 15:00",
+    "metres": 5269.5
+   },
+   {
+    "label": "ARMADA 78 06 2025-02-08 09:00",
+    "metres": 11552.0
+   },
+   {
+    "label": "SEABED CONSTRUCTOR 2018-02-11 16:00",
+    "metres": 16228.7
+   },
+   {
+    "label": "ARMADA 78 06 2025-03-06 09:00",
+    "metres": 92447.1
+   },
+   {
+    "label": "ARMADA 86 05 2025-12-23 10:00",
+    "metres": 95957.7
+   },
+   {
+    "label": "SEABED CONSTRUCTOR 2018-03-22 16:00",
+    "metres": 144331.6
+   },
+   {
+    "label": "TAN SUO YI HAO 2025-04-03 20:00",
+    "metres": 327044.8
+   },
+   {
+    "label": "SEABED CONSTRUCTOR 2018-05-02 01:00",
+    "metres": 806130.2
+   }
+  ],
+  "claim_nearest_m": null
+ }
+}
