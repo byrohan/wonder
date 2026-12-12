@@ -36,7 +36,11 @@
   "observed_minus_predicted_onset_s": 278.2,
   "ha01_minus_kaam_peak_s": 3875.5,
   "predicted_kaam_peak_2014_utc": "2014-03-08 00:30:14.524871",
-  "observed_minus_predicted_peak_s": -7.8
+  "observed_minus_predicted_peak_s": -7.8,
+  "kaam_T_peak_power_over_2014_burst": 2602.9,
+  "same_after_range_correction": 2932.5,
+  "magnitude_of_2014_source_if_T_energy_scales_with_moment": 2.3,
+  "magnitude_of_2014_source_if_T_amplitude_scales_with_magnitude": 2.9
  },
  "2014-03-07 Mw 5.1 (271 km from the fix)": {
   "origin_utc": "2014-03-07 07:40:39",
@@ -68,6 +72,10 @@
   "observed_minus_predicted_onset_s": 0.1,
   "ha01_minus_kaam_peak_s": 3830.4,
   "predicted_kaam_peak_2014_utc": "2014-03-08 00:30:59.623871",
-  "observed_minus_predicted_peak_s": -52.9
+  "observed_minus_predicted_peak_s": -52.9,
+  "kaam_T_peak_power_over_2014_burst": 5669.8,
+  "same_after_range_correction": 8990.8,
+  "magnitude_of_2014_source_if_T_energy_scales_with_moment": 2.5,
+  "magnitude_of_2014_source_if_T_amplitude_scales_with_magnitude": 3.1
  }
 }

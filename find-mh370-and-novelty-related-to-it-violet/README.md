@@ -38,6 +38,7 @@ python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> 
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
+python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
 python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
 ```
 
@@ -233,6 +234,13 @@ should fall at 00:30:14.5 UTC; the 8 March burst peaks at 00:30:06.8, 7.8 s earl
 on a spot that makes earthquakes HA01 and KAAM both hear: a small earthquake there,
 below the IDC's location threshold, explains every observation.
 
+How small: at KAAM the 2013 quake's T-phase peak carried 2,900 times the power of
+the 2014 burst (range-corrected), and the Mw 5.1 quake 9,000 times. If T-phase
+energy scales with seismic moment, or amplitude with magnitude, both references put
+a source at the fix at magnitude 2.3-3.1. If the burst is unrelated noise, the
+source was smaller still. Either way it is far below anything the IDC locates there
+(its smallest T-associated events that fortnight were mb/MS 3.2-3.7).
+
 ![repeat](figs/repeat.png)
 
 ## Result 3: what a real ocean impact and a real implosion look like here
@@ -282,17 +290,42 @@ format and measures 1 s levels in 5-15 and 15-60 Hz.
   16.0-17.75 S was not covered at all. Perth Canyon covered 22.75-28.5 S,
   36.5-37.25 S, 39.25-39.75 S and 12.0-12.5 S completely and heard nothing: largest
   1 s excursion z = 4.2, where z = 6 is 8-12 dB above the recording's median.
-* **One burst at Portland.** Logger 3275 has a 6-8 s burst at 01:08:02 UTC (+16 dB at
-  5-15 Hz, +7 dB at 15-60 Hz). For an impact in the window it maps to arc latitudes
-  29.25-35.25 S. Both Perth Canyon loggers were between recordings (00:40:10-00:44:36)
-  when the same sound would have passed them, and Scott Reef was off too, so the
-  public audio cannot test it. Bursts this size occur 1.6 times an hour at Portland
-  that night (13 % chance in any one recording); Portland faces Antarctica, and Curtin
-  attributes most HA01 detections that night to ice events in the 158-209 deg sector.
-  The check that would settle it: HA01 should show an arrival at 00:40:34-00:41:46 UTC
-  from 263-289 deg. Curtin's HA01 report mentions none.
+* **One burst at Portland, since rejected (below).** Logger 3275 has a 6-8 s burst at
+  01:08:02 UTC (+16 dB at 5-15 Hz, +7 dB at 15-60 Hz). For an impact in the window it
+  maps to arc latitudes 29.25-35.25 S. Both Perth Canyon loggers were between
+  recordings (00:40:10-00:44:36) when the same sound would have passed them, and
+  Scott Reef was off too.
 * Scott Reef has many short local impulses (Curtin says the same); its burst at
   01:01:28 is one of them and is not counted.
+* In all 110 minutes of Perth Canyon audio between 00:00 and 02:40 UTC the only
+  5-15 Hz transient reaching z = 6 for 3 s is the 01:33:44 signal itself.
+
+**The Portland burst in more detail** (`python imos.py portland`).
+It is a 6 s train of pulses, 14-16 dB above background from 3 to 15 Hz, 9 dB at
+15-25 Hz, nothing above 40 Hz, with an abrupt start and no tail. If it were the
+impact, the time between the last satellite transmission (00:19:37) and the missed
+in-flight-entertainment log-on (00:21:06) puts it on the arc between about 33.1 S
+and 35.0 S. Of the sites other agents flagged: the blank near Go Phoenix Z2L6
+(33.874 S 94.454 E) needs an impact at 00:20:39-00:21:08, which fits; the Site 1
+strip (34.87 S 92.54 E) needs 00:19:14-00:19:43, at or before the last transmission,
+which barely fits; the southern blank (37.94 S 87.83 E) needs 00:16, which does not.
+
+**Rejected with the same public audio.** A full day of that logger (96 recordings,
+8.2 h of audio) has ten 5-15 Hz bursts of this kind, in 9 of 96 recordings. The
+01:08:02 burst is the largest (z = 12.1). The second largest (z = 11.3) is at
+00:52:39, in the previous recording, and it is a twin: the same train of sharp
+pulses, 16-18 dB up from 3 to 10 Hz, energy to 40-50 Hz, over in 6-8 s. The earliest
+that sound from any point of the arc could reach Portland is 01:04:10 (nearest arc
+point 3,983 km away, impact no earlier than 00:19:37), so the 00:52:39 twin cannot
+come from the arc. Two near-identical events 15 minutes apart, one of them
+impossible, point to one repeating source near Portland. The day's other large
+bursts (07:08:39, 18:37:55) look different: smooth, 8-30 Hz, 10 s long, the usual
+look of distant T phases or ice events. Curtin's automatic detector on HA01
+(00:10-08:00 UTC) also reports nothing from the west; an arc source would have
+reached HA01 at 00:40:53-00:41:47 from 264-271 deg, far louder than at Portland.
+
+![portland bursts](figs/imos_portland_bursts.png)
+
 
 ![imos](figs/imos_signal.png)
 

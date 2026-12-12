@@ -8,6 +8,7 @@ downloaded whole.
 
     python imos.py list            # write results/imos_listing.json
     python imos.py                 # analysis -> results/imos.json, figs/imos_*.png
+    python imos.py portland        # a full day of Portland logger 3275 (~190 MB) -> results/imos_portland.json
 """
 import datetime as dt
 import io
@@ -57,7 +58,13 @@ class RangeFile(io.RawIOBase):
         if i not in self.cache:
             a, b = i * self.block, min((i + 1) * self.block, self.size) - 1
             req = urllib.request.Request(self.url, headers={"Range": f"bytes={a}-{b}"})
-            self.cache[i] = urllib.request.urlopen(req, timeout=120, context=CTX).read()
+            for attempt in range(5):               # a stalled connection is retried
+                try:
+                    self.cache[i] = urllib.request.urlopen(req, timeout=40, context=CTX).read()
+                    break
+                except Exception:
+                    if attempt == 4:
+                        raise
             if len(self.cache) > 64:
                 self.cache.pop(next(iter(self.cache)))
         return self.cache[i]
@@ -127,6 +134,81 @@ def fetch():
                 print(logger, name, t, f.stat().st_size, flush=True)
 
 
+def portland():
+    """How common are bursts like the one at 01:08:02? Every recording of Portland logger 3275 in the archive (8 March, 96 files)."""
+    zn, folder, *_ = LOGGERS["PO3275"]
+    (DATA / "PO3275").mkdir(parents=True, exist_ok=True)
+    for name, t in sorted(start_times("PO3275").items(), key=lambda kv: kv[1]):
+        f = DATA / "PO3275" / name
+        if not f.exists():
+            f.write_bytes(archive(zn).read(folder + name))
+    recs = recordings("PO3275", everything=True)
+    hours = len(recs) * 307 / 3600
+    target = dt.datetime(2014, 3, 8, 1, 8, 2)
+    out = dict(recordings=len(recs), hours_of_audio=round(hours, 2), first=str(recs[0][0]), last=str(recs[-1][0]))
+    for band in BANDS:
+        bs = bursts(recs, band, 6.0, 3)
+        mine = [x for x in bs if abs((x["onset"] - target).total_seconds()) <= 3]
+        zt = mine[0]["z"] if mine else None
+        big = [x for x in bs if zt is not None and x["z"] >= zt]
+        rec_with = len({max(t for t, _ in recs if t <= x["onset"]) for x in bs})
+        out[band] = dict(bursts_z6_3s=len(bs), per_hour=round(len(bs) / hours, 2), recordings_with_one_or_more=rec_with,
+                         fraction_of_recordings_with_one_or_more=round(rec_with / len(recs), 3),
+                         the_0108_burst=None if not mine else dict(z=zt, seconds_above=mine[0]["seconds_above"]),
+                         bursts_at_least_as_large=len(big), per_hour_at_least_as_large=round(len(big) / hours, 2),
+                         chance_in_one_recording_at_least_as_large=round(float(1 - np.exp(-len(big) / hours * 307 / 3600)), 3),
+                         by_utc_hour={h: sum(1 for x in bs if x["onset"].hour == h) for h in range(24)},
+                         largest=[dict(onset=str(x["onset"]), z=x["z"], seconds_above=x["seconds_above"]) for x in sorted(bs, key=lambda x: -x["z"])[:12]])
+    out["four_largest_5_15Hz_bursts"] = portland_compare()
+    RES.mkdir(exist_ok=True)
+    (RES / "imos_portland.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
+def portland_compare():
+    """Spectra and spectrograms of the day's four largest 5-15 Hz bursts at Portland 3275."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from scipy.signal import butter, sosfiltfilt, spectrogram, welch
+    import seis
+    st = start_times("PO3275")
+    events = {"00:52:39": dt.datetime(2014, 3, 8, 0, 52, 39), "01:08:02": dt.datetime(2014, 3, 8, 1, 8, 2),
+              "07:08:39": dt.datetime(2014, 3, 8, 7, 8, 39), "18:37:55": dt.datetime(2014, 3, 8, 18, 37, 55)}
+    out = {}
+    fig, ax = plt.subplots(2, 2, figsize=(12, 6.5), sharey=True)
+    for a, (lab, tb) in zip(ax.flat, events.items()):
+        name = max((n for n, t in st.items() if t <= tb), key=lambda n: st[n])
+        y = low("PO3275", name)
+        i = int((tb - st[name]).total_seconds() * FS2)
+        i0 = max(0, i - 30 * int(FS2))
+        seg = y[i0: i + 40 * int(FS2)]
+        f, t, S = spectrogram(seg, fs=FS2, nperseg=256, noverlap=224)
+        L = 10 * np.log10(S + 1e-12)
+        a.pcolormesh(t - (i - i0) / FS2, f, L, shading="auto", cmap="magma", vmin=np.percentile(L, 30), vmax=np.percentile(L, 99.7))
+        a.set_ylim(0, 80)
+        a.set_title(f"Portland 3275, seconds from {lab} UTC", fontsize=9)
+        fb, Pb = welch(y[i: i + 8 * int(FS2)], fs=FS2, nperseg=400)
+        fa, Pa = welch(y[i0: i - 2 * int(FS2)], fs=FS2, nperseg=400)
+        r = 10 * np.log10(Pb / Pa)
+        w = sosfiltfilt(butter(4, (5, 15), "bandpass", fs=FS2, output="sos"), seg) ** 2
+        env = w[: len(w) // 40 * 40].reshape(-1, 40).mean(axis=1)
+        out[lab] = dict(dB_over_background={f"{lo}-{hi}Hz": round(float(r[(fb >= lo) & (fb < hi)].mean()), 1)
+                                            for lo, hi in ((3, 5), (5, 10), (10, 15), (15, 25), (25, 40), (40, 60))},
+                        seconds_10dB_up_5_15Hz=round(float((env > np.median(env) * 10).sum()) * 0.2, 1),
+                        seconds_into_recording=round(i / FS2, 1))
+    for a in ax[:, 0]:
+        a.set_ylabel("Hz")
+    fig.tight_layout()
+    fig.savefig(HERE / "figs" / "imos_portland_bursts.png", dpi=100)
+    lats, lons = seis.arc_points(-40, -12, 0.5)
+    PO = LOGGERS["PO3275"]
+    dmin = min(seis.dist_km(la, lo, PO[3], PO[4]) for la, lo in zip(lats, lons))
+    out["nearest_arc_point_km"] = round(dmin)
+    out["earliest_arc_arrival_at_portland_utc"] = str(dt.datetime(2014, 3, 8, 0, 19, 37) + dt.timedelta(seconds=dmin / 1.49))[11:19]
+    return out
+
+
 if __name__ == "__main__" and sys.argv[1:] == ["fetch"]:
     fetch()
 
@@ -155,14 +237,15 @@ def low(logger, name):
     return decimate(decimate(x, 5, ftype="fir"), 6, ftype="fir")
 
 
-def recordings(logger):
-    """[(start, {band: z per second, band+'_dB': level per second})] for every fetched recording."""
+def recordings(logger, everything=False):
+    """[(start, {band: z per second, band+'_dB': level per second})] for the recordings of 00:00-02:40 UTC
+    (or, with everything=True, for every recording of this logger that has been fetched)."""
     from scipy.signal import butter, sosfiltfilt
-    f = DATA / f"lev_{logger}.npz"
+    f = DATA / f"lev_{logger}{'_all' if everything else ''}.npz"
     if not f.exists():
         d = {}
         for name, t in sorted(start_times(logger).items(), key=lambda kv: kv[1]):
-            if not (DATA / logger / name).exists():
+            if not (DATA / logger / name).exists() or not (everything or T0 <= t <= T1):
                 continue
             y = low(logger, name)
             for b, (f0, f1) in BANDS.items():
@@ -377,3 +460,6 @@ if __name__ == "__main__" and not sys.argv[1:]:
     o, r = analyse()
     figure(r)
     print(json.dumps({k: v for k, v in o.items() if k not in ("arc_scan", "companion_check")}, indent=1))
+
+if __name__ == "__main__" and sys.argv[1:] == ["portland"]:
+    portland()

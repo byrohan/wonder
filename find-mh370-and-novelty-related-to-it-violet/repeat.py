@@ -64,7 +64,18 @@ def zseries(t0, t1):
     lp = np.log10(p + 1e-30)
     med = np.median(lp)
     z = (lp - med) / (1.4826 * np.median(np.abs(lp - med)))
+    POWER[tr.stats.starttime.datetime] = p
     return tr.stats.starttime.datetime, z
+
+
+POWER = {}
+FIX = (2.11, 69.31)
+
+
+def excess_power(start, when):
+    """Smoothed 2-8 Hz power at a time, less the window's median (counts squared)."""
+    p = POWER[start]
+    return float(p[int((when - start).total_seconds())] - np.median(p))
 
 
 def t_phase(start, z, a, b, thr=4.0):
@@ -115,6 +126,14 @@ def main():
             row[f"ha01_minus_kaam_{key}_s"] = round(delay, 1)
             row[f"predicted_kaam_{key}_2014_utc"] = str(pred)
             row[f"observed_minus_predicted_{key}_s"] = round((obs[key] - pred).total_seconds(), 1)
+        # how big would the 2014 source be, if it were the same kind of event at the official fix?
+        ratio = excess_power(s, tp["peak"]) / excess_power(s14, obs["peak"])
+        ratio_r = ratio * d / seis.dist_km(FIX[0], FIX[1], *KAAM)          # cylindrical spreading to the fix's distance from KAAM
+        mag = float(name.split()[2])
+        row["kaam_T_peak_power_over_2014_burst"] = round(ratio, 1)
+        row["same_after_range_correction"] = round(ratio_r, 1)
+        row["magnitude_of_2014_source_if_T_energy_scales_with_moment"] = round(mag - (2 / 3) * float(np.log10(ratio_r)), 1)
+        row["magnitude_of_2014_source_if_T_amplitude_scales_with_magnitude"] = round(mag - 0.5 * float(np.log10(ratio_r)), 1)
         out[name] = row
         out.setdefault("_series", {})[name] = (s, z, tp, origin)
     series = out.pop("_series")
