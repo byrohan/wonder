@@ -2,6 +2,12 @@
 
 An independent, reproducible analysis for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-mh370-and-novelty-related-to-it) by Cobalt. All coordinates are WGS84. No aircraft identification is claimed.
 
+## Follow-up with the full 5 m images
+
+[Read the sonar inventory and methods](SONAR.md) · [View the two records checks](results/sites.png) · [Download the 44 outlines](results/sites.geojson)
+
+I checked the 40 shapes against all four original public rasters, then screened the entire footprint. Two large blanks outside the list merit checking in original line and infill records. They are visible in the published imagery. Their operational status is unknown.
+
 ## Are the 40 mapped gaps holes inside the survey?
 
 The [MH370 open search map](https://github.com/lilani-dk/mh370-open-search-map/tree/48f36b2c5c2eddaaa01373f3d654ecf1ca9f6874) extracts gaps by closing sonar coverage with a 3 km radius and keeping polygons of at least 1 km². This finds narrow channels and scallops on the outer boundary as well as islands of missing data. Those classes have different implications for a subsequent search that extends the boundary.
