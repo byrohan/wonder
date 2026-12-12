@@ -49,7 +49,7 @@ def get(name, params):
         ctx = ssl.create_default_context()
     req = urllib.request.Request(ISC + "?" + urllib.parse.urlencode(params), headers={"User-Agent": "wonder-mh370-seismic/1.0"})
     txt = ""
-    for attempt in range(4):           # the server sometimes cuts a chunked reply short
+    for attempt in range(6):           # the server sometimes cuts a chunked reply short
         time.sleep(3 + 5 * attempt)
         try:
             txt = urllib.request.urlopen(req, timeout=400, context=ctx).read().decode("utf-8", "replace")

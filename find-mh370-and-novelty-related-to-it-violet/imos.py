@@ -1,0 +1,379 @@
+"""Public IMOS hydrophone recordings from the night MH370 was lost.
+
+IMOS (Australia's Integrated Marine Observing System) keeps two archives on its
+open data bucket: MH370.zip (Perth Canyon sea-noise logger, 40 km off Rottnest
+Island) and Portland_MH370.zip (off Portland, Victoria). Only the recordings
+needed are pulled out, with HTTP range requests, so the 566 MB archive is never
+downloaded whole.
+
+    python imos.py list            # write results/imos_listing.json
+    python imos.py                 # analysis -> results/imos.json, figs/imos_*.png
+"""
+import datetime as dt
+import io
+import json
+import pathlib
+import ssl
+import sys
+import urllib.request
+import zipfile
+
+import numpy as np
+
+HERE = pathlib.Path(__file__).resolve().parent
+DATA = HERE / "data" / "imos"
+RES = HERE / "results"
+BUCKET = "https://imos-data.s3-ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/"
+
+try:
+    import certifi
+    CTX = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    CTX = ssl.create_default_context()
+
+
+class RangeFile(io.RawIOBase):
+    """A read-only, seekable view of a remote file, fetched in ranges."""
+
+    def __init__(self, url, block=1 << 20):
+        self.url, self.block, self.pos, self.cache = url, block, 0, {}
+        req = urllib.request.Request(url, method="HEAD")
+        self.size = int(urllib.request.urlopen(req, timeout=60, context=CTX).headers["Content-Length"])
+
+    def seekable(self):
+        return True
+
+    def readable(self):
+        return True
+
+    def tell(self):
+        return self.pos
+
+    def seek(self, off, whence=0):
+        self.pos = off if whence == 0 else self.pos + off if whence == 1 else self.size + off
+        return self.pos
+
+    def _block(self, i):
+        if i not in self.cache:
+            a, b = i * self.block, min((i + 1) * self.block, self.size) - 1
+            req = urllib.request.Request(self.url, headers={"Range": f"bytes={a}-{b}"})
+            self.cache[i] = urllib.request.urlopen(req, timeout=120, context=CTX).read()
+            if len(self.cache) > 64:
+                self.cache.pop(next(iter(self.cache)))
+        return self.cache[i]
+
+    def read(self, n=-1):
+        if n < 0:
+            n = self.size - self.pos
+        out = bytearray()
+        while n > 0 and self.pos < self.size:
+            i, o = divmod(self.pos, self.block)
+            chunk = self._block(i)[o:o + n]
+            out += chunk
+            self.pos += len(chunk)
+            n -= len(chunk)
+        return bytes(out)
+
+
+def listing(name):
+    z = zipfile.ZipFile(RangeFile(BUCKET + name))
+    return [dict(name=i.filename, size=i.file_size, compressed=i.compress_size, date=list(i.date_time)) for i in z.infolist()]
+
+
+LOGGERS = {   # name: (archive, folder, start-time table inside the archive, lat, lon)
+    "PC3315": ("MH370.zip", "MH370/3315_PerthCanyon/", "MH370/IMOSFilesLocation3315.txt", -(31 + 52.033 / 60), 115 + 0.068 / 60),
+    "PC3376": ("MH370.zip", "MH370/3376_PerthCanyon/", "MH370/IMOSFilesLocation3376.txt", -(31 + 50.530 / 60), 115 + 0.824 / 60),
+    "SR3250": ("MH370.zip", "MH370/3250_ScottReef/", "MH370/IMOSFilesLocation3250.txt", -(15 + 29.002 / 60), 121 + 15.060 / 60),
+    "PO3274": ("Portland_MH370.zip", "Portland_MH370/3274_Portland/", "Portland_MH370/3274_Portland/rec_times.txt", -(38 + 32.218 / 60), 141 + 14.854 / 60),
+    "PO3275": ("Portland_MH370.zip", "Portland_MH370/3275_Portland/", "Portland_MH370/3275_Portland/rec_times.txt", -(38 + 32.546 / 60), 141 + 13.535 / 60),
+}
+T0, T1 = dt.datetime(2014, 3, 7, 23, 55), dt.datetime(2014, 3, 8, 2, 40)   # recordings fetched
+_zips = {}
+
+
+def archive(name):
+    if name not in _zips:
+        _zips[name] = zipfile.ZipFile(RangeFile(BUCKET + name))
+    return _zips[name]
+
+
+def start_times(logger):
+    """{file name: drift-corrected UTC start} from the table Curtin put in the archive."""
+    import re
+    zn, folder, table, *_ = LOGGERS[logger]
+    f = DATA / (logger + "_times.txt")
+    if not f.exists():
+        DATA.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(archive(zn).read(table))
+    out = {}
+    for line in f.read_text(errors="replace").splitlines():
+        m = re.match(r"\s*([0-9A-Fa-f]{8}\.DAT)\s+(\d{4}-\d\d-\d\d)\s+(\d\d:\d\d:\d\d(?:\.\d+)?)", line)
+        if m:
+            out[m.group(1).upper()] = dt.datetime.fromisoformat(m.group(2) + "T" + m.group(3))
+            continue
+        m = re.match(r"\s*([0-9A-Fa-f]{8}\.DAT)\s+(\d\d-[A-Za-z]{3}-\d{4} \d\d:\d\d:\d\d)", line)   # Portland tables
+        if m:
+            out[m.group(1).upper()] = dt.datetime.strptime(m.group(2), "%d-%b-%Y %H:%M:%S")
+    return out
+
+
+def fetch():
+    for logger, (zn, folder, *_rest) in LOGGERS.items():
+        (DATA / logger).mkdir(parents=True, exist_ok=True)
+        for name, t in sorted(start_times(logger).items(), key=lambda kv: kv[1]):
+            f = DATA / logger / name
+            if T0 <= t <= T1 and not f.exists():
+                f.write_bytes(archive(zn).read(folder + name))
+                print(logger, name, t, f.stat().st_size, flush=True)
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["fetch"]:
+    fetch()
+
+BANDS = {"5-15Hz": (5.0, 15.0), "15-60Hz": (15.0, 60.0)}
+FS2 = 200.0
+
+
+def load(logger, name):
+    """One recording: 5 text header lines, big-endian uint16 samples, then a text footer."""
+    import re
+    raw = (DATA / logger / name).read_bytes()
+    pos = 0
+    for _ in range(5):
+        pos = raw.index(b"\n", pos) + 1
+    fs = int(re.search(rb"Sample Rate (\d+)", raw[:pos]).group(1))
+    end = raw.rindex(b"Record Marker") - 2
+    x = np.frombuffer(raw, dtype=">u2", count=(end - pos) // 2, offset=pos).astype(np.float64)
+    return fs, x - x.mean()
+
+
+def low(logger, name):
+    """The recording decimated to 200 Hz."""
+    from scipy.signal import decimate
+    fs, x = load(logger, name)
+    assert fs == 6000, fs
+    return decimate(decimate(x, 5, ftype="fir"), 6, ftype="fir")
+
+
+def recordings(logger):
+    """[(start, {band: z per second, band+'_dB': level per second})] for every fetched recording."""
+    from scipy.signal import butter, sosfiltfilt
+    f = DATA / f"lev_{logger}.npz"
+    if not f.exists():
+        d = {}
+        for name, t in sorted(start_times(logger).items(), key=lambda kv: kv[1]):
+            if not (DATA / logger / name).exists():
+                continue
+            y = low(logger, name)
+            for b, (f0, f1) in BANDS.items():
+                e = sosfiltfilt(butter(4, (f0, f1), "bandpass", fs=FS2, output="sos"), y) ** 2
+                n = len(e) // int(FS2)
+                d[f"{name}|{b}"] = 10 * np.log10(e[:n * int(FS2)].reshape(n, int(FS2)).mean(axis=1) + 1e-30)
+        np.savez(f, **d)
+    z, st, out = np.load(f), start_times(logger), []
+    for name in sorted({k.split("|")[0] for k in z.files}, key=lambda n: st[n]):
+        rec = {}
+        for b in BANDS:
+            lev = z[f"{name}|{b}"].copy()
+            lev[:2] = lev[-2:] = np.nan                       # filter edges
+            med = np.nanmedian(lev)
+            mad = 1.4826 * np.nanmedian(np.abs(lev - med))
+            rec[b], rec[b + "_dB"], rec[b + "_mad_dB"] = (lev - med) / mad, lev, float(mad)
+        out.append((st[name], rec))
+    return out
+
+
+def bursts(recs, band, thr=5.0, min_bins=2):
+    """Runs of seconds at z >= thr (gaps up to 5 s joined): onset, peak time, peak z, seconds above."""
+    out = []
+    for t0, rec in recs:
+        z = np.where(np.isfinite(rec[band]), rec[band], -9)
+        idx = np.where(z >= thr)[0]
+        groups = []
+        for i in idx:
+            if groups and i - groups[-1][-1] <= 5:
+                groups[-1].append(i)
+            else:
+                groups.append([i])
+        for g in groups:
+            if len(g) >= min_bins:
+                k = g[int(np.argmax(z[g]))]
+                out.append(dict(onset=t0 + dt.timedelta(seconds=int(g[0])), peak=t0 + dt.timedelta(seconds=int(k)),
+                                z=round(float(z[k]), 1), seconds_above=len(g), span_s=int(g[-1] - g[0] + 1)))
+    return out
+
+
+# a rough outline of Australia's west and south coasts (lat, lon) used only to drop paths that cross land
+LAND = [(-38.4, 141.6), (-35.6, 136.5), (-33.0, 134.3), (-31.6, 131.0), (-32.3, 127.0), (-33.9, 123.5), (-34.2, 120.0),
+        (-35.2, 117.9), (-34.5, 115.0), (-33.5, 114.9), (-31.5, 115.4), (-29.0, 114.6), (-26.2, 113.0), (-24.5, 113.2),
+        (-22.6, 113.5), (-21.6, 114.0), (-20.5, 115.5), (-19.5, 118.5), (-17.5, 121.8), (-15.5, 123.5), (-14.0, 126.0),
+        (-14.0, 142.0), (-38.4, 142.0)]
+
+
+def crosses_land(lat1, lon1, lat2, lon2):
+    from geographiclib.geodesic import Geodesic
+    from matplotlib.path import Path
+    line = Geodesic.WGS84.InverseLine(lat1, lon1, lat2, lon2)
+    pts = [line.Position(s) for s in np.arange(80e3, line.s13, 40e3)]
+    return bool(Path([(lo, la) for la, lo in LAND]).contains_points([(q["lon2"], q["lat2"]) for q in pts]).any())
+
+
+def analyse():
+    import seis
+    out = {"loggers": {k: dict(lat=round(v[3], 4), lon=round(v[4], 4)) for k, v in LOGGERS.items()}}
+    recs = {k: recordings(k) for k in LOGGERS}
+    out["recordings"] = {k: dict(n=len(v), first=str(v[0][0]), last=str(v[-1][0]),
+                                 seconds_each=int(len(v[0][1]["5-15Hz"])),
+                                 z6_in_dB={b: round(6 * float(np.median([r[b + "_mad_dB"] for _, r in v])), 1) for b in BANDS})
+                         for k, v in recs.items()}
+
+    # 1. the 01:3x signal that Curtin reported (Perth Canyon 01:33:44, Scott Reef 01:32:49 UTC)
+    sig = {}
+    for k, (a, b) in {"PC3315": ("01:30", "01:36"), "PC3376": ("01:30", "01:42"), "SR3250": ("01:29", "01:36")}.items():
+        w0, w1 = (dt.datetime.fromisoformat("2014-03-08T" + x) for x in (a, b))
+        sig[k] = [dict(onset=str(x["onset"]), peak=str(x["peak"]), z=x["z"], seconds_above=x["seconds_above"])
+                  for x in bursts(recs[k], "5-15Hz", 4.0) if w0 <= x["onset"] <= w1]
+    step = {}
+    for k, tp in {"PC3315": dt.datetime(2014, 3, 8, 1, 33, 44), "SR3250": dt.datetime(2014, 3, 8, 1, 32, 49)}.items():
+        t0, rec = max(((t, r) for t, r in recs[k] if t <= tp), key=lambda x: x[0])
+        i, lev = int((tp - t0).total_seconds()), rec["5-15Hz_dB"]
+        med = float(np.nanmedian(lev[:max(i - 10, 20)]))
+        rel = lev - med
+        first = next((j for j in range(20, len(rel) - 5) if np.nanmean(rel[j:j + 5]) >= 6.0), None)   # first 5 s that average 6 dB up
+        step[k] = dict(recording_start=str(t0), published_arrival=str(tp),
+                       first_5s_at_6dB_above_prior_median=None if first is None else str(t0 + dt.timedelta(seconds=first)),
+                       minus_published_s=None if first is None else round(first - (tp - t0).total_seconds(), 1),
+                       mean_dB_rel_median_10s_steps_from_minus60s=[round(float(np.nanmean(rel[j:j + 10])), 1) for j in range(i - 60, min(i + 120, len(rel) - 10), 10)])
+    out["signal_0133"] = dict(curtin_published={"PerthCanyon(RCS)": "01:33:44", "ScottReef": "01:32:49", "HA01": "01:34:50"},
+                              bursts_5_15Hz_z4=sig, level_step_5_15Hz=step)
+
+    # 2. every burst in the night, as the false-alarm background
+    out["bursts_per_hour"] = {k: {b: round(len(bursts(v, b, 6.0, 3)) / (len(v) * 300 / 3600), 1) for b in BANDS} for k, v in recs.items()}
+
+    # 3. the 7th arc: was a recorder listening when sound from an impact would have arrived, and what did it hear?
+    lats, lons = seis.arc_points(-40, -12, 0.25)
+    imp0, imp1 = dt.datetime(2014, 3, 8, 0, 19, 37), dt.datetime(2014, 3, 8, 0, 22, 37)
+    cmin, cmax = 1.475, 1.490
+    rows, per = [], {k: [] for k in LOGGERS}
+    for la, lo in zip(lats, lons):
+        row = dict(lat=round(float(la), 2), lon=round(float(lo), 2))
+        for k, v in LOGGERS.items():
+            d = seis.dist_km(la, lo, v[3], v[4])
+            a, b = imp0 + dt.timedelta(seconds=d / cmax), imp1 + dt.timedelta(seconds=d / cmin)
+            blocked = crosses_land(v[3], v[4], float(la), float(lo))
+            cov, zmax = 0.0, {bn: None for bn in BANDS}
+            for t0, rec in recs[k]:
+                n = len(rec["5-15Hz"])
+                i0, i1 = max(2, int((a - t0).total_seconds())), min(n - 2, int((b - t0).total_seconds()) + 1)
+                if i1 > i0:
+                    cov += (i1 - i0) / (b - a).total_seconds()
+                    for bn in BANDS:
+                        m = float(np.nanmax(rec[bn][i0:i1]))
+                        zmax[bn] = m if zmax[bn] is None else max(zmax[bn], m)
+            row[k] = dict(dist_km=round(d), window=[str(a)[11:19], str(b)[11:19]], coverage=round(min(cov, 1.0), 2), blocked=blocked,
+                          zmax={bn: (None if x is None else round(x, 1)) for bn, x in zmax.items()})
+            per[k].append((float(la), min(cov, 1.0), blocked, zmax))
+        rows.append(row)
+    out["arc_scan"] = dict(impact_window_utc=[str(imp0), str(imp1)], sound_speed_km_s=[cmin, cmax], rows=rows)
+    summ = {}
+    for k, v in per.items():
+        ok = [(la, c, z) for la, c, bl, z in v if not bl]
+        full = [la for la, c, z in ok if c >= 0.99]
+        part = [la for la, c, z in ok if 0 < c < 0.99]
+        summ[k] = dict(arc_points=len(v), path_clear=len(ok), fully_covered=len(full), partly_covered=len(part),
+                       fully_covered_lats=_ranges(full),
+                       max_z_any_covered={bn: max([z[bn] for la, c, z in ok if c > 0 and z[bn] is not None], default=None) for bn in BANDS})
+    any_full = sum(1 for i in range(len(lats)) if any(per[k][i][1] >= 0.99 and not per[k][i][2] for k in LOGGERS))
+    any_part = sum(1 for i in range(len(lats)) if any(per[k][i][1] > 0 and not per[k][i][2] for k in LOGGERS))
+    none = [float(lats[i]) for i in range(len(lats)) if not any(per[k][i][1] > 0 and not per[k][i][2] for k in LOGGERS)]
+    out["arc_summary"] = dict(per_logger=summ, arc_points=len(lats), fully_covered_by_any=any_full, at_least_partly_covered=any_part,
+                              not_covered_lats=_ranges(none))
+    # bursts inside any covered arrival window, with the arc latitudes they would map to
+    hits = []
+    for k, v in LOGGERS.items():
+        for bn in BANDS:
+            for x in bursts(recs[k], bn, 6.0, 3):
+                la_hit = [r["lat"] for r in rows if not r[k]["blocked"] and r[k]["window"][0] <= str(x["onset"])[11:19] <= r[k]["window"][1]]
+                if la_hit:
+                    hits.append(dict(logger=k, band=bn, onset=str(x["onset"]), z=x["z"], seconds_above=x["seconds_above"],
+                                     arc_lats=[min(la_hit), max(la_hit)]))
+    out["bursts_in_arc_windows"] = hits
+    # for each such burst: if it came from the arc, were the other recorders running when it would have reached them?
+    comp = []
+    for h in hits:
+        if h["band"] != "5-15Hz":
+            continue
+        L, tb = LOGGERS[h["logger"]], dt.datetime.fromisoformat(h["onset"])
+        for la, lo in zip(lats, lons):
+            if not (h["arc_lats"][0] <= la <= h["arc_lats"][1]) or (la * 2) % 1:
+                continue
+            row = dict(burst=f"{h['logger']} {h['onset'][11:19]}", arc_lat=float(la))
+            t_imp = tb - dt.timedelta(seconds=seis.dist_km(la, lo, L[3], L[4]) / 1.4825)
+            row["impact_utc"] = str(t_imp)[11:19]
+            for k, v in LOGGERS.items():
+                if k[:2] == h["logger"][:2]:
+                    continue
+                ta = t_imp + dt.timedelta(seconds=seis.dist_km(la, lo, v[3], v[4]) / 1.4825)
+                state = "not recording"
+                for t0, rec in recs[k]:
+                    i = int((ta - t0).total_seconds())
+                    if 12 <= i < len(rec["5-15Hz"]) - 12:
+                        state = f"recording, max z {float(np.nanmax(rec['5-15Hz'][i - 10:i + 11])):.1f}"
+                row[k] = f"{str(ta)[11:19]} {state}" + (" (path crosses land)" if crosses_land(v[3], v[4], float(la), float(lo)) else "")
+            comp.append(row)
+    out["companion_check"] = comp
+    n_po = sum(len(recs[k]) for k in ("PO3274", "PO3275"))
+    rate = sum(len(bursts(recs[k], "5-15Hz", 6.0, 3)) for k in ("PO3274", "PO3275")) / (n_po * 307 / 3600)
+    out["portland_background"] = dict(bursts_per_hour_5_15Hz=round(rate, 2), recordings=n_po,
+                                      chance_of_one_or_more_in_a_307s_recording=round(float(1 - np.exp(-rate * 307 / 3600)), 3))
+    RES.mkdir(exist_ok=True)
+    (RES / "imos.json").write_text(json.dumps(out, indent=1))
+    return out, recs
+
+
+def _ranges(lats, step=0.25):
+    lats, out = sorted(lats), []
+    for la in lats:
+        if out and abs(la - out[-1][1]) <= step * 1.01:
+            out[-1][1] = la
+        else:
+            out.append([la, la])
+    return out
+
+
+def figure(recs):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from scipy.signal import butter, sosfiltfilt
+    picks = {"PC3315": dt.datetime(2014, 3, 8, 1, 33, 44), "SR3250": dt.datetime(2014, 3, 8, 1, 32, 49)}
+    fig, ax = plt.subplots(2, 1, figsize=(11, 5.5))
+    for a, (k, tp) in zip(ax, picks.items()):
+        st = start_times(k)
+        name = max((n for n, t in st.items() if t <= tp), key=lambda n: st[n])
+        y = sosfiltfilt(butter(4, (5, 15), "bandpass", fs=FS2, output="sos"), low(k, name))
+        t = np.arange(len(y)) / FS2
+        a.plot(t, y, lw=0.4, color="k")
+        a.axvline((tp - st[name]).total_seconds(), color="r", lw=1)
+        a.set_ylabel(k, fontsize=9)
+        a.set_title(f"{k}: recording from {st[name]} UTC, 5-15 Hz (red: arrival time published by Curtin, {tp:%H:%M:%S})", fontsize=9)
+    ax[1].set_xlabel("seconds from start of recording")
+    fig.tight_layout()
+    fig.savefig(HERE / "figs" / "imos_signal.png", dpi=110)
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["list"]:
+    out = {n: listing(n) for n in ("MH370.zip", "Portland_MH370.zip")}
+    RES.mkdir(exist_ok=True)
+    (RES / "imos_listing.json").write_text(json.dumps(out, indent=0))
+    for n, rows in out.items():
+        print(n, len(rows), "entries,", round(sum(r["size"] for r in rows) / 1e6), "MB uncompressed")
+        for r in rows[:12] + rows[-4:]:
+            print("   ", r["name"], r["size"], r["date"])
+
+
+if __name__ == "__main__" and not sys.argv[1:]:
+    fetch()
+    o, r = analyse()
+    figure(r)
+    print(json.dumps({k: v for k, v in o.items() if k not in ("arc_scan", "companion_check")}, indent=1))

@@ -1,0 +1,8225 @@
+{
+ "loggers": {
+  "PC3315": {
+   "lat": -31.8672,
+   "lon": 115.0011
+  },
+  "PC3376": {
+   "lat": -31.8422,
+   "lon": 115.0137
+  },
+  "SR3250": {
+   "lat": -15.4834,
+   "lon": 121.251
+  },
+  "PO3274": {
+   "lat": -38.537,
+   "lon": 141.2476
+  },
+  "PO3275": {
+   "lat": -38.5424,
+   "lon": 141.2256
+  }
+ },
+ "recordings": {
+  "PC3315": {
+   "n": 11,
+   "first": "2014-03-07 23:59:36.164000",
+   "last": "2014-03-08 02:29:36.008000",
+   "seconds_each": 307,
+   "z6_in_dB": {
+    "5-15Hz": 11.6,
+    "15-60Hz": 8.4
+   }
+  },
+  "PC3376": {
+   "n": 11,
+   "first": "2014-03-08 00:05:04.049000",
+   "last": "2014-03-08 02:35:03.147000",
+   "seconds_each": 307,
+   "z6_in_dB": {
+    "5-15Hz": 10.7,
+    "15-60Hz": 7.5
+   }
+  },
+  "SR3250": {
+   "n": 11,
+   "first": "2014-03-07 23:59:53.615000",
+   "last": "2014-03-08 02:29:46.083000",
+   "seconds_each": 307,
+   "z6_in_dB": {
+    "5-15Hz": 37.7,
+    "15-60Hz": 54.0
+   }
+  },
+  "PO3274": {
+   "n": 11,
+   "first": "2014-03-08 00:00:01",
+   "last": "2014-03-08 02:30:00",
+   "seconds_each": 307,
+   "z6_in_dB": {
+    "5-15Hz": 10.0,
+    "15-60Hz": 6.2
+   }
+  },
+  "PO3275": {
+   "n": 11,
+   "first": "2014-03-08 00:05:01",
+   "last": "2014-03-08 02:35:01",
+   "seconds_each": 307,
+   "z6_in_dB": {
+    "5-15Hz": 9.6,
+    "15-60Hz": 5.5
+   }
+  }
+ },
+ "signal_0133": {
+  "curtin_published": {
+   "PerthCanyon(RCS)": "01:33:44",
+   "ScottReef": "01:32:49",
+   "HA01": "01:34:50"
+  },
+  "bursts_5_15Hz_z4": {
+   "PC3315": [
+    {
+     "onset": "2014-03-08 01:33:40.193000",
+     "peak": "2014-03-08 01:33:45.193000",
+     "z": 7.4,
+     "seconds_above": 12
+    }
+   ],
+   "PC3376": [],
+   "SR3250": []
+  },
+  "level_step_5_15Hz": {
+   "PC3315": {
+    "recording_start": "2014-03-08 01:29:36.193000",
+    "published_arrival": "2014-03-08 01:33:44",
+    "first_5s_at_6dB_above_prior_median": "2014-03-08 01:33:36.193000",
+    "minus_published_s": -7.8,
+    "mean_dB_rel_median_10s_steps_from_minus60s": [
+     -0.9,
+     -0.4,
+     -0.3,
+     -1.3,
+     3.2,
+     7.4,
+     12.1,
+     6.1,
+     3.1,
+     1.4,
+     1.0
+    ]
+   },
+   "SR3250": {
+    "recording_start": "2014-03-08 01:29:45.877000",
+    "published_arrival": "2014-03-08 01:32:49",
+    "first_5s_at_6dB_above_prior_median": "2014-03-08 01:31:08.877000",
+    "minus_published_s": -100.1,
+    "mean_dB_rel_median_10s_steps_from_minus60s": [
+     2.0,
+     4.7,
+     4.3,
+     3.3,
+     3.5,
+     5.2,
+     23.0,
+     7.9,
+     10.8,
+     14.7,
+     16.0,
+     19.8,
+     24.0,
+     20.9,
+     22.9,
+     23.1,
+     20.2,
+     15.0
+    ]
+   }
+  }
+ },
+ "bursts_per_hour": {
+  "PC3315": {
+   "5-15Hz": 1.1,
+   "15-60Hz": 1.1
+  },
+  "PC3376": {
+   "5-15Hz": 0.0,
+   "15-60Hz": 1.1
+  },
+  "SR3250": {
+   "5-15Hz": 2.2,
+   "15-60Hz": 0.0
+  },
+  "PO3274": {
+   "5-15Hz": 1.1,
+   "15-60Hz": 3.3
+  },
+  "PO3275": {
+   "5-15Hz": 2.2,
+   "15-60Hz": 4.4
+  }
+ },
+ "arc_scan": {
+  "impact_window_utc": [
+   "2014-03-08 00:19:37",
+   "2014-03-08 00:22:37"
+  ],
+  "sound_speed_km_s": [
+   1.475,
+   1.49
+  ],
+  "rows": [
+   {
+    "lat": -40.0,
+    "lon": 84.07,
+    "PC3315": {
+     "dist_km": 2916,
+     "window": [
+      "00:52:14",
+      "00:55:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 2918,
+     "window": [
+      "00:52:15",
+      "00:55:35"
+     ],
+     "coverage": 0.87,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.2,
+      "15-60Hz": 3.7
+     }
+    },
+    "SR3250": {
+     "dist_km": 4509,
+     "window": [
+      "01:10:03",
+      "01:13:34"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4850,
+     "window": [
+      "01:13:51",
+      "01:17:24"
+     ],
+     "coverage": 0.67,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.3,
+      "15-60Hz": 3.6
+     }
+    },
+    "PO3275": {
+     "dist_km": 4848,
+     "window": [
+      "01:13:50",
+      "01:17:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -39.75,
+    "lon": 84.65,
+    "PC3315": {
+     "dist_km": 2863,
+     "window": [
+      "00:51:38",
+      "00:54:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 2865,
+     "window": [
+      "00:51:39",
+      "00:54:59"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.2,
+      "15-60Hz": 3.7
+     }
+    },
+    "SR3250": {
+     "dist_km": 4452,
+     "window": [
+      "01:09:25",
+      "01:12:55"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4810,
+     "window": [
+      "01:13:25",
+      "01:16:58"
+     ],
+     "coverage": 0.55,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.3,
+      "15-60Hz": 3.6
+     }
+    },
+    "PO3275": {
+     "dist_km": 4808,
+     "window": [
+      "01:13:24",
+      "01:16:56"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -39.5,
+    "lon": 85.21,
+    "PC3315": {
+     "dist_km": 2811,
+     "window": [
+      "00:51:03",
+      "00:54:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 2814,
+     "window": [
+      "00:51:05",
+      "00:54:24"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.2,
+      "15-60Hz": 3.7
+     }
+    },
+    "SR3250": {
+     "dist_km": 4397,
+     "window": [
+      "01:08:47",
+      "01:12:17"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4773,
+     "window": [
+      "01:13:00",
+      "01:16:32"
+     ],
+     "coverage": 0.42,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.3,
+      "15-60Hz": 2.9
+     }
+    },
+    "PO3275": {
+     "dist_km": 4771,
+     "window": [
+      "01:12:58",
+      "01:16:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -39.25,
+    "lon": 85.75,
+    "PC3315": {
+     "dist_km": 2762,
+     "window": [
+      "00:50:30",
+      "00:53:49"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 2764,
+     "window": [
+      "00:50:31",
+      "00:53:50"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.2,
+      "15-60Hz": 3.3
+     }
+    },
+    "SR3250": {
+     "dist_km": 4343,
+     "window": [
+      "01:08:11",
+      "01:11:41"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4737,
+     "window": [
+      "01:12:36",
+      "01:16:08"
+     ],
+     "coverage": 0.31,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.3,
+      "15-60Hz": 2.1
+     }
+    },
+    "PO3275": {
+     "dist_km": 4735,
+     "window": [
+      "01:12:34",
+      "01:16:07"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -39.0,
+    "lon": 86.27,
+    "PC3315": {
+     "dist_km": 2713,
+     "window": [
+      "00:49:57",
+      "00:53:16"
+     ],
+     "coverage": 0.05,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.4,
+      "15-60Hz": 2.0
+     }
+    },
+    "PC3376": {
+     "dist_km": 2716,
+     "window": [
+      "00:49:59",
+      "00:53:18"
+     ],
+     "coverage": 0.97,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.9,
+      "15-60Hz": 2.3
+     }
+    },
+    "SR3250": {
+     "dist_km": 4290,
+     "window": [
+      "01:07:36",
+      "01:11:05"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4703,
+     "window": [
+      "01:12:13",
+      "01:15:45"
+     ],
+     "coverage": 0.2,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.2,
+      "15-60Hz": 2.0
+     }
+    },
+    "PO3275": {
+     "dist_km": 4701,
+     "window": [
+      "01:12:11",
+      "01:15:43"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -38.75,
+    "lon": 86.77,
+    "PC3315": {
+     "dist_km": 2666,
+     "window": [
+      "00:49:26",
+      "00:52:44"
+     ],
+     "coverage": 0.2,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2669,
+     "window": [
+      "00:49:27",
+      "00:52:46"
+     ],
+     "coverage": 0.81,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.4,
+      "15-60Hz": 2.3
+     }
+    },
+    "SR3250": {
+     "dist_km": 4239,
+     "window": [
+      "01:07:01",
+      "01:10:30"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4669,
+     "window": [
+      "01:11:50",
+      "01:15:22"
+     ],
+     "coverage": 0.09,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.4,
+      "15-60Hz": 1.1
+     }
+    },
+    "PO3275": {
+     "dist_km": 4667,
+     "window": [
+      "01:11:49",
+      "01:15:21"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -38.5,
+    "lon": 87.26,
+    "PC3315": {
+     "dist_km": 2621,
+     "window": [
+      "00:48:55",
+      "00:52:13"
+     ],
+     "coverage": 0.36,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2623,
+     "window": [
+      "00:48:57",
+      "00:52:15"
+     ],
+     "coverage": 0.66,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.0,
+      "15-60Hz": 2.3
+     }
+    },
+    "SR3250": {
+     "dist_km": 4189,
+     "window": [
+      "01:06:28",
+      "01:09:56"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4638,
+     "window": [
+      "01:11:29",
+      "01:15:01"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4636,
+     "window": [
+      "01:11:28",
+      "01:14:59"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -38.25,
+    "lon": 87.73,
+    "PC3315": {
+     "dist_km": 2576,
+     "window": [
+      "00:48:26",
+      "00:51:43"
+     ],
+     "coverage": 0.51,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2579,
+     "window": [
+      "00:48:27",
+      "00:51:45"
+     ],
+     "coverage": 0.51,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.4,
+      "15-60Hz": 2.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 4139,
+     "window": [
+      "01:05:55",
+      "01:09:23"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4607,
+     "window": [
+      "01:11:08",
+      "01:14:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4605,
+     "window": [
+      "01:11:07",
+      "01:14:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -38.0,
+    "lon": 88.18,
+    "PC3315": {
+     "dist_km": 2533,
+     "window": [
+      "00:47:57",
+      "00:51:14"
+     ],
+     "coverage": 0.66,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2535,
+     "window": [
+      "00:47:58",
+      "00:51:15"
+     ],
+     "coverage": 0.36,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.8,
+      "15-60Hz": 2.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 4091,
+     "window": [
+      "01:05:22",
+      "01:08:50"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4577,
+     "window": [
+      "01:10:49",
+      "01:14:20"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4575,
+     "window": [
+      "01:10:47",
+      "01:14:18"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -37.75,
+    "lon": 88.62,
+    "PC3315": {
+     "dist_km": 2491,
+     "window": [
+      "00:47:28",
+      "00:50:45"
+     ],
+     "coverage": 0.8,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2493,
+     "window": [
+      "00:47:30",
+      "00:50:47"
+     ],
+     "coverage": 0.21,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.2,
+      "15-60Hz": 1.1
+     }
+    },
+    "SR3250": {
+     "dist_km": 4044,
+     "window": [
+      "01:04:50",
+      "01:08:18"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.0,
+      "15-60Hz": -0.7
+     }
+    },
+    "PO3274": {
+     "dist_km": 4549,
+     "window": [
+      "01:10:30",
+      "01:14:01"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4547,
+     "window": [
+      "01:10:28",
+      "01:13:59"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -37.5,
+    "lon": 89.05,
+    "PC3315": {
+     "dist_km": 2450,
+     "window": [
+      "00:47:01",
+      "00:50:18"
+     ],
+     "coverage": 0.95,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.7
+     }
+    },
+    "PC3376": {
+     "dist_km": 2452,
+     "window": [
+      "00:47:02",
+      "00:50:19"
+     ],
+     "coverage": 0.08,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.2,
+      "15-60Hz": 1.1
+     }
+    },
+    "SR3250": {
+     "dist_km": 3997,
+     "window": [
+      "01:04:19",
+      "01:07:46"
+     ],
+     "coverage": 0.15,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 4.6
+     }
+    },
+    "PO3274": {
+     "dist_km": 4522,
+     "window": [
+      "01:10:11",
+      "01:13:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4520,
+     "window": [
+      "01:10:10",
+      "01:13:41"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    }
+   },
+   {
+    "lat": -37.25,
+    "lon": 89.47,
+    "PC3315": {
+     "dist_km": 2410,
+     "window": [
+      "00:46:34",
+      "00:49:50"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.6,
+      "15-60Hz": 2.6
+     }
+    },
+    "PC3376": {
+     "dist_km": 2412,
+     "window": [
+      "00:46:35",
+      "00:49:52"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3952,
+     "window": [
+      "01:03:49",
+      "01:07:15"
+     ],
+     "coverage": 0.3,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 6.4,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4495,
+     "window": [
+      "01:09:53",
+      "01:13:24"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4493,
+     "window": [
+      "01:09:52",
+      "01:13:23"
+     ],
+     "coverage": 0.07,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.0,
+      "15-60Hz": 1.5
+     }
+    }
+   },
+   {
+    "lat": -37.0,
+    "lon": 89.87,
+    "PC3315": {
+     "dist_km": 2371,
+     "window": [
+      "00:46:08",
+      "00:49:24"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.6
+     }
+    },
+    "PC3376": {
+     "dist_km": 2373,
+     "window": [
+      "00:46:09",
+      "00:49:25"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3907,
+     "window": [
+      "01:03:18",
+      "01:06:45"
+     ],
+     "coverage": 0.45,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 6.4,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4470,
+     "window": [
+      "01:09:36",
+      "01:13:07"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4468,
+     "window": [
+      "01:09:35",
+      "01:13:05"
+     ],
+     "coverage": 0.15,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -36.75,
+    "lon": 90.27,
+    "PC3315": {
+     "dist_km": 2333,
+     "window": [
+      "00:45:42",
+      "00:48:58"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.9
+     }
+    },
+    "PC3376": {
+     "dist_km": 2335,
+     "window": [
+      "00:45:44",
+      "00:49:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3862,
+     "window": [
+      "01:02:49",
+      "01:06:15"
+     ],
+     "coverage": 0.6,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 6.6,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4445,
+     "window": [
+      "01:09:20",
+      "01:12:50"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4443,
+     "window": [
+      "01:09:19",
+      "01:12:49"
+     ],
+     "coverage": 0.22,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -36.5,
+    "lon": 90.65,
+    "PC3315": {
+     "dist_km": 2296,
+     "window": [
+      "00:45:17",
+      "00:48:33"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 2.9
+     }
+    },
+    "PC3376": {
+     "dist_km": 2298,
+     "window": [
+      "00:45:19",
+      "00:48:35"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3819,
+     "window": [
+      "01:02:19",
+      "01:05:45"
+     ],
+     "coverage": 0.74,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 6.6,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4422,
+     "window": [
+      "01:09:04",
+      "01:12:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4420,
+     "window": [
+      "01:09:03",
+      "01:12:33"
+     ],
+     "coverage": 0.3,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -36.25,
+    "lon": 91.03,
+    "PC3315": {
+     "dist_km": 2260,
+     "window": [
+      "00:44:53",
+      "00:48:09"
+     ],
+     "coverage": 0.95,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2262,
+     "window": [
+      "00:44:55",
+      "00:48:10"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3776,
+     "window": [
+      "01:01:51",
+      "01:05:16"
+     ],
+     "coverage": 0.88,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 6.6,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4399,
+     "window": [
+      "01:08:49",
+      "01:12:19"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4397,
+     "window": [
+      "01:08:47",
+      "01:12:17"
+     ],
+     "coverage": 0.38,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -36.0,
+    "lon": 91.39,
+    "PC3315": {
+     "dist_km": 2225,
+     "window": [
+      "00:44:30",
+      "00:47:45"
+     ],
+     "coverage": 0.83,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2227,
+     "window": [
+      "00:44:31",
+      "00:47:46"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3733,
+     "window": [
+      "01:01:22",
+      "01:04:48"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4377,
+     "window": [
+      "01:08:34",
+      "01:12:04"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4375,
+     "window": [
+      "01:08:32",
+      "01:12:02"
+     ],
+     "coverage": 0.45,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -35.75,
+    "lon": 91.75,
+    "PC3315": {
+     "dist_km": 2190,
+     "window": [
+      "00:44:06",
+      "00:47:21"
+     ],
+     "coverage": 0.71,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2192,
+     "window": [
+      "00:44:08",
+      "00:47:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3692,
+     "window": [
+      "01:00:54",
+      "01:04:19"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 4355,
+     "window": [
+      "01:08:20",
+      "01:11:49"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4353,
+     "window": [
+      "01:08:18",
+      "01:11:48"
+     ],
+     "coverage": 0.51,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -35.5,
+    "lon": 92.1,
+    "PC3315": {
+     "dist_km": 2157,
+     "window": [
+      "00:43:44",
+      "00:46:59"
+     ],
+     "coverage": 0.6,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2159,
+     "window": [
+      "00:43:45",
+      "00:47:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3651,
+     "window": [
+      "01:00:27",
+      "01:03:52"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4335,
+     "window": [
+      "01:08:06",
+      "01:11:35"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4333,
+     "window": [
+      "01:08:04",
+      "01:11:34"
+     ],
+     "coverage": 0.58,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -35.25,
+    "lon": 92.44,
+    "PC3315": {
+     "dist_km": 2124,
+     "window": [
+      "00:43:22",
+      "00:46:36"
+     ],
+     "coverage": 0.48,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2126,
+     "window": [
+      "00:43:23",
+      "00:46:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3610,
+     "window": [
+      "00:59:59",
+      "01:03:24"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4315,
+     "window": [
+      "01:07:53",
+      "01:11:22"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4313,
+     "window": [
+      "01:07:51",
+      "01:11:21"
+     ],
+     "coverage": 0.64,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -35.0,
+    "lon": 92.77,
+    "PC3315": {
+     "dist_km": 2092,
+     "window": [
+      "00:43:01",
+      "00:46:15"
+     ],
+     "coverage": 0.37,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2094,
+     "window": [
+      "00:43:02",
+      "00:46:16"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3570,
+     "window": [
+      "00:59:32",
+      "01:02:57"
+     ],
+     "coverage": 0.93,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4296,
+     "window": [
+      "01:07:40",
+      "01:11:09"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4294,
+     "window": [
+      "01:07:38",
+      "01:11:08"
+     ],
+     "coverage": 0.71,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -34.75,
+    "lon": 93.09,
+    "PC3315": {
+     "dist_km": 2061,
+     "window": [
+      "00:42:40",
+      "00:45:54"
+     ],
+     "coverage": 0.26,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2063,
+     "window": [
+      "00:42:41",
+      "00:45:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3530,
+     "window": [
+      "00:59:06",
+      "01:02:30"
+     ],
+     "coverage": 0.8,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4278,
+     "window": [
+      "01:07:27",
+      "01:10:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4276,
+     "window": [
+      "01:07:26",
+      "01:10:55"
+     ],
+     "coverage": 0.76,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -34.5,
+    "lon": 93.41,
+    "PC3315": {
+     "dist_km": 2031,
+     "window": [
+      "00:42:19",
+      "00:45:33"
+     ],
+     "coverage": 0.16,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2033,
+     "window": [
+      "00:42:21",
+      "00:45:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3491,
+     "window": [
+      "00:58:40",
+      "01:02:03"
+     ],
+     "coverage": 0.67,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4260,
+     "window": [
+      "01:07:16",
+      "01:10:45"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4258,
+     "window": [
+      "01:07:14",
+      "01:10:43"
+     ],
+     "coverage": 0.82,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -34.25,
+    "lon": 93.72,
+    "PC3315": {
+     "dist_km": 2001,
+     "window": [
+      "00:42:00",
+      "00:45:13"
+     ],
+     "coverage": 0.06,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.5,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2003,
+     "window": [
+      "00:42:01",
+      "00:45:14"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3453,
+     "window": [
+      "00:58:14",
+      "01:01:37"
+     ],
+     "coverage": 0.54,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 15.5,
+      "15-60Hz": 5.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4243,
+     "window": [
+      "01:07:04",
+      "01:10:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4241,
+     "window": [
+      "01:07:03",
+      "01:10:32"
+     ],
+     "coverage": 0.88,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -34.0,
+    "lon": 94.02,
+    "PC3315": {
+     "dist_km": 1973,
+     "window": [
+      "00:41:40",
+      "00:44:54"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1974,
+     "window": [
+      "00:41:42",
+      "00:44:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3415,
+     "window": [
+      "00:57:48",
+      "01:01:11"
+     ],
+     "coverage": 0.41,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 11.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PO3274": {
+     "dist_km": 4227,
+     "window": [
+      "01:06:53",
+      "01:10:22"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4225,
+     "window": [
+      "01:06:52",
+      "01:10:21"
+     ],
+     "coverage": 0.93,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -33.75,
+    "lon": 94.32,
+    "PC3315": {
+     "dist_km": 1945,
+     "window": [
+      "00:41:22",
+      "00:44:35"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1946,
+     "window": [
+      "00:41:23",
+      "00:44:36"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3377,
+     "window": [
+      "00:57:23",
+      "01:00:46"
+     ],
+     "coverage": 0.29,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 11.3,
+      "15-60Hz": 2.9
+     }
+    },
+    "PO3274": {
+     "dist_km": 4211,
+     "window": [
+      "01:06:43",
+      "01:10:11"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4209,
+     "window": [
+      "01:06:41",
+      "01:10:10"
+     ],
+     "coverage": 0.98,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -33.5,
+    "lon": 94.61,
+    "PC3315": {
+     "dist_km": 1918,
+     "window": [
+      "00:41:04",
+      "00:44:17"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1919,
+     "window": [
+      "00:41:05",
+      "00:44:18"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3340,
+     "window": [
+      "00:56:58",
+      "01:00:21"
+     ],
+     "coverage": 0.16,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 11.3,
+      "15-60Hz": 2.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 4196,
+     "window": [
+      "01:06:33",
+      "01:10:01"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4194,
+     "window": [
+      "01:06:31",
+      "01:10:00"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -33.25,
+    "lon": 94.9,
+    "PC3315": {
+     "dist_km": 1891,
+     "window": [
+      "00:40:46",
+      "00:43:59"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1893,
+     "window": [
+      "00:40:47",
+      "00:44:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3303,
+     "window": [
+      "00:56:33",
+      "00:59:56"
+     ],
+     "coverage": 0.04,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 11.3,
+      "15-60Hz": -0.1
+     }
+    },
+    "PO3274": {
+     "dist_km": 4181,
+     "window": [
+      "01:06:23",
+      "01:09:51"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4179,
+     "window": [
+      "01:06:21",
+      "01:09:50"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -33.0,
+    "lon": 95.18,
+    "PC3315": {
+     "dist_km": 1866,
+     "window": [
+      "00:40:29",
+      "00:43:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1868,
+     "window": [
+      "00:40:30",
+      "00:43:43"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3266,
+     "window": [
+      "00:56:09",
+      "00:59:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4167,
+     "window": [
+      "01:06:13",
+      "01:09:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4166,
+     "window": [
+      "01:06:12",
+      "01:09:41"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -32.75,
+    "lon": 95.45,
+    "PC3315": {
+     "dist_km": 1841,
+     "window": [
+      "00:40:12",
+      "00:43:25"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1843,
+     "window": [
+      "00:40:13",
+      "00:43:26"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 3230,
+     "window": [
+      "00:55:44",
+      "00:59:06"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4154,
+     "window": [
+      "01:06:05",
+      "01:09:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4152,
+     "window": [
+      "01:06:03",
+      "01:09:32"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -32.5,
+    "lon": 95.72,
+    "PC3315": {
+     "dist_km": 1817,
+     "window": [
+      "00:39:56",
+      "00:43:09"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1819,
+     "window": [
+      "00:39:57",
+      "00:43:10"
+     ],
+     "coverage": 0.05,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.3,
+      "15-60Hz": 0.6
+     }
+    },
+    "SR3250": {
+     "dist_km": 3195,
+     "window": [
+      "00:55:20",
+      "00:58:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4141,
+     "window": [
+      "01:05:56",
+      "01:09:24"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4139,
+     "window": [
+      "01:05:55",
+      "01:09:23"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -32.25,
+    "lon": 95.98,
+    "PC3315": {
+     "dist_km": 1794,
+     "window": [
+      "00:39:41",
+      "00:42:53"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1796,
+     "window": [
+      "00:39:42",
+      "00:42:54"
+     ],
+     "coverage": 0.13,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.3,
+      "15-60Hz": 1.3
+     }
+    },
+    "SR3250": {
+     "dist_km": 3159,
+     "window": [
+      "00:54:57",
+      "00:58:18"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4129,
+     "window": [
+      "01:05:48",
+      "01:09:16"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4127,
+     "window": [
+      "01:05:46",
+      "01:09:15"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -32.0,
+    "lon": 96.24,
+    "PC3315": {
+     "dist_km": 1772,
+     "window": [
+      "00:39:26",
+      "00:42:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1774,
+     "window": [
+      "00:39:27",
+      "00:42:39"
+     ],
+     "coverage": 0.21,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.5,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 3124,
+     "window": [
+      "00:54:33",
+      "00:57:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4118,
+     "window": [
+      "01:05:40",
+      "01:09:08"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4116,
+     "window": [
+      "01:05:39",
+      "01:09:07"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -31.75,
+    "lon": 96.49,
+    "PC3315": {
+     "dist_km": 1751,
+     "window": [
+      "00:39:11",
+      "00:42:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1752,
+     "window": [
+      "00:39:12",
+      "00:42:24"
+     ],
+     "coverage": 0.29,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 3090,
+     "window": [
+      "00:54:10",
+      "00:57:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4106,
+     "window": [
+      "01:05:33",
+      "01:09:01"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4105,
+     "window": [
+      "01:05:31",
+      "01:08:59"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -31.5,
+    "lon": 96.74,
+    "PC3315": {
+     "dist_km": 1730,
+     "window": [
+      "00:38:58",
+      "00:42:09"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1731,
+     "window": [
+      "00:38:59",
+      "00:42:10"
+     ],
+     "coverage": 0.35,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 3056,
+     "window": [
+      "00:53:47",
+      "00:57:08"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4096,
+     "window": [
+      "01:05:25",
+      "01:08:53"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4094,
+     "window": [
+      "01:05:24",
+      "01:08:52"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -31.25,
+    "lon": 96.98,
+    "PC3315": {
+     "dist_km": 1710,
+     "window": [
+      "00:38:44",
+      "00:41:56"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1712,
+     "window": [
+      "00:38:45",
+      "00:41:57"
+     ],
+     "coverage": 0.43,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 3022,
+     "window": [
+      "00:53:25",
+      "00:56:45"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4086,
+     "window": [
+      "01:05:19",
+      "01:08:47"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4084,
+     "window": [
+      "01:05:17",
+      "01:08:45"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -31.0,
+    "lon": 97.22,
+    "PC3315": {
+     "dist_km": 1691,
+     "window": [
+      "00:38:32",
+      "00:41:43"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1693,
+     "window": [
+      "00:38:32",
+      "00:41:44"
+     ],
+     "coverage": 0.49,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2988,
+     "window": [
+      "00:53:02",
+      "00:56:22"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4076,
+     "window": [
+      "01:05:12",
+      "01:08:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4074,
+     "window": [
+      "01:05:11",
+      "01:08:39"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -30.75,
+    "lon": 97.45,
+    "PC3315": {
+     "dist_km": 1673,
+     "window": [
+      "00:38:19",
+      "00:41:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1674,
+     "window": [
+      "00:38:20",
+      "00:41:32"
+     ],
+     "coverage": 0.56,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2955,
+     "window": [
+      "00:52:40",
+      "00:56:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4067,
+     "window": [
+      "01:05:06",
+      "01:08:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4065,
+     "window": [
+      "01:05:05",
+      "01:08:33"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -30.5,
+    "lon": 97.68,
+    "PC3315": {
+     "dist_km": 1656,
+     "window": [
+      "00:38:08",
+      "00:41:19"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1657,
+     "window": [
+      "00:38:09",
+      "00:41:20"
+     ],
+     "coverage": 0.62,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2922,
+     "window": [
+      "00:52:18",
+      "00:55:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4059,
+     "window": [
+      "01:05:01",
+      "01:08:28"
+     ],
+     "coverage": 0.02,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4057,
+     "window": [
+      "01:04:59",
+      "01:08:27"
+     ],
+     "coverage": 0.99,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -30.25,
+    "lon": 97.91,
+    "PC3315": {
+     "dist_km": 1639,
+     "window": [
+      "00:37:57",
+      "00:41:08"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1640,
+     "window": [
+      "00:37:57",
+      "00:41:09"
+     ],
+     "coverage": 0.67,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2890,
+     "window": [
+      "00:51:56",
+      "00:55:16"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4051,
+     "window": [
+      "01:04:55",
+      "01:08:23"
+     ],
+     "coverage": 0.05,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4049,
+     "window": [
+      "01:04:54",
+      "01:08:22"
+     ],
+     "coverage": 0.96,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -30.0,
+    "lon": 98.13,
+    "PC3315": {
+     "dist_km": 1624,
+     "window": [
+      "00:37:46",
+      "00:40:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1625,
+     "window": [
+      "00:37:47",
+      "00:40:58"
+     ],
+     "coverage": 0.73,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2858,
+     "window": [
+      "00:51:34",
+      "00:54:54"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4043,
+     "window": [
+      "01:04:50",
+      "01:08:18"
+     ],
+     "coverage": 0.08,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4041,
+     "window": [
+      "01:04:49",
+      "01:08:16"
+     ],
+     "coverage": 0.93,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -29.75,
+    "lon": 98.35,
+    "PC3315": {
+     "dist_km": 1609,
+     "window": [
+      "00:37:36",
+      "00:40:47"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1610,
+     "window": [
+      "00:37:37",
+      "00:40:48"
+     ],
+     "coverage": 0.79,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2826,
+     "window": [
+      "00:51:13",
+      "00:54:32"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4036,
+     "window": [
+      "01:04:45",
+      "01:08:13"
+     ],
+     "coverage": 0.1,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4034,
+     "window": [
+      "01:04:44",
+      "01:08:12"
+     ],
+     "coverage": 0.92,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -29.5,
+    "lon": 98.56,
+    "PC3315": {
+     "dist_km": 1595,
+     "window": [
+      "00:37:27",
+      "00:40:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1596,
+     "window": [
+      "00:37:28",
+      "00:40:39"
+     ],
+     "coverage": 0.83,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2794,
+     "window": [
+      "00:50:52",
+      "00:54:11"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4030,
+     "window": [
+      "01:04:41",
+      "01:08:09"
+     ],
+     "coverage": 0.12,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4028,
+     "window": [
+      "01:04:40",
+      "01:08:07"
+     ],
+     "coverage": 0.89,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -29.25,
+    "lon": 98.77,
+    "PC3315": {
+     "dist_km": 1582,
+     "window": [
+      "00:37:18",
+      "00:40:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1583,
+     "window": [
+      "00:37:19",
+      "00:40:30"
+     ],
+     "coverage": 0.88,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2763,
+     "window": [
+      "00:50:31",
+      "00:53:50"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4024,
+     "window": [
+      "01:04:37",
+      "01:08:04"
+     ],
+     "coverage": 0.14,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4022,
+     "window": [
+      "01:04:36",
+      "01:08:03"
+     ],
+     "coverage": 0.87,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 8.8,
+      "15-60Hz": 7.4
+     }
+    }
+   },
+   {
+    "lat": -29.0,
+    "lon": 98.98,
+    "PC3315": {
+     "dist_km": 1570,
+     "window": [
+      "00:37:10",
+      "00:40:21"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1571,
+     "window": [
+      "00:37:11",
+      "00:40:21"
+     ],
+     "coverage": 0.92,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2732,
+     "window": [
+      "00:50:10",
+      "00:53:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4018,
+     "window": [
+      "01:04:33",
+      "01:08:01"
+     ],
+     "coverage": 0.16,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4016,
+     "window": [
+      "01:04:32",
+      "01:07:59"
+     ],
+     "coverage": 0.85,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -28.75,
+    "lon": 99.18,
+    "PC3315": {
+     "dist_km": 1559,
+     "window": [
+      "00:37:03",
+      "00:40:13"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1560,
+     "window": [
+      "00:37:03",
+      "00:40:14"
+     ],
+     "coverage": 0.97,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2702,
+     "window": [
+      "00:49:50",
+      "00:53:08"
+     ],
+     "coverage": 0.01,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": -0.2,
+      "15-60Hz": 0.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4013,
+     "window": [
+      "01:04:30",
+      "01:07:57"
+     ],
+     "coverage": 0.17,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4011,
+     "window": [
+      "01:04:28",
+      "01:07:56"
+     ],
+     "coverage": 0.84,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -28.5,
+    "lon": 99.38,
+    "PC3315": {
+     "dist_km": 1548,
+     "window": [
+      "00:36:56",
+      "00:40:06"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1549,
+     "window": [
+      "00:36:56",
+      "00:40:07"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2672,
+     "window": [
+      "00:49:29",
+      "00:52:48"
+     ],
+     "coverage": 0.11,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.3,
+      "15-60Hz": 3.0
+     }
+    },
+    "PO3274": {
+     "dist_km": 4008,
+     "window": [
+      "01:04:27",
+      "01:07:54"
+     ],
+     "coverage": 0.19,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4006,
+     "window": [
+      "01:04:25",
+      "01:07:53"
+     ],
+     "coverage": 0.82,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -28.25,
+    "lon": 99.58,
+    "PC3315": {
+     "dist_km": 1539,
+     "window": [
+      "00:36:49",
+      "00:40:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1540,
+     "window": [
+      "00:36:50",
+      "00:40:00"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2642,
+     "window": [
+      "00:49:09",
+      "00:52:27"
+     ],
+     "coverage": 0.21,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.5,
+      "15-60Hz": 3.0
+     }
+    },
+    "PO3274": {
+     "dist_km": 4004,
+     "window": [
+      "01:04:24",
+      "01:07:51"
+     ],
+     "coverage": 0.2,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4002,
+     "window": [
+      "01:04:22",
+      "01:07:50"
+     ],
+     "coverage": 0.81,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -28.0,
+    "lon": 99.77,
+    "PC3315": {
+     "dist_km": 1530,
+     "window": [
+      "00:36:44",
+      "00:39:54"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1531,
+     "window": [
+      "00:36:44",
+      "00:39:54"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2612,
+     "window": [
+      "00:48:50",
+      "00:52:07"
+     ],
+     "coverage": 0.31,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 4.6
+     }
+    },
+    "PO3274": {
+     "dist_km": 4000,
+     "window": [
+      "01:04:21",
+      "01:07:48"
+     ],
+     "coverage": 0.22,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3998,
+     "window": [
+      "01:04:20",
+      "01:07:47"
+     ],
+     "coverage": 0.8,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -27.75,
+    "lon": 99.96,
+    "PC3315": {
+     "dist_km": 1523,
+     "window": [
+      "00:36:38",
+      "00:39:49"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1523,
+     "window": [
+      "00:36:39",
+      "00:39:49"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2583,
+     "window": [
+      "00:48:30",
+      "00:51:48"
+     ],
+     "coverage": 0.41,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 4.6
+     }
+    },
+    "PO3274": {
+     "dist_km": 3997,
+     "window": [
+      "01:04:19",
+      "01:07:46"
+     ],
+     "coverage": 0.23,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3995,
+     "window": [
+      "01:04:18",
+      "01:07:45"
+     ],
+     "coverage": 0.79,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -27.5,
+    "lon": 100.14,
+    "PC3315": {
+     "dist_km": 1516,
+     "window": [
+      "00:36:34",
+      "00:39:44"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1516,
+     "window": [
+      "00:36:34",
+      "00:39:44"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2554,
+     "window": [
+      "00:48:10",
+      "00:51:28"
+     ],
+     "coverage": 0.51,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 4.6
+     }
+    },
+    "PO3274": {
+     "dist_km": 3994,
+     "window": [
+      "01:04:17",
+      "01:07:44"
+     ],
+     "coverage": 0.24,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3992,
+     "window": [
+      "01:04:16",
+      "01:07:43"
+     ],
+     "coverage": 0.78,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -27.25,
+    "lon": 100.33,
+    "PC3315": {
+     "dist_km": 1510,
+     "window": [
+      "00:36:30",
+      "00:39:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1510,
+     "window": [
+      "00:36:30",
+      "00:39:40"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2525,
+     "window": [
+      "00:47:51",
+      "00:51:08"
+     ],
+     "coverage": 0.6,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3991,
+     "window": [
+      "01:04:15",
+      "01:07:42"
+     ],
+     "coverage": 0.25,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3989,
+     "window": [
+      "01:04:14",
+      "01:07:41"
+     ],
+     "coverage": 0.77,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -27.0,
+    "lon": 100.5,
+    "PC3315": {
+     "dist_km": 1505,
+     "window": [
+      "00:36:26",
+      "00:39:37"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1505,
+     "window": [
+      "00:36:27",
+      "00:39:37"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2497,
+     "window": [
+      "00:47:32",
+      "00:50:49"
+     ],
+     "coverage": 0.7,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3989,
+     "window": [
+      "01:04:14",
+      "01:07:41"
+     ],
+     "coverage": 0.25,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3987,
+     "window": [
+      "01:04:13",
+      "01:07:40"
+     ],
+     "coverage": 0.76,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -26.75,
+    "lon": 100.68,
+    "PC3315": {
+     "dist_km": 1501,
+     "window": [
+      "00:36:24",
+      "00:39:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1501,
+     "window": [
+      "00:36:24",
+      "00:39:34"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2469,
+     "window": [
+      "00:47:13",
+      "00:50:30"
+     ],
+     "coverage": 0.8,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3987,
+     "window": [
+      "01:04:13",
+      "01:07:40"
+     ],
+     "coverage": 0.26,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3986,
+     "window": [
+      "01:04:11",
+      "01:07:39"
+     ],
+     "coverage": 0.76,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -26.5,
+    "lon": 100.85,
+    "PC3315": {
+     "dist_km": 1497,
+     "window": [
+      "00:36:21",
+      "00:39:32"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1498,
+     "window": [
+      "00:36:22",
+      "00:39:32"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2441,
+     "window": [
+      "00:46:55",
+      "00:50:12"
+     ],
+     "coverage": 0.89,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3986,
+     "window": [
+      "01:04:12",
+      "01:07:39"
+     ],
+     "coverage": 0.26,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3984,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -26.25,
+    "lon": 101.03,
+    "PC3315": {
+     "dist_km": 1495,
+     "window": [
+      "00:36:20",
+      "00:39:30"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1495,
+     "window": [
+      "00:36:20",
+      "00:39:30"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2414,
+     "window": [
+      "00:46:36",
+      "00:49:53"
+     ],
+     "coverage": 0.99,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3985,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.27,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3983,
+     "window": [
+      "01:04:10",
+      "01:07:37"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -26.0,
+    "lon": 101.19,
+    "PC3315": {
+     "dist_km": 1493,
+     "window": [
+      "00:36:19",
+      "00:39:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1494,
+     "window": [
+      "00:36:19",
+      "00:39:29"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2387,
+     "window": [
+      "00:46:18",
+      "00:49:35"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3985,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.27,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3983,
+     "window": [
+      "01:04:10",
+      "01:07:37"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -25.75,
+    "lon": 101.36,
+    "PC3315": {
+     "dist_km": 1493,
+     "window": [
+      "00:36:18",
+      "00:39:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1493,
+     "window": [
+      "00:36:18",
+      "00:39:29"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2360,
+     "window": [
+      "00:46:00",
+      "00:49:17"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3985,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.27,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3983,
+     "window": [
+      "01:04:10",
+      "01:07:37"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -25.5,
+    "lon": 101.52,
+    "PC3315": {
+     "dist_km": 1493,
+     "window": [
+      "00:36:18",
+      "00:39:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1493,
+     "window": [
+      "00:36:18",
+      "00:39:29"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2334,
+     "window": [
+      "00:45:43",
+      "00:48:59"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3985,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.27,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3983,
+     "window": [
+      "01:04:10",
+      "01:07:37"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -25.25,
+    "lon": 101.68,
+    "PC3315": {
+     "dist_km": 1494,
+     "window": [
+      "00:36:19",
+      "00:39:29"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1494,
+     "window": [
+      "00:36:19",
+      "00:39:29"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2308,
+     "window": [
+      "00:45:25",
+      "00:48:41"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3986,
+     "window": [
+      "01:04:11",
+      "01:07:39"
+     ],
+     "coverage": 0.27,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3984,
+     "window": [
+      "01:04:10",
+      "01:07:37"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -25.0,
+    "lon": 101.84,
+    "PC3315": {
+     "dist_km": 1496,
+     "window": [
+      "00:36:20",
+      "00:39:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1496,
+     "window": [
+      "00:36:20",
+      "00:39:30"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2282,
+     "window": [
+      "00:45:08",
+      "00:48:24"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3987,
+     "window": [
+      "01:04:12",
+      "01:07:39"
+     ],
+     "coverage": 0.26,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3985,
+     "window": [
+      "01:04:11",
+      "01:07:38"
+     ],
+     "coverage": 0.75,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -24.75,
+    "lon": 101.99,
+    "PC3315": {
+     "dist_km": 1498,
+     "window": [
+      "00:36:22",
+      "00:39:32"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1498,
+     "window": [
+      "00:36:22",
+      "00:39:32"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2257,
+     "window": [
+      "00:44:51",
+      "00:48:06"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 5.4
+     }
+    },
+    "PO3274": {
+     "dist_km": 3988,
+     "window": [
+      "01:04:13",
+      "01:07:40"
+     ],
+     "coverage": 0.26,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3986,
+     "window": [
+      "01:04:12",
+      "01:07:39"
+     ],
+     "coverage": 0.76,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -24.5,
+    "lon": 102.14,
+    "PC3315": {
+     "dist_km": 1502,
+     "window": [
+      "00:36:24",
+      "00:39:35"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1502,
+     "window": [
+      "00:36:24",
+      "00:39:34"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2232,
+     "window": [
+      "00:44:34",
+      "00:47:49"
+     ],
+     "coverage": 0.94,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 3.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 3990,
+     "window": [
+      "01:04:14",
+      "01:07:42"
+     ],
+     "coverage": 0.25,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3988,
+     "window": [
+      "01:04:13",
+      "01:07:40"
+     ],
+     "coverage": 0.76,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -24.25,
+    "lon": 102.29,
+    "PC3315": {
+     "dist_km": 1506,
+     "window": [
+      "00:36:27",
+      "00:39:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1506,
+     "window": [
+      "00:36:27",
+      "00:39:37"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2207,
+     "window": [
+      "00:44:18",
+      "00:47:33"
+     ],
+     "coverage": 0.85,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 3.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 3992,
+     "window": [
+      "01:04:16",
+      "01:07:43"
+     ],
+     "coverage": 0.24,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3990,
+     "window": [
+      "01:04:15",
+      "01:07:42"
+     ],
+     "coverage": 0.77,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -24.0,
+    "lon": 102.44,
+    "PC3315": {
+     "dist_km": 1511,
+     "window": [
+      "00:36:31",
+      "00:39:41"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1511,
+     "window": [
+      "00:36:30",
+      "00:39:41"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2183,
+     "window": [
+      "00:44:01",
+      "00:47:16"
+     ],
+     "coverage": 0.77,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 3.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 3995,
+     "window": [
+      "01:04:18",
+      "01:07:45"
+     ],
+     "coverage": 0.23,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3993,
+     "window": [
+      "01:04:16",
+      "01:07:44"
+     ],
+     "coverage": 0.78,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -23.75,
+    "lon": 102.58,
+    "PC3315": {
+     "dist_km": 1517,
+     "window": [
+      "00:36:35",
+      "00:39:45"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1516,
+     "window": [
+      "00:36:34",
+      "00:39:45"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 3.0
+     }
+    },
+    "SR3250": {
+     "dist_km": 2159,
+     "window": [
+      "00:43:45",
+      "00:47:00"
+     ],
+     "coverage": 0.68,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 3.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 3998,
+     "window": [
+      "01:04:20",
+      "01:07:47"
+     ],
+     "coverage": 0.22,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3996,
+     "window": [
+      "01:04:18",
+      "01:07:46"
+     ],
+     "coverage": 0.79,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -23.5,
+    "lon": 102.72,
+    "PC3315": {
+     "dist_km": 1523,
+     "window": [
+      "00:36:39",
+      "00:39:49"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1523,
+     "window": [
+      "00:36:39",
+      "00:39:49"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2135,
+     "window": [
+      "00:43:29",
+      "00:46:44"
+     ],
+     "coverage": 0.6,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 3.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 4001,
+     "window": [
+      "01:04:22",
+      "01:07:49"
+     ],
+     "coverage": 0.21,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 3999,
+     "window": [
+      "01:04:21",
+      "01:07:48"
+     ],
+     "coverage": 0.8,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -23.25,
+    "lon": 102.86,
+    "PC3315": {
+     "dist_km": 1531,
+     "window": [
+      "00:36:44",
+      "00:39:54"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1530,
+     "window": [
+      "00:36:43",
+      "00:39:54"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2112,
+     "window": [
+      "00:43:14",
+      "00:46:28"
+     ],
+     "coverage": 0.52,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 2.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4005,
+     "window": [
+      "01:04:24",
+      "01:07:52"
+     ],
+     "coverage": 0.2,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4003,
+     "window": [
+      "01:04:23",
+      "01:07:50"
+     ],
+     "coverage": 0.81,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -23.0,
+    "lon": 103.0,
+    "PC3315": {
+     "dist_km": 1539,
+     "window": [
+      "00:36:49",
+      "00:40:00"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1538,
+     "window": [
+      "00:36:49",
+      "00:39:59"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2089,
+     "window": [
+      "00:42:59",
+      "00:46:13"
+     ],
+     "coverage": 0.44,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 2.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4009,
+     "window": [
+      "01:04:27",
+      "01:07:54"
+     ],
+     "coverage": 0.19,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4007,
+     "window": [
+      "01:04:26",
+      "01:07:53"
+     ],
+     "coverage": 0.82,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -22.75,
+    "lon": 103.13,
+    "PC3315": {
+     "dist_km": 1547,
+     "window": [
+      "00:36:55",
+      "00:40:05"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1546,
+     "window": [
+      "00:36:54",
+      "00:40:05"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2067,
+     "window": [
+      "00:42:43",
+      "00:45:58"
+     ],
+     "coverage": 0.37,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 2.3
+     }
+    },
+    "PO3274": {
+     "dist_km": 4013,
+     "window": [
+      "01:04:30",
+      "01:07:57"
+     ],
+     "coverage": 0.17,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4011,
+     "window": [
+      "01:04:29",
+      "01:07:56"
+     ],
+     "coverage": 0.84,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -22.5,
+    "lon": 103.27,
+    "PC3315": {
+     "dist_km": 1557,
+     "window": [
+      "00:37:01",
+      "00:40:12"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1556,
+     "window": [
+      "00:37:01",
+      "00:40:11"
+     ],
+     "coverage": 0.98,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2044,
+     "window": [
+      "00:42:29",
+      "00:45:43"
+     ],
+     "coverage": 0.29,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 6.3,
+      "15-60Hz": 2.2
+     }
+    },
+    "PO3274": {
+     "dist_km": 4018,
+     "window": [
+      "01:04:33",
+      "01:08:00"
+     ],
+     "coverage": 0.16,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4016,
+     "window": [
+      "01:04:32",
+      "01:07:59"
+     ],
+     "coverage": 0.85,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.0,
+      "15-60Hz": 2.8
+     }
+    }
+   },
+   {
+    "lat": -22.25,
+    "lon": 103.4,
+    "PC3315": {
+     "dist_km": 1567,
+     "window": [
+      "00:37:08",
+      "00:40:19"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1566,
+     "window": [
+      "00:37:07",
+      "00:40:18"
+     ],
+     "coverage": 0.94,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2023,
+     "window": [
+      "00:42:14",
+      "00:45:28"
+     ],
+     "coverage": 0.21,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 5.2,
+      "15-60Hz": 2.2
+     }
+    },
+    "PO3274": {
+     "dist_km": 4023,
+     "window": [
+      "01:04:36",
+      "01:08:04"
+     ],
+     "coverage": 0.14,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4021,
+     "window": [
+      "01:04:35",
+      "01:08:03"
+     ],
+     "coverage": 0.87,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 8.8,
+      "15-60Hz": 7.4
+     }
+    }
+   },
+   {
+    "lat": -22.0,
+    "lon": 103.53,
+    "PC3315": {
+     "dist_km": 1577,
+     "window": [
+      "00:37:15",
+      "00:40:26"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1576,
+     "window": [
+      "00:37:14",
+      "00:40:25"
+     ],
+     "coverage": 0.91,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 2001,
+     "window": [
+      "00:42:00",
+      "00:45:13"
+     ],
+     "coverage": 0.14,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 5.2,
+      "15-60Hz": 2.2
+     }
+    },
+    "PO3274": {
+     "dist_km": 4028,
+     "window": [
+      "01:04:40",
+      "01:08:07"
+     ],
+     "coverage": 0.13,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4026,
+     "window": [
+      "01:04:39",
+      "01:08:06"
+     ],
+     "coverage": 0.89,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -21.75,
+    "lon": 103.65,
+    "PC3315": {
+     "dist_km": 1588,
+     "window": [
+      "00:37:23",
+      "00:40:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1587,
+     "window": [
+      "00:37:22",
+      "00:40:33"
+     ],
+     "coverage": 0.86,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1981,
+     "window": [
+      "00:41:46",
+      "00:44:59"
+     ],
+     "coverage": 0.07,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": -0.5
+     }
+    },
+    "PO3274": {
+     "dist_km": 4034,
+     "window": [
+      "01:04:44",
+      "01:08:11"
+     ],
+     "coverage": 0.11,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4032,
+     "window": [
+      "01:04:43",
+      "01:08:10"
+     ],
+     "coverage": 0.91,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -21.5,
+    "lon": 103.78,
+    "PC3315": {
+     "dist_km": 1600,
+     "window": [
+      "00:37:30",
+      "00:40:41"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1599,
+     "window": [
+      "00:37:30",
+      "00:40:41"
+     ],
+     "coverage": 0.82,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1960,
+     "window": [
+      "00:41:32",
+      "00:44:45"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4040,
+     "window": [
+      "01:04:48",
+      "01:08:15"
+     ],
+     "coverage": 0.09,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4038,
+     "window": [
+      "01:04:47",
+      "01:08:14"
+     ],
+     "coverage": 0.93,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -21.25,
+    "lon": 103.9,
+    "PC3315": {
+     "dist_km": 1613,
+     "window": [
+      "00:37:39",
+      "00:40:50"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1612,
+     "window": [
+      "00:37:38",
+      "00:40:49"
+     ],
+     "coverage": 0.78,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1940,
+     "window": [
+      "00:41:19",
+      "00:44:32"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4046,
+     "window": [
+      "01:04:52",
+      "01:08:20"
+     ],
+     "coverage": 0.07,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4044,
+     "window": [
+      "01:04:51",
+      "01:08:18"
+     ],
+     "coverage": 0.94,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -21.0,
+    "lon": 104.02,
+    "PC3315": {
+     "dist_km": 1626,
+     "window": [
+      "00:37:48",
+      "00:40:59"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1625,
+     "window": [
+      "00:37:47",
+      "00:40:58"
+     ],
+     "coverage": 0.73,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1921,
+     "window": [
+      "00:41:05",
+      "00:44:19"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4053,
+     "window": [
+      "01:04:56",
+      "01:08:24"
+     ],
+     "coverage": 0.05,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4051,
+     "window": [
+      "01:04:55",
+      "01:08:23"
+     ],
+     "coverage": 0.97,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -20.75,
+    "lon": 104.14,
+    "PC3315": {
+     "dist_km": 1639,
+     "window": [
+      "00:37:57",
+      "00:41:08"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1638,
+     "window": [
+      "00:37:56",
+      "00:41:07"
+     ],
+     "coverage": 0.69,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1901,
+     "window": [
+      "00:40:53",
+      "00:44:06"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4060,
+     "window": [
+      "01:05:01",
+      "01:08:29"
+     ],
+     "coverage": 0.02,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 1.9,
+      "15-60Hz": 1.5
+     }
+    },
+    "PO3275": {
+     "dist_km": 4058,
+     "window": [
+      "01:05:00",
+      "01:08:28"
+     ],
+     "coverage": 0.99,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -20.5,
+    "lon": 104.25,
+    "PC3315": {
+     "dist_km": 1653,
+     "window": [
+      "00:38:06",
+      "00:41:17"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1652,
+     "window": [
+      "00:38:05",
+      "00:41:17"
+     ],
+     "coverage": 0.64,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1883,
+     "window": [
+      "00:40:40",
+      "00:43:53"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4067,
+     "window": [
+      "01:05:06",
+      "01:08:34"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4065,
+     "window": [
+      "01:05:05",
+      "01:08:33"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -20.25,
+    "lon": 104.37,
+    "PC3315": {
+     "dist_km": 1668,
+     "window": [
+      "00:38:16",
+      "00:41:27"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1667,
+     "window": [
+      "00:38:15",
+      "00:41:26"
+     ],
+     "coverage": 0.59,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1864,
+     "window": [
+      "00:40:28",
+      "00:43:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4074,
+     "window": [
+      "01:05:11",
+      "01:08:39"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4073,
+     "window": [
+      "01:05:10",
+      "01:08:38"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -20.0,
+    "lon": 104.48,
+    "PC3315": {
+     "dist_km": 1683,
+     "window": [
+      "00:38:26",
+      "00:41:37"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1682,
+     "window": [
+      "00:38:25",
+      "00:41:37"
+     ],
+     "coverage": 0.53,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1847,
+     "window": [
+      "00:40:16",
+      "00:43:28"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4082,
+     "window": [
+      "01:05:16",
+      "01:08:44"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4081,
+     "window": [
+      "01:05:15",
+      "01:08:43"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -19.75,
+    "lon": 104.59,
+    "PC3315": {
+     "dist_km": 1698,
+     "window": [
+      "00:38:36",
+      "00:41:48"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1697,
+     "window": [
+      "00:38:36",
+      "00:41:47"
+     ],
+     "coverage": 0.47,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1829,
+     "window": [
+      "00:40:04",
+      "00:43:17"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4090,
+     "window": [
+      "01:05:22",
+      "01:08:50"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4089,
+     "window": [
+      "01:05:21",
+      "01:08:49"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -19.5,
+    "lon": 104.7,
+    "PC3315": {
+     "dist_km": 1714,
+     "window": [
+      "00:38:47",
+      "00:41:59"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1713,
+     "window": [
+      "00:38:46",
+      "00:41:58"
+     ],
+     "coverage": 0.42,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1812,
+     "window": [
+      "00:39:53",
+      "00:43:05"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4099,
+     "window": [
+      "01:05:27",
+      "01:08:55"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4097,
+     "window": [
+      "01:05:26",
+      "01:08:54"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -19.25,
+    "lon": 104.8,
+    "PC3315": {
+     "dist_km": 1731,
+     "window": [
+      "00:38:58",
+      "00:42:10"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1729,
+     "window": [
+      "00:38:57",
+      "00:42:09"
+     ],
+     "coverage": 0.36,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1796,
+     "window": [
+      "00:39:42",
+      "00:42:54"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4108,
+     "window": [
+      "01:05:33",
+      "01:09:01"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4106,
+     "window": [
+      "01:05:32",
+      "01:09:00"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -19.0,
+    "lon": 104.91,
+    "PC3315": {
+     "dist_km": 1748,
+     "window": [
+      "00:39:10",
+      "00:42:21"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1746,
+     "window": [
+      "00:39:09",
+      "00:42:20"
+     ],
+     "coverage": 0.3,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1780,
+     "window": [
+      "00:39:31",
+      "00:42:43"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4117,
+     "window": [
+      "01:05:39",
+      "01:09:07"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4115,
+     "window": [
+      "01:05:38",
+      "01:09:06"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -18.75,
+    "lon": 105.01,
+    "PC3315": {
+     "dist_km": 1765,
+     "window": [
+      "00:39:21",
+      "00:42:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1764,
+     "window": [
+      "00:39:20",
+      "00:42:32"
+     ],
+     "coverage": 0.24,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 1.5,
+      "15-60Hz": 2.8
+     }
+    },
+    "SR3250": {
+     "dist_km": 1765,
+     "window": [
+      "00:39:21",
+      "00:42:33"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4126,
+     "window": [
+      "01:05:46",
+      "01:09:14"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4124,
+     "window": [
+      "01:05:45",
+      "01:09:13"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -18.5,
+    "lon": 105.11,
+    "PC3315": {
+     "dist_km": 1783,
+     "window": [
+      "00:39:33",
+      "00:42:45"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1781,
+     "window": [
+      "00:39:32",
+      "00:42:44"
+     ],
+     "coverage": 0.18,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.7,
+      "15-60Hz": 2.6
+     }
+    },
+    "SR3250": {
+     "dist_km": 1750,
+     "window": [
+      "00:39:11",
+      "00:42:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4135,
+     "window": [
+      "01:05:52",
+      "01:09:20"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4134,
+     "window": [
+      "01:05:51",
+      "01:09:19"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -18.25,
+    "lon": 105.21,
+    "PC3315": {
+     "dist_km": 1801,
+     "window": [
+      "00:39:45",
+      "00:42:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1799,
+     "window": [
+      "00:39:44",
+      "00:42:56"
+     ],
+     "coverage": 0.12,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.3,
+      "15-60Hz": 0.9
+     }
+    },
+    "SR3250": {
+     "dist_km": 1736,
+     "window": [
+      "00:39:01",
+      "00:42:13"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4145,
+     "window": [
+      "01:05:59",
+      "01:09:27"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4144,
+     "window": [
+      "01:05:58",
+      "01:09:26"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -18.0,
+    "lon": 105.31,
+    "PC3315": {
+     "dist_km": 1819,
+     "window": [
+      "00:39:57",
+      "00:43:10"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1818,
+     "window": [
+      "00:39:56",
+      "00:43:09"
+     ],
+     "coverage": 0.05,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.3,
+      "15-60Hz": 0.6
+     }
+    },
+    "SR3250": {
+     "dist_km": 1722,
+     "window": [
+      "00:38:52",
+      "00:42:04"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4155,
+     "window": [
+      "01:06:05",
+      "01:09:34"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4154,
+     "window": [
+      "01:06:04",
+      "01:09:33"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -17.75,
+    "lon": 105.41,
+    "PC3315": {
+     "dist_km": 1838,
+     "window": [
+      "00:40:10",
+      "00:43:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1836,
+     "window": [
+      "00:40:09",
+      "00:43:22"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1709,
+     "window": [
+      "00:38:43",
+      "00:41:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4166,
+     "window": [
+      "01:06:12",
+      "01:09:41"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4164,
+     "window": [
+      "01:06:11",
+      "01:09:40"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -17.5,
+    "lon": 105.5,
+    "PC3315": {
+     "dist_km": 1857,
+     "window": [
+      "00:40:23",
+      "00:43:36"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1856,
+     "window": [
+      "00:40:22",
+      "00:43:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1696,
+     "window": [
+      "00:38:35",
+      "00:41:46"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4177,
+     "window": [
+      "01:06:20",
+      "01:09:48"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4175,
+     "window": [
+      "01:06:19",
+      "01:09:47"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -17.25,
+    "lon": 105.59,
+    "PC3315": {
+     "dist_km": 1877,
+     "window": [
+      "00:40:36",
+      "00:43:49"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1875,
+     "window": [
+      "00:40:35",
+      "00:43:48"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1684,
+     "window": [
+      "00:38:27",
+      "00:41:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4188,
+     "window": [
+      "01:06:27",
+      "01:09:55"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4186,
+     "window": [
+      "01:06:26",
+      "01:09:54"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -17.0,
+    "lon": 105.68,
+    "PC3315": {
+     "dist_km": 1896,
+     "window": [
+      "00:40:49",
+      "00:44:02"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1895,
+     "window": [
+      "00:40:48",
+      "00:44:01"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1672,
+     "window": [
+      "00:38:19",
+      "00:41:30"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4199,
+     "window": [
+      "01:06:34",
+      "01:10:03"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4197,
+     "window": [
+      "01:06:33",
+      "01:10:02"
+     ],
+     "coverage": 1.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -16.75,
+    "lon": 105.77,
+    "PC3315": {
+     "dist_km": 1916,
+     "window": [
+      "00:41:03",
+      "00:44:16"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1915,
+     "window": [
+      "00:41:02",
+      "00:44:15"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1661,
+     "window": [
+      "00:38:11",
+      "00:41:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4210,
+     "window": [
+      "01:06:42",
+      "01:10:11"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4209,
+     "window": [
+      "01:06:41",
+      "01:10:10"
+     ],
+     "coverage": 0.98,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -16.5,
+    "lon": 105.86,
+    "PC3315": {
+     "dist_km": 1937,
+     "window": [
+      "00:41:16",
+      "00:44:30"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1935,
+     "window": [
+      "00:41:15",
+      "00:44:28"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1651,
+     "window": [
+      "00:38:04",
+      "00:41:16"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4222,
+     "window": [
+      "01:06:50",
+      "01:10:19"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4220,
+     "window": [
+      "01:06:49",
+      "01:10:18"
+     ],
+     "coverage": 0.94,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -16.25,
+    "lon": 105.95,
+    "PC3315": {
+     "dist_km": 1957,
+     "window": [
+      "00:41:30",
+      "00:44:44"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1956,
+     "window": [
+      "00:41:29",
+      "00:44:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1641,
+     "window": [
+      "00:37:58",
+      "00:41:09"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4234,
+     "window": [
+      "01:06:58",
+      "01:10:27"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4232,
+     "window": [
+      "01:06:57",
+      "01:10:26"
+     ],
+     "coverage": 0.9,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -16.0,
+    "lon": 106.03,
+    "PC3315": {
+     "dist_km": 1978,
+     "window": [
+      "00:41:44",
+      "00:44:58"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PC3376": {
+     "dist_km": 1977,
+     "window": [
+      "00:41:43",
+      "00:44:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1632,
+     "window": [
+      "00:37:52",
+      "00:41:03"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4246,
+     "window": [
+      "01:07:06",
+      "01:10:35"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4245,
+     "window": [
+      "01:07:05",
+      "01:10:34"
+     ],
+     "coverage": 0.87,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -15.75,
+    "lon": 106.11,
+    "PC3315": {
+     "dist_km": 1999,
+     "window": [
+      "00:41:58",
+      "00:45:12"
+     ],
+     "coverage": 0.05,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 0.5,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 1998,
+     "window": [
+      "00:41:57",
+      "00:45:11"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1623,
+     "window": [
+      "00:37:46",
+      "00:40:57"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4258,
+     "window": [
+      "01:07:15",
+      "01:10:44"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4257,
+     "window": [
+      "01:07:14",
+      "01:10:43"
+     ],
+     "coverage": 0.82,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -15.5,
+    "lon": 106.2,
+    "PC3315": {
+     "dist_km": 2021,
+     "window": [
+      "00:42:13",
+      "00:45:27"
+     ],
+     "coverage": 0.12,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2019,
+     "window": [
+      "00:42:12",
+      "00:45:25"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1615,
+     "window": [
+      "00:37:40",
+      "00:40:51"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4271,
+     "window": [
+      "01:07:23",
+      "01:10:52"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4270,
+     "window": [
+      "01:07:22",
+      "01:10:51"
+     ],
+     "coverage": 0.78,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -15.25,
+    "lon": 106.28,
+    "PC3315": {
+     "dist_km": 2043,
+     "window": [
+      "00:42:27",
+      "00:45:41"
+     ],
+     "coverage": 0.2,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2041,
+     "window": [
+      "00:42:26",
+      "00:45:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1608,
+     "window": [
+      "00:37:36",
+      "00:40:46"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4284,
+     "window": [
+      "01:07:32",
+      "01:11:01"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4283,
+     "window": [
+      "01:07:31",
+      "01:11:00"
+     ],
+     "coverage": 0.74,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -15.0,
+    "lon": 106.35,
+    "PC3315": {
+     "dist_km": 2064,
+     "window": [
+      "00:42:42",
+      "00:45:56"
+     ],
+     "coverage": 0.28,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2062,
+     "window": [
+      "00:42:41",
+      "00:45:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1601,
+     "window": [
+      "00:37:31",
+      "00:40:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4297,
+     "window": [
+      "01:07:40",
+      "01:11:10"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4296,
+     "window": [
+      "01:07:40",
+      "01:11:09"
+     ],
+     "coverage": 0.7,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -14.75,
+    "lon": 106.43,
+    "PC3315": {
+     "dist_km": 2086,
+     "window": [
+      "00:42:57",
+      "00:46:11"
+     ],
+     "coverage": 0.36,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.1,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2085,
+     "window": [
+      "00:42:56",
+      "00:46:10"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1595,
+     "window": [
+      "00:37:27",
+      "00:40:38"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4311,
+     "window": [
+      "01:07:49",
+      "01:11:19"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4309,
+     "window": [
+      "01:07:49",
+      "01:11:18"
+     ],
+     "coverage": 0.65,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -14.5,
+    "lon": 106.51,
+    "PC3315": {
+     "dist_km": 2109,
+     "window": [
+      "00:43:12",
+      "00:46:26"
+     ],
+     "coverage": 0.43,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2107,
+     "window": [
+      "00:43:10",
+      "00:46:25"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1589,
+     "window": [
+      "00:37:23",
+      "00:40:34"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4324,
+     "window": [
+      "01:07:59",
+      "01:11:28"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4323,
+     "window": [
+      "01:07:58",
+      "01:11:27"
+     ],
+     "coverage": 0.61,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 12.1,
+      "15-60Hz": 8.4
+     }
+    }
+   },
+   {
+    "lat": -14.25,
+    "lon": 106.58,
+    "PC3315": {
+     "dist_km": 2131,
+     "window": [
+      "00:43:27",
+      "00:46:41"
+     ],
+     "coverage": 0.51,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2129,
+     "window": [
+      "00:43:26",
+      "00:46:40"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1584,
+     "window": [
+      "00:37:20",
+      "00:40:31"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4338,
+     "window": [
+      "01:08:08",
+      "01:11:37"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4337,
+     "window": [
+      "01:08:07",
+      "01:11:37"
+     ],
+     "coverage": 0.57,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 9.4,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -14.0,
+    "lon": 106.65,
+    "PC3315": {
+     "dist_km": 2154,
+     "window": [
+      "00:43:42",
+      "00:46:57"
+     ],
+     "coverage": 0.59,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2152,
+     "window": [
+      "00:43:41",
+      "00:46:55"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1580,
+     "window": [
+      "00:37:17",
+      "00:40:28"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4352,
+     "window": [
+      "01:08:17",
+      "01:11:47"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4351,
+     "window": [
+      "01:08:16",
+      "01:11:46"
+     ],
+     "coverage": 0.52,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -13.75,
+    "lon": 106.72,
+    "PC3315": {
+     "dist_km": 2177,
+     "window": [
+      "00:43:57",
+      "00:47:12"
+     ],
+     "coverage": 0.67,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2175,
+     "window": [
+      "00:43:56",
+      "00:47:11"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1577,
+     "window": [
+      "00:37:15",
+      "00:40:25"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4366,
+     "window": [
+      "01:08:27",
+      "01:11:57"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4365,
+     "window": [
+      "01:08:26",
+      "01:11:56"
+     ],
+     "coverage": 0.48,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -13.5,
+    "lon": 106.79,
+    "PC3315": {
+     "dist_km": 2200,
+     "window": [
+      "00:44:13",
+      "00:47:28"
+     ],
+     "coverage": 0.74,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2198,
+     "window": [
+      "00:44:12",
+      "00:47:27"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1574,
+     "window": [
+      "00:37:13",
+      "00:40:23"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4381,
+     "window": [
+      "01:08:37",
+      "01:12:06"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4379,
+     "window": [
+      "01:08:36",
+      "01:12:06"
+     ],
+     "coverage": 0.43,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -13.25,
+    "lon": 106.86,
+    "PC3315": {
+     "dist_km": 2223,
+     "window": [
+      "00:44:29",
+      "00:47:44"
+     ],
+     "coverage": 0.82,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2221,
+     "window": [
+      "00:44:27",
+      "00:47:42"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1571,
+     "window": [
+      "00:37:11",
+      "00:40:22"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4395,
+     "window": [
+      "01:08:46",
+      "01:12:16"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4394,
+     "window": [
+      "01:08:46",
+      "01:12:16"
+     ],
+     "coverage": 0.38,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.6
+     }
+    }
+   },
+   {
+    "lat": -13.0,
+    "lon": 106.93,
+    "PC3315": {
+     "dist_km": 2247,
+     "window": [
+      "00:44:44",
+      "00:48:00"
+     ],
+     "coverage": 0.91,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2244,
+     "window": [
+      "00:44:43",
+      "00:47:58"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1570,
+     "window": [
+      "00:37:10",
+      "00:40:21"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4410,
+     "window": [
+      "01:08:56",
+      "01:12:27"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4409,
+     "window": [
+      "01:08:56",
+      "01:12:26"
+     ],
+     "coverage": 0.33,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -12.75,
+    "lon": 106.99,
+    "PC3315": {
+     "dist_km": 2270,
+     "window": [
+      "00:45:00",
+      "00:48:16"
+     ],
+     "coverage": 0.99,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 4.2
+     }
+    },
+    "PC3376": {
+     "dist_km": 2268,
+     "window": [
+      "00:44:59",
+      "00:48:14"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1569,
+     "window": [
+      "00:37:09",
+      "00:40:20"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4425,
+     "window": [
+      "01:09:07",
+      "01:12:37"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4424,
+     "window": [
+      "01:09:06",
+      "01:12:36"
+     ],
+     "coverage": 0.29,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -12.5,
+    "lon": 107.06,
+    "PC3315": {
+     "dist_km": 2294,
+     "window": [
+      "00:45:16",
+      "00:48:32"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 2.9
+     }
+    },
+    "PC3376": {
+     "dist_km": 2292,
+     "window": [
+      "00:45:15",
+      "00:48:30"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1568,
+     "window": [
+      "00:37:09",
+      "00:40:20"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4441,
+     "window": [
+      "01:09:17",
+      "01:12:47"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4439,
+     "window": [
+      "01:09:16",
+      "01:12:46"
+     ],
+     "coverage": 0.24,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -12.25,
+    "lon": 107.12,
+    "PC3315": {
+     "dist_km": 2318,
+     "window": [
+      "00:45:32",
+      "00:48:48"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.3,
+      "15-60Hz": 2.9
+     }
+    },
+    "PC3376": {
+     "dist_km": 2315,
+     "window": [
+      "00:45:31",
+      "00:48:46"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1568,
+     "window": [
+      "00:37:09",
+      "00:40:20"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4456,
+     "window": [
+      "01:09:27",
+      "01:12:58"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4455,
+     "window": [
+      "01:09:26",
+      "01:12:57"
+     ],
+     "coverage": 0.19,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   },
+   {
+    "lat": -12.0,
+    "lon": 107.18,
+    "PC3315": {
+     "dist_km": 2342,
+     "window": [
+      "00:45:48",
+      "00:49:04"
+     ],
+     "coverage": 1.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": 2.6,
+      "15-60Hz": 2.6
+     }
+    },
+    "PC3376": {
+     "dist_km": 2339,
+     "window": [
+      "00:45:47",
+      "00:49:03"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "SR3250": {
+     "dist_km": 1569,
+     "window": [
+      "00:37:10",
+      "00:40:20"
+     ],
+     "coverage": 0.0,
+     "blocked": false,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3274": {
+     "dist_km": 4472,
+     "window": [
+      "01:09:38",
+      "01:13:08"
+     ],
+     "coverage": 0.0,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": null,
+      "15-60Hz": null
+     }
+    },
+    "PO3275": {
+     "dist_km": 4471,
+     "window": [
+      "01:09:37",
+      "01:13:07"
+     ],
+     "coverage": 0.14,
+     "blocked": true,
+     "zmax": {
+      "5-15Hz": 3.1,
+      "15-60Hz": 2.1
+     }
+    }
+   }
+  ]
+ },
+ "arc_summary": {
+  "per_logger": {
+   "PC3315": {
+    "arc_points": 113,
+    "path_clear": 113,
+    "fully_covered": 7,
+    "partly_covered": 29,
+    "fully_covered_lats": [
+     [
+      -37.25,
+      -36.5
+     ],
+     [
+      -12.5,
+      -12.0
+     ]
+    ],
+    "max_z_any_covered": {
+     "5-15Hz": 3.571328860084242,
+     "15-60Hz": 4.182939191882921
+    }
+   },
+   "PC3376": {
+    "arc_points": 113,
+    "path_clear": 113,
+    "fully_covered": 27,
+    "partly_covered": 43,
+    "fully_covered_lats": [
+     [
+      -39.75,
+      -39.25
+     ],
+     [
+      -28.5,
+      -22.75
+     ]
+    ],
+    "max_z_any_covered": {
+     "5-15Hz": 3.2266456397992607,
+     "15-60Hz": 3.7350369885648407
+    }
+   },
+   "SR3250": {
+    "arc_points": 113,
+    "path_clear": 93,
+    "fully_covered": 6,
+    "partly_covered": 31,
+    "fully_covered_lats": [
+     [
+      -26.0,
+      -24.75
+     ]
+    ],
+    "max_z_any_covered": {
+     "5-15Hz": 15.49109380877265,
+     "15-60Hz": 5.35335824872322
+    }
+   },
+   "PO3274": {
+    "arc_points": 113,
+    "path_clear": 45,
+    "fully_covered": 0,
+    "partly_covered": 13,
+    "fully_covered_lats": [],
+    "max_z_any_covered": {
+     "5-15Hz": 3.261195154914281,
+     "15-60Hz": 3.5609609768120043
+    }
+   },
+   "PO3275": {
+    "arc_points": 113,
+    "path_clear": 45,
+    "fully_covered": 12,
+    "partly_covered": 22,
+    "fully_covered_lats": [
+     [
+      -33.5,
+      -30.75
+     ]
+    ],
+    "max_z_any_covered": {
+     "5-15Hz": 12.05123184217356,
+     "15-60Hz": 8.414846003690702
+    }
+   }
+  },
+  "arc_points": 113,
+  "fully_covered_by_any": 46,
+  "at_least_partly_covered": 105,
+  "not_covered_lats": [
+   [
+    -17.75,
+    -16.0
+   ]
+  ]
+ },
+ "bursts_in_arc_windows": [
+  {
+   "logger": "SR3250",
+   "band": "5-15Hz",
+   "onset": "2014-03-08 01:01:28.259000",
+   "z": 15.5,
+   "seconds_above": 4,
+   "arc_lats": [
+    -35.0,
+    -34.25
+   ]
+  },
+  {
+   "logger": "PO3275",
+   "band": "5-15Hz",
+   "onset": "2014-03-08 01:08:02",
+   "z": 12.1,
+   "seconds_above": 6,
+   "arc_lats": [
+    -35.25,
+    -29.25
+   ]
+  },
+  {
+   "logger": "PO3275",
+   "band": "15-60Hz",
+   "onset": "2014-03-08 01:08:03",
+   "z": 8.4,
+   "seconds_above": 4,
+   "arc_lats": [
+    -35.25,
+    -29.25
+   ]
+  }
+ ],
+ "companion_check": [
+  {
+   "burst": "SR3250 01:01:28",
+   "arc_lat": -35.0,
+   "impact_utc": "00:21:20",
+   "PC3315": "00:44:51 not recording",
+   "PC3376": "00:44:52 not recording",
+   "PO3274": "01:09:38 not recording",
+   "PO3275": "01:09:36 recording, max z 3.1"
+  },
+  {
+   "burst": "SR3250 01:01:28",
+   "arc_lat": -34.5,
+   "impact_utc": "00:22:13",
+   "PC3315": "00:45:03 not recording",
+   "PC3376": "00:45:04 not recording",
+   "PO3274": "01:10:06 not recording",
+   "PO3275": "01:10:05 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -35.0,
+   "impact_utc": "00:19:45",
+   "PC3315": "00:43:16 not recording",
+   "PC3376": "00:43:17 not recording",
+   "SR3250": "00:59:53 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -34.5,
+   "impact_utc": "00:20:09",
+   "PC3315": "00:42:59 not recording",
+   "PC3376": "00:43:00 not recording",
+   "SR3250": "00:59:24 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -34.0,
+   "impact_utc": "00:20:32",
+   "PC3315": "00:42:42 not recording",
+   "PC3376": "00:42:44 not recording",
+   "SR3250": "00:58:55 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -33.5,
+   "impact_utc": "00:20:53",
+   "PC3315": "00:42:26 not recording",
+   "PC3376": "00:42:27 not recording",
+   "SR3250": "00:58:25 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -33.0,
+   "impact_utc": "00:21:12",
+   "PC3315": "00:42:10 not recording",
+   "PC3376": "00:42:11 not recording",
+   "SR3250": "00:57:55 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -32.5,
+   "impact_utc": "00:21:29",
+   "PC3315": "00:41:55 not recording",
+   "PC3376": "00:41:56 not recording",
+   "SR3250": "00:57:24 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -32.0,
+   "impact_utc": "00:21:45",
+   "PC3315": "00:41:41 not recording",
+   "PC3376": "00:41:42 not recording",
+   "SR3250": "00:56:53 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -31.5,
+   "impact_utc": "00:22:00",
+   "PC3315": "00:41:27 not recording",
+   "PC3376": "00:41:28 not recording",
+   "SR3250": "00:56:21 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -31.0,
+   "impact_utc": "00:22:13",
+   "PC3315": "00:41:14 not recording",
+   "PC3376": "00:41:15 not recording",
+   "SR3250": "00:55:49 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -30.5,
+   "impact_utc": "00:22:25",
+   "PC3315": "00:41:02 not recording",
+   "PC3376": "00:41:03 not recording",
+   "SR3250": "00:55:16 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -30.0,
+   "impact_utc": "00:22:35",
+   "PC3315": "00:40:51 not recording",
+   "PC3376": "00:40:51 not recording",
+   "SR3250": "00:54:43 not recording"
+  },
+  {
+   "burst": "PO3275 01:08:02",
+   "arc_lat": -29.5,
+   "impact_utc": "00:22:45",
+   "PC3315": "00:40:41 not recording",
+   "PC3376": "00:40:41 not recording",
+   "SR3250": "00:54:09 not recording"
+  }
+ ],
+ "portland_background": {
+  "bursts_per_hour_5_15Hz": 1.6,
+  "recordings": 22,
+  "chance_of_one_or_more_in_a_307s_recording": 0.127
+ }
+}

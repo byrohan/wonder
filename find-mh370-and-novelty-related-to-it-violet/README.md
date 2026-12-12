@@ -36,6 +36,8 @@ python aftershock.py              # matched filter for an aftershock -> results/
 python minicoy.py                 # second receiver (Minicoy) -> results/minicoy.json
 python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> results/bulletin.json
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
+python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
+python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
 python figures.py                 # figs/arc_scan.png, figs/kaam.png, figs/map.png
 ```
 
@@ -204,6 +206,35 @@ a burst as large; nothing shows above 4 Hz; and a 16-minute data gap swallowed t
 S waves of the Mw 5.1 control, so MNC's sensitivity is not calibrated. It neither
 confirms nor kills 2e.
 
+**2g. HA01's own earthquake picks, read from a public bulletin.** HA01 waveforms are
+not public, but the IDC's T-phase picks at its three hydrophones (time, measured
+azimuth, slowness) are republished in the ISC Bulletin (`bulletin.py`). For the 46
+M >= 4.5 Carlsberg Ridge earthquakes nearest in time (2013-03 to 2015-02), 23 have
+HA01 picks. Measured azimuth minus true bearing: mean +0.59 deg, median +0.50, sd 0.58
+(range -0.53 to +1.74). Apparent speed 1.485 km/s (sd 0.012). The Mw 5.1 quake of
+7 March arrived at 08:52:47-08:52:50 UTC from a measured 300.4 deg (true 299.66).
+If the published 301.6 deg of the 01:34:50 signal carries the same bias, its true
+bearing is about 301.0 deg (sd 0.95 with the scatter). The IDC lists no located event
+with an HA01 arrival near 01:34:50 (nearest picks 20:55:51 on 7 March and 08:43:09 on
+8 March): whatever made the signal was never located teleseismically.
+
+**2h. A catalogued earthquake 60 km from the official fix, and an empirical clock.**
+The ISC lists an ML 4.6 earthquake on 2013-03-17 18:43:35 UTC at 2.494 N 68.925 E:
+60 km from the official fix (2.11 N 69.31 E, sd 74 x 107 km), bearing 301.54 deg from
+HA01 against the signal's 301.6, range 6,273 km against 6,207. It is the only
+M >= 4.3 event within 100 km of the fix in two years (5 within 200 km). The IDC
+picked its T phase at HA01 (19:54:01, measured azimuth 302.4 deg) and KAAM recorded
+it loudly (P z = 18.7, T peak 18:49:25, z = 23.4). So sound from this spot took
+3,875.5 s from the KAAM peak to the HA01 pick. Applied to 01:34:50, the KAAM peak
+should fall at 00:30:14.5 UTC; the 8 March burst peaks at 00:30:06.8, 7.8 s earlier
+(`repeat.py`). No sound speed is assumed. The Mw 5.1 quake, 271 km away, gives a
+53 s mismatch on the same measure. This does not change the 2 % false-alarm odds of
+2e, but it replaces the model prediction with a measured one and shows the fix sits
+on a spot that makes earthquakes HA01 and KAAM both hear: a small earthquake there,
+below the IDC's location threshold, explains every observation.
+
+![repeat](figs/repeat.png)
+
 ## Result 3: what a real ocean impact and a real implosion look like here
 
 The same detector, pointed at two events whose place and time are known (`calib.py`).
@@ -231,6 +262,49 @@ What this does to the 7th-arc null:
 * Single-station coincidences at the 2-3 % level turned up for both the San Juan event
   (real) and the 01:34:50 signal (2e). One quiet island station is about the limit of
   what this kind of data can show.
+
+## Result 4: the public hydrophone recordings from that night
+
+IMOS (Australia's ocean observing system) keeps the raw audio of its sea-noise
+loggers for 8 March 2014 on its open data bucket: two off Perth Canyon, one at Scott
+Reef, two off Portland, Victoria. Each records 307 s every 15 minutes at 6 kHz.
+`imos.py` pulls only the 55 recordings from 00:00 to 02:40 UTC out of the two
+archives with HTTP range requests (about 110 MB of 1.05 GB), decodes Curtin's logger
+format and measures 1 s levels in 5-15 and 15-60 Hz.
+
+* **The 01:3x signal reproduces.** Perth Canyon (logger 3315): 5-15 Hz level rises
+  through 01:33:36-01:33:54, peak +12 dB in the 10 s from 01:33:44 (Curtin: 01:33:44).
+  Scott Reef: +23 dB in the 10 s from 01:32:49 (Curtin: 01:32:49), followed by a
+  tail 8-24 dB up for at least 110 s until the recording ends.
+* **Listening on the 7th arc.** For an impact between 00:19:37 and 00:22:37 UTC and
+  sound at 1.475-1.490 km/s, a recorder with a clear path was running for the whole
+  arrival window at 46 of 113 arc points (40 S to 12 S), for part of it at 105;
+  16.0-17.75 S was not covered at all. Perth Canyon covered 22.75-28.5 S,
+  36.5-37.25 S, 39.25-39.75 S and 12.0-12.5 S completely and heard nothing: largest
+  1 s excursion z = 4.2, where z = 6 is 8-12 dB above the recording's median.
+* **One burst at Portland.** Logger 3275 has a 6-8 s burst at 01:08:02 UTC (+16 dB at
+  5-15 Hz, +7 dB at 15-60 Hz). For an impact in the window it maps to arc latitudes
+  29.25-35.25 S. Both Perth Canyon loggers were between recordings (00:40:10-00:44:36)
+  when the same sound would have passed them, and Scott Reef was off too, so the
+  public audio cannot test it. Bursts this size occur 1.6 times an hour at Portland
+  that night (13 % chance in any one recording); Portland faces Antarctica, and Curtin
+  attributes most HA01 detections that night to ice events in the 158-209 deg sector.
+  The check that would settle it: HA01 should show an arrival at 00:40:34-00:41:46 UTC
+  from 263-289 deg. Curtin's HA01 report mentions none.
+* Scott Reef has many short local impulses (Curtin says the same); its burst at
+  01:01:28 is one of them and is not counted.
+
+![imos](figs/imos_signal.png)
+
+The land mask used to drop blocked paths is a 23-point outline of the Australian
+coast, good to about 50 km; absolute levels are not calibrated.
+
+## Tried and dropped
+
+MH370 itself passed about 8 km from the Malaysian station MY.KUM (Kulim) at about
+17:50 UTC on 7 March, on the radar track towards Penang. Jet overflights show on
+seismometers above 10 Hz, but only 20 samples/s were archived that night (no HH
+channels at EarthScope). Nothing in 4-9.5 Hz at the expected time (z = 1.5).
 
 ## Caveats
 
@@ -272,6 +346,6 @@ about actual sonar coverage or the aircraft.
 earthquake controls; `sensitivity.py` units; `curtin.py` bearing scan;
 `fix_test.py` official fix; `kaam.py`, `polar.py`, `aftershock.py` Maldives station;
 `minicoy.py` second receiver; `bulletin.py` hydrophone picks from the ISC Bulletin;
-`calib.py` AF447 and ARA San Juan; `checks/` re-runs of other agents' results;
+`calib.py` AF447 and ARA San Juan; `repeat.py` 2013 reference earthquake; `imos.py` IMOS hydrophone audio; `checks/` re-runs of other agents' results;
 `figures.py`, `look.py` plots; `results/` small JSON/CSV outputs (the large `.npy`
 matrices are regenerated by `scan.py`); `figs/` figures and quick-look traces.

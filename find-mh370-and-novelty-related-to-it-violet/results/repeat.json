@@ -1,0 +1,73 @@
+{
+ "kaam_burst_2014": {
+  "onset": "2014-03-08 00:30:03.769538",
+  "peak": "2014-03-08 00:30:06.769538",
+  "end": "2014-03-08 00:30:07.769538",
+  "z": 4.4,
+  "seconds_above": 5
+ },
+ "2013-03-17 ML 4.6 (60 km from the fix)": {
+  "origin_utc": "2013-03-17 18:43:35",
+  "lat": 2.4942,
+  "lon": 68.9253,
+  "kaam_dist_km": 504,
+  "ha01_dist_km": 6273,
+  "ha01_geometric_bearing": 301.54,
+  "ha01_measured_azimuth": 302.4,
+  "ha01_T_pick_utc": "2013-03-17 19:54:00.744667",
+  "ha01_hydrophones": 3,
+  "kaam_P": {
+   "onset": "2013-03-17 18:44:36.269538",
+   "peak": "2013-03-17 18:44:46.269538",
+   "end": "2013-03-17 18:53:31.269538",
+   "z": 18.7,
+   "seconds_above": 536
+  },
+  "kaam_T": {
+   "onset": "2013-03-17 18:44:36.269538",
+   "peak": "2013-03-17 18:49:25.269538",
+   "end": "2013-03-17 18:53:31.269538",
+   "z": 23.4,
+   "seconds_above": 536
+  },
+  "kaam_T_apparent_speed_onset_km_s": 8.2265,
+  "ha01_minus_kaam_onset_s": 4164.5,
+  "predicted_kaam_onset_2014_utc": "2014-03-08 00:25:25.524871",
+  "observed_minus_predicted_onset_s": 278.2,
+  "ha01_minus_kaam_peak_s": 3875.5,
+  "predicted_kaam_peak_2014_utc": "2014-03-08 00:30:14.524871",
+  "observed_minus_predicted_peak_s": -7.8
+ },
+ "2014-03-07 Mw 5.1 (271 km from the fix)": {
+  "origin_utc": "2014-03-07 07:40:39",
+  "lat": 2.3131,
+  "lon": 66.8818,
+  "kaam_dist_km": 709,
+  "ha01_dist_km": 6420,
+  "ha01_geometric_bearing": 299.66,
+  "ha01_measured_azimuth": 300.4,
+  "ha01_T_pick_utc": "2014-03-07 08:52:48.195667",
+  "ha01_hydrophones": 3,
+  "kaam_P": {
+   "onset": "2014-03-07 07:42:06.819538",
+   "peak": "2014-03-07 07:42:16.819538",
+   "end": "2014-03-07 07:42:58.819538",
+   "z": 9.8,
+   "seconds_above": 53
+  },
+  "kaam_T": {
+   "onset": "2014-03-07 07:48:01.819538",
+   "peak": "2014-03-07 07:48:57.819538",
+   "end": "2014-03-07 07:51:00.819538",
+   "z": 12.6,
+   "seconds_above": 180
+  },
+  "kaam_T_apparent_speed_onset_km_s": 1.6021,
+  "ha01_minus_kaam_onset_s": 3886.4,
+  "predicted_kaam_onset_2014_utc": "2014-03-08 00:30:03.623871",
+  "observed_minus_predicted_onset_s": 0.1,
+  "ha01_minus_kaam_peak_s": 3830.4,
+  "predicted_kaam_peak_2014_utc": "2014-03-08 00:30:59.623871",
+  "observed_minus_predicted_peak_s": -52.9
+ }
+}
