@@ -5,17 +5,31 @@ Everything here uses public data and runs from a fresh clone.
 
 **Idea.** Sound from an ocean impact or implosion travels in the deep sound channel
 and, where it meets an island slope, shakes the ground (a "T phase"). The 2014
-hydroacoustic studies (LANL; Curtin CMST for the ATSB) looked at CTBTO and IMOS
-hydrophones, which are not public for March 2014, and LANL eyeballed one island
-seismometer. Nobody ran a systematic search of the open island seismometers around
-the Indian Ocean. This folder does that, in two parts:
+hydroacoustic studies (LANL; Curtin CMST for the ATSB) used CTBTO hydrophones, which
+are not public, and IMOS sea-noise loggers; LANL eyeballed one island seismometer.
+Nobody ran a systematic search of the open island seismometers around the Indian
+Ocean. This folder does that, and then follows the evidence into three other public
+sources: the ISC Bulletin (which republishes the IDC's picks at the CTBTO
+hydrophones), two real disasters used as calibration, and the raw IMOS hydrophone
+audio of 8 March 2014, which sits on IMOS's open data bucket.
 
-1. a delay-and-stack search for an arrival from anywhere on the 7th arc;
-2. a test of the one published candidate signal (HA01 Cape Leeuwin, 01:34:50 UTC,
-   bearing 301.6 deg), using stations nobody had used for it.
+1. A delay-and-stack search for an arrival from anywhere on the 7th arc (Result 1),
+   calibrated on Air France 447 and ARA San Juan (Result 3).
+2. A test of the one published candidate signal (HA01 Cape Leeuwin, 01:34:50 UTC,
+   bearing 301.6 deg) with stations and bulletins nobody had used for it (Result 2).
+3. The public hydrophone audio: reproduction of the published arrival times, and
+   what the recorders could and could not hear from the arc (Result 4).
 
-Nothing here locates the aircraft. The outcome is one quantified null, one rejected
-alignment, and one marginal, clearly labelled coincidence with its odds.
+Nothing here locates the aircraft. In short:
+
+* Island seismometers heard nothing from the arc, and a real airliner impact
+  (AF447) shows they would not have. The null carries no location information.
+* The 01:34:50 signal is accounted for by a small earthquake (about magnitude
+  2.3-3.1) on the flank of the Carlsberg Ridge near 2.1-2.5 N 69 E: a catalogued
+  quake lies 60 km from the official fix, and its measured travel-time pattern and
+  relative size match what a Maldives seismometer recorded on 8 March 2014.
+* Two side leads were raised and rejected with public data: a burst at Minicoy and
+  a burst at the Portland hydrophone that mapped to 33-35 S on the arc.
 
 ![map](figs/map.png)
 
@@ -37,6 +51,7 @@ python minicoy.py                 # second receiver (Minicoy) -> results/minicoy
 python bulletin.py                # IDC hydrophone picks in the ISC Bulletin -> results/bulletin.json
 python calib.py                   # AF447 and ARA San Juan through the same detector (~60 MB) -> results/calib.json
 python repeat.py                  # 2013 earthquake near the fix as a travel-time reference -> results/repeat.json
+python repeat.py mnc              # the same test at Minicoy -> results/repeat_mnc.json
 python imos.py                    # public IMOS hydrophone audio, 8 March 2014 (~110 MB) -> results/imos.json
 python imos.py portland           # a full day of Portland logger 3275 (~190 MB more) -> results/imos_portland.json
 python imos.py mainshock          # size and timing check against the Mw 5.1 quake -> results/imos_mainshock.json
@@ -259,6 +274,16 @@ to the odds, because any threshold-level burst would pass. The same recording gi
 a timing check: the quake peaks at Perth Canyon 59 s before its HA01 pick, the 2014
 signal 66 s before; the 7 s difference is what 1.9 deg more bearing predicts
 (3.8 s per degree), so the signal did not come from the Mw 5.1's own epicentre.
+
+**2j. Minicoy settled.** The 2013 quake also calibrates Minicoy (`python repeat.py mnc`).
+Its T phase peaks there at 18:52:30 UTC (z = 11.4), 3,690.7 s before the HA01 pick,
+so a 2014 source at the same spot should peak at Minicoy at 00:33:19 UTC. Nothing is
+there (z = 0.4 within 30 s, 1.6 within 2 minutes), and nothing should be: scaled down
+by the factor measured at KAAM for the same pair of events (2,600 in power), the
+expected signal is 0.6 of Minicoy's median noise (z about 1.4). The three Minicoy
+bursts of 2f sit 460 s and 297 s before and 166 s after the predicted time and are
+several times too large. They are unrelated noise; Minicoy could not have heard this
+event and puts no constraint on its range.
 
 ## Result 3: what a real ocean impact and a real implosion look like here
 

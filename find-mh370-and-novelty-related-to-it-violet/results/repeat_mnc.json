@@ -1,0 +1,28 @@
+{
+ "reference_2013": {
+  "mnc_dist_km": 787,
+  "gaps": 0,
+  "T_peak_utc": "2013-03-17 18:52:30",
+  "T_peak_z": 11.4,
+  "T_peak_apparent_speed_km_s": 1.471,
+  "ha01_minus_mnc_peak_s": 3690.7
+ },
+ "predicted_mnc_peak_2014_utc": "2014-03-08 00:33:19.255333",
+ "observed_2014": {
+  "gaps": 0,
+  "max_z_within_30s": 0.4,
+  "max_z_within_120s": 1.6,
+  "time_of_max_within_120s": "2014-03-08 00:32:19",
+  "fraction_of_hour_with_z_above_that_in_30s": 0.355
+ },
+ "mnc_bursts_from_minicoy_py_minus_predicted_s": {
+  "00:25:39": -460,
+  "00:28:22": -297,
+  "00:36:05": 166
+ },
+ "expected_size_2014": {
+  "kaam_power_ratio_2013_quake_over_burst": 2602.9,
+  "expected_z_at_mnc": 1.4,
+  "expected_excess_over_median_noise": 0.64
+ }
+}

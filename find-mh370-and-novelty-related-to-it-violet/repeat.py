@@ -7,6 +7,7 @@ phase at HA01. If the 2014 signal came from the same spot, the delay between the
 Maldives station KAAM and HA01 must be the same for both, whatever the sound speed.
 
     python repeat.py        # -> results/repeat.json, figs/repeat.png
+    python repeat.py mnc    # the same test at Minicoy -> results/repeat_mnc.json
 """
 import datetime as dt
 import json
@@ -155,5 +156,69 @@ def main():
     fig.savefig(HERE / "figs" / "repeat.png", dpi=110)
 
 
+MNC = (8.281517, 73.059799)
+
+
+def mnc_power(t0, t1):
+    """Minicoy (IN.MNC, 100 Hz, EarthScope): 2-8 Hz power in 1 s bins and its 10 s boxcar."""
+    DATA.mkdir(parents=True, exist_ok=True)
+    f = DATA / f"IN.MNC.HHZ.{t0:%Y%m%dT%H%M}.mseed"
+    if not f.exists():
+        url = ("https://service.earthscope.org/fdsnws/dataselect/1/query?net=IN&sta=MNC&loc=--&cha=HHZ"
+               f"&starttime={t0:%Y-%m-%dT%H:%M:%S}&endtime={t1:%Y-%m-%dT%H:%M:%S}")
+        f.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "wonder-mh370-seismic/1.0"}),
+                                             timeout=300, context=bulletin_ctx()).read())
+    st = read(str(f))
+    gaps = st.get_gaps()
+    st.merge(fill_value=0)
+    tr = st[0]
+    tr.detrend("demean")
+    tr.filter("bandpass", freqmin=2, freqmax=8, corners=4, zerophase=True)
+    fs = int(round(tr.stats.sampling_rate))
+    n = len(tr.data) // fs
+    p = (tr.data[:n * fs].astype(float) ** 2).reshape(n, fs).mean(axis=1)
+    return tr.stats.starttime.datetime, p, np.convolve(p, np.ones(10) / 10, mode="same"), len(gaps)
+
+
+def mnc():
+    """The same empirical clock at Minicoy, which (unlike KAAM) is sensitive to range along the bearing."""
+    origin, la, lo, eid = EVENTS["2013-03-17 ML 4.6 (60 km from the fix)"]
+    d = seis.dist_km(la, lo, *MNC)
+    s, p, sm, gaps = mnc_power(origin - dt.timedelta(minutes=20), origin + dt.timedelta(minutes=30))
+    at = lambda start, i: start + dt.timedelta(seconds=int(i))
+    lp = np.log10(sm + 1e-30)
+    z = (lp - np.median(lp)) / (1.4826 * np.median(np.abs(lp - np.median(lp))))
+    i0, i1 = int((origin - s).total_seconds() + d / 1.52 - 15), int((origin - s).total_seconds() + d / 1.45 + 60)
+    k = i0 + int(np.argmax(sm[i0:i1]))
+    tha, az, n = ha01_time(eid, origin, la, lo)
+    delay = (tha - at(s, k)).total_seconds()
+    pred = T_HA01_2014 - dt.timedelta(seconds=delay)
+    out = {"reference_2013": dict(mnc_dist_km=round(d), gaps=gaps, T_peak_utc=str(at(s, k)), T_peak_z=round(float(z[k]), 1),
+                                  T_peak_apparent_speed_km_s=round(d / (at(s, k) - origin).total_seconds(), 4),
+                                  ha01_minus_mnc_peak_s=round(delay, 1)),
+           "predicted_mnc_peak_2014_utc": str(pred)}
+    s2, p2, sm2, gaps2 = mnc_power(dt.datetime(2014, 3, 8, 0, 0), dt.datetime(2014, 3, 8, 1, 10))
+    lp2 = np.log10(sm2 + 1e-30)
+    med2, mad2 = np.median(lp2), 1.4826 * np.median(np.abs(lp2 - np.median(lp2)))
+    z2 = (lp2 - med2) / mad2
+    j = int((pred - s2).total_seconds())
+    out["observed_2014"] = dict(gaps=gaps2, max_z_within_30s=round(float(z2[j - 30:j + 31].max()), 1),
+                                max_z_within_120s=round(float(z2[j - 120:j + 121].max()), 1),
+                                time_of_max_within_120s=str(at(s2, j - 120 + int(np.argmax(z2[j - 120:j + 121])))),
+                                fraction_of_hour_with_z_above_that_in_30s=round(float((z2 >= z2[j - 30:j + 31].max()).mean()), 3))
+    out["mnc_bursts_from_minicoy_py_minus_predicted_s"] = {t: round((dt.datetime.fromisoformat("2014-03-08T" + t) - pred).total_seconds())
+                                                          for t in ("00:25:39", "00:28:22", "00:36:05")}
+    # how big should it be? scale the 2013 T phase down by the factor measured at KAAM for the same two events
+    rep = json.loads((HERE / "results" / "repeat.json").read_text())
+    rk = next(v for k_, v in rep.items() if k_.startswith("2013-03-17"))["kaam_T_peak_power_over_2014_burst"]
+    ex = float(sm[k] - np.median(p)) / rk
+    out["expected_size_2014"] = dict(kaam_power_ratio_2013_quake_over_burst=rk,
+                                     expected_z_at_mnc=round(float((np.log10(np.median(sm2) + ex) - med2) / mad2), 1),
+                                     expected_excess_over_median_noise=round(ex / float(np.median(sm2)), 2))
+    (HERE / "results" / "repeat_mnc.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    mnc() if sys.argv[1:] == ["mnc"] else main()
