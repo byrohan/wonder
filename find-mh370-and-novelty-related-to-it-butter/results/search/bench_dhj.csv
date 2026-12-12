@@ -1,0 +1,4 @@
+name,wreck,layer,shift,radius_m,stat,n_tiles,match,controls,at_least_as_high,pct_lower,ratio,peak_distance_m
+FE0152,4,dhj,10,300,fourth,13,near,117,65,44.444444,1.087748,239.546618
+FE0152,4,dhj,10,300,peak,13,near,117,100,14.529915,1.072552,161.585831
+FE0152,4,dhj,10,300,texture,13,near,117,40,65.811966,1.052156,293.462758
