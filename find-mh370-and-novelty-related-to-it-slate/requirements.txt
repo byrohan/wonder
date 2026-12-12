@@ -8,3 +8,5 @@ netCDF4>=1.7,<2
 numcodecs>=0.15,<0.18
 pandas>=2.2,<4
 matplotlib>=3.8,<4
+Pillow>=10,<14
+pymupdf>=1.24,<2

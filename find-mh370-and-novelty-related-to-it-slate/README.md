@@ -54,3 +54,9 @@ If a mirror changes its response, compare input hashes and coordinate ranges bef
 ## A common-origin test for the March 29 photo groups
 
 [Paired trajectory fits, control targets and instructions](PAIR.md). The photo groups can be fitted closely with tuned wind response. The best near-15 m fit in one current product misses by hundreds of kilometres in the other. A fixed-parameter comparison also admits many artificial targets. Run `python3 pair_check.py` for an offline audit.
+
+## Do the comparison targets fall inside the search markings?
+
+[Registration, chart tests and source files](BAND.md). Restricting R162 to a band on the actual March 29 chart removes the two strongest artificial fits, while still admitting 11 better pairs at depth. Run `python3 band_check.py` for an offline check.
+
+![Search-band test](results/band.png)
