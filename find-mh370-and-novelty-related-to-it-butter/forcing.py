@@ -58,7 +58,7 @@ def currents(level):
                 for k,name in enumerate(['uo','vo']):
                     a[:,y:y+16,x:x+16,k]=array(name,f'3.{zi}.{(y+y0)//16}.{(x+x0)//16}')[ix%2264,0]
         print(year,level,sha256(a).hexdigest(),flush=True)
-        if year==2014:np.save(F/f'current{level}_{year}.npy',a)
+        if year==2014 or level==15:np.save(F/f'current{level}_{year}.npy',a)
 if __name__=='__main__':
     import sys
     for dep in sys.argv[1:]:currents(int(dep))

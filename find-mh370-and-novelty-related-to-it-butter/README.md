@@ -53,3 +53,5 @@ Sources are the [Geoscience Australia contact shapefile](https://www.arcgis.com/
 [Audit of the public barnacle drift experiment](LEPAS.md). This uses separate data from the sonar research. See the linked file for download sizes, attribution and checks. A C++17 compiler is required for fast time-series comparisons.
 
 [Reconstructing Movie S1](MOVIE.md) recovers visible map positions and checks their temperature histories using a separate ocean product. Run `.venv/bin/python recover.py`.
+
+[Forward drift and shell comparison](FLEET.md) runs 11 movement cases from the reference arc to July 2015, including separate numerical tests.
