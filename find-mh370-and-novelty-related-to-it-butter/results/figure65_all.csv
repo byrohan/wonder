@@ -1,0 +1,7 @@
+method,where,count,median_m,p90_m,over3km,over6km,over10km
+ticks,near,561,4181.1,10657.64,316,216,72
+ticks,far,2306,410.44,16843.22,727,562,426
+ticks,combined,2867,620.5,14958.59,1043,778,498
+outside_35km,near,561,3474.82,9805.07,292,186,51
+outside_35km,far,2306,428.52,16486.08,706,557,412
+outside_35km,combined,2867,622.25,14432.84,998,743,463
