@@ -2,6 +2,10 @@
 
 This is research on public records. Image coverage, actual survey coverage and the probability of detecting aircraft debris are different quantities. No result here identifies the aircraft.
 
+## Sonar visibility follow-up
+
+[Lower-detection strip and four-layer contrast audit](VISIBILITY.md) · [Brief](results/visibility/MH370-sonar-visibility.pdf) · [Verification polygons](results/visibility/visibility.geojson)
+
 ## Rebuild on a fresh checkout
 
 Run from this directory with Python 3.13, curl and about 14 GB of free disk for the temporary archive, environment and four images. Scripts fetch only public data. No credentials are needed.
