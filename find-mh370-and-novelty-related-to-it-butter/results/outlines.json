@@ -1,0 +1,20 @@
+[
+  {
+    "rank": 6,
+    "component": 90591,
+    "polygon": 90591,
+    "xor": 0,
+    "polygon_area_px": 90591.00000000685,
+    "hausdorff_m": 4.949000902631818,
+    "geodesic_km2": 1.4874605691974685
+  },
+  {
+    "rank": 7,
+    "component": 55335,
+    "polygon": 55335,
+    "xor": 0,
+    "polygon_area_px": 55335.00000000412,
+    "hausdorff_m": 4.927630509279546,
+    "geodesic_km2": 0.86383912916404
+  }
+]
