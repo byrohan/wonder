@@ -75,3 +75,33 @@ This follow-up was motivated by recurring vertical bands when the mosaics were r
 ## Expansion beyond selected hotspots
 
 The first 107 sites were picked with single-target information. Widen to all testable centres within the preliminary 25 NM cut that meet a 1% lower bound for the mean phase statistic across the six screens used in shortlist.py, plus a reproducible sample of 2,000 lower-scoring centres for comparison. Use 4,096 layouts each of three kinds, 1 m ray integration and line spacing varying between 1,600 and 1,800 m. The box, the extended field and the box over slightly smoothed bathymetry share the random inputs. Seek sites with little terrain loss to missing values (at least 95% valid in every case), some full obstruction across tests and clear benefit from another view. Give preference to sites that withstand both height and terrain sensitivity, original resolution support in just one product with a margin, both reference arcs and no compelling evidence of later passes. Reassess selected results on fresh layouts. This is exploration, not a coverage or crash probability map.
+
+### Range checks
+
+[Observed](../results/search/offset_test.csv) absolute distance was within 100 m for **13 of 27** scoreable non-development contacts. The median error was 106 m. C42 and C43 did not have adequate deep-tow imagery in the test, so counting both as failures gives 13/29. Against 20,000 random pairings of their range labels the mean was 5.56 hits (seed 7968). Using the survey block for shuffling in a separate run gave 8.91. This is only a descriptive baseline as there can be dependencies within blocks, between nearby sites and across survey periods. C10 is just inside the threshold before rounding. Three 0.8 to 3.2 km windows contributed to the original texture profiles.
+
+* A follow-up [repeated the test](../results/search/offset_checks.csv) on sections 0.4–1.0 km, 0.4–1.6 km and 0.8–2.0 km from the origin on both sides along track. This omits the central 800 m. It gave 17/27 versus 9.65 shuffling ranges only among controls with the same BLOCK_NO. Median absolute error was 73 m. Three errors exceeded 250 m. This uses the same evaluation sites after seeing the initial results. It needs an external test.
+* [Offset signs](../results/search/offset_signs.csv) are secondary checks on 14 ordinary numbered paths, not true side labels. Hold one out and bound the nominal line position using other contacts under [R34 assumptions](../LINES.md). For ten the guessed sign is compatible and its opposite ruled out by these assumptions, one shows the reverse (C24), three ambiguous. Five were development examples. The file path need not be the layer ultimately visible in the composite. The end sections disagree by hundreds of metres at several points including H010. No inferred phase replaces the complete sweep in the main field analysis.
+
+### A more specific records request for S
+
+![Southern gap](../results/search/southern_step.png)
+
+Relative to 37.94154°S, 87.82790°E take positive along the local GA arc at 54.31°, positive cross-track to the southeast. Use WGS84 local azimuthal equidistant coordinates. The distance rule suggests a stripe at −317.5 m. [Omitting the centre](../results/search/offsets.csv) gives −312.5 m, about 37.93925°S, 87.82583°E on the same cross-section. The individual ends give −297.5 m and −522.5 m, so ask for a wider region. The −312.5 m position lies 33.210 km NW of the second arc, consistent with the nominal 22NW interval in R34. No sign or vessel identification is established.
+
+* Start with the earlier Wonder R35 southwest edge step and the independently indexed R27 component of 34,228 centres. Estimate a linear background plus one constant step from 80 to 500 m wide by least squares from −700 to +300 m across, leaving 50 m either side. First series is the southwesternmost native blank in each bin. The second uses median display values at +410 to +600 m along minus those at +675 to +825 m. The 10 m bin [fits](../results/search/southern_fits.csv) put the step at −410 to −170 m and the opposite tone change at −440 to −190 m. Centres differ by 25 m. The edge height is 42.8 m. This geometry is consistent with a survey or processing strip intersecting the blank. It does not identify the sensor.
+* Sensitivities to bin sizes, half-bin shifts, shorter bands, means and slopes yield centre differences from 15 to 30 m across 72 correlated fits. The northeast position spans −320 to −310 m with [more distant backgrounds](../results/search/southern_background.csv). Without baseline subtraction raw intensity favours a different band in 61/72 choices. Exploring this after looking at the image makes formal discovery significance inappropriate.
+* [ATSB pp. 98–99](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf#page=98) describe some 100–150 m wide multibeam data gaps early in the search. For **any single straight** strip 150 m wide, its intersection area is at most width times the largest distance across the gap's planar convex hull (1,404.3 m). The 0.86384 km² public blank therefore has at least 0.65320 km² outside that strip. [Bounds](../results/search/southern_bound.csv) include other widths and headings. This eliminates only the specified narrow-strip explanation in isolation. Neither the nominal width nor the documented issue is attributed to this site.
+* Ask for original line segments on 22NW and adjacent lines, SSS, MBES nadir contribution, sub-bottom profiler and reprocessing logs, especially across the 18A/19A handoff. Compare the surveyed and published extents and any replacement coverage. No failure or loss of data at sea is established.
+
+After the terrain steps run the following commands from the same directory. The final command runs the extended study and may take hours. Reruns reuse saved batches. Delete only the generated regional cache if changing the protocol.
+
+```sh
+python -m search.stripes
+python -m search.phase_est
+python -m search.test_offset
+python -m search.blank
+python -m search.step
+python -m search.edgecheck
+python -m search.regional
+```
