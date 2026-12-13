@@ -135,7 +135,7 @@ Raw downloads go to `data/` (not committed).
     threshold at 2-6 nm, 500 cd of deck lights at 6-12 nm, and even a searchlight at 34-45 nm
     (Allard's law; intensities are assumptions). So an unlit-night sighting needs a pass within
     about 12 nm. Sampling when the aircraft was at the Nukumanu position (0530-0718 GMT) and its
-    airspeed (133 +/- 7 kt), 760,000 draws: a pass within 12 nm between 1015 and 1115 GMT happens
+    airspeed (133 +/- 7 kt), 380,000 draws: a pass within 12 nm between 1015 and 1115 GMT happens
     for Ontario in 11.6 % of draws and for the steamer in 0.47 % (25 to 1; 32 to 1 at 6 nm; 4 to 1
     at 35 nm). The Ontario draws reach the 157/337 line at a median **2030 GMT** (5-95 %:
     1924-2154), only 3 % of them by 1918. The few steamer draws reach it at 1930 (1835-2042).
@@ -143,6 +143,15 @@ Raw downloads go to `data/` (not committed).
     steamer at a median 55 nm. No steady-airspeed flight satisfies the reported position, a
     1030 sighting of either ship, and "we must be on you" at 1912 together.
     `check_r22.py` re-runs another agent's projection of the steamer onto the track.
+
+12. **Does the ship decide where she ended up?** (`endgame.py`, same draws plus the fuel model.)
+    Hardly. Given she was still airborne at 2013 GMT and only then turned SSE down the line, the
+    share of draws with fuel to reach Gardner is 0.45 with no sighting condition, 0.28 for flights
+    on the line by 1918, 0.45 for the Ontario reading and 0.41-0.42 for the steamer reading. Tanks
+    dry at a median 2224 GMT for on-time flights and 2400 GMT for the slower Ontario flights. If
+    she ran SSE, the fuel ends a median 210-320 nm from Howland, in open water short of Gardner
+    (352 nm). Ontario's hourly positions (Jacobson database, `ONTARIO.PDF` on tighar.org) show her
+    holding station within 5 nm of 2 59 S 165 22 E from 0100 to 1515 GMT, then leaving ESE.
 
 ## Limits
 
