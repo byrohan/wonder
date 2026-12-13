@@ -78,3 +78,9 @@ For the report's example near 30.5°S, the four published clouds spend an averag
 [Vector comparison and duplicate features](SAR.md) · [Daily totals](results/sar_bran.csv)
 
 Use these updated counts in preference to the chart estimates. The largest change is on 29 March in BRAN2016. The vectors add 34 positions near a boundary. Run `python3 sar_check.py` for an offline audit.
+
+## Does the windage result transfer to other models?
+
+[Eight comparisons and a counterexample](REPLAY.md) · [Fresh runs](results/replay_stress.csv)
+
+Seven settings retain the ordering seen in BRAN at 30.5°S. The GLORYS12 shallowest level with lower dispersion reverses it. Run `python3 replay_check.py` for an offline audit.
