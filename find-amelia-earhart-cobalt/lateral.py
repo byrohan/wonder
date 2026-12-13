@@ -21,6 +21,7 @@ from common import *
 O = winds.O; rng = np.random.default_rng(157337); N = 20000; DT = 0.1
 HOW = PLACES["Howland"]
 OBJ = {"ontario": ONTARIO, "steamer": (-1.67, 167.28), "nauru": (-0.53, 166.92)}   # ships at 1030 GMT (R10) and Nauru island
+if os.environ.get("STEAMER_POS") == "r54": OBJ["steamer"] = (-1.5154, 167.1427)   # from the ship's own course and speed (R54, check_r54.py)
 
 def fc_wind(lon):
     """forecast wind as (u, v) in kt: ESE (112.5) 13.5 kt west of 165 E, ENE (67.5) 18 kt east of it"""

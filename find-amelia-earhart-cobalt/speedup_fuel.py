@@ -34,4 +34,4 @@ for S in (120, 60):
                  share_reaching_gardner_leaving_2015=round(float(np.mean((20.25 + (352.0 + R["along"][b]) / (R["tas"][b] + R["dtas"][b]) <= t_dry[b]))), 3) if b.sum() else None,
                  share_dry_before_2100=round(float(np.mean(t_dry[b] < 21.0)), 3) if b.sum() else None, share_dry_after_2200=round(float(np.mean(t_dry[b] > 22.0)), 3) if b.sum() else None)
         out.append(e); print(json.dumps(e), flush=True)
-json.dump(out, open(os.path.join(L.O, "speedup_fuel.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(L.O, "speedup_fuel%s.json" % ("_r54" if os.environ.get("STEAMER_POS") == "r54" else "")), "w"), indent=1)

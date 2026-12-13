@@ -19,4 +19,4 @@ for S in (None, 120, 90, 60):
         g = (R["cpa_" + s[0]] < 12) & (R["tc_" + s[0]] >= 10.25) & (R["tc_" + s[0]] <= 11.25); b = g & on
         e[s] = dict(passes=int(g.sum()), passes_and_on_time=int(b.sum()), tas_before_kt=q(R["tas"][b]), speed_change_kt=q(R["dtas"][b]), at_nukumanu_position_gmt_h=q(R["t0"][b]), nm_along_line_plus_NNW=q(R["along"][b]))
     out.append(e); print(json.dumps(e), flush=True)
-json.dump(out, open(os.path.join(L.O, "speedup.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(L.O, "speedup%s.json" % ("_r54" if os.environ.get("STEAMER_POS") == "r54" else "")), "w"), indent=1)
