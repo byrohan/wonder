@@ -14,3 +14,7 @@ python3 reef_fetch.py   # about 3 minutes, 300 small windowed reads from AWS Ope
 python3 reef.py
 python3 reef_1937.py
 python3 reef_sensitivity.py
+python3 atoll_fetch.py  # about 2 minutes
+python3 atoll.py
+python3 spaceweather.py
+# python3 arrival.py   # needs the neighbouring find-amelia-earhart-cobalt folder and its data

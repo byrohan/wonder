@@ -170,3 +170,30 @@ said she was still on the line near the island. Leaving after that message, ever
 
 To rerun: check out both folders, run the cobalt folder's `run_all.sh` first (it fetches the wind data), then
 `python3 arrival.py` here.
+
+## 7. The whole atoll: was any long stretch of reef dry?
+
+`atoll_fetch.py` and `atoll.py` repeat section 5 for the entire ocean-side reef of Nikumaroro (an 8.0 x 7.3 km
+window of all 304 passes; 9,744 reef pixels within 300 m of the open sea give a clean fit).
+
+- Flooding level over the whole ocean-side reef: median -0.28 m; nine tenths of it floods below 0.00 m, and 99%
+  below +0.10 m.
+- The highest reef on the island is the one north of the Norwich City wreck. With the sea at mean sea level the
+  longest stretch still dry anywhere is there: 769 m long, about 40 m wide. The next is 552 m, on the north-east
+  shore. So that reef is the best the island offers.
+- At low water (-0.44 m, 1750 GMT on 2 July) 77% of the reef is dry, in stretches up to 2.4 km.
+- At +0.16 m (2230 GMT with the lower 1937 sea level, the most favourable case for an arrival after the last
+  message) 0.2% of the reef is dry and no dry stretch reaches 300 m. At +0.29 m and above, nothing is dry.
+
+Clear sky is judged from the island's own vegetation, because the scene classification mistakes bright reef for
+cloud. Pixels that never darken within the sampled tides (beach and rubble above about +0.6 m) are not counted
+as reef.
+
+## 8. Space weather on the day
+
+`spaceweather.py` reads the planetary geomagnetic index (GFZ Potsdam) and the daily sunspot number (SILSO).
+2 July 1937 was magnetically quiet: Kp no higher than 2.33 during the flight, and 65% of the days of 1937 were
+more disturbed. The first storm-level interval (Kp 5) came at 1200 GMT on 9 July. The sunspot number was 152 on
+2 July (1937 mean 191) and rose to 320 by 10 July. No geomagnetic disturbance is available to explain the
+failure of two-way radio, or to discredit the reception reports of 3 to 5 July. Flare-driven fade-outs, which
+last minutes to an hour, are not in these indices.

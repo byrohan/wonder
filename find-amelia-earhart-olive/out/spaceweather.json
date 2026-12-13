@@ -1,0 +1,191 @@
+{
+ "days": [
+  {
+   "date": "1937-07-01",
+   "kp_3h": [
+    3.0,
+    2.0,
+    2.33,
+    1.67,
+    3.33,
+    1.33,
+    2.67,
+    2.0
+   ],
+   "kp_max": 3.33,
+   "ap_mean": 9.9,
+   "share_of_1937_days_quieter": 0.567,
+   "sunspot_number": 115
+  },
+  {
+   "date": "1937-07-02",
+   "kp_3h": [
+    1.67,
+    2.0,
+    1.33,
+    0.67,
+    0.67,
+    2.0,
+    2.33,
+    2.0
+   ],
+   "kp_max": 2.33,
+   "ap_mean": 5.9,
+   "share_of_1937_days_quieter": 0.348,
+   "sunspot_number": 152
+  },
+  {
+   "date": "1937-07-03",
+   "kp_3h": [
+    1.33,
+    1.67,
+    2.67,
+    1.33,
+    0.67,
+    0.0,
+    0.0,
+    1.33
+   ],
+   "kp_max": 2.67,
+   "ap_mean": 4.5,
+   "share_of_1937_days_quieter": 0.222,
+   "sunspot_number": 123
+  },
+  {
+   "date": "1937-07-04",
+   "kp_3h": [
+    1.67,
+    1.0,
+    0.33,
+    0.67,
+    1.67,
+    0.67,
+    1.0,
+    1.33
+   ],
+   "kp_max": 1.67,
+   "ap_mean": 4.1,
+   "share_of_1937_days_quieter": 0.175,
+   "sunspot_number": 108
+  },
+  {
+   "date": "1937-07-05",
+   "kp_3h": [
+    2.67,
+    2.67,
+    1.67,
+    2.33,
+    2.67,
+    2.67,
+    2.33,
+    2.33
+   ],
+   "kp_max": 2.67,
+   "ap_mean": 10.1,
+   "share_of_1937_days_quieter": 0.578,
+   "sunspot_number": 152
+  },
+  {
+   "date": "1937-07-06",
+   "kp_3h": [
+    3.67,
+    0.33,
+    1.0,
+    3.33,
+    3.67,
+    3.67,
+    3.0,
+    3.33
+   ],
+   "kp_max": 3.67,
+   "ap_mean": 15.4,
+   "share_of_1937_days_quieter": 0.762,
+   "sunspot_number": 180
+  },
+  {
+   "date": "1937-07-07",
+   "kp_3h": [
+    3.67,
+    3.33,
+    4.0,
+    2.33,
+    2.0,
+    2.0,
+    2.33,
+    2.0
+   ],
+   "kp_max": 4.0,
+   "ap_mean": 13.2,
+   "share_of_1937_days_quieter": 0.718,
+   "sunspot_number": 238
+  },
+  {
+   "date": "1937-07-08",
+   "kp_3h": [
+    0.67,
+    0.67,
+    0.67,
+    1.33,
+    1.33,
+    1.33,
+    1.67,
+    1.33
+   ],
+   "kp_max": 1.67,
+   "ap_mean": 4.4,
+   "share_of_1937_days_quieter": 0.197,
+   "sunspot_number": 308
+  },
+  {
+   "date": "1937-07-09",
+   "kp_3h": [
+    1.0,
+    2.0,
+    1.33,
+    2.33,
+    5.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "kp_max": 5.0,
+   "ap_mean": 15.2,
+   "share_of_1937_days_quieter": 0.756,
+   "sunspot_number": 302
+  },
+  {
+   "date": "1937-07-10",
+   "kp_3h": [
+    5.0,
+    4.0,
+    2.67,
+    1.33,
+    0.67,
+    0.33,
+    0.0,
+    0.67
+   ],
+   "kp_max": 5.0,
+   "ap_mean": 12.5,
+   "share_of_1937_days_quieter": 0.693,
+   "sunspot_number": 320
+  }
+ ],
+ "flight_2_july_0000_to_2100_gmt": {
+  "kp_max": 2.33,
+  "kp_values": [
+   1.67,
+   2.0,
+   1.33,
+   0.67,
+   0.67,
+   2.0,
+   2.33,
+   2.0
+  ]
+ },
+ "first_interval_with_kp_5_or_more_after_2_july": "1937-07-09 12:00:00",
+ "median_daily_ap_1937": 8.2,
+ "sunspot_number_1937_mean": 190.6,
+ "share_of_1937_days_with_fewer_sunspots_than_2_july": 0.326
+}

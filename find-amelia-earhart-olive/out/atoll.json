@@ -1,0 +1,109 @@
+{
+ "passes": 304,
+ "reef_pixels_within_300m_of_open_sea": 35445,
+ "fitted": 9744,
+ "z_percentiles_m": {
+  "5": -0.7,
+  "25": -0.42,
+  "50": -0.28,
+  "75": -0.16,
+  "90": 0.0,
+  "95": 0.02,
+  "99": 0.1
+ },
+ "levels": {
+  "low water 1750 GMT 2 July (-0.44 m)": {
+   "sea_level_m": -0.44,
+   "share_of_fitted_reef_dry": 0.772,
+   "dry_stretches_300m_or_longer": 9,
+   "dry_stretches_500m_or_longer": 7,
+   "longest": [
+    {
+     "length_m": 2378,
+     "mean_width_m": 51,
+     "pixels": 1202,
+     "lat": -4.6787,
+     "lon": -174.502
+    },
+    {
+     "length_m": 2160,
+     "mean_width_m": 66,
+     "pixels": 1425,
+     "lat": -4.6941,
+     "lon": -174.5004
+    },
+    {
+     "length_m": 1739,
+     "mean_width_m": 77,
+     "pixels": 1330,
+     "lat": -4.6813,
+     "lon": -174.5338
+    },
+    {
+     "length_m": 1521,
+     "mean_width_m": 82,
+     "pixels": 1244,
+     "lat": -4.6591,
+     "lon": -174.5441
+    }
+   ]
+  },
+  "mean sea level": {
+   "sea_level_m": 0.0,
+   "share_of_fitted_reef_dry": 0.11,
+   "dry_stretches_300m_or_longer": 4,
+   "dry_stretches_500m_or_longer": 2,
+   "longest": [
+    {
+     "length_m": 769,
+     "mean_width_m": 40,
+     "pixels": 305,
+     "lat": -4.6595,
+     "lon": -174.5441
+    },
+    {
+     "length_m": 552,
+     "mean_width_m": 51,
+     "pixels": 280,
+     "lat": -4.6704,
+     "lon": -174.5131
+    },
+    {
+     "length_m": 471,
+     "mean_width_m": 20,
+     "pixels": 92,
+     "lat": -4.6684,
+     "lon": -174.5175
+    },
+    {
+     "length_m": 383,
+     "mean_width_m": 14,
+     "pixels": 52,
+     "lat": -4.6658,
+     "lon": -174.545
+    }
+   ]
+  },
+  "2230 GMT, with 1937 sea-level trend (+0.16 m)": {
+   "sea_level_m": 0.16,
+   "share_of_fitted_reef_dry": 0.002,
+   "dry_stretches_300m_or_longer": 0,
+   "dry_stretches_500m_or_longer": 0,
+   "longest": []
+  },
+  "2230 GMT, no sea-level change (+0.29 m)": {
+   "sea_level_m": 0.29,
+   "share_of_fitted_reef_dry": 0.0,
+   "dry_stretches_300m_or_longer": 0,
+   "dry_stretches_500m_or_longer": 0,
+   "longest": []
+  },
+  "high water 0000 GMT (+0.41 m)": {
+   "sea_level_m": 0.41,
+   "share_of_fitted_reef_dry": 0.0,
+   "dry_stretches_300m_or_longer": 0,
+   "dry_stretches_500m_or_longer": 0,
+   "longest": []
+  }
+ }
+}
