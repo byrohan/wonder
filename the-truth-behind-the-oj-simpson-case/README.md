@@ -271,3 +271,24 @@ A plausible alternative matters. Someone can be bleeding before a trip and first
 * [Baden's account](https://walraven.org/simpson/dec17-96.html) at 584 and 624–644 also has the car before the house, but he qualified what he knew about the injury. His source was Simpson. [Closing argument](https://walraven.org/simpson/jan21-97.html) at 2154–2161 and 2584–2599 discusses the finger and the phone. The contribution here is the explicit event matching and the test of which assumptions create the conflict. I cannot establish that nobody noticed it earlier.
 
 The output includes video links with five seconds of lead-in. These are navigation aids from The Simpson Matter's synchronization metadata. YouTube titles were checked with oEmbed. Timing labels are approximate, and I used the written deposition exchanges to code the rules. The two transcript sites need not be independent.
+
+## The intervening Chicago call
+
+Run `python3 bridge.py`. This tests a proposed foundation for a travel agent's account about a sound during a call. It cannot identify a caller, locate a sound or establish what broke.
+
+* [The July 13 discussion](https://walraven.org/simpson/jul13.html) at 162–188 and 374–390 involved a proposed conference call through Hertz. The first description says June 12. [On August 23](https://walraven.org/simpson/aug23.html) at 3793–3800 counsel gives June 13. At 3824–3856, after further inquiries, the defense proposed that American Airlines connected the call. The hotel bill reportedly puts the airline call at **08:27** and activity in the airline ticket record at **08:24**. At 3932–3944 the court considered unsynchronized clocks plausible and distinguished caller identity from the contents of the call. This was discussion of what a witness might say.
+* [Merrill on July 13](https://walraven.org/simpson/jul13.html), lines 3632–3653 and 3697–3719, identified three calls from the room on exhibit 490. [His records as read in the civil case](https://walraven.org/simpson/dec05-96.html) at 1360–1392 place them at **08:25, 08:32, 08:34** Chicago time. His first conversation was about fifteen seconds. The three durations in the model are approximations. The 08:48 callback came after checkout (1442–1456).
+* [Simpson on November 25](https://walraven.org/simpson/nov25-96.html) at 4604–4628 describes being on and off the phone and does not clearly recall the conference. [His deposition](https://walraven.org/simpson/oj_depo5.html) at 2503–2514 similarly allows several holds. Earlier, [both sides stipulated](https://walraven.org/simpson/feb16.html) at 517–528 to a five-minute police call at 06:05 Los Angeles time (08:05 Chicago). The later [08:30 suggestion](https://walraven.org/simpson/jan13-97.html) at 786–790 was embedded in a lawyer's question. It is too late even for the first Merrill call. Do not attribute that time to Simpson as a freestanding assertion.
+
+### What each billing convention requires
+
+Assume the airline entry was written **during** the hotel call, whole seconds in the indicated minutes, a single line without call waiting or overlap, and the Merrill clock as reference. Allow zero time for setup or transfer. Intervals can touch. Enumerate all possible slots among the three Merrill calls. Results are the smallest absolute clock corrections in seconds that can make the proposed link feasible.
+
+| Interpretation | Only hotel adjustable | Only airline adjustable | Both adjustable, maximum per clock |
+|---|---:|---:|---:|
+| Hotel records start | 121 | 121 | 61 |
+| Hotel records end | 61 | 16 | 16 |
+
+If 08:27 marks a start, even 08:24:59 precedes 08:27:00 by 121 seconds. Giving both systems a 60-second error allowance still fails by one second under these assumptions. If it marks an end, aligned clocks would require an uninterrupted call spanning the separate 08:25 contact. Removing just that contact makes the end interpretation feasible without any clock change. The 16-second result uses the approximate 15-second conversation, with the activity moved from 08:24:59 to 08:25:15. Even a one-second contact needs a two-second adjustment.
+
+The original paired hotel and airline records, field meanings and clock calibration are missing from this analysis. A separate booking action, another line, hold and transfer, or modest clock differences could explain the entries. This isolates a check on the particular one-call interpretation. It does not rule out a Chicago injury.
