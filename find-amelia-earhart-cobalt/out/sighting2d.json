@@ -28,7 +28,7 @@
     89.52,
     119.57
    ],
-   "share_on_line_by_1918": 0.0229
+   "share_on_line_by_1918": 0.0344
   },
   {
    "ship": "steamer",
@@ -56,7 +56,7 @@
     130.93,
     165.04
    ],
-   "share_on_line_by_1918": 0.2915
+   "share_on_line_by_1918": 0.3484
   },
   {
    "ship": "ontario",
@@ -84,7 +84,7 @@
     83.8,
     122.45
    ],
-   "share_on_line_by_1918": 0.0271
+   "share_on_line_by_1918": 0.0392
   },
   {
    "ship": "steamer",
@@ -102,7 +102,7 @@
     6.7
    ],
    "reaches_line_gmt_h": [
-    18.58,
+    18.59,
     19.5,
     20.7
    ],
@@ -112,7 +112,7 @@
     123.58,
     161.0
    ],
-   "share_on_line_by_1918": 0.3324
+   "share_on_line_by_1918": 0.387
   },
   {
    "ship": "ontario",
@@ -140,7 +140,7 @@
     62.25,
     121.23
    ],
-   "share_on_line_by_1918": 0.0246
+   "share_on_line_by_1918": 0.0376
   },
   {
    "ship": "steamer",
@@ -168,36 +168,36 @@
     92.6,
     131.16
    ],
-   "share_on_line_by_1918": 0.4392
+   "share_on_line_by_1918": 0.5029
   }
  ],
- "prior_share_on_line_by_1918": 0.3652,
+ "prior_share_on_line_by_1918": 0.4024,
  "odds_ontario_to_steamer_at_6nm": 32.0,
  "odds_ontario_to_steamer_at_12nm": 24.7,
  "odds_ontario_to_steamer_at_35nm": 4.0,
  "on_time_flights": {
-  "share": 0.3652,
+  "share": 0.4024,
   "pass_ontario_gmt_h": [
-   8.7,
+   8.8,
    9.3,
    10.1
   ],
   "pass_ontario_nm": [
    3.38,
    15.23,
-   36.05
+   36.13
   ],
   "pass_steamer_gmt_h": [
    9.8,
-   10.4,
+   10.5,
    11.2
   ],
   "pass_steamer_nm": [
-   26.69,
-   55.32,
-   83.95
+   26.53,
+   55.28,
+   84.02
   ],
-  "share_within_12nm_of_ontario": 0.3866,
-  "share_within_12nm_of_steamer": 0.0064
+  "share_within_12nm_of_ontario": 0.387,
+  "share_within_12nm_of_steamer": 0.0066
  }
 }

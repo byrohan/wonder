@@ -1,0 +1,166 @@
+{
+ "ONTARIO": {
+  "hours": 97,
+  "first": "193706301200",
+  "last": "193707041200",
+  "direction_20cr_minus_logged_deg": {
+   "mean": -8.7,
+   "median": -6.8,
+   "sd": 25.1
+  },
+  "logged_kt_mean": 16.4,
+  "cr20_kt_mean": 9.7,
+  "mean_vector_logged_from_deg_kt": [
+   105.7,
+   14.6
+  ],
+  "mean_vector_20cr_from_deg_kt": [
+   94.7,
+   9.6
+  ],
+  "northward_component_20cr_minus_logged_kt": -3.2,
+  "flight_hours_2_july_00_to_20_gmt": {
+   "hours": 20,
+   "logged_from_deg_kt": [
+    81.2,
+    15.9
+   ],
+   "cr20_from_deg_kt": [
+    97.6,
+    9.7
+   ],
+   "northward_component_20cr_minus_logged_kt": 3.7
+  }
+ },
+ "ITASCA": {
+  "hours": 71,
+  "first": "193707011230",
+  "last": "193707041130",
+  "direction_20cr_minus_logged_deg": {
+   "mean": -3.5,
+   "median": -6.3,
+   "sd": 38.0
+  },
+  "logged_kt_mean": 12.0,
+  "cr20_kt_mean": 11.6,
+  "mean_vector_logged_from_deg_kt": [
+   91.8,
+   9.3
+  ],
+  "mean_vector_20cr_from_deg_kt": [
+   92.7,
+   11.6
+  ],
+  "northward_component_20cr_minus_logged_kt": 0.2,
+  "flight_hours_2_july_00_to_20_gmt": {
+   "hours": 20,
+   "logged_from_deg_kt": [
+    68.4,
+    10.2
+   ],
+   "cr20_from_deg_kt": [
+    86.1,
+    12.2
+   ],
+   "northward_component_20cr_minus_logged_kt": 2.9
+  }
+ },
+ "itasca_sky_2_july_gmt": [
+  {
+   "z": "021230",
+   "wx": "b",
+   "cloud_tenths": 0,
+   "vis_nm": 0,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021330",
+   "wx": "b",
+   "cloud_tenths": 0,
+   "vis_nm": 20,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021430",
+   "wx": "b",
+   "cloud_tenths": 0,
+   "vis_nm": 20,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021530",
+   "wx": "bc",
+   "cloud_tenths": 2,
+   "vis_nm": 20,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021630",
+   "wx": "bc",
+   "cloud_tenths": 2,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021730",
+   "wx": "bc",
+   "cloud_tenths": 4,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "021830",
+   "wx": "bcp",
+   "cloud_tenths": 3,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 7
+  },
+  {
+   "z": "021930",
+   "wx": "bc",
+   "cloud_tenths": 3,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 7
+  },
+  {
+   "z": "022030",
+   "wx": "bc",
+   "cloud_tenths": 2,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "022130",
+   "wx": "bc",
+   "cloud_tenths": 3,
+   "vis_nm": 25,
+   "wind_from": 112.5,
+   "kt": 11
+  },
+  {
+   "z": "022230",
+   "wx": "bcp",
+   "cloud_tenths": 5,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 11
+  },
+  {
+   "z": "022330",
+   "wx": "bc",
+   "cloud_tenths": 5,
+   "vis_nm": 25,
+   "wind_from": 90.0,
+   "kt": 11
+  }
+ ]
+}

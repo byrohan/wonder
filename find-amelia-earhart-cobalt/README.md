@@ -138,6 +138,16 @@ Raw downloads go to `data/` (not committed).
     One more caution (`check_r31.py`): USS Ontario's bridge log has the surface wind E 16-20 kt
     at 0800-1000 GMT backing to ENE 20 kt at 1100-1300, where 20CRv3 has 10 kt from 094-101 at
     10 m. If the real wind was nearer ENE, as forecast, the northward drift largely disappears.
+    `bridge_logs.py` takes this further with every hourly entry of Ontario (97 h) and Itasca
+    (71 h), 30 June - 4 July. Over the whole period the reanalysis is fair: mean wind from 095
+    against Ontario's 106, and from 093 against Itasca's 092. But in the hours of the flight
+    (00-20 GMT 2 July) both ships log a wind from further north than the reanalysis: Ontario
+    081 at 16 kt against 098 at 10, Itasca 068 at 10 against 086 at 12. The reanalysis has 3.7
+    and 2.9 kt too much northward component there, the same sign and size as at the Nauru
+    balloon (2.9 kt). So for that day the "3 kt less northward" row above is the better
+    estimate: a median 30 nm NNW with one fix, not 48. Itasca's log also gives the sky at
+    Howland: cloudless until 1430 GMT, then 2-4 tenths of cumulus through the morning, visibility
+    20-25 nm, wind east 7-11 kt.
 
 11. **Could she see a ship at night, and which one** (`visibility.py`, `sighting2d.py`). At 1030 GMT
     it was about 2130 local at both ships: Sun 48 deg and Moon 44-46 deg below the horizon. The
@@ -149,7 +159,7 @@ Raw downloads go to `data/` (not committed).
     airspeed (133 +/- 7 kt), 380,000 draws: a pass within 12 nm between 1015 and 1115 GMT happens
     for Ontario in 11.6 % of draws and for the steamer in 0.47 % (25 to 1; 32 to 1 at 6 nm; 4 to 1
     at 35 nm). The Ontario draws reach the 157/337 line at a median **2030 GMT** (5-95 %:
-    1924-2154), only 3 % of them by 1918. The few steamer draws reach it at 1930 (1835-2042).
+    1924-2154), only 4 % of them by 1918. The few steamer draws reach it at 1930 (1835-2042).
     Flights that are on the line by 1918 pass Ontario at a median 15 nm at about 0920 GMT and the
     steamer at a median 55 nm. No steady-airspeed flight satisfies the reported position, a
     1030 sighting of either ship, and "we must be on you" at 1912 together.
@@ -157,10 +167,10 @@ Raw downloads go to `data/` (not committed).
 
 12. **Does the ship decide where she ended up?** (`endgame.py`, same draws plus the fuel model.)
     Hardly. Given she was still airborne at 2013 GMT and only then turned SSE down the line, the
-    share of draws with fuel to reach Gardner is 0.45 with no sighting condition, 0.28 for flights
+    share of draws with fuel to reach Gardner is 0.45 with no sighting condition, 0.29 for flights
     on the line by 1918, 0.45 for the Ontario reading and 0.41-0.42 for the steamer reading. Tanks
     dry at a median 2224 GMT for on-time flights and 2400 GMT for the slower Ontario flights. If
-    she ran SSE, the fuel ends a median 210-320 nm from Howland, in open water short of Gardner
+    she ran SSE, the fuel ends a median 220-320 nm from Howland, in open water short of Gardner
     (352 nm). Ontario's hourly positions (Jacobson database, `ONTARIO.PDF` on tighar.org) show her
     holding station within 5 nm of 2 59 S 165 22 E from 0100 to 1515 GMT, then leaving ESE.
 

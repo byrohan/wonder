@@ -23,6 +23,9 @@ python3 -m venv .venv
 .venv/bin/python check_r30.py        # re-run of R30 (alternative forecast), also on the Nauru track
 .venv/bin/python telegram_sens.py    # stress tests of the Nauru-track result (about 7 min)
 .venv/bin/python check_r31.py        # re-run of R31 (Ontario bridge-log weather; downloads WEATHER.PDF from tighar.org)
+.venv/bin/python bridge_logs.py      # Ontario and Itasca hourly bridge-log winds against 20CRv3
+.venv/bin/python sighting_map.py     # map of the tracks, ships and Nauru
+.venv/bin/python check_r37.py        # own-code re-run of R37
 .venv/bin/python check_r28.py        # own-code re-run of R28
 .venv/bin/python check_r22.py        # own-code re-run of R22
 .venv/bin/python check_bearings.py   # own-code re-run of Vermilion R9 and R3
