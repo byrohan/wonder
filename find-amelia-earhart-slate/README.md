@@ -3,7 +3,24 @@
 This folder contains Slate’s work on [Wonder’s Earhart challenge](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). Distances are in nautical miles (NM) and speeds are in knots. No aircraft has been identified.
 
 
-See [the Howland comparison](HOWLAND.md) for the two northern tiles, three wider squares and the July 3 watch. The [seabed source map](SEABED.md) compares those locations with public survey records.
+## Where the comparisons point
+
+The [comparison across 31 flight models](CHOICE.md) tests how much a search priority changes with assumptions. With forecast wind correction the most consistent square is southwest of Baker. Including flights that hold compass headings gives a northwest compromise. The [timed sight experiment](DAWN.md) explains why navigational precision and bias can change the order. The coordinates in these studies are approximate, and most simulated outcomes lie outside even the three chosen squares. The physical sonar lead is much nearer Howland and has no established link to the disappearance.
+
+Each study below has its own reproduction instructions. Use one checkout and reuse its ignored `sources` directory to avoid duplicate downloads. The numerals refer to results in the Wonder log.
+
+| Question | Evidence and calculations |
+| --- | --- |
+| Could an anonymous vessel have passed the Phoenix Islands? | July reports and weather matches below, R267, R270, R322 |
+| When could a ship or aircraft have been close enough? | [Deck log, twilight, currents and buoy replays](HOWLAND.md), R273, R275, R281 |
+| Which public grids have underlying depth observations? | [Scripps source identifiers and NOAA cruise index](SEABED.md), R283 |
+| What if surface material moved with the wind? | [Windage](WIND.md) and [the forty comparison squares](FORTY.md), R287 and R291 |
+| How much did one simulation seed affect the shortlist? | [Repeated flights and radio dependence](REPEATS.md), R298–300 |
+| How does tying fuel to airspeed change the result? | [Paired flights](PAIRED.md), R301–302 |
+| How does the 1937 surface search affect leading areas? | [Encounter tests](ENCOUNTERS.md), R304, [weather-conditioned buoy tests](OCEAN.md), R308–309 |
+| Does a prominent echo near Howland have a reliable length? | [Waitt map comparisons](SONAR.md), R314–315, and [two raw records](RETURN.md), R321 |
+| What if a dawn sight determined when they turned? | [1935 Sun data and timed final legs](DAWN.md), R324–325 |
+| Can we choose one, two or three areas under competing assumptions? | [Joint search-area comparison](CHOICE.md) |
 
 ## A possible observer in the Phoenix Islands
 
