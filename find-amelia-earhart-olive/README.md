@@ -3045,6 +3045,21 @@ season, a median of 6 times. In the band 25 to 70 nm west of Howland the chance 
 ship working there for 30 days is missed with a chance of 12% and for 45 days 4%. None was seen there in
 2023.
 
+**A check by night** (`nightlights.py`, `out/nightlights.json`, `.csv`, `.png`). A ship working round the
+clock carries deck lights, and three satellites photograph the sea at about 01:30 local time every night
+(the VIIRS day-night band; NASA serves the pictures without a login). A 33 m vessel is at the limit of
+those pictures, so no blind search is possible: on a moonlit or cloudy night there are thousands of false
+points. The test is made only at the four daytime positions: is there a point of light within 2.3 km in at
+least two satellites, brighter than at about 600 other places within 50 nm that night? At the first
+November position the answer is yes on the night of 14 November 2023 (nine hours before the daytime
+sighting; p = 0.0078) and on 16 November (in two of three satellites strongly; p = 0.0031), and no on the other
+four nights to 19 November; the six nights together give p = 0.0139. At the position of 29 October 2024 there
+is a light on 1 November 2024 (p = 0.005). Over all 157 nights tested at the four places, 2 pass p = 0.005
+where 0.8 are expected by chance, which alone would prove nothing: the support is that the nights that
+pass are the nights of the daytime sightings. With wider windows (3.7 and 5 km) the same nights lead but
+the values shift (in the .json). This is weak to moderate support that the November vessel was lit and
+working at night, and it cannot follow the ship elsewhere.
+
 **Reading.**
 
 - A vessel of the reported size worked for at least five days in mid-November 2023 about 28 nm
@@ -3096,6 +3111,8 @@ and `winds.py` first; then run the eight by hand.
 - ICOADS Release 3.1 marine reports (NOAA NCEI).
 - Sentinel-2 L2A cloud-optimised images, AWS Open Data, through the Earth Search catalog (Element 84).
   Contains modified Copernicus Sentinel data, 2019 to 2026.
+- VIIRS day-night band imagery (Suomi NPP, NOAA-20, NOAA-21) from NASA's Global Imagery Browse Services (GIBS),
+  part of NASA's Earth Science Data and Information System (ESDIS).
 - Landsat 8 and 9 Collection 2 Level-2 (USGS), through the Microsoft Planetary Computer catalog (one pass, section 73).
 - Press reports on the 2023 and 2024 sonar expeditions: the vessel and season,
   https://www.aol.com/news/explorers-found-amelia-earharts-watery-100027871.html ; the search area "roughly a

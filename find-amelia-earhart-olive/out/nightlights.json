@@ -1,0 +1,94 @@
+{
+ "places": [
+  {
+   "place": "0.6050N 176.2082W",
+   "seen_by_day": "2023-11-14",
+   "nights_tested": 41,
+   "nights_with_a_light": [
+    {
+     "night": "2023-11-14",
+     "brightness": "3.4 1.8 3.8",
+     "satellites": "SNPP+NOAA20+NOAA21",
+     "p": 0.0078,
+     "p_within_3_7_km": 0.0016,
+     "p_within_5_km": 0.0078
+    },
+    {
+     "night": "2023-11-16",
+     "brightness": "1.6 6.2 6.3",
+     "satellites": "SNPP+NOAA20+NOAA21",
+     "p": 0.0031,
+     "p_within_3_7_km": 0.0186,
+     "p_within_5_km": 0.0481
+    }
+   ],
+   "expected_by_chance": 0.21
+  },
+  {
+   "place": "0.5352N 176.1867W",
+   "seen_by_day": "2023-11-19",
+   "nights_tested": 41,
+   "nights_with_a_light": [
+    {
+     "night": "2023-11-15",
+     "brightness": "1.9 2.4 2.2",
+     "satellites": "SNPP+NOAA20+NOAA21",
+     "p": 0.366,
+     "p_within_3_7_km": 0.0093,
+     "p_within_5_km": 0.0016
+    }
+   ],
+   "expected_by_chance": 0.21
+  },
+  {
+   "place": "0.9290N 177.4189W",
+   "seen_by_day": "2024-10-24",
+   "nights_tested": 40,
+   "nights_with_a_light": [],
+   "expected_by_chance": 0.2
+  },
+  {
+   "place": "0.2491N 177.0284W",
+   "seen_by_day": "2024-10-29",
+   "nights_tested": 35,
+   "nights_with_a_light": [
+    {
+     "night": "2024-11-01",
+     "brightness": "1.5 5.0 4.8",
+     "satellites": "SNPP+NOAA20+NOAA21",
+     "p": 0.0047,
+     "p_within_3_7_km": 0.0093,
+     "p_within_5_km": 0.0187
+    },
+    {
+     "night": "2024-11-10",
+     "brightness": "5.7 1.4",
+     "satellites": "NOAA20+NOAA21",
+     "p": 0.8006,
+     "p_within_3_7_km": 0.0047,
+     "p_within_5_km": 0.0062
+    }
+   ],
+   "expected_by_chance": 0.18
+  }
+ ],
+ "nights_tested": 157,
+ "six_nights_14_to_19_november_2023_at_the_first_place": {
+  "p_each": [
+   0.0078,
+   0.7453,
+   0.0031,
+   0.6925,
+   0.6102,
+   0.4441
+  ],
+  "fisher_p": 0.0139
+ },
+ "lights_at_p_0.005": {
+  "p": 2,
+  "p_within_3.7_km": 2,
+  "p_within_5_km": 1
+ },
+ "expected_by_chance_each": 0.79,
+ "note": "night images are labelled by Greenwich date; the pass is near 13:30 GMT, 01:30 at Howland, so the night labelled with the day of a Sentinel-2 sighting (22:15 GMT) falls nine hours before it"
+}
