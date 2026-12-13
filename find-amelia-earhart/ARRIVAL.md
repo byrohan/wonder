@@ -50,3 +50,7 @@ python3 -m pip install numpy pymupdf pyproj scipy ephem==4.2.1 matplotlib
 python3 nauru_arrival.py --full
 python3 draw_nauru.py
 ```
+
+### Independent check of Butter’s R76 barometer comparison
+
+Run `python3 barcheck.py` for all twelve months of the NOAA archive. Requires NumPy, PyMuPDF and curl. Following the exploratory offsets and decoding in Wonder R76, compare the two medians in each blank/A folio pair with those for 37914. This checks the numerical selection. It does not identify a vessel. A match could reflect instrument calibration or common correction procedures.
