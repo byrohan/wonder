@@ -1,0 +1,480 @@
+{
+ "runs": 4,
+ "drifts": {
+  "no drift": {
+   "flights_passing_every_test": 0.0712,
+   "chance_the_sonar_of_2002_to_2017_missed_it": 0.689,
+   "what_remains": {
+    "west_of_the_charted_ground": 0.138,
+    "west_of_the_line_by_40_nm_or_more": 0.053,
+    "east_of_the_line": 0.451,
+    "sq_nm_holding_half": 5352
+   },
+   "the_2023_survey_rectangles": {
+    "n": 45637,
+    "share_held": {
+     "least": 0.0,
+     "median": 0.021,
+     "ninety_fifth": 0.134,
+     "most": 0.199
+    },
+    "wholly_40_nm_or_more_west": {
+     "n": 25368,
+     "median": 0.003,
+     "most": 0.174
+    },
+    "the_rectangle_holding_most": {
+     "west_to_east_nm": [
+      -82.0,
+      -26.0
+     ],
+     "south_to_north_nm": [
+      28.0,
+      98.2
+     ]
+    },
+    "chance_it_would_have_found_the_aircraft": {
+     "median": 0.019,
+     "most": 0.179
+    }
+   },
+   "share_within_10_nm_of_each_vessel_seen_from_orbit": {
+    "2023-11-14": 0.0287,
+    "2023-11-19": 0.027,
+    "2024-10-24": 0.0114,
+    "2024-10-29": 0.0083
+   },
+   "share_within_22_nm_of_each_vessel_1500_sq_nm": {
+    "2023-11-14": 0.0977,
+    "2023-11-19": 0.0942,
+    "2024-10-24": 0.0397,
+    "2024-10-29": 0.0489
+   },
+   "the_best_1500_sq_nm_holds": 0.191,
+   "rank_of_the_cell_under_each_vessel": {
+    "2023-11-14": 840,
+    "2023-11-19": 740,
+    "2024-10-24": 3243,
+    "2024-10-29": 6096
+   },
+   "first_blocks": [
+    {
+     "lat": 1.135,
+     "lon": -176.484,
+     "nm_from_howland": 21.2,
+     "bearing": 22,
+     "share_pct": 1.18
+    },
+    {
+     "lat": 0.172,
+     "lon": -176.619,
+     "nm_from_howland": 38.1,
+     "bearing": 180,
+     "share_pct": 1.17
+    },
+    {
+     "lat": 1.86,
+     "lon": -177.335,
+     "nm_from_howland": 76.5,
+     "bearing": 326,
+     "share_pct": 1.16
+    },
+    {
+     "lat": 1.641,
+     "lon": -177.424,
+     "nm_from_howland": 69.6,
+     "bearing": 316,
+     "share_pct": 1.16
+    },
+    {
+     "lat": 0.019,
+     "lon": -176.554,
+     "nm_from_howland": 47.4,
+     "bearing": 175,
+     "share_pct": 1.14
+    }
+   ],
+   "tests_against_no_drift": 1.0
+  },
+  "4 kt to the west-south-west": {
+   "flights_passing_every_test": 0.07288,
+   "chance_the_sonar_of_2002_to_2017_missed_it": 0.679,
+   "what_remains": {
+    "west_of_the_charted_ground": 0.243,
+    "west_of_the_line_by_40_nm_or_more": 0.13,
+    "east_of_the_line": 0.297,
+    "sq_nm_holding_half": 5344
+   },
+   "the_2023_survey_rectangles": {
+    "n": 45637,
+    "share_held": {
+     "least": 0.0,
+     "median": 0.048,
+     "ninety_fifth": 0.172,
+     "most": 0.249
+    },
+    "wholly_40_nm_or_more_west": {
+     "n": 25368,
+     "median": 0.008,
+     "most": 0.242
+    },
+    "the_rectangle_holding_most": {
+     "west_to_east_nm": [
+      -82.0,
+      -26.0
+     ],
+     "south_to_north_nm": [
+      24.0,
+      94.2
+     ]
+    },
+    "chance_it_would_have_found_the_aircraft": {
+     "median": 0.043,
+     "most": 0.224
+    }
+   },
+   "share_within_10_nm_of_each_vessel_seen_from_orbit": {
+    "2023-11-14": 0.0212,
+    "2023-11-19": 0.02,
+    "2024-10-24": 0.023,
+    "2024-10-29": 0.015
+   },
+   "share_within_22_nm_of_each_vessel_1500_sq_nm": {
+    "2023-11-14": 0.0707,
+    "2023-11-19": 0.0693,
+    "2024-10-24": 0.0771,
+    "2024-10-29": 0.0788
+   },
+   "the_best_1500_sq_nm_holds": 0.2,
+   "rank_of_the_cell_under_each_vessel": {
+    "2023-11-14": 1254,
+    "2023-11-19": 1228,
+    "2024-10-24": 1079,
+    "2024-10-29": 5579
+   },
+   "first_blocks": [
+    {
+     "lat": 1.641,
+     "lon": -177.424,
+     "nm_from_howland": 69.6,
+     "bearing": 316,
+     "share_pct": 1.53
+    },
+    {
+     "lat": 1.795,
+     "lon": -177.489,
+     "nm_from_howland": 79.1,
+     "bearing": 319,
+     "share_pct": 1.32
+    },
+    {
+     "lat": 1.269,
+     "lon": -177.447,
+     "nm_from_howland": 57.0,
+     "bearing": 299,
+     "share_pct": 1.29
+    },
+    {
+     "lat": -0.046,
+     "lon": -176.707,
+     "nm_from_howland": 51.5,
+     "bearing": 186,
+     "share_pct": 1.27
+    },
+    {
+     "lat": 1.488,
+     "lon": -177.358,
+     "nm_from_howland": 60.4,
+     "bearing": 313,
+     "share_pct": 1.27
+    }
+   ],
+   "tests_against_no_drift": 1.02
+  },
+  "7 kt to the west-south-west": {
+   "flights_passing_every_test": 0.07332,
+   "chance_the_sonar_of_2002_to_2017_missed_it": 0.697,
+   "what_remains": {
+    "west_of_the_charted_ground": 0.336,
+    "west_of_the_line_by_40_nm_or_more": 0.224,
+    "east_of_the_line": 0.196,
+    "sq_nm_holding_half": 4960
+   },
+   "the_2023_survey_rectangles": {
+    "n": 45637,
+    "share_held": {
+     "least": 0.0,
+     "median": 0.078,
+     "ninety_fifth": 0.211,
+     "most": 0.3
+    },
+    "wholly_40_nm_or_more_west": {
+     "n": 25368,
+     "median": 0.017,
+     "most": 0.296
+    },
+    "the_rectangle_holding_most": {
+     "west_to_east_nm": [
+      -82.0,
+      -38.0
+     ],
+     "south_to_north_nm": [
+      -2.0,
+      87.3
+     ]
+    },
+    "chance_it_would_have_found_the_aircraft": {
+     "median": 0.07,
+     "most": 0.27
+    }
+   },
+   "share_within_10_nm_of_each_vessel_seen_from_orbit": {
+    "2023-11-14": 0.0139,
+    "2023-11-19": 0.0132,
+    "2024-10-24": 0.0333,
+    "2024-10-29": 0.0214
+   },
+   "share_within_22_nm_of_each_vessel_1500_sq_nm": {
+    "2023-11-14": 0.049,
+    "2023-11-19": 0.0485,
+    "2024-10-24": 0.1107,
+    "2024-10-29": 0.1014
+   },
+   "the_best_1500_sq_nm_holds": 0.223,
+   "rank_of_the_cell_under_each_vessel": {
+    "2023-11-14": 1055,
+    "2023-11-19": 1595,
+    "2024-10-24": 418,
+    "2024-10-29": 4649
+   },
+   "first_blocks": [
+    {
+     "lat": 1.641,
+     "lon": -177.424,
+     "nm_from_howland": 69.6,
+     "bearing": 316,
+     "share_pct": 1.72
+    },
+    {
+     "lat": 1.269,
+     "lon": -177.447,
+     "nm_from_howland": 57.0,
+     "bearing": 299,
+     "share_pct": 1.57
+    },
+    {
+     "lat": 1.488,
+     "lon": -177.358,
+     "nm_from_howland": 60.4,
+     "bearing": 313,
+     "share_pct": 1.47
+    },
+    {
+     "lat": 1.795,
+     "lon": -177.489,
+     "nm_from_howland": 79.1,
+     "bearing": 319,
+     "share_pct": 1.44
+    },
+    {
+     "lat": 1.423,
+     "lon": -177.512,
+     "nm_from_howland": 65.2,
+     "bearing": 305,
+     "share_pct": 1.43
+    }
+   ],
+   "tests_against_no_drift": 1.03
+  },
+  "10 kt to the west-south-west": {
+   "flights_passing_every_test": 0.07373,
+   "chance_the_sonar_of_2002_to_2017_missed_it": 0.73,
+   "what_remains": {
+    "west_of_the_charted_ground": 0.424,
+    "west_of_the_line_by_40_nm_or_more": 0.344,
+    "east_of_the_line": 0.12,
+    "sq_nm_holding_half": 4392
+   },
+   "the_2023_survey_rectangles": {
+    "n": 45637,
+    "share_held": {
+     "least": 0.001,
+     "median": 0.112,
+     "ninety_fifth": 0.249,
+     "most": 0.344
+    },
+    "wholly_40_nm_or_more_west": {
+     "n": 25368,
+     "median": 0.031,
+     "most": 0.341
+    },
+    "the_rectangle_holding_most": {
+     "west_to_east_nm": [
+      -82.0,
+      -38.0
+     ],
+     "south_to_north_nm": [
+      -10.0,
+      79.3
+     ]
+    },
+    "chance_it_would_have_found_the_aircraft": {
+     "median": 0.101,
+     "most": 0.31
+    }
+   },
+   "share_within_10_nm_of_each_vessel_seen_from_orbit": {
+    "2023-11-14": 0.0082,
+    "2023-11-19": 0.0086,
+    "2024-10-24": 0.0428,
+    "2024-10-29": 0.0255
+   },
+   "share_within_22_nm_of_each_vessel_1500_sq_nm": {
+    "2023-11-14": 0.031,
+    "2023-11-19": 0.0315,
+    "2024-10-24": 0.1426,
+    "2024-10-29": 0.1177
+   },
+   "the_best_1500_sq_nm_holds": 0.241,
+   "rank_of_the_cell_under_each_vessel": {
+    "2023-11-14": 2228,
+    "2023-11-19": 1596,
+    "2024-10-24": 142,
+    "2024-10-29": 3564
+   },
+   "first_blocks": [
+    {
+     "lat": 1.269,
+     "lon": -177.447,
+     "nm_from_howland": 57.0,
+     "bearing": 299,
+     "share_pct": 1.76
+    },
+    {
+     "lat": 1.423,
+     "lon": -177.512,
+     "nm_from_howland": 65.2,
+     "bearing": 305,
+     "share_pct": 1.67
+    },
+    {
+     "lat": 1.641,
+     "lon": -177.424,
+     "nm_from_howland": 69.6,
+     "bearing": 316,
+     "share_pct": 1.67
+    },
+    {
+     "lat": 0.809,
+     "lon": -177.251,
+     "nm_from_howland": 38.1,
+     "bearing": 270,
+     "share_pct": 1.66
+    },
+    {
+     "lat": 1.576,
+     "lon": -177.577,
+     "nm_from_howland": 73.8,
+     "bearing": 309,
+     "share_pct": 1.47
+    }
+   ],
+   "tests_against_no_drift": 1.04
+  },
+  "14 kt to the west-south-west": {
+   "flights_passing_every_test": 0.07451,
+   "chance_the_sonar_of_2002_to_2017_missed_it": 0.788,
+   "what_remains": {
+    "west_of_the_charted_ground": 0.519,
+    "west_of_the_line_by_40_nm_or_more": 0.506,
+    "east_of_the_line": 0.058,
+    "sq_nm_holding_half": 3976
+   },
+   "the_2023_survey_rectangles": {
+    "n": 45637,
+    "share_held": {
+     "least": 0.002,
+     "median": 0.158,
+     "ninety_fifth": 0.284,
+     "most": 0.385
+    },
+    "wholly_40_nm_or_more_west": {
+     "n": 25368,
+     "median": 0.058,
+     "most": 0.381
+    },
+    "the_rectangle_holding_most": {
+     "west_to_east_nm": [
+      -82.0,
+      -38.0
+     ],
+     "south_to_north_nm": [
+      -20.0,
+      69.3
+     ]
+    },
+    "chance_it_would_have_found_the_aircraft": {
+     "median": 0.142,
+     "most": 0.346
+    }
+   },
+   "share_within_10_nm_of_each_vessel_seen_from_orbit": {
+    "2023-11-14": 0.004,
+    "2023-11-19": 0.004,
+    "2024-10-24": 0.0511,
+    "2024-10-29": 0.0276
+   },
+   "share_within_22_nm_of_each_vessel_1500_sq_nm": {
+    "2023-11-14": 0.0158,
+    "2023-11-19": 0.0161,
+    "2024-10-24": 0.1694,
+    "2024-10-29": 0.1264
+   },
+   "the_best_1500_sq_nm_holds": 0.252,
+   "rank_of_the_cell_under_each_vessel": {
+    "2023-11-14": 5936,
+    "2023-11-19": 3389,
+    "2024-10-24": 9,
+    "2024-10-29": 4222
+   },
+   "first_blocks": [
+    {
+     "lat": 1.269,
+     "lon": -177.447,
+     "nm_from_howland": 57.0,
+     "bearing": 299,
+     "share_pct": 1.75
+    },
+    {
+     "lat": 0.744,
+     "lon": -177.405,
+     "nm_from_howland": 47.4,
+     "bearing": 265,
+     "share_pct": 1.7
+    },
+    {
+     "lat": 0.897,
+     "lon": -177.47,
+     "nm_from_howland": 51.5,
+     "bearing": 276,
+     "share_pct": 1.67
+    },
+    {
+     "lat": 1.423,
+     "lon": -177.512,
+     "nm_from_howland": 65.2,
+     "bearing": 305,
+     "share_pct": 1.62
+    },
+    {
+     "lat": 0.809,
+     "lon": -177.251,
+     "nm_from_howland": 38.1,
+     "bearing": 270,
+     "share_pct": 1.58
+    }
+   ],
+   "tests_against_no_drift": 1.05
+  }
+ }
+}

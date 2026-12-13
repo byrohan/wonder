@@ -1,0 +1,185 @@
+{
+ "runs": 8,
+ "ways": {
+  "as the map stands (turning back and forth, either way first)": {
+   "flights_passing_every_test": 0.07098,
+   "spread_over_runs": 0.0004,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.69,
+   "all_together": 0.04854,
+   "tests_against_the_map_as_it_stands": 1.0,
+   "all_together_against_the_map_as_it_stands": 1.0
+  },
+  "one way north, no turning back": {
+   "flights_passing_every_test": 0.00105,
+   "spread_over_runs": 5e-05,
+   "ending_inside_the_grid": 0.839,
+   "chance_of_coming_down_unnoticed": 1.0,
+   "chance_the_sonar_missed_it": 0.987,
+   "all_together": 0.00104,
+   "tests_against_the_map_as_it_stands": 0.01,
+   "all_together_against_the_map_as_it_stands": 0.02
+  },
+  "one way south, no turning back": {
+   "flights_passing_every_test": 0.01871,
+   "spread_over_runs": 0.00023,
+   "ending_inside_the_grid": 0.944,
+   "chance_of_coming_down_unnoticed": 1.0,
+   "chance_the_sonar_missed_it": 1.0,
+   "all_together": 0.01871,
+   "tests_against_the_map_as_it_stands": 0.26,
+   "all_together_against_the_map_as_it_stands": 0.39
+  },
+  "first leg north (80%)": {
+   "flights_passing_every_test": 0.06393,
+   "spread_over_runs": 0.00039,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.671,
+   "all_together": 0.04251,
+   "tests_against_the_map_as_it_stands": 0.9,
+   "all_together_against_the_map_as_it_stands": 0.88
+  },
+  "first leg south (80%)": {
+   "flights_passing_every_test": 0.07806,
+   "spread_over_runs": 0.0004,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.705,
+   "all_together": 0.05453,
+   "tests_against_the_map_as_it_stands": 1.1,
+   "all_together_against_the_map_as_it_stands": 1.12
+  },
+  "short legs (8-20 min)": {
+   "flights_passing_every_test": 0.09996,
+   "spread_over_runs": 0.00031,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.99,
+   "chance_the_sonar_missed_it": 0.631,
+   "all_together": 0.06244,
+   "tests_against_the_map_as_it_stands": 1.41,
+   "all_together_against_the_map_as_it_stands": 1.29
+  },
+  "long legs (45-90 min)": {
+   "flights_passing_every_test": 0.03571,
+   "spread_over_runs": 0.00032,
+   "ending_inside_the_grid": 0.999,
+   "chance_of_coming_down_unnoticed": 0.993,
+   "chance_the_sonar_missed_it": 0.762,
+   "all_together": 0.02702,
+   "tests_against_the_map_as_it_stands": 0.5,
+   "all_together_against_the_map_as_it_stands": 0.56
+  },
+  "drift east 4 kt": {
+   "flights_passing_every_test": 0.06748,
+   "spread_over_runs": 0.00037,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.99,
+   "chance_the_sonar_missed_it": 0.729,
+   "all_together": 0.0487,
+   "tests_against_the_map_as_it_stands": 0.95,
+   "all_together_against_the_map_as_it_stands": 1.0
+  },
+  "drift west-south-west 14 kt (157/337 flown as a heading)": {
+   "flights_passing_every_test": 0.07432,
+   "spread_over_runs": 0.00048,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.997,
+   "chance_the_sonar_missed_it": 0.788,
+   "all_together": 0.05839,
+   "tests_against_the_map_as_it_stands": 1.05,
+   "all_together_against_the_map_as_it_stands": 1.2
+  },
+  "line fell 20 nm short of Howland": {
+   "flights_passing_every_test": 0.09917,
+   "spread_over_runs": 0.00055,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.995,
+   "chance_the_sonar_missed_it": 0.682,
+   "all_together": 0.06729,
+   "tests_against_the_map_as_it_stands": 1.4,
+   "all_together_against_the_map_as_it_stands": 1.39
+  },
+  "line overshot Howland by 20 nm": {
+   "flights_passing_every_test": 0.05681,
+   "spread_over_runs": 0.00017,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.994,
+   "chance_the_sonar_missed_it": 0.86,
+   "all_together": 0.04856,
+   "tests_against_the_map_as_it_stands": 0.8,
+   "all_together_against_the_map_as_it_stands": 1.0
+  },
+  "spread across the line 10 nm": {
+   "flights_passing_every_test": 0.05646,
+   "spread_over_runs": 0.00032,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.984,
+   "chance_the_sonar_missed_it": 0.638,
+   "all_together": 0.03544,
+   "tests_against_the_map_as_it_stands": 0.8,
+   "all_together_against_the_map_as_it_stands": 0.73
+  },
+  "spread across the line 25 nm": {
+   "flights_passing_every_test": 0.07464,
+   "spread_over_runs": 0.00045,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.994,
+   "chance_the_sonar_missed_it": 0.729,
+   "all_together": 0.05408,
+   "tests_against_the_map_as_it_stands": 1.05,
+   "all_together_against_the_map_as_it_stands": 1.11
+  },
+  "navigation: no fix after Nukumanu": {
+   "flights_passing_every_test": 0.04948,
+   "spread_over_runs": 0.00043,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.992,
+   "chance_the_sonar_missed_it": 0.687,
+   "all_together": 0.03372,
+   "tests_against_the_map_as_it_stands": 0.7,
+   "all_together_against_the_map_as_it_stands": 0.69
+  },
+  "navigation: one star fix": {
+   "flights_passing_every_test": 0.07457,
+   "spread_over_runs": 0.00077,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.684,
+   "all_together": 0.05055,
+   "tests_against_the_map_as_it_stands": 1.05,
+   "all_together_against_the_map_as_it_stands": 1.04
+  },
+  "navigation: wind measured at the fix": {
+   "flights_passing_every_test": 0.07504,
+   "spread_over_runs": 0.00081,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.714,
+   "all_together": 0.05309,
+   "tests_against_the_map_as_it_stands": 1.06,
+   "all_together_against_the_map_as_it_stands": 1.09
+  },
+  "navigation: late fix": {
+   "flights_passing_every_test": 0.08452,
+   "spread_over_runs": 0.00095,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.991,
+   "chance_the_sonar_missed_it": 0.678,
+   "all_together": 0.05679,
+   "tests_against_the_map_as_it_stands": 1.19,
+   "all_together_against_the_map_as_it_stands": 1.17
+  },
+  "fuel ends soon after 2013": {
+   "flights_passing_every_test": 0.29107,
+   "spread_over_runs": 0.00058,
+   "ending_inside_the_grid": 1.0,
+   "chance_of_coming_down_unnoticed": 0.99,
+   "chance_the_sonar_missed_it": 0.659,
+   "all_together": 0.1899,
+   "tests_against_the_map_as_it_stands": 4.1,
+   "all_together_against_the_map_as_it_stands": 3.91
+  }
+ }
+}

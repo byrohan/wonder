@@ -189,6 +189,10 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- Of the three things that would take the aircraft off the map, the record itself rejects one (a one-way
+  run north: 1 flight in 100 passes the tests), counts 3 or 4 to 1 against another (one way south) and
+  leaves the third open: the wind not allowed for on the line. With the whole wind left out, half of what
+  remains lies west of all the charted sonar, 40 to 75 nm west to north-west of Howland. [81]
 - With all 42 assumptions varied one at a time, a consensus order's first 4,000 sq nm holds 33% to 52% of
   what remains in most variants and nine tenths of the best possible. Three things would take the aircraft
   off the map altogether: a one-way run down or up the line with no turning back, or 157/337 flown as a
@@ -3545,6 +3549,79 @@ on the west and just south of Howland, which only the tight radio readings favou
 
 **Limits.** Four runs for each new map, eight for the radio maps. Variants are changed one at a time, not
 together. A vote treats the variants as equally likely, which they are not.
+
+## 81. The three things that would break the map, tested
+
+`evidence.py`, `out/evidence.json`; `flank.py`, `out/flank.json`, `out/flank.png`.
+
+Section 80 named three assumptions that would take the aircraft off the map. The simulation can say how
+each sits with the record, because each simulated flight is already weighed by the tests the record sets:
+not seen from Howland or the Itasca, strength 5 inside 87 nm at 19:12, 19:28 and 20:13 GMT, the signal
+no weaker than at 18:15, and no call heard after 20:13. The share of flights that pass, under one way of
+flying against another, is how far the record favours it. Eight runs each:
+
+| way of flying the line | flights passing every test, against the map as it stands | with coming down unnoticed and the sonar's miss |
+|---|---|---|
+| one way north, no turning back | x 0.01 | x 0.02 |
+| one way south, no turning back | x 0.26 | x 0.39 |
+| first leg north (80%) | x 0.90 | x 0.88 |
+| first leg south (80%) | x 1.10 | x 1.12 |
+| short legs (8-20 min) | x 1.41 | x 1.29 |
+| long legs (45-90 min) | x 0.50 | x 0.56 |
+| drift east 4 kt | x 0.95 | x 1.00 |
+| drift west-south-west 14 kt (157/337 flown as a heading) | x 1.05 | x 1.20 |
+| line fell 20 nm short of Howland | x 1.40 | x 1.39 |
+| line overshot Howland by 20 nm | x 0.80 | x 1.00 |
+| spread across the line 10 nm | x 0.80 | x 0.73 |
+| spread across the line 25 nm | x 1.05 | x 1.11 |
+| navigation: no fix after Nukumanu | x 0.70 | x 0.69 |
+| navigation: one star fix | x 1.05 | x 1.04 |
+| navigation: wind measured at the fix | x 1.06 | x 1.09 |
+| navigation: late fix | x 1.19 | x 1.17 |
+| fuel ends soon after 2013 | x 4.10 | x 3.91 |
+
+- **One way north is out.** One flight in a hundred passes: by 20:13 it is beyond strength-5 range.
+- **One way south is behind, 3 or 4 to 1, and not out.** This is the run toward Gardner. The other tests
+  against Gardner are in section 71.
+- **The wind not allowed for is not behind at all.** If 157/337 was flown as a heading, the aircraft
+  drifting west-south-west at the wind's 14 kt while it ran up and down, the record is as well fitted as
+  with the drift allowed for, and the sonar's silence fits a little better.
+- In passing: the record prefers short legs to long ones, a line that fell short of Howland to one that
+  overshot, and fuel that ended soon after the last call (4 to 1) to fuel that lasted as the fuel model says.
+  The map already takes the last of these from the silence test.
+
+**The open flank.** So one of the three stands, and it is about the wind. What it does to the map, by how
+much of the wind was left out:
+
+| drift | tests, against no drift | sonar of 2002-17 missed it | what remains west of the charted ground | east of the line | 2023 survey would hold: median, most | 1,500 sq nm round the vessel of 24 Oct 2024 | best possible 1,500 sq nm |
+|---|---|---|---|---|---|---|---|
+| no drift | x 1.00 | 69% | 14% | 45% | 2%, 20% | 4% | 19% |
+| 4 kt | x 1.02 | 68% | 24% | 30% | 5%, 25% | 8% | 20% |
+| 7 kt | x 1.03 | 70% | 34% | 20% | 8%, 30% | 11% | 22% |
+| 10 kt | x 1.04 | 73% | 42% | 12% | 11%, 34% | 14% | 24% |
+| 14 kt | x 1.05 | 79% | 52% | 6% | 16%, 38% | 17% | 25% |
+
+With the whole wind left out, half of what remains lies west of everything Nauticos and Waitt covered, its
+first blocks at 1.269N 177.447W (57 nm at 299); 0.744N 177.405W (47 nm at 265); 0.897N 177.470W (52 nm at 276); 1.423N 177.512W (65 nm at 305). Only one survey has been out there, the one with no public outline (sections 67, 74),
+and laid anywhere consistent with its own account it would hold a median of 16% of this map and at most 38%:
+it does not close the flank.
+
+One thing to note and not to lean on. The vessel seen from orbit on 24 October 2024, in the weeks when that
+firm went back (section 73), was at 0.929N 177.419W, 49 nm west of Howland and just off the west edge of
+the charted ground. On the map with the whole wind left out the cell under it ranks 9 of 50,400, and a
+survey of 1,500 sq nm centred on it would hold 17% of what remains, two thirds of the best that 1,500 sq nm
+could do. On the map as it stands the same cell ranks 3,243. This says where a ship was, not where the aircraft
+is, and it was picked out after the fact from four positions and five drifts.
+
+**Reading.** The sea map now has one stated weak point in place of an unlisted number of them: whether the
+wind was allowed for on the line. If it was, the order of sections 79 and 80 stands. If it was not, the
+aircraft is more likely 40 to 75 nm west to north-west of Howland, past the west edge of the 2002 to 2009
+sonar, on ground that only the 2023 and 2024 work can have touched. Nothing here decides between them. A
+navigator of Noonan's standing allowing no drift at all is the extreme case; half the wind left out already
+puts a third of what remains out there.
+
+**Limits.** One change at a time. The wind is the reanalysis wind of section 53 (14.5 kt from the east at
+1,000 ft), not a measured one. The 2023 rectangles are those of section 67.
 
 ## Rerun
 

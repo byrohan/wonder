@@ -106,3 +106,4 @@ python3 where_1999.py
 python3 frame.py
 python3 plan.py
 python3 plan_all.py
+python3 evidence.py && python3 flank.py
