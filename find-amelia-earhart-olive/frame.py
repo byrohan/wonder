@@ -27,6 +27,8 @@ def yellow_frame():
     """Corners of the yellow rectangle in chart pixels (clockwise from the north-west one), and the two small squares."""
     from PIL import Image
     from scipy import ndimage as ndi
+    if not os.path.exists(os.path.join(where.D, "chart.jpg")):
+        where.chart_mask("outline", 0)                                        # fetches the chart on a first run
     a = np.array(Image.open(os.path.join(where.D, "chart.jpg")).convert("RGB")).astype(float)
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
     yel = (r > 200) & (g > 200) & (b < 170) & (np.abs(r - g) < 40)
