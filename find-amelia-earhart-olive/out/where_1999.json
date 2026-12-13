@@ -1,0 +1,71 @@
+{
+ "map_share_in_the_quarter": 0.349,
+ "areas": {
+  "2,000 square statute miles": {
+   "sq_nm": 1510.0,
+   "rectangles": 6290,
+   "share_of_what_remains_inside": {
+    "least": 0.002,
+    "median": 0.0575,
+    "ninety_fifth": 0.1115,
+    "most": 0.1274
+   },
+   "the_worst_rectangle": {
+    "frame": "compass",
+    "width_nm": 68.0,
+    "length_nm": 22.2,
+    "from_nm": [
+     -63.0,
+     63.0
+    ],
+    "share_of_it_on_ground_later_surveyed": 0.07,
+    "north_west_rim_inside": 0.1205
+   },
+   "if_four_fifths_of_it_was_later_resurveyed": {
+    "share_of_rectangles": 0.113,
+    "most": 0.076
+   },
+   "taken_from_the_map_at_most": {
+    "detection 0.9": 0.1146,
+    "detection 0.5": 0.0637
+   },
+   "taken_at_the_median": {
+    "detection 0.9": 0.0517,
+    "detection 0.5": 0.0287
+   }
+  },
+  "600 square statute miles": {
+   "sq_nm": 453.0,
+   "rectangles": 4331,
+   "share_of_what_remains_inside": {
+    "least": 0.0,
+    "median": 0.0168,
+    "ninety_fifth": 0.0428,
+    "most": 0.0516
+   },
+   "the_worst_rectangle": {
+    "frame": "compass",
+    "width_nm": 16.0,
+    "length_nm": 28.3,
+    "from_nm": [
+     -55.0,
+     51.0
+    ],
+    "share_of_it_on_ground_later_surveyed": 0.06,
+    "north_west_rim_inside": 0.0513
+   },
+   "if_four_fifths_of_it_was_later_resurveyed": {
+    "share_of_rectangles": 0.249,
+    "most": 0.0272
+   },
+   "taken_from_the_map_at_most": {
+    "detection 0.9": 0.0465,
+    "detection 0.5": 0.0258
+   },
+   "taken_at_the_median": {
+    "detection 0.9": 0.0151,
+    "detection 0.5": 0.0084
+   }
+  }
+ }
+}

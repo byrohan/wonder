@@ -189,6 +189,10 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- A 1999 sonar survey north-west of Howland (Timmer and Zajonc with Williamson & Associates; 600 or
+  2,000 square miles by different accounts) is on no published chart and in no map here. Laid anywhere in
+  that quarter it holds 6% of what remains at the median and 13% at most, the most if it ran along the
+  north-west rim. [77]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -3281,6 +3285,40 @@ placed in section 75 (eight pooled runs each, 1.9 million flights).
 15; 20 and 8 nm with glare) is a guess with large consequences at short range. Eight runs give block
 shares good to about 0.1 points.
 
+## 77. A survey on no chart: 1999, north-west of Howland
+
+`where_1999.py`, `out/where_1999.json`.
+
+Every map in this folder subtracts the Nauticos surveys of 2002, 2006 and 2017 and the Waitt survey of
+2009, and sections 67 and 74 bound the Deep Sea Vision survey of 2023. There was an earlier one. In 1999
+Dana Timmer and Guy Zajonc paid Williamson & Associates for a deep-towed sonar survey north-west of
+Howland, laid out from Elgen Long's reckoning. One account gives 2,000 square statute miles, another about
+600. It is reported to have produced a target that was never revisited. Its outline is not public, the
+Nauticos/Waitt chart does not show it, and no result in this challenge has used it.
+
+The bounded question again: every rectangle of that size in the quarter north and west of Howland within
+100 nm (square to the compass or to the 157/337 line), and the share of what remains on the map of
+section 75 that lies inside it. That quarter holds 34.9% of what remains.
+
+| size of the 1999 survey | least | median | 95th percentile | most |
+|---|---|---|---|---|
+| 2,000 sq statute miles (1,510 sq nm) | 0.2% | 5.8% | 11.2% | 12.7% |
+| 600 sq statute miles (453 sq nm) | 0.0% | 1.7% | 4.3% | 5.2% |
+
+The rectangle that takes most is 68 nm by 22 nm lying across the north-west rim, 63 to 85 nm north of
+Howland: it holds every one of the rim's leading blocks. One in nine of the large rectangles lies four
+fifths on ground the later surveys covered anyway; those take at most 7.6%.
+
+**Reading.** The north-west rim is the map's leading area on a loose reading of the radio (section 76), it is
+where Pink 2's records question sits (R385, R389), and it is also where a survey "north-west of Howland
+from Long's reckoning" is most likely to have gone that the later ones did not. If the 1999 lines ran
+there, up to an eighth of what remains has been looked at once already, by a sonar of unknown quality. If,
+as is at least as likely, Nauticos in 2002 began by covering the same ground again, it changes little.
+Williamson & Associates' 1999 track lines would settle it, and so would the position of the 1999 target.
+
+**Limits.** Both size figures are second-hand. A rectangle is a stand-in. Nothing is known here about what
+that sonar could resolve.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -3359,6 +3397,9 @@ and `winds.py` first; then run the eight by hand.
 - Jacobson database, radio logs of 2 July 1937 (RAD0702.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOLOG/RAD0702.PDF
 - Eric Chater's report of 25 July 1937 (Lae): https://tighar.org/Projects/Earhart/Archives/Documents/Chater_Report.html
 - PyIRI, a Python implementation of the International Reference Ionosphere (Forsythe et al., US Naval Research Laboratory): https://github.com/victoriyaforsythe/PyIRI
+- The 1999 survey: Aerospaceweb, "Amelia Earhart Mystery" (2007, updated 2014), https://aerospaceweb.org/question/conspiracy/q0299.shtml
+  (2,000 square miles); the 600 figure and the unvisited target are from search-engine summaries of pages I
+  could not load.
 - Nauticos, home page (read 13 December 2026): 1,860 sq nm surveyed in its expeditions of 2002, 2006 and 2017,
   3,610 with the 2009 survey; the aircraft "just outside visual range" of the Itasca at 0800: https://nauticos.com/
 - Fox News report of 2 December 2026 on the planned fourth Nauticos expedition, as carried at
