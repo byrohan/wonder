@@ -1,0 +1,22 @@
+{
+ "checked": 320,
+ "verdicts": {
+  "one look": 30,
+  "no good pass": 30,
+  "real": 13,
+  "gone": 218,
+  "one of 2": 25,
+  "one of 3": 2,
+  "one of 4": 2
+ },
+ "aircraft_sized": 4,
+ "not_shown_and_on_the_500m_join": 94,
+ "not_shown": 218,
+ "chance": {
+  "rate_per_pass": 0.0677,
+  "confirmed_expected": 0.8,
+  "shown_once_expected": 28.0,
+  "confirmed": 13,
+  "shown_once": 59
+ }
+}

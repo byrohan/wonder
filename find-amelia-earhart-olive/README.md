@@ -154,6 +154,13 @@ the working is in brackets.
   team found fewer than about half of what lay on rock; their raw records were far better than the public
   pictures, so this is an open question for them, not a finding against them. The largest patch is 380 sq nm
   centred 0.49N 176.83W. [62, 63]
+- Of the 320 strongest scan candidates, the raw records confirm 13 on two passes (0.8 expected by
+  chance); 94 of the 218 they do not show sit on the 500 m join between swaths. Four of the thirteen are
+  aircraft-sized. The one that stands out, 11 m long and 3 m high at 0.2411N 176.6678W, lies among outcrops
+  11 nm west of Baker. Nothing is identified. [64]
+- In the raw records rock echoes 3 times as loudly as sediment and a quarter of rough ground is as loud as
+  the confirmed contacts. On rock an aircraft-strength return with a shadow turns up 3.4 times per square
+  kilometre (0.06 on sediment), and the sonar's beam cannot tell an aircraft from a boulder its size. [65]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2305,6 +2312,8 @@ that held it between 75 and 550 m to the side:
 The orange strips sit where tracks were about a kilometre apart instead of 500 m: the strip under each
 vehicle was never seen from the side. The red patches (near 1.02-1.10N, 176.87-177.26W) have mosaic data
 but no raw track in the listing; 415 raw files carry no position. Their geometry is unknown, not bad.
+Of those 415 files, 309 are three whole dives (MSN0024B, MSN0033A after its first hours, MSN0022A), which
+is about what two patches of that size take. The tracks are probably in those files' own headers.
 
 One real case shows what "under the vehicle" means. A strong compact return near 0.241N 176.668W, seen at
 287 m and at 536 m to the side on two dives, lay 36 m to the side of a third pass. That pass shows nothing
@@ -2472,6 +2481,111 @@ striping from the processing, so some of the "rough" ground is smooth sediment i
   three 20 nm squares of section 60. A second patch of 126 sq nm is centred 1.07N 176.80W (1.1%).
 - Whether that matters turns on one unknown: how well the 2009 team could pick an aircraft out of rock in
   the raw records. Their own account is not in the public archive. It is the question to put to them.
+
+## 64. The strongest candidates against the raw records
+
+`waitt_contacts.py` takes the 320 strongest candidates of section 61, fetches the raw files of up to five
+passes that ran 40 to 590 m to the side of each (about 20 GB, each file deleted once read), and looks in
+each pass for a compact return within 60 m of the spot. A candidate is "confirmed" when two passes at a
+good range (75 to 550 m) each show a return at least 3 times the floor.
+
+| outcome | candidates |
+|---|---|
+| confirmed on two passes | 13 |
+| shown by the only pass at a good range | 30 |
+| shown by one pass of two to four | 29 |
+| not shown by any pass at a good range | 218 |
+| no pass at a good range in the listing | 30 |
+
+![confirmed contacts](out/waitt_contacts.png)
+
+- **Most of the scan's list is not in the raw records, and one cause is clear.** 94 of the 218 that no
+  pass shows lie 488 to 512 m from a track, against 5% expected if they lay anywhere. The mosaics were cut
+  at 500 m of range, and the join between two swaths leaves a dark edge beside a light one, which is what
+  my scan looks for. Anyone using `out/waitt_candidates_all.csv` should drop candidates at that range.
+- "Not shown" is otherwise weak. Positions in the raw files are the vehicle's own running estimate, and
+  Sand (R312 to R320) measured 25 to 115 m between passes even in the finished mosaics. A real object 80 m
+  from where I looked would be scored as not shown.
+- **Chance alone confirms about one.** In 1,758 windows of the same size on smooth ground with no
+  candidate in them, 6.8% hold a return of 3 times the floor (2.0% one of 5 times). From that, 0.8 of the
+  320 would be confirmed by chance and 28 would be shown once; 13 and 59 were. So the single showings are
+  half noise, and the thirteen are mostly real things on the seabed. On rough ground the chance rate is
+  34%, and nine of the thirteen lie in one rocky field (0.60 to 0.80N, 176.77 to 176.86W, 12 to 15 nm
+  west-south-west of Howland), so a few of those nine may be two different rocks.
+- **Four of the thirteen are of a size an aircraft could be** (6 to 22 m long, 0.5 to 4.5 m high):
+
+| | position | what the passes show |
+|---|---|---|
+| A | 0.24114N 176.66780W | 9.2 and 8.3 times the floor on two dives two days apart (287 m and 536 m range); about 11 m long (7 to 15), 3 m across, 3.1 m high, taller at one end; alone on smooth sediment in a 300 m view; a third pass 36 m to its side shows nothing, as expected under the vehicle |
+| B | 0.70675N 176.82695W | 5.1 and 4.5 times on two lines of one dive, hardly there on two lines of another; in the rocky field |
+| 26 | 0.60330N 176.79433W | 3.0 and 3.5 times on two dives, 13 to 19 m long, under 1 m high; weak |
+| 107 | 0.70633N 176.80554W | 7.1 and 7.8 times on two dives, 4 to 7 m long, low; in the rocky field |
+
+- **A is the only one that stands out**, and it is not alone in its neighbourhood: outcrops lie 0.5 to
+  1.5 km away, six other scan candidates lie within 2.5 km where 1.3 would be expected, and contact C
+  (0.22468N 176.66874W, 1.8 km south) is a scatter of about a dozen hard returns across 40 by 50 m, seen
+  as a scatter on two lines of one dive. That is what a boulder field on the flank of Baker's seamount
+  looks like, 11 nm west of the island. It is also what wreckage looks like. Sonar at this resolution
+  cannot tell them apart (section 65).
+- One more is worth naming because it is alone: 1.42870N 176.75729W, two looks ten minutes apart on one
+  dive, 12 m across with a shadow that makes it 4 to 7 m high, with two smaller returns within 60 m.
+  That is taller than a Lockheed 10E in any attitude it could lie in (3 m on its wheels).
+- The dive list holds no dive that goes back over a single target: the short dives with many headings
+  are cut-short survey legs. Six dives are missing from the listing (16A, 32A, 54A, 2B, 14B, 24B).
+
+None of this identifies anything. The table is a list of places where the 2009 records show a hard
+object of the right size twice, for whoever next has a camera or a finer sonar in that water. Positions
+are from the mosaics and carry their 25 to 115 m uncertainty. `out/waitt_contacts.csv` has all 320.
+
+**Limits.** Only the 320 strongest of 743 were checked. The threshold of 3 is low (see the chance rate).
+Length is the count of pings less the beam's width and can be 5 m out either way; height assumes a flat
+floor. A has no measured width worth the name: 3 m is the range extent of its echo, not the object.
+
+## 65. Rock against sediment in the raw records
+
+Section 62 measured a scan of the public pictures and left open whether the raw records, which the 2009
+analysts used, see through rough ground. `waitt_clutter.py` goes to the raw records. It draws 36 raw files
+over the smoothest ground and 36 over the roughest, one pair from each of 36 dives so that the two
+vehicles' gains cancel, and expresses every echo as a multiple of the sediment echo at the same range on the
+same dive. 61 files could be read at survey height (30 dives, 34 sq km of each kind of ground).
+
+| | smooth ground | rough ground |
+|---|---|---|
+| typical echo of the ground itself | 1 | 3.1 times sediment (a tenth of the records under 1.1, a tenth over 5.2) |
+| spread of the echo from place to place | a factor of 1.2 | a factor of 1.8 |
+| ground at least 5 times the sediment echo | 0.008% | 24% |
+| ground at least 9 times the sediment echo | 0.001% | 3.2% |
+| ground in acoustic shadow (under a third of sediment) | 0.05% | 4.9% |
+| aircraft-sized returns per sq km, 3 times their own surroundings, with a shadow | 0.06 | 3.4 |
+| the same without asking for a shadow | 15 | 179 |
+
+![rock against sediment](out/waitt_clutter.png)
+
+- The three contacts confirmed in the raw records on sediment (section 64) return 5 to 9 times the sediment
+  echo. On rough ground a quarter of the seabed is that loud by itself. The loudest of the three, moved
+  onto typical rock, would stand 2.9 times above its surroundings, and returns like that, with a shadow,
+  occur 3.4 times per square kilometre there against 0.06 on sediment.
+- So the limit in section 62 is not the 8-bit picture. It is in the records: on rock, an object that
+  echoes as these contacts do is one of thousands. The 380 sq nm patch of section 63 would hold about 4,400
+  such returns at the rate measured here.
+- The sonar cannot settle them by shape. Its beam is 0.011 radian wide, 3 m at 300 m range and 6 m at
+  550 m, and pings fall 1.85 m apart: an aircraft 12 m by 17 m is two to eight pings. That separates a hard
+  object from flat mud, not an aircraft from a boulder of the same size.
+- One reading of the 2009 dive list fits this: it has no dive that returns to look at single targets
+  (section 64), so whatever the records showed on rock was judged from the survey passes alone.
+- About 5% of the rough ground was in acoustic shadow behind relief on the pass sampled, and never returned
+  an echo on that pass at all.
+
+This moves the open question of section 62 toward its lower end. It does not give the 2009 team's true
+chance on rock: an aluminium airframe may echo more strongly than the natural contacts used as the yardstick
+here, a trained eye uses pattern as well as strength, and half the survey was crossed twice. A rough guide
+from the table: to catch the loudest confirmed contact on rock an analyst had to accept some 3 look-alikes
+per square kilometre.
+
+**Limits.** "Rough" here is the roughest tenth of the survey (mean roughness 35 on the scale of section
+62); ground between the two samples was not measured. The yardstick contacts are probably rock themselves.
+Each dive's sediment echo comes from one file. The return counter is crude (4 m of range, two successive
+pings, 4 to 25 m along the track, under 12 m across).
 
 ## Rerun
 

@@ -83,3 +83,6 @@ python3 waitt_hide.py plant  # about an hour and a half on one core; "plant i/n"
 python3 waitt_hide.py
 python3 where_pooled.py      # about four minutes
 python3 waitt_relook.py
+python3 waitt_contacts.py 320   # about 20 GB of raw files in turn, 75 minutes on one core; "waitt_contacts.py 320 i/n" lets n copies share it
+python3 waitt_clutter.py fetch   # 72 raw files, about 2 GB in all, fetched one at a time and deleted once read; 15 minutes
+python3 waitt_clutter.py

@@ -1,0 +1,112 @@
+{
+ "dives": 30,
+ "channels": {
+  "smooth": 62,
+  "rough": 60
+ },
+ "levels": [
+  3.0,
+  5.0,
+  9.0
+ ],
+ "floor_against_sediment": {
+  "smooth": {
+   "median": 1.0,
+   "p10": 1.0,
+   "p90": 1.0
+  },
+  "rough": {
+   "median": 3.07,
+   "p10": 1.09,
+   "p90": 5.2
+  }
+ },
+ "smooth": {
+  "sq_km": 34.5,
+  "spread_of_the_echo_log10": 0.078,
+  "share_of_ground_in_shadow": 0.0005,
+  "share_of_ground_at_least": {
+   "3 times the sediment floor": 0.00112,
+   "5 times the sediment floor": 8e-05,
+   "9 times the sediment floor": 1e-05
+  },
+  "per_sq_km": {
+   "local floor, 3 times": {
+    "all": 14.9,
+    "with_shadow": 0.06
+   },
+   "local floor, 5 times": {
+    "all": 2.75,
+    "with_shadow": 0.0
+   },
+   "local floor, 9 times": {
+    "all": 0.61,
+    "with_shadow": 0.0
+   },
+   "sediment floor, 3 times": {
+    "all": 14.9,
+    "with_shadow": 0.06
+   },
+   "sediment floor, 5 times": {
+    "all": 2.75,
+    "with_shadow": 0.0
+   },
+   "sediment floor, 9 times": {
+    "all": 0.61,
+    "with_shadow": 0.0
+   }
+  }
+ },
+ "rough": {
+  "sq_km": 33.41,
+  "spread_of_the_echo_log10": 0.253,
+  "share_of_ground_in_shadow": 0.0488,
+  "share_of_ground_at_least": {
+   "3 times the sediment floor": 0.4909,
+   "5 times the sediment floor": 0.23801,
+   "9 times the sediment floor": 0.03244
+  },
+  "per_sq_km": {
+   "local floor, 3 times": {
+    "all": 178.9,
+    "with_shadow": 3.41
+   },
+   "local floor, 5 times": {
+    "all": 33.97,
+    "with_shadow": 0.75
+   },
+   "local floor, 9 times": {
+    "all": 10.9,
+    "with_shadow": 0.06
+   },
+   "sediment floor, 3 times": {
+    "all": 715.06,
+    "with_shadow": 9.7
+   },
+   "sediment floor, 5 times": {
+    "all": 1040.42,
+    "with_shadow": 4.85
+   },
+   "sediment floor, 9 times": {
+    "all": 574.24,
+    "with_shadow": 1.23
+   }
+  }
+ },
+ "windows_120m_with_a_return_at_least": {
+  "smooth": {
+   "windows": 1758,
+   "3": 0.0677,
+   "4": 0.0432,
+   "5": 0.0205,
+   "6": 0.0137
+  },
+  "rough": {
+   "windows": 1704,
+   "3": 0.338,
+   "4": 0.1755,
+   "5": 0.0904,
+   "6": 0.0622
+  }
+ }
+}
