@@ -102,3 +102,9 @@ The initial grid has a high-overlap interval near 31.3°S. The follow-up tests s
 [March 19 flight-line comparison](FOCUS.md) · [Figure](results/focus.png)
 
 Near the southern blank nearly all simulated geographic opportunities depend on March 19. A 40 NM search pattern means even complete overlap can give very few close approaches to the inferred lines. Run `python3 focus_check.py` to check the counts.
+
+## Independent buoy benchmark and held-out model choice
+
+[Reproduction of R18 and extension](R18.md) · [Scores](results/r18_scores.csv)
+
+Choosing the best of eight settings on the other eight undrogued buoys gives 144.67 km mean error on held-out devices. Run `python3 r18_check.py` for this comparison.
