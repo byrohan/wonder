@@ -13,6 +13,7 @@ FIELDS = ["Identifier", "Z Time/Date", "Local Time/Date", "Gardner Time/Date", "
 def page(n):
     p = os.path.join(D, "cat%d.html" % n)
     if not os.path.exists(p):
+        os.makedirs(D, exist_ok=True)
         r = requests.get(BASE % ("" if n == 1 else n), headers={"User-Agent": "research-script/1.0"}, timeout=60); r.raise_for_status()
         open(p, "wb").write(r.content); time.sleep(2)
     t = open(p, encoding="latin-1").read()
