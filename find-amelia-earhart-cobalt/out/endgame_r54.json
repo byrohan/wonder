@@ -1,0 +1,286 @@
+{
+ "draws": 380000,
+ "gardner_nm_from_howland": 352.4,
+ "groups": [
+  {
+   "group": "all draws (no sighting condition)",
+   "n": 379925,
+   "tas_kt": [
+    121.5,
+    128.3,
+    133.0,
+    137.7,
+    144.5
+   ],
+   "meets_line_gmt_h": [
+    18.0,
+    18.9,
+    19.6,
+    20.3,
+    21.4
+   ],
+   "nm_along_line_plus_NNW": [
+    2.8,
+    30.9,
+    51.5,
+    73.6,
+    108.7
+   ],
+   "fuel_gal_on_meeting_line": [
+    6.6,
+    91.3,
+    143.0,
+    190.7,
+    253.8
+   ],
+   "share_airborne_at_2013": 0.877,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.7,
+    22.1,
+    23.5,
+    25.1,
+    27.6
+   ],
+   "share_reaching_gardner_leaving_at once": 0.632,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_at once": [
+    -831.6,
+    -585.2,
+    -426.1,
+    -282.2,
+    -105.3
+   ],
+   "share_reaching_gardner_leaving_after 2013 GMT": 0.451,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_after 2013 GMT": [
+    -756.0,
+    -495.0,
+    -321.6,
+    -159.6,
+    9.1
+   ]
+  },
+  {
+   "group": "on the line by 1918 GMT",
+   "n": 152895,
+   "tas_kt": [
+    129.2,
+    134.1,
+    137.8,
+    141.6,
+    147.3
+   ],
+   "meets_line_gmt_h": [
+    17.6,
+    18.3,
+    18.7,
+    19.1,
+    19.3
+   ],
+   "nm_along_line_plus_NNW": [
+    3.2,
+    27.9,
+    46.1,
+    65.4,
+    95.9
+   ],
+   "fuel_gal_on_meeting_line": [
+    -9.7,
+    81.2,
+    136.2,
+    186.2,
+    251.2
+   ],
+   "share_airborne_at_2013": 0.762,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.5,
+    21.4,
+    22.4,
+    23.7,
+    25.7
+   ],
+   "share_reaching_gardner_leaving_at once": 0.68,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_at once": [
+    -834.9,
+    -596.1,
+    -444.4,
+    -315.0,
+    -175.3
+   ],
+   "share_reaching_gardner_leaving_after 2013 GMT": 0.29,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_after 2013 GMT": [
+    -633.3,
+    -382.3,
+    -220.9,
+    -85.5,
+    34.2
+   ]
+  },
+  {
+   "group": "passes within 12 nm of Ontario 1015-1115 GMT",
+   "n": 43985,
+   "tas_kt": [
+    119.6,
+    126.0,
+    130.5,
+    135.0,
+    141.1
+   ],
+   "meets_line_gmt_h": [
+    19.4,
+    20.0,
+    20.5,
+    21.1,
+    21.9
+   ],
+   "nm_along_line_plus_NNW": [
+    52.5,
+    70.1,
+    83.8,
+    99.0,
+    122.4
+   ],
+   "fuel_gal_on_meeting_line": [
+    -0.9,
+    79.8,
+    130.3,
+    176.4,
+    238.8
+   ],
+   "share_airborne_at_2013": 0.929,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    21.0,
+    22.6,
+    24.0,
+    25.6,
+    28.1
+   ],
+   "share_reaching_gardner_leaving_at once": 0.481,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_at once": [
+    -744.4,
+    -498.1,
+    -341.1,
+    -192.2,
+    -23.8
+   ],
+   "share_reaching_gardner_leaving_after 2013 GMT": 0.446,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_after 2013 GMT": [
+    -734.0,
+    -482.1,
+    -319.2,
+    -161.3,
+    17.1
+   ]
+  },
+  {
+   "group": "passes within 12 nm of the steamer 1015-1115 GMT",
+   "n": 314,
+   "tas_kt": [
+    118.9,
+    124.6,
+    128.6,
+    133.2,
+    139.7
+   ],
+   "meets_line_gmt_h": [
+    18.7,
+    19.3,
+    19.8,
+    20.2,
+    20.8
+   ],
+   "nm_along_line_plus_NNW": [
+    103.8,
+    123.8,
+    140.0,
+    158.9,
+    178.2
+   ],
+   "fuel_gal_on_meeting_line": [
+    41.1,
+    138.9,
+    173.8,
+    216.2,
+    273.3
+   ],
+   "share_airborne_at_2013": 0.943,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    21.5,
+    23.2,
+    24.4,
+    25.9,
+    28.1
+   ],
+   "share_reaching_gardner_leaving_at once": 0.639,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_at once": [
+    -808.7,
+    -584.5,
+    -418.2,
+    -301.9,
+    -131.1
+   ],
+   "share_reaching_gardner_leaving_after 2013 GMT": 0.49,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_after 2013 GMT": [
+    -736.8,
+    -509.9,
+    -345.7,
+    -209.1,
+    -24.7
+   ]
+  },
+  {
+   "group": "passes within 35 nm of the steamer 1015-1115 GMT",
+   "n": 8151,
+   "tas_kt": [
+    121.3,
+    127.6,
+    131.7,
+    136.2,
+    142.6
+   ],
+   "meets_line_gmt_h": [
+    18.5,
+    19.1,
+    19.5,
+    19.9,
+    20.6
+   ],
+   "nm_along_line_plus_NNW": [
+    74.5,
+    93.7,
+    108.7,
+    123.8,
+    146.6
+   ],
+   "fuel_gal_on_meeting_line": [
+    26.7,
+    109.6,
+    159.3,
+    206.1,
+    267.0
+   ],
+   "share_airborne_at_2013": 0.913,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.8,
+    22.3,
+    23.7,
+    25.2,
+    27.5
+   ],
+   "share_reaching_gardner_leaving_at once": 0.601,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_at once": [
+    -810.4,
+    -570.9,
+    -407.2,
+    -267.5,
+    -101.1
+   ],
+   "share_reaching_gardner_leaving_after 2013 GMT": 0.418,
+   "fuel_ends_nm_from_howland_SSE_negative_leaving_after 2013 GMT": [
+    -732.6,
+    -478.1,
+    -300.9,
+    -135.7,
+    48.8
+   ]
+  }
+ ]
+}

@@ -47,7 +47,7 @@ def main():
             e[f"share_reaching_gardner_leaving_{rule}"] = round(float(reach[air].mean()), 3)
             e[f"fuel_ends_nm_from_howland_SSE_negative_leaving_{rule}"] = q(end[air])
         out["groups"].append(e); print(json.dumps(e))
-    json.dump(out, open(os.path.join(O, "endgame.json"), "w"), indent=1)
+    json.dump(out, open(os.path.join(O, "endgame%s.json" % ("_r54" if os.environ.get("STEAMER_POS") == "r54" else "")), "w"), indent=1)
 
 if __name__ == "__main__":
     main()
