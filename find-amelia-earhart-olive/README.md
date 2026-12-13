@@ -392,3 +392,20 @@ predicted tide shifted from -180 to +180 minutes and asks which shift the 116 cl
   56-minute lateness of the Kanton lagoon gauge found in section 1, recovered here from imagery alone.
 
 The 20-minute timing allowance used in sections 13 and 14 covers this.
+
+## 19. The overflight of 9 July, timed
+
+Section 10 left the minute of the Navy overflight open. `overflight.py` brackets it. Both reports (Lambrecht,
+Friedell) give the launch as 0700 ship's time, Friedell at 3°54'S 174°46'W; the planes flew 43 nm to McKean,
+then 69 nm to Gardner. Neither report states the ship's time zone or mentions the tide.
+
+| ship's zone | over Gardner (GMT) | water over the strip | with lower 1937 sea level |
+|---|---|---|---|
+| +11 | 1913-1948 | 0.47-0.62 m | 0.34-0.49 m |
+| +11.5 (the zone Itasca kept) | 1943-2018 | 0.32-0.51 m | 0.19-0.38 m |
+| +12 | 2013-2048 | 0.15-0.37 m | 0.02-0.24 m |
+
+High water was at 1810 GMT, so the planes arrived one to two and a half hours into the ebb, with the reef under
+0.6 m of water at most. An aircraft standing on its wheels there is about 3 m tall. The tide could not have
+hidden an intact aircraft from the planes; if it had been on that reef it was gone, or broken up, by then.
+Lambrecht described the Norwich City as lying "high and almost dry".

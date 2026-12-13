@@ -1,0 +1,85 @@
+{
+ "launch_to_mckean_nm": 43,
+ "mckean_to_gardner_nm": 69,
+ "high_water_gmt": "1810 (+0.73 m)",
+ "cases": [
+  {
+   "zone": "+11",
+   "cruise_kt": 85,
+   "over_gardner_gmt": "1928-1948",
+   "no_sea_level_change_depth_m": [
+    0.55,
+    0.47
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.42,
+    0.34
+   ]
+  },
+  {
+   "zone": "+11",
+   "cruise_kt": 105,
+   "over_gardner_gmt": "1913-1933",
+   "no_sea_level_change_depth_m": [
+    0.62,
+    0.55
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.49,
+    0.42
+   ]
+  },
+  {
+   "zone": "+11.5",
+   "cruise_kt": 85,
+   "over_gardner_gmt": "1958-2018",
+   "no_sea_level_change_depth_m": [
+    0.42,
+    0.32
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.29,
+    0.19
+   ]
+  },
+  {
+   "zone": "+11.5",
+   "cruise_kt": 105,
+   "over_gardner_gmt": "1943-2003",
+   "no_sea_level_change_depth_m": [
+    0.51,
+    0.42
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.38,
+    0.29
+   ]
+  },
+  {
+   "zone": "+12",
+   "cruise_kt": 85,
+   "over_gardner_gmt": "2028-2048",
+   "no_sea_level_change_depth_m": [
+    0.26,
+    0.15
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.13,
+    0.02
+   ]
+  },
+  {
+   "zone": "+12",
+   "cruise_kt": 105,
+   "over_gardner_gmt": "2013-2033",
+   "no_sea_level_change_depth_m": [
+    0.37,
+    0.26
+   ],
+   "kanton_trend_back_to_1937_depth_m": [
+    0.24,
+    0.13
+   ]
+  }
+ ]
+}
