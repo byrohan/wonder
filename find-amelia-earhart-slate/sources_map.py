@@ -53,11 +53,13 @@ def coordinates():
     return coords.reshape(-1,2),old.ravel(),np.asarray(z).ravel()
 
 
-def survey_lines(layer=1):
+def survey_lines(layer=1,wide=False):
     params=dict(geometry='-178.1,-0.1,-175.7,2.8',geometryType='esriGeometryEnvelope',
                 inSR=4326,spatialRel='esriSpatialRelIntersects',where='1=1',outFields='*',
                 returnGeometry='true',outSR=4326,f='json')
-    data=json.loads(source(f'noaa{layer}.json',NOAA+str(layer)+'/query?'+urlencode(params)).read_text())
+    if wide:params['geometry']='-178.4,-0.6,-175.5,3.1'
+    prefix='extended' if wide else 'noaa'
+    data=json.loads(source(f'{prefix}{layer}.json',NOAA+str(layer)+'/query?'+urlencode(params)).read_text())
     assert not data.get('exceededTransferLimit')
     print('Layer',layer,'returned',len(data['features']),'surveys')
     for f in data['features']:
