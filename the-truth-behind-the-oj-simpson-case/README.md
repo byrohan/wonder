@@ -100,3 +100,19 @@ Run `python3 driveway.py`. **Two separate timing conflicts** emerge. Only one de
 `timing.py` turns each elapsed-time interval into a pair of directed bounds and computes all shortest paths. A negative cycle detects an impossible set. `driveway.py` enumerates 24 scenarios, all inclusion-minimal conflicts among ten specified rules, and removal of each source group. In its output, N means noise, B means discussion, H means hang-up, D means first view of the car, P means Park's first sighting, C means callback end, and R means the subsequent return call. An unbounded output applies to the chosen rules only. Tests independently enumerate 200 small synthetic networks and sum the observed intervals directly.
 
 The matched estimates reproduce the general timing of the closing under selected assumptions. No unique time survives the full comparison. To discriminate the models, seek an independently timed endpoint of the local call or an independent record of the two views. The model does not transform a recollection into a measured event.
+
+## Three restaurant clocks and a conflicting date
+
+Run `python3 receipts.py`. [February 7 transcript](https://walraven.org/simpson/feb07.html) 446–488, 784–825, 2017–2023, 2169–2251, 2265–2347 and 3340–3494. The order terminal, card machine and employee time clock were separate. The two sides of the order record were read as 07:04 and 08:18. The transcript gives June 13 for opening but **both June 12 and June 13** in separate readings of the closing date. Only the same-date reading gives the testified 74 minutes with one fixed clock offset. Using June 12 for the close instead gives −1,366 minutes. An image of both sides of People's 33 would resolve the reading. The card slip was read as June 12 at 19:12.
+
+I enumerated all corrections by multiples of an hour, one per device, requiring events on June 12 with order ≤ card ≤ close. Arrival can be anywhere in 18:30–19:00 before ordering and departure anywhere in 20:30–21:00 after the card. Closing the check may postdate departure. The analysis first includes the uncorrected card as a control even though witnesses called it inaccurate.
+
+| Possible order | Card | Check closed | Consequence |
+|---|---|---|---|
+| 19:04 | 19:12 | 20:18 | Only eight minutes before charging and 66 minutes until the check closes |
+| 19:04 | 20:12 | 20:18 | 68 minutes before charging and six to close |
+| 20:04 | 20:12 | 21:18 | Order at least 64 minutes after arrival and close after estimated departure |
+
+If the order was entered within an hour of arrival and the check closed within an hour of the charge, **only 19:04 / 20:12 / 20:18** survives. That would require subtracting 12 hours from the register and adding one to the card. This is a testable candidate, not a recovered timestamp. It does not establish the cause of either clock error. At ±3 minutes of additional error per device a card time as early as 19:15 is again possible. The output includes 48 combinations of order delay, minimum service time and closing delay, plus anchor removals. No probability is assigned to the choices.
+
+An independent card authorization timestamp could test the candidate. The check close does not tell us when the diners left. None of these clock corrections transfers to the employee time cards.
