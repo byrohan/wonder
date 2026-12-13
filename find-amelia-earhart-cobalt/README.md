@@ -189,6 +189,13 @@ Raw downloads go to `data/` (not committed).
     9-11: the steamer is then ahead at 1030, and those flights meet the 157/337 line at a median
     1918 GMT (5-95 %: 1818-2024), six minutes after "we must be on you". They need a steady
     134 kt and the Nukumanu position to be about an hour old when it was radioed at 0718.
+    Stress tests (`telegram_sens.py`, aim 90 nm south of Nauru; share passing Ontario / steamer):
+    base 3.5 % / 20.7 %; wind 3 kt less northward 9.1 % / 11.5 %; 0718 position read as decimal
+    degrees 1.1 % / 22.9 %; window 12 minutes earlier 4.7 % / 19.2 %; 6 nm light range
+    1.3 % / 9.1 %; but with the take-off forecast (second leg E by N) 16.3 % / 2.8 %, because the
+    aircraft then drifts less far north. What the sighting needs is a true track 60-70 nm north
+    of the direct line near 167 E, however it came about. Steamer draws meet the line a median
+    62 nm NNW of Howland (35-93) in the base case.
 
 ## Limits
 

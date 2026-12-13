@@ -37,8 +37,9 @@ def line_coord(lat, lon):
     a = np.radians(337.0); ux, uy = np.sin(a), np.cos(a)
     return x * uy - y * ux, x * ux + y * uy
 
-def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=None):
-    lat = np.full(N, P0718_DM[0]); lon = np.full(N, P0718_DM[1]); blat, blon = lat.copy(), lon.copy()
+def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=None, start=None):
+    start = P0718_DM if start is None else start
+    lat = np.full(N, start[0]); lon = np.full(N, start[1]); blat, blon = lat.copy(), lon.copy()
     tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(v_bias, 4.0, N)
     t_fix = rng.uniform(16, 17, N) if "late" in scen else rng.uniform(11, 14, N)
     has_fix = "no-fix" not in scen

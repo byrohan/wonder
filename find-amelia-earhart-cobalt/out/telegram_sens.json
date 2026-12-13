@@ -1,0 +1,258 @@
+[
+ {
+  "case": "base (as telegram.py, seed reset)",
+  "aim": "direct",
+  "share_passing_ontario": 0.1158,
+  "share_passing_steamer": 0.0047,
+  "steamer_draws_meet_line_gmt_h": [
+   18.58,
+   19.5,
+   20.7
+  ],
+  "steamer_draws_on_line_by_1918": 0.332,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   88.8,
+   123.58,
+   161.0
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.4,
+   20.5,
+   21.9
+  ]
+ },
+ {
+  "case": "wind 3 kt less northward",
+  "aim": "direct",
+  "share_passing_ontario": 0.0557,
+  "share_passing_steamer": 0.0006,
+  "steamer_draws_meet_line_gmt_h": [
+   18.7,
+   19.6,
+   20.83
+  ],
+  "steamer_draws_on_line_by_1918": 0.264,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   85.09,
+   121.03,
+   156.45
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ]
+ },
+ {
+  "case": "take-off forecast, second leg E by N",
+  "aim": "direct",
+  "share_passing_ontario": 0.0055,
+  "share_passing_steamer": 0.0,
+  "steamer_draws_meet_line_gmt_h": null,
+  "steamer_draws_on_line_by_1918": null,
+  "steamer_draws_nm_along_line_plus_NNW": null,
+  "ontario_draws_meet_line_gmt_h": [
+   19.4,
+   20.5,
+   21.9
+  ]
+ },
+ {
+  "case": "0718 position read as decimal degrees",
+  "aim": "direct",
+  "share_passing_ontario": 0.0668,
+  "share_passing_steamer": 0.0065,
+  "steamer_draws_meet_line_gmt_h": [
+   18.6,
+   19.6,
+   20.7
+  ],
+  "steamer_draws_on_line_by_1918": 0.293,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   86.45,
+   121.24,
+   159.65
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.7,
+   20.7,
+   22.0
+  ]
+ },
+ {
+  "case": "sighting window 1003-1103 GMT",
+  "aim": "direct",
+  "share_passing_ontario": 0.1529,
+  "share_passing_steamer": 0.004,
+  "steamer_draws_meet_line_gmt_h": [
+   18.3,
+   19.3,
+   20.4
+  ],
+  "steamer_draws_on_line_by_1918": 0.477,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   84.59,
+   119.58,
+   156.64
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.2,
+   20.3,
+   21.6
+  ]
+ },
+ {
+  "case": "light range 6 nm",
+  "aim": "direct",
+  "share_passing_ontario": 0.0503,
+  "share_passing_steamer": 0.0016,
+  "steamer_draws_meet_line_gmt_h": [
+   18.6,
+   19.6,
+   20.8
+  ],
+  "steamer_draws_on_line_by_1918": 0.291,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   94.11,
+   130.93,
+   165.04
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.4,
+   20.5,
+   21.93
+  ]
+ },
+ {
+  "case": "base (as telegram.py, seed reset)",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.0345,
+  "share_passing_steamer": 0.2065,
+  "steamer_draws_meet_line_gmt_h": [
+   18.3,
+   19.3,
+   20.4
+  ],
+  "steamer_draws_on_line_by_1918": 0.469,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   34.68,
+   61.92,
+   92.8
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.1
+  ]
+ },
+ {
+  "case": "wind 3 kt less northward",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.0906,
+  "share_passing_steamer": 0.1154,
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.5
+  ],
+  "steamer_draws_on_line_by_1918": 0.426,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   33.05,
+   59.39,
+   89.81
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.6,
+   20.7,
+   22.2
+  ]
+ },
+ {
+  "case": "take-off forecast, second leg E by N",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.1632,
+  "share_passing_steamer": 0.0275,
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.3,
+   20.4
+  ],
+  "steamer_draws_on_line_by_1918": 0.446,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   51.15,
+   79.79,
+   111.77
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ]
+ },
+ {
+  "case": "0718 position read as decimal degrees",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.0111,
+  "share_passing_steamer": 0.229,
+  "steamer_draws_meet_line_gmt_h": [
+   18.3,
+   19.3,
+   20.4
+  ],
+  "steamer_draws_on_line_by_1918": 0.44,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   33.72,
+   61.37,
+   93.04
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.9,
+   20.8,
+   22.2
+  ]
+ },
+ {
+  "case": "sighting window 1003-1103 GMT",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.0473,
+  "share_passing_steamer": 0.1921,
+  "steamer_draws_meet_line_gmt_h": [
+   18.1,
+   19.1,
+   20.2
+  ],
+  "steamer_draws_on_line_by_1918": 0.61,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   32.94,
+   59.93,
+   90.53
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.2,
+   20.4,
+   21.8
+  ]
+ },
+ {
+  "case": "light range 6 nm",
+  "aim": "90 nm south of Nauru",
+  "share_passing_ontario": 0.0125,
+  "share_passing_steamer": 0.0908,
+  "steamer_draws_meet_line_gmt_h": [
+   18.3,
+   19.3,
+   20.4
+  ],
+  "steamer_draws_on_line_by_1918": 0.459,
+  "steamer_draws_nm_along_line_plus_NNW": [
+   38.59,
+   63.94,
+   89.66
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.6,
+   20.7,
+   22.1
+  ]
+ }
+]
