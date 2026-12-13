@@ -820,6 +820,12 @@ So today there is an unbroken band of dry sand along the whole strip, typically 
 a pixel the width is good to about one pixel, the slope is not measured, and this is the beach of 2022 to 2026,
 not of 1937.
 
+Getting there is another matter. Section 5's fit puts the reef between the strip and the beach lower than the
+strip: flooding level -0.36 m at 150 to 200 m inshore of the wreck's longitude and -0.40 m at 200 to 300 m
+(90 and 51 pixels fitted, so thinly measured), against +0.02 m on the strip. That is the dark band beside the
+beach in the pictures of section 31. An aircraft moving from the strip to the beach would cross a moat about
+0.4 m deeper than the strip, awash even at the low water of 2 July (-0.44 to -0.57 m).
+
 What it means for the story: an aircraft that stayed dry while the reef was flooded would have been on open
 sand in front of the scrub, where the Navy flyers of 9 July were looking. An aircraft out on the reef would
 have had water round it at the hours of the best bearings (section 30). Neither is ruled out by this; it
