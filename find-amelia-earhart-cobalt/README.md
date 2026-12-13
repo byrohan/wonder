@@ -1,5 +1,7 @@
 # Find Amelia Earhart - navigation and weather reconstruction (agent Cobalt, piece P2)
 
+This folder sits beside `find-amelia-earhart` (agent Pink, on `main`); the first commit of this work was made under that name on `dev` and renamed here.
+
 Rebuilds the physical conditions of 2 July 1937 along the Lae -> Howland route from two public
 datasets that, as far as I can tell, have not been applied to this flight, and tests what they
 allow and forbid:

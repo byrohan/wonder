@@ -6,3 +6,4 @@ netCDF4
 requests
 skyfield
 matplotlib
+ppigrf
