@@ -5,6 +5,54 @@ This folder sits beside two others from the same account (`find-amelia-earhart`,
 
 The idea here: use measurements that were never made for the Earhart case but still bear on it.
 
+## What this found, in brief
+
+Nothing here locates the aircraft. Each item is a measurement that narrows or tests a claim; the section with
+the working is in brackets.
+
+**Against a dry-reef landing at Gardner (Nikumaroro)**
+
+- Low water at Gardner on 2 July 1937 was at 1750 GMT, before the last radio message at 2013 GMT. The 2 July
+  rows of TIGHAR's 2006 tide table are about 15 inches lower than the rest of that table implies. [1, 2]
+- Measured from 304 satellite passes, the reef north of the Norwich City wreck is the highest on the island
+  and starts to flood at mean sea level. After about 2110 GMT on 2 July no 300 m stretch of reef anywhere on
+  the atoll was bare. The tide timing was checked against the images themselves: 13 minutes late. [5, 7, 18]
+- Leaving the Howland area after the 2013 GMT message, no arrival the fuel allows finds a usable reef, in any
+  of 36 combinations of reef level, tide timing and sea level (median water 0.2 to 0.5 m). [6, 13]
+- Itasca logged strength 4 at 1815 GMT and strength 5 at 2013. With a ground-wave model that puts the aircraft
+  closer at 2013 than at 1815, which two thirds of the earlier runs down the line fail. The rest find a bare
+  reef in 0 to 13% of cases. A landing in shallow water is not excluded. [14]
+- On 9 July the Navy planes flew over with at most 0.6 m of water on the reef. The tide did not hide an intact
+  aircraft. [19]
+
+**For it**
+
+- The "281 north" message of 5 July carries Gardner's distance from the equator, a 2 to 8% match by chance
+  for that island, and was copied in the very hour the reef strip began to flood. [15] The four other credible
+  messages that speak of water show no such timing. [16]
+- High waters grew through the week as the credible receptions died away. [20]
+
+**About the radio evidence itself**
+
+- Half of the 57 receptions TIGHAR rates credible had, by TIGHAR's own figures, under a 1% chance of being
+  heard from Gardner. San Francisco's eight are a 1-in-9,000 event even with 200 transmissions. [17]
+- The credible receptions follow the searchers' own transmissions (28% within 15 minutes, 5 to 16% by
+  chance). [21] They sit no lower on the tide than their night-time timing alone would give. [3]
+
+**Other hypotheses**
+
+- On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
+  the Marshalls is reached in 7 to 17% of draws, Jaluit in 3 to 9%. [12]
+- Weather logs put one Japanese merchant ship at Jaluit from 3 to 6 July; it came from Ponape and went back
+  the same way, never within 150 nm of Mili. [4]
+- Space weather was quiet on the flight day. [8]
+
+**For whoever searches next**
+
+- Below the reef strip the seabed drops at 35 to 41 degrees to 1,000 m and first eases below 20 degrees at
+  about 1,650 m. Public sonar maps 6% of the first 250 m from the reef. [11]
+- An ICESat-2 laser check of the reef height is possible (46 passes) but needs an Earthdata login. [9]
+
 ## 1. The tide at Gardner Island (Nikumaroro), July 1937
 
 There is no tide gauge at Gardner. The nearest long record is Kanton (Canton Island), about 200 nm away:
@@ -72,21 +120,6 @@ rates 57 credible, 25 uncertain, 34 not credible). `signals_tide.py` puts each o
 - Only one catalog entry cites the tide in its rating, so the ratings and the tide are close to independent.
 
 So the pattern is real in the ratings but not distinguishable from the listening hours.
-
-## Rerun
-
-    pip install -r requirements.txt
-    ./run_all.sh
-
-About six minutes in all. Outputs go to `out/`. `data/` is not in git.
-
-## Sources
-
-- University of Hawaii Sea Level Center, fast-delivery hourly data (stations 002, 004, 011, 013, 024, 025, 056).
-- R. Ray, GOT4.10c ocean tide model, NASA Goddard Space Flight Center.
-- utide (Codiga's unified tidal analysis, Python version).
-- TIGHAR: Post-Loss Radio Signal Catalog (Brandenburg and Gillespie); "Post-Loss Signal Statistics with Tide
-  Information" (Brandenburg, 2006).
 
 ## 4. Ships in the Marshall Islands, from weather logs
 
@@ -447,3 +480,30 @@ searchers themselves (Itasca, Navy and Coast Guard stations, the Honolulu broadc
 A genuine reply and a mistaken hearing of the searchers' own traffic both put a reception just after a call,
 and a rater who counts "answered a request" as a mark of credibility produces the same coupling. The number
 does not choose between them. It does say that the credible set is tied to what the searchers were sending.
+
+## Rerun
+
+    pip install -r requirements.txt
+    ./run_all.sh
+
+About twelve minutes in all, most of it small downloads. Outputs go to `out/`. `data/` is not in git.
+
+Four scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `reach.py`) reuse the flight-and-fuel draws of the
+neighbouring folder `find-amelia-earhart-cobalt`. Check that folder out beside this one and run its `fetch_20cr.py`
+and `winds.py` first; then run the four by hand.
+
+## Sources
+
+- University of Hawaii Sea Level Center, fast-delivery hourly data (stations 002, 004, 011, 013, 024, 025, 056).
+- R. Ray, GOT4.10c ocean tide model, NASA Goddard Space Flight Center.
+- utide (Codiga's unified tidal analysis, Python version).
+- TIGHAR: Post-Loss Radio Signal Catalog (Brandenburg and Gillespie); "Post-Loss Signal Statistics with Tide
+  Information" (Brandenburg, 2006).
+- ICOADS Release 3.1 marine reports (NOAA NCEI).
+- Sentinel-2 L2A cloud-optimised images, AWS Open Data, through the Earth Search catalog (Element 84).
+- NOAA NCEI multibeam bathymetry mosaic.
+- NTIA Institute for Telecommunication Sciences, LF/MF ground-wave model (`proplib-lfmf`).
+- GFZ Potsdam Kp index; SILSO sunspot number (Royal Observatory of Belgium).
+- NOAA-CIRES-DOE Twentieth Century Reanalysis version 3 (winds, through the cobalt folder).
+- TIGHAR document archive: Lambrecht's and Friedell's reports, Itasca radio logs, 2012 expedition notes.
+- Island coordinates from Wikipedia.
