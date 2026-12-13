@@ -292,3 +292,20 @@ Assume the airline entry was written **during** the hotel call, whole seconds in
 If 08:27 marks a start, even 08:24:59 precedes 08:27:00 by 121 seconds. Giving both systems a 60-second error allowance still fails by one second under these assumptions. If it marks an end, aligned clocks would require an uninterrupted call spanning the separate 08:25 contact. Removing just that contact makes the end interpretation feasible without any clock change. The 16-second result uses the approximate 15-second conversation, with the activity moved from 08:24:59 to 08:25:15. Even a one-second contact needs a two-second adjustment.
 
 The original paired hotel and airline records, field meanings and clock calibration are missing from this analysis. A separate booking action, another line, hold and transfer, or modest clock differences could explain the entries. This isolates a check on the particular one-call interpretation. It does not rule out a Chicago injury.
+
+## Does the recorded sequence survive a change of excerpt?
+
+Use `audio-requirements.txt` and run `python3 order_audio.py`. The existing audio manifest pins the public recording and two models. With those files already in `LISTEN_CACHE`, add `--offline`. The optional `--trace` keeps local decodes for review. Only flags are printed by default.
+
+In the interview copy at 13:08–13:34, listen for the question about the vehicle, the house recollection, the connective, and the retrieval. The human reading and the deposition readback are primary. I decoded fifteen windows per model, starting at 786–791 seconds and ending at 810, 813 or 815 seconds. Each window was processed separately with no prompt. They overlap heavily and are **not independent votes**.
+
+| Pattern | medium.en | large-v3 |
+|---|---:|---:|
+| Strict bleeding, house, then, Bronco | 9/15 | 9/15 |
+| “believing at my house” instead | 6/15 | 6/15 |
+| House, then, Bronco or Broncos | 15/15 | 15/15 |
+| Phone out of the Bronco (singular) | 15/15 | 14/15 |
+| “whatever that is” | 13/15 | 15/15 |
+| Explicit case, battery, accessory or similar term in the word list | 0/15 | 0/15 |
+
+The homophone check and the relaxed order pattern were added after reading the results. The strict counts are retained. The recording supports the existence of an extra comment. Nothing in this test determines what that comment referred to. An automatic transcript of the whole interview from medium.en with word timings instead fell into repetition near this passage, illustrating why an isolated machine reading should never decide it.
