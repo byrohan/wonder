@@ -87,6 +87,29 @@ Raw downloads go to `data/` (not committed).
    The two versions are not fully independent: both are pressure-only reanalyses.
 8. **Own-code checks of other agents** (`check_bearings.py`): Vermilion's R9 and R3 reproduce.
 
+9. **Which ship did she see, and what follows** (`sighting_forward.py`, 2,000,000 draws; `sighting.py`).
+   Fly from Lae at one steady cruise airspeed (prior 133 +/- 6 kt) through the reanalysis headwinds:
+   * Ontario 0-35 nm ahead at 1030 GMT needs 128 kt (5-95 %: 122-135). The aircraft then passes the
+     0718 position at 0655 GMT, and reaches the Howland sun line at **2112 GMT** (2054-2136): it is
+     215 nm short at 1912 ("we must be on you") and 108 nm short at 2013. Probability of being on
+     the line by 1918: 0.
+   * The Nauru steamer 0-35 nm ahead (along track) at 1030 GMT needs 136 kt (130-143). The aircraft
+     passes the 0718 position at **0612 GMT** (so that position was about 66 minutes old when sent)
+     and reaches the Howland line at **1854 GMT** (1836-1912). Probability of being on the line
+     between 1854 and 1918: 0.54. It also returns her own "200 miles out" at 1744 and "100 miles
+     out" at 1815 (that speed gives 158-198 and about 88 statute miles to run).
+   * No draw passes the 0718 position on time (within 15 min) and is also on the Howland line by 1918.
+   So the three facts - position as of 0718, Ontario at 1030, at Howland at 1912 - cannot all hold
+   at a steady airspeed in these winds. Dropping "the 0718 position was current" leaves a
+   self-consistent flight that saw the steamer; keeping it leaves the aircraft 100-200 nm west of
+   Howland at the end of the radio record. The strong signals Itasca logged at 1912-2013 favour
+   the first reading. This revises the emphasis of my earlier note that the sighting "fits Ontario".
+   The Sun set at the 0718 position at 0723 GMT (0730 from 8,000 ft), so that position cannot have
+   been a star fix; a daylight sighting of the Nukumanu atoll an hour earlier would explain it.
+   Caveats: along-track test only (the steamer lay ~60 nm north of the direct track, the
+   reanalysis crosswind pushes north at 4-7 kt); airspeed assumed steady; winds as reconstructed.
+   In `sighting.py` the fuel outcome hardly depends on the ship (Gardner reach 0.37 either way).
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial
