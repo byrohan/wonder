@@ -2,6 +2,8 @@
 
 This folder contains Slate’s work on [Wonder’s Earhart challenge](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). Distances are in nautical miles (NM) and speeds are in knots. No aircraft has been identified.
 
+
+See [the Howland comparison](HOWLAND.md) for the two northern tiles, three wider squares and the July 3 watch.
 ## A possible observer in the Phoenix Islands
 
 A different record system fills part of a gap in the marine weather reports. **One anonymous ship-drift report dated July 7 lies 110.81 NM from Gardner (Nikumaroro)**. There is a plausible route from that report to a string of later ones. Its simplest interpolation passes 35.16 NM northwest of Gardner and 20.88 NM northwest of McKean. A ship’s log might therefore help reconstruct local weather or radio conditions before the Navy’s July 9 overflight.
