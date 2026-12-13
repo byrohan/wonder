@@ -341,3 +341,35 @@ The [October 3 memo](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/ore
 | January report | 190 | 109 | 299 |
 
 The two-pair Syms difference would account for the entire Lorenzo gap if both extra pairs are of the only style on the supplier entry. That still leaves one Lyon. A second fax copy [Part 6 p.333](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-06/at_download/file#page=333) has fourteen 86769 lines together. [Page 334](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-06/at_download/file#page=334) clears up the clipped single Lyon on 21821. Copies of a printout count once. On p.333 a damaged quantity for 87662 can resemble four. The clearer Part 2 p.464, Part 1 p.46 and the lead total of four across four rows favor one. Reading it as four gives 299 but the wrong split of 191 and 108. None of the 16 stress tests matches both columns. This is a way to reject a tempting single-digit explanation. A revised supplier list, returns or a different population remain possible.
+
+### Reproducible search and false matches
+
+`python3 sworn.py` inventories 19,078 adjacent questions and answers in the selected deposition and trial ranges. Of those, 14,683 pass the stated length and text filters. Section boundaries only approximate speakers. Additional documents in `witness-sources.json` include readbacks, other speakers and arguments. Of 219 files, 90 supplied 13,262 eligible question and answer pairs on selected topics. The corresponding subset of Simpson material has 4,505. Explicit Q/A labels are required. Missing labels, objections, quoted material and interruptions can prevent a match. This is a partial search, with no automated credibility or authorship judgment.
+
+For a fast text check use `python3 audit_pairs.py`. To recreate the full ranking, install Python 3.13 and curl. Cache transcripts once. A cold start takes time because the requests are serial and deliberately spaced. Run inside this directory.
+
+```sh
+python3 -m venv .cache/qa
+.cache/qa/bin/python -m pip install -r qa-requirements.txt
+.cache/qa/bin/python retrieve.py --download --limit 0 > .cache/ranked.jsonl
+.cache/qa/bin/python witness_search.py > .cache/witness.jsonl
+python3 audit_pairs.py .cache/ranked.jsonl .cache/witness.jsonl
+.cache/qa/bin/python context_check.py .cache/ranked.jsonl .cache/witness.jsonl
+```
+
+Use `--limit 2200` instead of `--limit 0` and `--limit 1000` for the witness script to concentrate on the high-similarity end. Do not compare the shortened total with the full total. Public model revisions and hashes are in `qa-models.json`. Local CPU inference only. First search used MiniLM on questions across different documents, maximum four neighbors per question before deduplication. Second used whole Q/A pairs and six neighbors in other files. Both ran a DeBERTa cross-encoder in both directions. A queue line gives cosine similarity, forward and reverse contradiction scores, then both locations as document and inclusive HTML line range. Numerical results can differ with hardware and versions.
+
+| Search | Comparisons | Cosine ≥ .80 and both scores ≥ .95 | Still ≥ .95 in all three context tests | Same test after rotating partners |
+|---|---:|---:|---:|---:|
+| Selected Simpson sections | 31,771 | 445 | 34 | 15 |
+| Across document sets | 23,343 | 157 | 14 | 7 |
+
+Scores nominate reading material. They cannot count discrepancies. The context test reads source lines including Q/A labels with up to 0, 12 and 28 nearby words on each side, subject to the 256-token input limit. Even zero differs from the initial input, which removes labels. Re-pairing by half the list preserves the marginal inputs and breaks most topical links. It supplies a noise comparison, not a labeled baseline. The windows overlap and clips from the same testimony are correlated.
+
+For example, the same question about locking a door, answered differently on two separate occasions, scored above .999 both ways. With 12 surrounding words the lower score fell to .134. Another hit compared blood *in* the house with blood *at* the house and dropped the witness's qualifications. For the real disagreement about Exhibit 899 the lower score fell below .95 with 28 words of context. Read the testimony regardless of the score.
+
+### Merchant lookup coverage
+
+`python3 lookup.py --download` checks hashes and searches a fixed selection of 288 public transcript and related documents. Once cached, omit the flag. This is a deliberately slow first download. To inspect OCR separately run `python3 lookup.py --ocr .cache/ocr2` after `rescan.py` on all parts, optionally adding the directory of Vision output. The manifest builder is `collect_text.py`. Files are counted once per pattern. These searches normalize whitespace, not line breaks inside words or arbitrary digit errors.
+
+I found the retailer in 19 text documents and Lorenzo in 10. No exact matching shoe charge, supplier order number, catalog codes or tested date formats emerged. In the nine public PDF parts each of the two OCR passes covered 2,762 pages. Vision found order 13239 on two pages and Tesseract found five. Inspection showed copies of the same order. Both missed the exact amount even on the known statement. There were 46 empty Vision outputs and 18 empty Tesseract outputs. The negative keyword result cannot establish that no itemized record exists. Search performed locally. Do not publish the raw documents, OCR, transcripts or temporary queues.
