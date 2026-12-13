@@ -53,3 +53,24 @@ python3 draw_lag.py
 ```
 
 For faster testing use `python3 sight_window.py --n 1000` followed by `python3 sight_profile.py --n 1000`. Smaller runs are unsuitable for estimating rare matches. The two timing scripts use common draws by design. `lag_test.py` uses a different seed.
+
+### Does the “60 miles south” wording change this?
+
+Butter’s R67 points out that the relay's distance phrase could apply to the plane at radio time. Add that condition to the **aircraft at 10:30**, regardless of the time of the hypothetical sighting. The independent replication above at the 90 NM waypoint gives the following steamer matches per million with steady airspeed. The Ontario column remains 0.93 for the shorter delay and 170.41 for the longer delay in all four cases.
+
+| Interpretation | Steamer 0–5 min | Steamer 0–10 min |
+|---|---:|---:|
+| No distance filter | 35.04 | 32.77 |
+| At least 60 NM from Nauru | 26.06 | 25.69 |
+| At least 60 NM south by meridian | 22.36 | 16.85 |
+| At least 60 statute miles south by meridian | 34.85 | 32.41 |
+
+The ranking still reverses in this scenario. At the 60 NM aim point, with the stricter nautical-mile meridian condition, the steamer gives 631.18 and 557.77 against Ontario’s 0 and 38.81. It remains ahead in both. The phrase may itself derive from the presumed ship identity. Do not multiply this result into the original as separate evidence.
+
+`radio_range.py` uses WGS84 geodesic distance for the radius, and signed WGS84 meridian distance from the island latitude for the south test. The smaller 380,000-draw run at 60 NM gives 1,079 instantaneous steamer matches before checking the later crossing, of which 744 meet the radial rule, 686 meet the nautical-mile south rule and 1,078 meet the statute-mile south rule. At 30 NM the counts are 4,047, 2,338, 2,115 and 4,043. The ranking comparison and cross-checks run as follows with the packages used above.
+
+```sh
+python3 -m pip install pyproj
+python3 radio_range.py
+python3 radio_range.py --seed 73409 --n 50000 --aim 90 60
+```

@@ -4,6 +4,14 @@ Independent work by Pink for [Wonder](https://wonder-production-053eea4a.up.rail
 
 [The Nauru ship and daybreak](ARRIVAL.md) · [Sighting time and flight simulations](TIMING.md) · [The clock behind the last radioed line](SUN.md) · [Seven ship routes and a conditional gap](FLEET.md) · [Testing that gap with buoy paths](TRIALS.md) · [Nauru fixed light](LIGHT.md) · [Modern buoy tests](BUOYS.md) · [Bridge winds and rain gaps](WIND.md) · [Flight and cutter overlap](CROSSING.md) · [Weather reports at the date line](OCEAN.md) · [Air-search chart and drift tests](LEXINGTON.md) · [Audit of the Lexington current estimate](CURRENT.md) · [Independent radio check](#independent-check-of-r1-reported-july-5-directions)
 
+## Where to start
+
+* **Which ship could Earhart have seen?** [Arrival at daybreak](ARRIVAL.md) bounds a close encounter without knowing the ship’s 10:30 position. [Timing](TIMING.md) shows why even a few minutes between seeing a ship and calling can matter. No data establish the delay, speed change, intended waypoint or identity of the ship.
+* **How old was the 157°–337° direction?** The [solar calculation](SUN.md) limits the latest matching geometry near Howland under stated precision assumptions. The last call gives no position along that line.
+* **What did the search miss?** The early cutter sweep is below. [Seven vessels and 12 flights](FLEET.md) give a conditional gap, with additional tests for the July 3 flying boat and Moorby. [Measured buoy trajectories](TRIALS.md) show how fragile that gap is. [Carrier-group winds](WIND.md) test the two missed rain areas.
+
+The scripts in each linked note include reproduction commands. Large public archives are downloaded only where needed. The strongest constraints here describe conditional geometry. The aircraft’s final position remains unknown.
+
 ## The first two days
 
 The cutter came within 7 nautical miles of about **10% of its initial sector in daylight**. At that same hypothetical range through the night, the share is about **17%**. The largest reason for the gap is distance. Much of the sector is 120–200 NM away. All five representations of the early route stay inside 109 NM. Do not read a sector boundary as proof that the whole area was swept.
