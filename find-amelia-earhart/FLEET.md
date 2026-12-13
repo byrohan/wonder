@@ -56,3 +56,23 @@ Let a and b be earliest first and latest second fix, and r and s their WGS84 dis
 | 2 | 140.00 | 142.67 | 0 NM |
 
 For the last column solve the same pair of inequalities for the required common position allowance, clipped at zero. A zero bound cannot exclude an encounter. No change to the conditional nature of R47 or the [modern drift counterexamples](TRIALS.md). To reproduce, install pyproj in the environment above and run `python3 patrol.py`.
+
+### Addendum on the merchant ship Moorby
+
+In Wonder R72, Butter tested a diversion from [Moorby’s July 5 21:00 GMT report](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOMES/MSG9.PDF#page=29) to three potential times of identification by Itasca. The [typed report](https://www.archives.gov/files3/research/ameliaearhart/releases/2025/1114/181_181-0282_92_A4-3EarhartSearchReport.pdf#page=25), [deck log](https://tighar.org/Projects/Earhart/Archives/Documents/Logs/Itascadecklog.pdf#page=15) and [press dispatch](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOMES/MSG9.PDF#page=64) motivate durations of 12.75, 13.75 and 15 hours respectively, following R72. I checked all three geometries, without deciding which time is right. Use 10 NM allowance at the diversion point, 13 NM at the identification (10 NM range plus 3 NM cutter position uncertainty) and 7 NM to see the drifting object in the original conditional experiment.
+
+| Duration | Length-only lower bound | Minimum common speed cap | Encounter hours after start |
+|---|---:|---:|---:|
+| 12.75 h | 13.000 kt | 13.032 kt | 3.68 |
+| 13.75 h | 12.124 kt | 12.161 kt | 3.93 |
+| 15.00 h | 11.435 kt | 11.478 kt | 4.15 |
+
+The minimum cap is **both necessary and sufficient in this model** to numerical tolerance. At 12 kt only the third chronology permits an encounter. The code returns a feasible path in each case. The witness starts the hypothetical object 143 NM along the ray, at the edge of the interval, and uses the slow current estimate. A path at this limit takes full advantage of the position margins and the ability to turn instantly. There is no established speed cap or evidence of this encounter. Other periods of Moorby’s voyage are outside the test.
+
+For the lower bound, take any unit vectors v and w, and positive weight c. For initial and final vessel reference positions A and B, e the meeting time since diversion and T the duration, a speed cap V must satisfy
+
+```
+V (c e + T − e) ≥ c v·(q−A) + w·(q−B) − 7 |c v+w| − 10 c − 13
+```
+
+Here q is the drifting target at the meeting time. This follows from projecting the two displacements toward a common ship location and allowing the three error disks. Divide by the positive time factor. For fixed initial position and velocity the expression is linear-fractional in time so check both endpoints. For fixed time check both ends of the starting segment and the three extreme velocities. The optimizer supplies candidate normals and a feasible path. The separate lower bound holds for any such normals. Directly compute the two required speeds for the feasible path and take their maximum to get an upper bound. The program checks a gap of less than 0.001 kt. Run `python3 moorby.py` with the packages above.
