@@ -1,0 +1,148 @@
+[
+ {
+  "aim": "120 nm south of Nauru",
+  "ship": "ontario",
+  "flights": 1417,
+  "tas_before_kt": [
+   125.26,
+   131.31,
+   135.55,
+   138.94,
+   144.59
+  ],
+  "speed_change_kt": [
+   2.41,
+   8.75,
+   13.42,
+   18.38,
+   24.65
+  ],
+  "fuel_left_at_1912_gal": [
+   -78.53,
+   19.56,
+   74.51,
+   127.11,
+   201.29
+  ],
+  "tanks_dry_gmt_h": [
+   17.78,
+   19.58,
+   20.76,
+   22.01,
+   24.1
+  ],
+  "share_airborne_at_2013": 0.63,
+  "tanks_dry_gmt_h_given_airborne_2013": [
+   20.35,
+   20.89,
+   21.62,
+   22.7,
+   24.52
+  ],
+  "share_reaching_gardner_leaving_2015": 0.112,
+  "share_dry_before_2100": 0.551,
+  "share_dry_after_2200": 0.252
+ },
+ {
+  "aim": "120 nm south of Nauru",
+  "ship": "steamer",
+  "flights": 20,
+  "tas_before_kt": null,
+  "speed_change_kt": null,
+  "fuel_left_at_1912_gal": null,
+  "tanks_dry_gmt_h": null,
+  "share_airborne_at_2013": 0.95,
+  "tanks_dry_gmt_h_given_airborne_2013": null,
+  "share_reaching_gardner_leaving_2015": 0.5,
+  "share_dry_before_2100": 0.1,
+  "share_dry_after_2200": 0.7
+ },
+ {
+  "aim": "60 nm south of Nauru",
+  "ship": "ontario",
+  "flights": 5519,
+  "tas_before_kt": [
+   125.42,
+   130.82,
+   134.59,
+   138.17,
+   143.62
+  ],
+  "speed_change_kt": [
+   3.8,
+   10.36,
+   15.0,
+   19.59,
+   26.37
+  ],
+  "fuel_left_at_1912_gal": [
+   -72.76,
+   22.32,
+   76.82,
+   128.93,
+   200.31
+  ],
+  "tanks_dry_gmt_h": [
+   17.89,
+   19.65,
+   20.8,
+   22.05,
+   24.01
+  ],
+  "share_airborne_at_2013": 0.632,
+  "tanks_dry_gmt_h_given_airborne_2013": [
+   20.35,
+   20.92,
+   21.71,
+   22.67,
+   24.4
+  ],
+  "share_reaching_gardner_leaving_2015": 0.153,
+  "share_dry_before_2100": 0.542,
+  "share_dry_after_2200": 0.259
+ },
+ {
+  "aim": "60 nm south of Nauru",
+  "ship": "steamer",
+  "flights": 17174,
+  "tas_before_kt": [
+   124.85,
+   130.18,
+   133.92,
+   137.92,
+   143.72
+  ],
+  "speed_change_kt": [
+   -5.99,
+   0.76,
+   5.38,
+   10.02,
+   16.84
+  ],
+  "fuel_left_at_1912_gal": [
+   -13.63,
+   72.44,
+   127.29,
+   176.84,
+   241.4
+  ],
+  "tanks_dry_gmt_h": [
+   18.92,
+   20.81,
+   22.21,
+   23.62,
+   25.7
+  ],
+  "share_airborne_at_2013": 0.835,
+  "tanks_dry_gmt_h_given_airborne_2013": [
+   20.53,
+   21.52,
+   22.66,
+   23.9,
+   25.89
+  ],
+  "share_reaching_gardner_leaving_2015": 0.324,
+  "share_dry_before_2100": 0.28,
+  "share_dry_after_2200": 0.541
+ }
+]

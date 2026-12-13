@@ -5,7 +5,9 @@ Same draws as speedup.py (best-evidence winds, airspeed change N(+5, 10) kt afte
 model of flight.py with the power-law scaling applied separately before and after 1030 GMT.
 Groups: flights that pass a ship within 12 nm at 1015-1115 GMT and meet the 157/337 line 1842-1918 GMT.
 Aim points: 120 nm south of Nauru (where Ontario passes are common) and 60 nm south (both ships).
-Reports fuel left at 1912 GMT, when the tanks run dry, and the share still airborne at 2013 GMT.
+Reports fuel left at 1912 GMT, when the tanks run dry, the share still airborne at 2013 GMT, and the
+share that could reach Gardner (352 nm SSE of Howland) leaving the line at 2015 GMT at the same airspeed
+(no wind component along the line assumed; no low-level fuel penalty, unlike endgame.py).
 Writes out/speedup_fuel.json"""
 import os, json
 import numpy as np
@@ -28,6 +30,8 @@ for S in (120, 60):
         b = (R["cpa_" + s[0]] < 12) & (R["tc_" + s[0]] >= 10.25) & (R["tc_" + s[0]] <= 11.25) & on
         e = dict(aim=f"{S} nm south of Nauru", ship=s, flights=int(b.sum()), tas_before_kt=q(R["tas"][b]), speed_change_kt=q(R["dtas"][b]), fuel_left_at_1912_gal=q(left_1912[b]),
                  tanks_dry_gmt_h=q(t_dry[b]), share_airborne_at_2013=round(float(np.mean(t_dry[b] > 20.22)), 3) if b.sum() else None,
+                 tanks_dry_gmt_h_given_airborne_2013=q(t_dry[b & (t_dry > 20.22)]),
+                 share_reaching_gardner_leaving_2015=round(float(np.mean((20.25 + (352.0 + R["along"][b]) / (R["tas"][b] + R["dtas"][b]) <= t_dry[b]))), 3) if b.sum() else None,
                  share_dry_before_2100=round(float(np.mean(t_dry[b] < 21.0)), 3) if b.sum() else None, share_dry_after_2200=round(float(np.mean(t_dry[b] > 22.0)), 3) if b.sum() else None)
         out.append(e); print(json.dumps(e), flush=True)
 json.dump(out, open(os.path.join(L.O, "speedup_fuel.json"), "w"), indent=1)

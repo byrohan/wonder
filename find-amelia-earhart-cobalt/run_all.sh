@@ -26,6 +26,8 @@ python3 -m venv .venv
 .venv/bin/python bridge_logs.py      # Ontario and Itasca hourly bridge-log winds against 20CRv3
 .venv/bin/python best_evidence.py    # corrected wind and the crew's own wind report (about 5 min)
 .venv/bin/python speedup.py          # airspeed allowed to change after 1030 GMT (about 3 min)
+.venv/bin/python speedup_fuel.py     # fuel for each reading when the airspeed may change (about 2 min)
+.venv/bin/python check_r50.py        # own re-run of R50 (time split of the wind bias)
 .venv/bin/python check_r46.py        # re-run of R46 (which forecast flips the ship)
 .venv/bin/python check_r42.py        # own-code re-run of R42 and R43 (sun azimuth)
 .venv/bin/python sighting_map.py     # map of the tracks, ships and Nauru

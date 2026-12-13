@@ -248,6 +248,22 @@ Raw downloads go to `data/` (not committed).
     show the limits: the 23 kt report has no direction, and Itasca's log has the wind due east
     in the last hours, so the 3.3 kt correction may not hold on the approach.
 
+15. **Without steady airspeed** (`speedup.py`, `speedup_fuel.py`). Same winds as item 14, but the
+    airspeed changes after 1030 GMT by a per-flight amount drawn from N(+5, 10) kt. Flights that
+    pass a ship within 12 nm at 1015-1115 GMT and also meet the line between 1842 and 1918 GMT
+    (a sun line by about 1907, "we must be on you" at 1912), out of 380,000:
+    aim 90 nm south of Nauru: Ontario 8,351, steamer 1,596; aim 60 nm south: Ontario 5,519,
+    steamer 17,174; direct track: Ontario 109, steamer 1. The Ontario flights sped up by a
+    median 14-15 kt (5-95 %: 3 to 26) from a position taken about 0706 GMT; the steamer flights
+    by 5 kt (-6 to +17) from a position about an hour old. Fuel (Johnson schedule scaled by a
+    power law, as in `flight.py`): Ontario flights have a median 75 gal left at 1912 GMT and
+    run dry at a median 2047 GMT; 63 % are still flying at 2013, and 11-15 % could reach
+    Gardner. Steamer flights have 127 gal at 1912, run dry at a median 2213, 84 % still
+    flying at 2013, 32 % could reach Gardner. The Ontario reading is therefore possible, but
+    it is the reading in which the fuel ends near Howland soon after the last message.
+    `check_r46.py` re-runs R46: which ship the Nauru track favours flips with the believed
+    first-leg wind alone (13.5 kt favours the steamer, 25 kt favours Ontario).
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial
