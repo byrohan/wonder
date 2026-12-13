@@ -6,6 +6,8 @@ import subprocess
 
 NARA = "https://www.archives.gov/files3/research/ameliaearhart/releases/2025/1114/"
 FILES = {
+    "rg21": (NARA + "181_181-0282_92_A4-3Earhart_2_part_1_of_4.pdf",
+             "d1806bad90512fe12cba4db430a94098f6fb2c858ad66ff110cd81b959e96510"),
     "navy": (NARA + "038_A1-351_Box775_US-Navy-Report-of-the-Search-for-Amelia-Earhart.pdf",
              "f297ac0d280a454c1d4ebab03b8dd0f9a75634d2432ef2c7284ab09e5154be1c"),
     "deck": ("https://tighar.org/Projects/Earhart/Archives/Documents/Logs/Itascadecklog.pdf",
