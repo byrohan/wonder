@@ -189,6 +189,10 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- With all 42 assumptions varied one at a time, a consensus order's first 4,000 sq nm holds 33% to 52% of
+  what remains in most variants and nine tenths of the best possible. Three things would take the aircraft
+  off the map altogether: a one-way run down or up the line with no turning back, or 157/337 flown as a
+  heading with a 14 kt wind not allowed for. [80]
 - A search order that holds however the radio is read (ten readings): its first 2,000 sq nm keeps at
   least 75% of what the best 2,000 sq nm for any one reading would hold (15% to 45% of what remains), where
   a plan drawn from one reading can keep as little as a fifth. 17 of its 20 blocks lie inside 50 nm of
@@ -3301,7 +3305,7 @@ Every map in this folder subtracts the Nauticos surveys of 2002, 2006 and 2017 a
 2009, and sections 67 and 74 bound the Deep Sea Vision survey of 2023. There was an earlier one. In 1999
 Dana Timmer and Guy Zajonc paid Williamson & Associates for a deep-towed sonar survey north-west of
 Howland, laid out from Elgen Long's reckoning. One account gives 2,000 square statute miles, another about
-600. It is reported to have produced a target that was never revisited. Its outline is not public, the
+600; a third says only an undisclosed part of the planned area was covered in the six weeks at sea. It is reported to have produced a target that was never revisited. Its outline is not public, the
 Nauticos/Waitt chart does not show it, and no result in this challenge has used it.
 
 The bounded question again: every rectangle of that size in the quarter north and west of Howland within
@@ -3458,6 +3462,89 @@ the south and west of that ring and stops 13 nm east of Howland, short of most o
 counted as 100 sq nm whether or not part is already searched. Only the radio reading is varied; the other
 assumptions of sections 54 to 75 stand. That the field tests bear on the 19:28 exchange is my reading of
 one news report.
+
+## 80. The same order with everything varied, and the three things that would break it
+
+`plan_all.py`, `out/plan_all.json`, `out/plan_all.csv`, `out/plan_all.png`, `out/plan_all_maps.npz`.
+
+Section 79 varied only the radio. Here every assumption that any section has varied is changed, one at a
+time, on the consolidated map: the ten readings of the radio; the four navigation cases; the spread and
+offset of the line; visibility and glare; the pattern flown on the line; the wind; the fuel; the silence;
+the watchers at Howland; the sonar's success; the chart's placing; and the two surveys with no public
+outline, 1999 (section 77) and 2023 (sections 67 and 74), laid where they would take most. That is 42 maps.
+
+No set of blocks holds up in the worst case over all of them: a strict worst-case set of 4,000 sq nm keeps
+only 18% of the best, because a few variants put the aircraft somewhere else altogether. So the order here is
+by consensus: blocks ranked by how many variants have them in their own best 4,000 sq nm, then by median
+share.
+
+| first | share of what remains held: lower quartile, median, most | variants (of 42) keeping 3/4 or more of their own best | keeping under half | a strict worst-case set keeps at least |
+|---|---|---|---|---|
+| 1,000 sq nm | 9%, 11%, 22% | 33 | 4 | 6% |
+| 2,000 sq nm | 19%, 21%, 32% | 34 | 5 | 16% |
+| 4,000 sq nm | 33%, 36%, 52% | 36 | 3 | 18% |
+
+The variants in which the consensus order keeps less than three quarters of what was possible, at either
+size:
+
+| variant | first 2,000 sq nm holds | share of that variant's best | first 4,000 sq nm holds | share of its best |
+|---|---|---|---|---|
+| one way south, no turning back | 0% | 2% | 2% | 5% |
+| one way north, no turning back | 4% | 13% | 10% | 20% |
+| drift west-south-west 14 kt | 6% | 20% | 13% | 26% |
+| line fell 20 nm short of Howland | 11% | 43% | 24% | 53% |
+| radio: inside 20 nm | 25% | 42% | 46% | 57% |
+| line overshot Howland by 20 nm | 24% | 69% | 36% | 64% |
+| radio: inside 20 nm at 1928 only | 25% | 71% | 44% | 80% |
+| radio: inside 30 nm | 32% | 71% | 52% | 80% |
+
+**Reading.** The map is stable to most of what can be argued about: navigation case, visibility, glare,
+legs, fuel, silence, sonar success, chart placing and both unseen surveys: in the other 34 variants the first
+4,000 sq nm holds 25% to 49% of what remains and at least 82% of the best possible. Three things would take the
+aircraft off it:
+
+- **a one-way run along the line with no turning back**, south (the order then holds 2% of what remains)
+  or north (10%). "Running north and south" in the last message is the evidence against this, and it is one
+  phrase in one log;
+- **157/337 flown as a heading with the wind not allowed for**, a drift of 14 kt to the west-south-west
+  (13%);
+- to a lesser degree, a line that fell 20 nm short of Howland, and strength 5 meaning inside 20 nm, which
+  the order of section 79 covers and this one covers less well.
+
+These are the assumptions a searcher would have to accept to use this map, and none of them is about
+sonar or seabed.
+
+**The first 2,000 sq nm of the consensus order.**
+
+| order | centre of the 10 nm block | from Howland | in the best 4,000 sq nm of how many variants | share: lower quartile, median, most |
+|---|---|---|---|---|
+| 1 | 1.135N 176.484W | 21 nm at 22 | 38 of 42 | 1.0%, 1.2%, 3.3% |
+| 2 | 0.172N 176.619W | 38 nm at 180 | 38 of 42 | 0.9%, 1.1%, 2.6% |
+| 3 | 0.019N 176.554W | 47 nm at 175 | 38 of 42 | 0.9%, 1.1%, 2.1% |
+| 4 | 0.981N 176.419W | 16 nm at 49 | 38 of 42 | 0.8%, 1.1%, 3.3% |
+| 5 | 0.828N 176.354W | 16 nm at 85 | 38 of 42 | 0.8%, 1.0%, 3.1% |
+| 6 | 0.674N 176.289W | 21 nm at 112 | 37 of 42 | 0.8%, 1.0%, 3.2% |
+| 7 | 1.288N 176.549W | 29 nm at 8 | 37 of 42 | 0.8%, 0.9%, 1.8% |
+| 8 | 1.353N 176.396W | 35 nm at 22 | 35 of 42 | 0.8%, 1.0%, 2.2% |
+| 9 | 1.200N 176.331W | 29 nm at 36 | 35 of 42 | 0.8%, 1.0%, 2.2% |
+| 10 | 1.046N 176.266W | 26 nm at 56 | 35 of 42 | 0.8%, 1.0%, 2.1% |
+| 11 | 2.013N 177.400W | 86 nm at 327 | 34 of 42 | 0.9%, 1.1%, 1.8% |
+| 12 | 1.860N 177.335W | 76 nm at 326 | 34 of 42 | 0.8%, 1.0%, 1.5% |
+| 13 | 0.046N 176.707W | 52 nm at 186 | 34 of 42 | 0.7%, 0.9%, 1.5% |
+| 14 | 0.325N 176.684W | 29 nm at 188 | 34 of 42 | 0.7%, 0.9%, 2.9% |
+| 15 | 1.902N 176.810W | 67 nm at 350 | 34 of 42 | 0.7%, 0.9%, 1.4% |
+| 16 | 2.078N 177.247W | 85 nm at 334 | 33 of 42 | 0.8%, 1.0%, 2.1% |
+| 17 | 0.893N 176.201W | 26 nm at 78 | 33 of 42 | 0.8%, 0.9%, 2.0% |
+| 18 | 1.506N 176.461W | 43 nm at 13 | 33 of 42 | 0.7%, 0.9%, 2.1% |
+| 19 | 1.641N 177.424W | 70 nm at 316 | 32 of 42 | 0.9%, 1.0%, 1.8% |
+| 20 | 1.660N 176.526W | 52 nm at 6 | 32 of 42 | 0.7%, 0.9%, 1.9% |
+
+Against section 79: the east side of Howland from north round to south-east (ranks 1, 4 to 10, 17) and the
+water south of Baker (2, 3, 13) lead both orders; the north-west rim keeps four blocks; the blocks close in
+on the west and just south of Howland, which only the tight radio readings favour, drop out.
+
+**Limits.** Four runs for each new map, eight for the radio maps. Variants are changed one at a time, not
+together. A vote treats the variants as equally likely, which they are not.
 
 ## Rerun
 

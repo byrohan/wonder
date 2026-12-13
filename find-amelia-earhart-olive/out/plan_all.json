@@ -1,0 +1,1378 @@
+{
+ "variants": 42,
+ "runs_per_new_map": 4,
+ "by_size": {
+  "10 blocks (1000 sq nm)": {
+   "consensus_order": {
+    "share_of_what_remains_held": {
+     "least": 0.0,
+     "lower_quartile": 0.09,
+     "median": 0.107,
+     "most": 0.222
+    },
+    "share_of_the_best_possible": {
+     "least": 0.0,
+     "lower_quartile": 0.768,
+     "median": 0.894
+    },
+    "variants_where_it_keeps_three_quarters_or_more": 33,
+    "variants_where_it_keeps_under_half": 4,
+    "the_variants_under_half": {
+     "one way north, no turning back": 0.0,
+     "one way south, no turning back": 0.02,
+     "drift west-south-west 14 kt": 0.1,
+     "line fell 20 nm short of Howland": 0.244
+    },
+    "all_variants": {
+     "radio: inside 20 nm": [
+      0.193,
+      0.512
+     ],
+     "radio: inside 30 nm": [
+      0.222,
+      0.84
+     ],
+     "radio: inside 40 nm": [
+      0.199,
+      0.972
+     ],
+     "radio: inside 60 nm": [
+      0.147,
+      0.99
+     ],
+     "radio: inside 87 nm": [
+      0.106,
+      0.952
+     ],
+     "radio: inside 150 nm": [
+      0.077,
+      0.683
+     ],
+     "radio: no limit": [
+      0.073,
+      0.666
+     ],
+     "radio: inside 20 nm at 1928 only": [
+      0.151,
+      0.752
+     ],
+     "radio: inside 30 nm at 1928 only": [
+      0.149,
+      0.961
+     ],
+     "radio: inside 40 nm at 1928 only": [
+      0.131,
+      0.993
+     ],
+     "navigation: no fix after Nukumanu": [
+      0.101,
+      0.792
+     ],
+     "navigation: one star fix": [
+      0.107,
+      0.839
+     ],
+     "navigation: wind measured at the fix": [
+      0.108,
+      0.868
+     ],
+     "navigation: late fix": [
+      0.103,
+      0.907
+     ],
+     "spread across the line 10 nm": [
+      0.108,
+      0.706
+     ],
+     "spread across the line 25 nm": [
+      0.089,
+      0.926
+     ],
+     "line fell 20 nm short of Howland": [
+      0.036,
+      0.244
+     ],
+     "line overshot Howland by 20 nm": [
+      0.148,
+      0.761
+     ],
+     "no sun glare": [
+      0.119,
+      0.974
+     ],
+     "poor visibility": [
+      0.122,
+      0.974
+     ],
+     "good visibility": [
+      0.085,
+      0.736
+     ],
+     "one way north, no turning back": [
+      0.0,
+      0.0
+     ],
+     "one way south, no turning back": [
+      0.003,
+      0.02
+     ],
+     "first leg north (80%)": [
+      0.1,
+      0.839
+     ],
+     "first leg south (80%)": [
+      0.109,
+      0.986
+     ],
+     "short legs (8-20 min)": [
+      0.117,
+      0.877
+     ],
+     "long legs (45-90 min)": [
+      0.084,
+      0.877
+     ],
+     "drift east 4 kt": [
+      0.111,
+      0.895
+     ],
+     "drift west-south-west 14 kt": [
+      0.016,
+      0.1
+     ],
+     "fuel ends soon after 2013": [
+      0.122,
+      0.974
+     ],
+     "half as likely to call": [
+      0.083,
+      0.892
+     ],
+     "silence heard only to 150 nm": [
+      0.099,
+      0.949
+     ],
+     "no silence test": [
+      0.062,
+      0.808
+     ],
+     "no relative radio-strength test": [
+      0.104,
+      0.981
+     ],
+     "radio 6 dB stronger than at 1815": [
+      0.107,
+      0.839
+     ],
+     "no watchers at Howland": [
+      0.105,
+      0.947
+     ],
+     "sonar found 70% of what the map credits": [
+      0.095,
+      0.934
+     ],
+     "sonar looked twice as well": [
+      0.113,
+      0.953
+     ],
+     "chart placed by the islands (before section 75)": [
+      0.107,
+      0.952
+     ],
+     "1999 survey lay across the north-west rim": [
+      0.12,
+      0.984
+     ],
+     "2023 survey covered 9 nm round its November vessel": [
+      0.102,
+      0.895
+     ],
+     "2023 survey lay where it takes most (section 74)": [
+      0.128,
+      0.992
+     ]
+    }
+   },
+   "the_order_of_section_79": {
+    "median": 0.839,
+    "variants_under_half": 5
+   },
+   "the_present_map_alone": {
+    "median": 0.911,
+    "variants_under_half": 5
+   },
+   "a_strict_worst_case_set_keeps_at_least": 0.065
+  },
+  "20 blocks (2000 sq nm)": {
+   "consensus_order": {
+    "share_of_what_remains_held": {
+     "least": 0.004,
+     "lower_quartile": 0.187,
+     "median": 0.206,
+     "most": 0.316
+    },
+    "share_of_the_best_possible": {
+     "least": 0.016,
+     "lower_quartile": 0.837,
+     "median": 0.932
+    },
+    "variants_where_it_keeps_three_quarters_or_more": 34,
+    "variants_where_it_keeps_under_half": 5,
+    "the_variants_under_half": {
+     "one way south, no turning back": 0.016,
+     "one way north, no turning back": 0.127,
+     "drift west-south-west 14 kt": 0.198,
+     "radio: inside 20 nm": 0.421,
+     "line fell 20 nm short of Howland": 0.429
+    },
+    "all_variants": {
+     "radio: inside 20 nm": [
+      0.253,
+      0.421
+     ],
+     "radio: inside 30 nm": [
+      0.316,
+      0.709
+     ],
+     "radio: inside 40 nm": [
+      0.302,
+      0.828
+     ],
+     "radio: inside 60 nm": [
+      0.246,
+      0.93
+     ],
+     "radio: inside 87 nm": [
+      0.207,
+      0.996
+     ],
+     "radio: inside 150 nm": [
+      0.17,
+      0.849
+     ],
+     "radio: no limit": [
+      0.163,
+      0.834
+     ],
+     "radio: inside 20 nm at 1928 only": [
+      0.249,
+      0.714
+     ],
+     "radio: inside 30 nm at 1928 only": [
+      0.259,
+      0.941
+     ],
+     "radio: inside 40 nm at 1928 only": [
+      0.237,
+      0.983
+     ],
+     "navigation: no fix after Nukumanu": [
+      0.213,
+      0.918
+     ],
+     "navigation: one star fix": [
+      0.218,
+      0.934
+     ],
+     "navigation: wind measured at the fix": [
+      0.193,
+      0.88
+     ],
+     "navigation: late fix": [
+      0.208,
+      0.983
+     ],
+     "spread across the line 10 nm": [
+      0.215,
+      0.785
+     ],
+     "spread across the line 25 nm": [
+      0.176,
+      0.97
+     ],
+     "line fell 20 nm short of Howland": [
+      0.114,
+      0.429
+     ],
+     "line overshot Howland by 20 nm": [
+      0.236,
+      0.693
+     ],
+     "no sun glare": [
+      0.217,
+      0.976
+     ],
+     "poor visibility": [
+      0.215,
+      0.97
+     ],
+     "good visibility": [
+      0.188,
+      0.922
+     ],
+     "one way north, no turning back": [
+      0.038,
+      0.127
+     ],
+     "one way south, no turning back": [
+      0.004,
+      0.016
+     ],
+     "first leg north (80%)": [
+      0.206,
+      0.954
+     ],
+     "first leg south (80%)": [
+      0.205,
+      0.994
+     ],
+     "short legs (8-20 min)": [
+      0.236,
+      0.944
+     ],
+     "long legs (45-90 min)": [
+      0.164,
+      0.922
+     ],
+     "drift east 4 kt": [
+      0.205,
+      0.928
+     ],
+     "drift west-south-west 14 kt": [
+      0.057,
+      0.198
+     ],
+     "fuel ends soon after 2013": [
+      0.233,
+      1.0
+     ],
+     "half as likely to call": [
+      0.169,
+      0.979
+     ],
+     "silence heard only to 150 nm": [
+      0.194,
+      0.992
+     ],
+     "no silence test": [
+      0.132,
+      0.933
+     ],
+     "no relative radio-strength test": [
+      0.2,
+      0.996
+     ],
+     "radio 6 dB stronger than at 1815": [
+      0.209,
+      0.922
+     ],
+     "no watchers at Howland": [
+      0.204,
+      0.988
+     ],
+     "sonar found 70% of what the map credits": [
+      0.187,
+      0.97
+     ],
+     "sonar looked twice as well": [
+      0.219,
+      0.983
+     ],
+     "chart placed by the islands (before section 75)": [
+      0.2,
+      0.96
+     ],
+     "1999 survey lay across the north-west rim": [
+      0.194,
+      0.862
+     ],
+     "2023 survey covered 9 nm round its November vessel": [
+      0.206,
+      0.97
+     ],
+     "2023 survey lay where it takes most (section 74)": [
+      0.201,
+      0.847
+     ]
+    }
+   },
+   "the_order_of_section_79": {
+    "median": 0.887,
+    "variants_under_half": 4
+   },
+   "the_present_map_alone": {
+    "median": 0.94,
+    "variants_under_half": 5
+   },
+   "a_strict_worst_case_set_keeps_at_least": 0.158
+  },
+  "40 blocks (4000 sq nm)": {
+   "consensus_order": {
+    "share_of_what_remains_held": {
+     "least": 0.022,
+     "lower_quartile": 0.331,
+     "median": 0.362,
+     "most": 0.521
+    },
+    "share_of_the_best_possible": {
+     "least": 0.046,
+     "lower_quartile": 0.876,
+     "median": 0.957
+    },
+    "variants_where_it_keeps_three_quarters_or_more": 36,
+    "variants_where_it_keeps_under_half": 3,
+    "the_variants_under_half": {
+     "one way south, no turning back": 0.046,
+     "one way north, no turning back": 0.203,
+     "drift west-south-west 14 kt": 0.265
+    },
+    "all_variants": {
+     "radio: inside 20 nm": [
+      0.46,
+      0.573
+     ],
+     "radio: inside 30 nm": [
+      0.521,
+      0.802
+     ],
+     "radio: inside 40 nm": [
+      0.493,
+      0.878
+     ],
+     "radio: inside 60 nm": [
+      0.414,
+      0.945
+     ],
+     "radio: inside 87 nm": [
+      0.371,
+      1.0
+     ],
+     "radio: inside 150 nm": [
+      0.319,
+      0.917
+     ],
+     "radio: no limit": [
+      0.306,
+      0.904
+     ],
+     "radio: inside 20 nm at 1928 only": [
+      0.442,
+      0.799
+     ],
+     "radio: inside 30 nm at 1928 only": [
+      0.447,
+      0.965
+     ],
+     "radio: inside 40 nm at 1928 only": [
+      0.411,
+      0.984
+     ],
+     "navigation: no fix after Nukumanu": [
+      0.371,
+      0.937
+     ],
+     "navigation: one star fix": [
+      0.379,
+      0.956
+     ],
+     "navigation: wind measured at the fix": [
+      0.358,
+      0.944
+     ],
+     "navigation: late fix": [
+      0.366,
+      0.986
+     ],
+     "spread across the line 10 nm": [
+      0.401,
+      0.876
+     ],
+     "spread across the line 25 nm": [
+      0.311,
+      0.966
+     ],
+     "line fell 20 nm short of Howland": [
+      0.244,
+      0.534
+     ],
+     "line overshot Howland by 20 nm": [
+      0.357,
+      0.644
+     ],
+     "no sun glare": [
+      0.373,
+      0.968
+     ],
+     "poor visibility": [
+      0.379,
+      0.985
+     ],
+     "good visibility": [
+      0.348,
+      0.98
+     ],
+     "one way north, no turning back": [
+      0.101,
+      0.203
+     ],
+     "one way south, no turning back": [
+      0.022,
+      0.046
+     ],
+     "first leg north (80%)": [
+      0.374,
+      0.984
+     ],
+     "first leg south (80%)": [
+      0.365,
+      0.993
+     ],
+     "short legs (8-20 min)": [
+      0.407,
+      0.955
+     ],
+     "long legs (45-90 min)": [
+      0.301,
+      0.959
+     ],
+     "drift east 4 kt": [
+      0.358,
+      0.931
+     ],
+     "drift west-south-west 14 kt": [
+      0.126,
+      0.265
+     ],
+     "fuel ends soon after 2013": [
+      0.409,
+      0.996
+     ],
+     "half as likely to call": [
+      0.31,
+      0.995
+     ],
+     "silence heard only to 150 nm": [
+      0.349,
+      0.999
+     ],
+     "no silence test": [
+      0.246,
+      0.968
+     ],
+     "no relative radio-strength test": [
+      0.355,
+      0.991
+     ],
+     "radio 6 dB stronger than at 1815": [
+      0.381,
+      0.968
+     ],
+     "no watchers at Howland": [
+      0.366,
+      0.985
+     ],
+     "sonar found 70% of what the map credits": [
+      0.338,
+      0.966
+     ],
+     "sonar looked twice as well": [
+      0.389,
+      0.989
+     ],
+     "chart placed by the islands (before section 75)": [
+      0.359,
+      0.981
+     ],
+     "1999 survey lay across the north-west rim": [
+      0.329,
+      0.855
+     ],
+     "2023 survey covered 9 nm round its November vessel": [
+      0.356,
+      0.956
+     ],
+     "2023 survey lay where it takes most (section 74)": [
+      0.336,
+      0.822
+     ]
+    }
+   },
+   "the_order_of_section_79": {
+    "median": 0.872,
+    "variants_under_half": 4
+   },
+   "the_present_map_alone": {
+    "median": 0.957,
+    "variants_under_half": 3
+   },
+   "a_strict_worst_case_set_keeps_at_least": 0.176
+  }
+ },
+ "order": [
+  {
+   "rank": 1,
+   "lat": 1.135,
+   "lon": -176.484,
+   "nm_from_howland": 21.2,
+   "bearing": 22,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.97,
+   "share_pct_median": 1.21,
+   "share_pct_most": 3.29,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 2,
+   "lat": 0.172,
+   "lon": -176.619,
+   "nm_from_howland": 38.1,
+   "bearing": 180,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.91,
+   "share_pct_median": 1.12,
+   "share_pct_most": 2.59,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 3,
+   "lat": 0.019,
+   "lon": -176.554,
+   "nm_from_howland": 47.4,
+   "bearing": 175,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.91,
+   "share_pct_median": 1.11,
+   "share_pct_most": 2.07,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 4,
+   "lat": 0.981,
+   "lon": -176.419,
+   "nm_from_howland": 15.8,
+   "bearing": 49,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.85,
+   "share_pct_median": 1.08,
+   "share_pct_most": 3.28,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 5,
+   "lat": 0.828,
+   "lon": -176.354,
+   "nm_from_howland": 15.8,
+   "bearing": 85,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 38,
+   "share_pct_lower_quartile": 0.85,
+   "share_pct_median": 1.02,
+   "share_pct_most": 3.15,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 6,
+   "lat": 0.674,
+   "lon": -176.289,
+   "nm_from_howland": 21.2,
+   "bearing": 112,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 37,
+   "share_pct_lower_quartile": 0.79,
+   "share_pct_median": 1.01,
+   "share_pct_most": 3.17,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 7,
+   "lat": 1.288,
+   "lon": -176.549,
+   "nm_from_howland": 29.2,
+   "bearing": 8,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 37,
+   "share_pct_lower_quartile": 0.75,
+   "share_pct_median": 0.92,
+   "share_pct_most": 1.84,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 8,
+   "lat": 1.353,
+   "lon": -176.396,
+   "nm_from_howland": 35.4,
+   "bearing": 22,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.78,
+   "share_pct_median": 1.02,
+   "share_pct_most": 2.25,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 9,
+   "lat": 1.2,
+   "lon": -176.331,
+   "nm_from_howland": 29.2,
+   "bearing": 36,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.75,
+   "share_pct_median": 1.0,
+   "share_pct_most": 2.19,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 10,
+   "lat": 1.046,
+   "lon": -176.266,
+   "nm_from_howland": 25.5,
+   "bearing": 56,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 35,
+   "share_pct_lower_quartile": 0.77,
+   "share_pct_median": 0.99,
+   "share_pct_most": 2.1,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 11,
+   "lat": 2.013,
+   "lon": -177.4,
+   "nm_from_howland": 86.3,
+   "bearing": 327,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 34,
+   "share_pct_lower_quartile": 0.89,
+   "share_pct_median": 1.1,
+   "share_pct_most": 1.8,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 12,
+   "lat": 1.86,
+   "lon": -177.335,
+   "nm_from_howland": 76.5,
+   "bearing": 326,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 34,
+   "share_pct_lower_quartile": 0.79,
+   "share_pct_median": 1.03,
+   "share_pct_most": 1.53,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 13,
+   "lat": -0.046,
+   "lon": -176.707,
+   "nm_from_howland": 51.5,
+   "bearing": 186,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 34,
+   "share_pct_lower_quartile": 0.74,
+   "share_pct_median": 0.92,
+   "share_pct_most": 1.47,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 14,
+   "lat": 0.325,
+   "lon": -176.684,
+   "nm_from_howland": 29.2,
+   "bearing": 188,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 34,
+   "share_pct_lower_quartile": 0.74,
+   "share_pct_median": 0.9,
+   "share_pct_most": 2.87,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 15,
+   "lat": 1.902,
+   "lon": -176.81,
+   "nm_from_howland": 66.7,
+   "bearing": 350,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 34,
+   "share_pct_lower_quartile": 0.71,
+   "share_pct_median": 0.89,
+   "share_pct_most": 1.42,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 16,
+   "lat": 2.078,
+   "lon": -177.247,
+   "nm_from_howland": 85.1,
+   "bearing": 334,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 33,
+   "share_pct_lower_quartile": 0.75,
+   "share_pct_median": 1.01,
+   "share_pct_most": 2.12,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 17,
+   "lat": 0.893,
+   "lon": -176.201,
+   "nm_from_howland": 25.5,
+   "bearing": 78,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 33,
+   "share_pct_lower_quartile": 0.77,
+   "share_pct_median": 0.9,
+   "share_pct_most": 2.05,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 18,
+   "lat": 1.506,
+   "lon": -176.461,
+   "nm_from_howland": 43.0,
+   "bearing": 13,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 33,
+   "share_pct_lower_quartile": 0.72,
+   "share_pct_median": 0.89,
+   "share_pct_most": 2.09,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 19,
+   "lat": 1.641,
+   "lon": -177.424,
+   "nm_from_howland": 69.6,
+   "bearing": 316,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 32,
+   "share_pct_lower_quartile": 0.86,
+   "share_pct_median": 0.99,
+   "share_pct_most": 1.78,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 20,
+   "lat": 1.66,
+   "lon": -176.526,
+   "nm_from_howland": 51.5,
+   "bearing": 6,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 32,
+   "share_pct_lower_quartile": 0.7,
+   "share_pct_median": 0.87,
+   "share_pct_most": 1.87,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 21,
+   "lat": -0.135,
+   "lon": -176.489,
+   "nm_from_howland": 57.0,
+   "bearing": 172,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 32,
+   "share_pct_lower_quartile": 0.71,
+   "share_pct_median": 0.85,
+   "share_pct_most": 1.53,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 22,
+   "lat": 2.166,
+   "lon": -177.466,
+   "nm_from_howland": 96.2,
+   "bearing": 328,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 32,
+   "share_pct_lower_quartile": 0.7,
+   "share_pct_median": 0.82,
+   "share_pct_most": 2.05,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 23,
+   "lat": 1.795,
+   "lon": -177.489,
+   "nm_from_howland": 79.1,
+   "bearing": 319,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 31,
+   "share_pct_lower_quartile": 0.79,
+   "share_pct_median": 0.9,
+   "share_pct_most": 1.45,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 24,
+   "lat": 1.488,
+   "lon": -177.358,
+   "nm_from_howland": 60.4,
+   "bearing": 313,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 30,
+   "share_pct_lower_quartile": 0.67,
+   "share_pct_median": 0.85,
+   "share_pct_most": 1.43,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 25,
+   "lat": 0.521,
+   "lon": -176.224,
+   "nm_from_howland": 29.2,
+   "bearing": 126,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 30,
+   "share_pct_lower_quartile": 0.66,
+   "share_pct_median": 0.85,
+   "share_pct_most": 2.21,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 26,
+   "lat": 0.739,
+   "lon": -176.135,
+   "nm_from_howland": 29.2,
+   "bearing": 98,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 30,
+   "share_pct_lower_quartile": 0.6,
+   "share_pct_median": 0.8,
+   "share_pct_most": 1.76,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 27,
+   "lat": 2.055,
+   "lon": -176.875,
+   "nm_from_howland": 76.5,
+   "bearing": 348,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 29,
+   "share_pct_lower_quartile": 0.59,
+   "share_pct_median": 0.79,
+   "share_pct_most": 1.17,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 28,
+   "lat": 1.813,
+   "lon": -176.591,
+   "nm_from_howland": 60.4,
+   "bearing": 1,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 28,
+   "share_pct_lower_quartile": 0.65,
+   "share_pct_median": 0.77,
+   "share_pct_most": 1.73,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 29,
+   "lat": -0.288,
+   "lon": -176.424,
+   "nm_from_howland": 66.7,
+   "bearing": 170,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 28,
+   "share_pct_lower_quartile": 0.66,
+   "share_pct_median": 0.76,
+   "share_pct_most": 1.06,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 30,
+   "lat": 0.544,
+   "lon": -176.596,
+   "nm_from_howland": 15.8,
+   "bearing": 175,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 27,
+   "share_pct_lower_quartile": 0.58,
+   "share_pct_median": 0.79,
+   "share_pct_most": 5.71,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 31,
+   "lat": -0.2,
+   "lon": -176.642,
+   "nm_from_howland": 60.4,
+   "bearing": 181,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 27,
+   "share_pct_lower_quartile": 0.61,
+   "share_pct_median": 0.79,
+   "share_pct_most": 1.28,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 32,
+   "lat": 1.925,
+   "lon": -177.182,
+   "nm_from_howland": 75.2,
+   "bearing": 333,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 26,
+   "share_pct_lower_quartile": 0.57,
+   "share_pct_median": 0.8,
+   "share_pct_most": 1.61,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 33,
+   "lat": 0.479,
+   "lon": -176.749,
+   "nm_from_howland": 21.2,
+   "bearing": 202,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 26,
+   "share_pct_lower_quartile": 0.6,
+   "share_pct_median": 0.78,
+   "share_pct_most": 2.69,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 34,
+   "lat": 0.367,
+   "lon": -176.159,
+   "nm_from_howland": 38.1,
+   "bearing": 134,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 26,
+   "share_pct_lower_quartile": 0.65,
+   "share_pct_median": 0.76,
+   "share_pct_most": 1.84,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 35,
+   "lat": 0.586,
+   "lon": -176.07,
+   "nm_from_howland": 35.4,
+   "bearing": 112,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 26,
+   "share_pct_lower_quartile": 0.57,
+   "share_pct_median": 0.73,
+   "share_pct_most": 1.68,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 36,
+   "lat": 0.391,
+   "lon": -176.531,
+   "nm_from_howland": 25.5,
+   "bearing": 168,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 23,
+   "share_pct_lower_quartile": 0.55,
+   "share_pct_median": 0.74,
+   "share_pct_most": 5.05,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 37,
+   "lat": 2.232,
+   "lon": -177.312,
+   "nm_from_howland": 95.1,
+   "bearing": 334,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 23,
+   "share_pct_lower_quartile": 0.53,
+   "share_pct_median": 0.74,
+   "share_pct_most": 1.54,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 38,
+   "lat": 1.948,
+   "lon": -177.554,
+   "nm_from_howland": 88.6,
+   "bearing": 321,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 21,
+   "share_pct_lower_quartile": 0.52,
+   "share_pct_median": 0.7,
+   "share_pct_most": 1.15,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 39,
+   "lat": 0.107,
+   "lon": -176.772,
+   "nm_from_howland": 43.0,
+   "bearing": 193,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 20,
+   "share_pct_lower_quartile": 0.5,
+   "share_pct_median": 0.68,
+   "share_pct_most": 1.19,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 40,
+   "lat": 2.143,
+   "lon": -177.094,
+   "nm_from_howland": 85.1,
+   "bearing": 340,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 19,
+   "share_pct_lower_quartile": 0.31,
+   "share_pct_median": 0.65,
+   "share_pct_most": 1.4,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 41,
+   "lat": 0.786,
+   "lon": -176.879,
+   "nm_from_howland": 15.8,
+   "bearing": 265,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 18,
+   "share_pct_lower_quartile": 0.53,
+   "share_pct_median": 0.68,
+   "share_pct_most": 2.19,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 42,
+   "lat": 1.748,
+   "lon": -176.745,
+   "nm_from_howland": 57.0,
+   "bearing": 352,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 17,
+   "share_pct_lower_quartile": 0.59,
+   "share_pct_median": 0.7,
+   "share_pct_most": 1.1,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 43,
+   "lat": 0.214,
+   "lon": -176.093,
+   "nm_from_howland": 47.4,
+   "bearing": 139,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 16,
+   "share_pct_lower_quartile": 0.55,
+   "share_pct_median": 0.65,
+   "share_pct_most": 1.16,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 44,
+   "lat": 2.32,
+   "lon": -177.531,
+   "nm_from_howland": 106.1,
+   "bearing": 329,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 14,
+   "share_pct_lower_quartile": 0.52,
+   "share_pct_median": 0.64,
+   "share_pct_most": 2.19,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 45,
+   "lat": 2.208,
+   "lon": -176.94,
+   "nm_from_howland": 86.3,
+   "bearing": 347,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 14,
+   "share_pct_lower_quartile": 0.51,
+   "share_pct_median": 0.63,
+   "share_pct_most": 0.94,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 46,
+   "lat": 0.851,
+   "lon": -176.726,
+   "nm_from_howland": 7.1,
+   "bearing": 292,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 13,
+   "share_pct_lower_quartile": 0.46,
+   "share_pct_median": 0.65,
+   "share_pct_most": 4.14,
+   "in_section_79_first_20": true
+  },
+  {
+   "rank": 47,
+   "lat": 1.269,
+   "lon": -177.447,
+   "nm_from_howland": 57.0,
+   "bearing": 299,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 13,
+   "share_pct_lower_quartile": 0.45,
+   "share_pct_median": 0.59,
+   "share_pct_most": 1.85,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 48,
+   "lat": 0.433,
+   "lon": -176.005,
+   "nm_from_howland": 43.0,
+   "bearing": 121,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 13,
+   "share_pct_lower_quartile": 0.49,
+   "share_pct_median": 0.59,
+   "share_pct_most": 1.48,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 49,
+   "lat": 0.632,
+   "lon": -176.814,
+   "nm_from_howland": 15.8,
+   "bearing": 229,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 12,
+   "share_pct_lower_quartile": 0.5,
+   "share_pct_median": 0.64,
+   "share_pct_most": 3.09,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 50,
+   "lat": 1.967,
+   "lon": -176.656,
+   "nm_from_howland": 69.6,
+   "bearing": 358,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 12,
+   "share_pct_lower_quartile": 0.5,
+   "share_pct_median": 0.61,
+   "share_pct_most": 1.55,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 51,
+   "lat": 1.99,
+   "lon": -177.028,
+   "nm_from_howland": 75.2,
+   "bearing": 341,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 10,
+   "share_pct_lower_quartile": 0.4,
+   "share_pct_median": 0.6,
+   "share_pct_most": 1.32,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 52,
+   "lat": -0.353,
+   "lon": -176.577,
+   "nm_from_howland": 69.6,
+   "bearing": 178,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 10,
+   "share_pct_lower_quartile": 0.49,
+   "share_pct_median": 0.6,
+   "share_pct_most": 1.08,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 53,
+   "lat": 0.061,
+   "lon": -176.028,
+   "nm_from_howland": 57.0,
+   "bearing": 142,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 8,
+   "share_pct_lower_quartile": 0.43,
+   "share_pct_median": 0.57,
+   "share_pct_most": 0.98,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 54,
+   "lat": 2.101,
+   "lon": -177.619,
+   "nm_from_howland": 98.2,
+   "bearing": 322,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 8,
+   "share_pct_lower_quartile": 0.45,
+   "share_pct_median": 0.57,
+   "share_pct_most": 1.31,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 55,
+   "lat": 2.385,
+   "lon": -177.377,
+   "nm_from_howland": 105.1,
+   "bearing": 334,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 8,
+   "share_pct_lower_quartile": 0.42,
+   "share_pct_median": 0.55,
+   "share_pct_most": 1.04,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 56,
+   "lat": 0.697,
+   "lon": -176.661,
+   "nm_from_howland": 7.1,
+   "bearing": 202,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 8,
+   "share_pct_lower_quartile": 0.4,
+   "share_pct_median": 0.53,
+   "share_pct_most": 4.04,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 57,
+   "lat": 2.297,
+   "lon": -177.159,
+   "nm_from_howland": 95.1,
+   "bearing": 340,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 7,
+   "share_pct_lower_quartile": 0.42,
+   "share_pct_median": 0.54,
+   "share_pct_most": 1.19,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 58,
+   "lat": 1.423,
+   "lon": -177.512,
+   "nm_from_howland": 65.2,
+   "bearing": 305,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 7,
+   "share_pct_lower_quartile": 0.33,
+   "share_pct_median": 0.54,
+   "share_pct_most": 1.65,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 59,
+   "lat": 0.237,
+   "lon": -176.465,
+   "nm_from_howland": 35.4,
+   "bearing": 165,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 7,
+   "share_pct_lower_quartile": 0.39,
+   "share_pct_median": 0.54,
+   "share_pct_most": 2.12,
+   "in_section_79_first_20": false
+  },
+  {
+   "rank": 60,
+   "lat": -0.442,
+   "lon": -176.358,
+   "nm_from_howland": 76.5,
+   "bearing": 168,
+   "in_the_best_4000_sq_nm_of_how_many_variants": 6,
+   "share_pct_lower_quartile": 0.49,
+   "share_pct_median": 0.54,
+   "share_pct_most": 1.23,
+   "in_section_79_first_20": false
+  }
+ ],
+ "variant_names": [
+  "radio: inside 20 nm",
+  "radio: inside 30 nm",
+  "radio: inside 40 nm",
+  "radio: inside 60 nm",
+  "radio: inside 87 nm",
+  "radio: inside 150 nm",
+  "radio: no limit",
+  "radio: inside 20 nm at 1928 only",
+  "radio: inside 30 nm at 1928 only",
+  "radio: inside 40 nm at 1928 only",
+  "navigation: no fix after Nukumanu",
+  "navigation: one star fix",
+  "navigation: wind measured at the fix",
+  "navigation: late fix",
+  "spread across the line 10 nm",
+  "spread across the line 25 nm",
+  "line fell 20 nm short of Howland",
+  "line overshot Howland by 20 nm",
+  "no sun glare",
+  "poor visibility",
+  "good visibility",
+  "one way north, no turning back",
+  "one way south, no turning back",
+  "first leg north (80%)",
+  "first leg south (80%)",
+  "short legs (8-20 min)",
+  "long legs (45-90 min)",
+  "drift east 4 kt",
+  "drift west-south-west 14 kt",
+  "fuel ends soon after 2013",
+  "half as likely to call",
+  "silence heard only to 150 nm",
+  "no silence test",
+  "no relative radio-strength test",
+  "radio 6 dB stronger than at 1815",
+  "no watchers at Howland",
+  "sonar found 70% of what the map credits",
+  "sonar looked twice as well",
+  "chart placed by the islands (before section 75)",
+  "1999 survey lay across the north-west rim",
+  "2023 survey covered 9 nm round its November vessel",
+  "2023 survey lay where it takes most (section 74)"
+ ]
+}

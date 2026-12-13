@@ -105,3 +105,4 @@ python3 where_radio.py
 python3 where_1999.py
 python3 frame.py
 python3 plan.py
+python3 plan_all.py
