@@ -58,7 +58,7 @@ def first(t0,n,dt,met,seed,aim,variant):
                                np.arange(n),np.full(n,t0))]
 
 
-def finish(met,dt,aim,variant,early,case,accel):
+def finish(met,dt,aim,variant,early,case,accel,north=None):
     start,planned,seen,initial,change,fix,noise,old,fresh,idx,t0 = early
     n = len(start)
     a = start.copy()
@@ -87,6 +87,9 @@ def finish(met,dt,aim,variant,early,case,accel):
             # Smoothly rotate into an independent error, preserving marginal SD.
             rho = np.exp(-(t-10.5)/(6. if case=='slow' else 2.))
             error = rho*old+np.sqrt(1.-rho**2)*fresh
+        if north is not None:
+            error = error.copy()
+            error[:,1] = north(j,old[:,1])
         wind = met.at(t,a)+(4*error+b)
         bad = ~np.isfinite(wind).all(axis=1)
         end |= bad
