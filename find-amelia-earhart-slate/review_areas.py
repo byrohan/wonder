@@ -1,0 +1,92 @@
+"""Write the comparison areas to GeoJSON and KML. No site has been identified."""
+from pathlib import Path
+import json,argparse
+from xml.etree import ElementTree as ET
+import numpy as np
+from shapely.geometry import Polygon,shape
+from olive_core import BAKER,HOWLAND
+from ship_windows import LOC,CORNERS,H,ROT
+
+ORDER=[
+ ('core','Eastern overlap','Overlap of E16 and E32. Check NOAA sounding provenance.','east',True),
+ ('mid','Eastern midpoint','Forecast steering with regional wind transfers.','east',True),
+ ('adaptive','East corridor','Common area across 45 regional wind and steering cases.','lane',True),
+ ('G2','Northwest rim','Alternative if drift informs a revised position.','alt',True),
+ ('B26','Southwest of Baker','Persistent wind error control and a drift alternative.','alt',True),
+ ('pairEast','East member of pair','Compared jointly with the northwest rim.','east',False),
+ ('constant','Forecast corridor','Preferred relative to individual optima in nine forecast cases.','lane',False),
+ ('absolute','Second forecast corridor','Maximizes the minimum absolute weight among the forecast cases in training.','lane',False),
+ ('E16','E16','Earlier eastern window from the fitted wind experiment.','east',False),
+ ('E32','E32','Earlier eastern window from the island and cutter experiment.','east',False),
+ ('stepE','Steps toward 067°','Conditional parallel runs with restrictions on late ranges.','step',False),
+ ('stepW','Steps toward 247°','Conditional parallel runs with restrictions on late ranges.','step',False)]
+COLORS={'east':'07685f','lane':'b74a0b','alt':'574b94','step':'88551d'}
+CAVEAT='Model comparisons only. No aircraft has been identified. Approximate local chart, unsuitable for navigation.'
+LINK='https://github.com/byrohan/wonder/tree/main/find-amelia-earhart-slate'
+NS='http://www.opengis.net/kml/2.2'
+ET.register_namespace('',NS)
+def add(where,name,val=None,**attrs):
+    e=ET.SubElement(where,'{'+NS+'}'+name,**attrs)
+    if val is not None:e.text=str(val)
+    return e
+
+def ll(sb):
+    return (np.asarray(sb)@ROT/60+H-[360,0]).round(8).tolist()
+
+def features():
+    assert np.allclose(ll([0,0]),HOWLAND[::-1])
+    for name,latlon in [('Howland',HOWLAND),('Baker',BAKER)]:
+        yield dict(type='Feature',properties=dict(name=name,id=name,visible=True,description='Island reference point.'),
+                   geometry=dict(type='Point',coordinates=list(latlon[::-1])))
+    for key,name,note,color,on in ORDER:
+        pt,w=LOC[key];x,y=ll(pt);ring=ll(CORNERS*w+pt)
+        p=Polygon(ring)
+        assert p.is_valid and p.exterior.is_ccw and abs(p.area*3600-4*w[0]*w[1])<.0001
+        assert np.linalg.norm(np.array(p.centroid.coords[0])-[x,y])<1.e-7
+        text=(f'{note} Centre {abs(y):.4f}° {"N" if y>=0 else "S"}, {abs(x):.4f}° W. '
+              f'{2*w[0]} × {2*w[1]} NM, along 337° and 067°. {CAVEAT}')
+        props=dict(name=name,id=key,s_nm=pt[0],b_nm=pt[1],length_nm=2*w[0],width_nm=2*w[1],
+              area_sq_nm=4*w[0]*w[1],lat=y,lon=x,style=color,visible=on,description=text,source=LINK)
+        yield dict(type='Feature',properties=props,geometry=dict(type='Polygon',coordinates=[ring]))
+
+def save(prefix):
+    fs=list(features())
+    geo=Path(prefix+'.geojson')
+    geo.write_text(json.dumps(dict(type='FeatureCollection',features=fs),indent=2,ensure_ascii=False)+'\n')
+    g={f['properties']['id']:shape(f['geometry']) for f in json.loads(geo.read_text())['features']}
+    assert g['E16'].intersection(g['E32']).symmetric_difference(g['core']).area*3600<.0001
+    assert abs(g['adaptive'].intersection(g['constant']).area*3600-56.)<.0001
+    kml=ET.Element('{'+NS+'}kml');doc=add(kml,'Document')
+    add(doc,'name','Howland | Historical survey review');add(doc,'description',CAVEAT+' '+LINK)
+    for kind,col in COLORS.items():
+        bgr=col[4:]+col[2:4]+col[:2]
+        style=add(doc,'Style',id=kind)
+        line=add(style,'LineStyle');add(line,'color','ff'+bgr);add(line,'width','2.4')
+        poly=add(style,'PolyStyle');add(poly,'color','26'+bgr)
+    groups={key:add(doc,'Folder') for key in ['Island references','Primary comparisons','More alternatives']}
+    for label,folder in groups.items():add(folder,'name',label)
+    for f in fs:
+        p=f['properties'];g=f['geometry'];ispoint=g['type']=='Point'
+        group='Island references' if ispoint else ('Primary comparisons' if p['visible'] else 'More alternatives')
+        pm=add(groups[group],'Placemark');add(pm,'name',p['name']);add(pm,'visibility',int(p['visible']))
+        add(pm,'description',p['description'])
+        if ispoint:
+            a=add(pm,'Point');coords=[g['coordinates']]
+        else:
+            add(pm,'styleUrl','#'+p['style'])
+            poly=add(pm,'Polygon');add(poly,'tessellate',1)
+            a=add(add(poly,'outerBoundaryIs'),'LinearRing');coords=g['coordinates'][0]
+        add(a,'coordinates',' '.join(f'{x:.8f},{y:.8f},0' for x,y in coords))
+    ET.indent(kml)
+    ET.ElementTree(kml).write(prefix+'.kml',encoding='UTF-8',xml_declaration=True)
+    marks=ET.parse(prefix+'.kml').findall('.//{*}Placemark')
+    assert len(marks)==len(fs)
+    for f,e in zip(fs,marks):
+        coords=[list(map(float,v.split(',')[:2])) for v in e.findtext('.//{*}coordinates').split()]
+        g=f['geometry'];origin=g['coordinates']
+        np.testing.assert_allclose(coords,[origin] if g['type']=='Point' else origin[0],atol=1.e-9,rtol=0.)
+    print('checked both formats,',len(fs),'features')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--out',required=True)
+    save(p.parse_args().out)
