@@ -155,3 +155,50 @@ python3 -m venv .cache/audio-env
 Use `LISTEN_CACHE` to point to an existing asset directory, `--offline` to require cached assets, `--trace` to inspect decoded hypotheses locally and `--models ctc` for the smaller exploratory baseline only. The source downloads are verified before use. Model output can vary across CPU backends. See [Wav2Vec2](https://huggingface.co/Xenova/wav2vec2-base-960h), [Whisper medium.en](https://huggingface.co/Systran/faster-whisper-medium.en) and [large-v3](https://huggingface.co/Systran/faster-whisper-large-v3).
 
 The CTC pilot uses greedy decoding. The two Whisper models each see the same twelve windows with different start and end points, without transcript prompts. In two more runs per window, only one short segment is silenced, at 680.36–681.68 s or 682.68–683.92 s. The masks are approximate. A mute can affect adjacent syllables and alter decoding elsewhere. Other phrases are controls, including the call and checking for messages. The broader optional “me” match was added after seeing a first large-model output. These are dependent sensitivity checks, never independent votes or probabilities. Read the literal patterns in `mark()` before interpreting a missing match.
+
+On Apple silicon the two Whisper models each recovered the adjacent “called her” and “couple of times” patterns in 12/12 unaltered windows. The check phrase matched 11/12 and 12/12 respectively. Neither model returned the complete later “she had left me” or “no new” message patterns in any of these windows. With “me” optional, large-v3 matched the first interpretation in just 2/12. Both hits vanished even when the *earlier* phrase alone was muted. I could not establish the contested wording with these tools.
+
+## A specific New York shoe purchase to investigate
+
+**A November 4, 1991 men's shoe charge on Simpson's account falls 17 days after a size 12 brown Lorenzo invoice for the same retailer. The item sold remains unidentified.** The lead is the particular combination of date, order, store and charge. Investigators had the underlying documents. I have no basis to claim they missed them.
+
+Run `python3 store.py` for the join, time-window sensitivity and price checks. These page numbers refer to the PDF viewer, counting from one. Read these links in order.
+
+1. [FBI Part 1, p.434](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-01/at_download/file#page=434) lists four size 12 orders for the New York Bloomingdale's. Match the order IDs, not just date or store. The lead list refers to department 406 while the wholesaler sheets say 540. The same four order numbers, dates and quantities link the two lists. The department codes are unresolved.
+2. Read the [brand catalog](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=460) and the “invoiced” column on [p.466](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=466), [p.468](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=468) and [p.469](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=469). Some orders have a separate size 13 line. “1 of 4” on the October size 12 line counts one size 12, not four.
+3. [Part 2, p.587](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=587) describes the card file. [Page 589](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=589) is a summary, [p.591](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=591) the underlying entry at top right. These are the **same charge**. The separate September 1992 entry on p.590 names a different label. The November entry only identifies men's shoes.
+
+| Order | Ordered in 1991 | Invoiced in 1991 | Size 12 style | Days from invoice to November 4 |
+|---|---|---|---|---:|
+| 93675 | Mar 18 | Mar 19 | 36810 black | 230 |
+| 96847 | Jun 3 | Jun 4 | 36810 black | 153 |
+| 95102 | Apr 19 | Aug 30 | 36887 olive | 66 |
+| 13239 | Oct 17 | Oct 18 | 36820 brown | 17 |
+
+The delay from order to invoice ranges from one day to 133 days. Treating an order date as delivery would especially distort the olive pair's timing. If one looks back 14 days from the purchase, no invoice qualifies. At 17–65 days only brown qualifies. By 230 days all four do. **No stock lifetime is known.** [Part 8, pp.83–86](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-08/at_download/file#page=83) documents an earlier black Lorenzo return without a usable size. It cannot be deducted from this set with certainty.
+
+Assuming 8.25% tax on the full purchase and nearest-cent rounding, the only pretax amount is $383. The [trial price](https://walraven.org/simpson/nov20-96.html) at line 4986 was $160. One such pair would leave $223 unexplained and two would leave $63. There is no evidence here of a second item, of a particular color in the photo or of a purchase at that price. The invoice does not establish delivery, a sale to Simpson or even who made the charge. No odds of a match can be assigned without stock, sales and shopping histories.
+
+[The salesperson](https://walraven.org/simpson/jun20.html) at 304–346 and 373–384 remembered size 12 and a boot for Buffalo. At 498–504 he doubted he would have recommended that style for those conditions. [Simpson](https://walraven.org/simpson/oj_depo5.html) at 415–422, 607–608 recalled dress shoes, possibly winter boots, and taking shoes from this store to Los Angeles. [Bodziak](https://walraven.org/simpson/nov20-96.html) at 5692–5702 and 5812–5816 attributed the September 1993 photograph to the Lorenzo design. [Simpson disputed identification](https://walraven.org/simpson/jan13-97.html) at 3694–3725. The next discriminator would be an itemized sales slip or a return keyed to the November entry. Even proving a purchase could not identify the wearer at the scene.
+
+## The glove purchase, checked to the cent
+
+Run `python3 purchase.py`. A [card image, item 022](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=585) has three glove descriptions. An [FBI summary](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=95) describes three pairs and $109.87 on December 18, 1990. The [buyer's reading](https://walraven.org/simpson/jun15.html) of exhibit 372-A (3081–3114) identifies one line for two pairs at $77 total, after 30% off. The [civil testimony](https://walraven.org/simpson/nov06-96.html) at 2651–2677 agrees on that price.
+
+* The [city's historical clothing tax table](https://www.nyc.gov/html/records/pdf/govpub/2397mm5_06.pdf#page=79) gives 4% state, 4% city and 0.25% transit district. Under ordinary total rounding, $109.87 implies exactly $101.50 taxable. The unexplained amount is $24.50 before tax. If the same markdown applied, $35 is the unique list price on a cent grid. A 50% reduction on $49 also fits. Rounding the tax per pair instead changes the residual to $24.49.
+* Three identical $38.50 pairs would cost $125.03 including tax, $15.16 too much. Two at $38.50 and one at $24.50 reconcile both accounts. This is arithmetic compatibility only. No style or recipient is inferred for the third pair.
+* [An early memo](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=182) uses a different lining description from the buyer's testimony. The buyer also disputes the final digit of the style code and says the receipt supplies neither size nor color and cannot identify the courtroom gloves (3148–3167). Pricing does not resolve any of that.
+
+A possible photo source is [the Buffalo sideline assignment](https://www.latimes.com/archives/la-xpm-1990-12-21-sp-6789-story.html) for [December 23](https://www.pro-football-reference.com/boxscores/199012230buf.htm), five days after the purchase. That predates the [Chicago photograph](https://walraven.org/simpson/sep11.html) at lines 2043–2056 and 2116–2145 by six days. An assignment is not proof of what he wore.
+
+## Reviewing the scans
+
+The [FBI release](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson) is mirrored at the [Internet Archive](https://archive.org/details/oj-simpson-fbi-files). I used the mirror's original PDFs, verified against its file manifest, with SHA-256 values recorded here. Scans can contain personal details. Keep them local. No account numbers or images are needed for the analysis. The program checks the hand-entered data and any downloaded source bytes. It cannot certify a transcription.
+
+```sh
+python3 vault.py --download 01 02 03 08
+python3 store.py
+python3 purchase.py
+```
+
+The four scans take about 214 MB. The scripts also work with just the published page references. For optional local OCR on macOS use `swiftc scan.swift -o .cache/scan && .cache/scan .cache/vault/02.pdf .cache/vision/02 589 591`. For a second reader install `ocr-requirements.txt` in a separate Python environment and run `python3 rescan.py --part 02 --pages 589:591`. Specify all nine parts to `vault.py --download` before a complete scan. OCR frequently drops digits, shifts columns or misses these pages entirely. Always check the rendered page. `VAULT_CACHE` can point to an existing folder containing the numbered PDFs.
