@@ -1,0 +1,80 @@
+[
+ {
+  "bearing": "Midway 175 (4 July 1512)",
+  "off_gardner_deg": 0.3,
+  "tighar_reception_probability": 0.00037,
+  "water_over_strip_m": 0.46,
+  "water_with_lower_1937_sea_level_m": 0.33,
+  "water_min_max_over_18_combinations_m": [
+   0.25,
+   0.65
+  ],
+  "hours_from_nearest_high_water": 1.4,
+  "passes_all_three": false
+ },
+ {
+  "bearing": "Mokapu 213 (4 July 1523)",
+  "off_gardner_deg": 1.2,
+  "tighar_reception_probability": 0.009,
+  "water_over_strip_m": 0.43,
+  "water_with_lower_1937_sea_level_m": 0.3,
+  "water_min_max_over_18_combinations_m": [
+   0.21,
+   0.62
+  ],
+  "hours_from_nearest_high_water": 1.5,
+  "passes_all_three": false
+ },
+ {
+  "bearing": "Mokapu 215 (5 July 0630)",
+  "off_gardner_deg": 0.8,
+  "tighar_reception_probability": 0.2,
+  "water_over_strip_m": 0,
+  "water_with_lower_1937_sea_level_m": 0,
+  "water_min_max_over_18_combinations_m": [
+   0,
+   0
+  ],
+  "hours_from_nearest_high_water": -8.5,
+  "passes_all_three": false
+ },
+ {
+  "bearing": "Midway 201 (5 July 0638)",
+  "off_gardner_deg": 26.3,
+  "tighar_reception_probability": 0.015,
+  "water_over_strip_m": 0,
+  "water_with_lower_1937_sea_level_m": 0,
+  "water_min_max_over_18_combinations_m": [
+   0,
+   0
+  ],
+  "hours_from_nearest_high_water": -8.4,
+  "passes_all_three": false
+ },
+ {
+  "bearing": "Howland 167 (5 July 1105 (SSE or NNW magnetic))",
+  "off_gardner_deg": 8.0,
+  "tighar_reception_probability": 0.78,
+  "water_over_strip_m": 0,
+  "water_with_lower_1937_sea_level_m": 0,
+  "water_min_max_over_18_combinations_m": [
+   0,
+   0.02
+  ],
+  "hours_from_nearest_high_water": -3.9,
+  "passes_all_three": true
+ },
+ {
+  "bearing": "Wake 144 (5 July 1223)",
+  "off_gardner_deg": 3.8,
+  "tighar_reception_probability": 0.0006,
+  "water_over_strip_m": 0.19,
+  "water_with_lower_1937_sea_level_m": 0.06,
+  "water_min_max_over_18_combinations_m": [
+   0,
+   0.43
+  ],
+  "hours_from_nearest_high_water": -2.6,
+  "passes_all_three": false
+ }
+]

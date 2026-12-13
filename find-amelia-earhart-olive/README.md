@@ -35,7 +35,9 @@ the working is in brackets.
 - High waters grew through the week as the credible receptions died away. [20]
 
 - Of 17 places where a radio set stood in 1937, none fits the six direction-finding bearings as well as
-  Gardner (4 degrees RMS without Midway's 201; next is Baker at 7). [29]
+  Gardner (4 degrees RMS without Midway's 201; next is Baker at 7). [29] But the two bearings that point most
+  exactly at Gardner were taken with 0.2 to 0.65 m of water over the reef strip, and had under a 1% chance
+  of being heard. [30]
 
 **About the radio evidence itself**
 
@@ -676,6 +678,30 @@ known to have stood? Six bearings from the catalog, 17 places, WGS84 geodesics.
 - Midway's 201 fits nothing in the Phoenix Islands (26 degrees off Gardner); it passes Tarawa at 0.2 degrees.
 
 Whether any of these stations was sending on or near 3105 kHz at those minutes is not established here.
+
+## 30. Three questions for each bearing
+
+`bearings_tide.py` asks of each bearing: does it point at Gardner (section 29), could the signal have arrived
+(TIGHAR's own reception probability, section 17), and could the aircraft have been sending (water over the
+reef strip at that minute; in brackets the range over 18 combinations of reef level, tide timing and sea level).
+
+| bearing | off Gardner | reception probability | water over the strip |
+|---|---|---|---|
+| Midway 175, 4 July 1512 GMT | 0.3 deg | 0.0004 | 0.46 m (0.25-0.65) |
+| Mokapu 213, 4 July 1523 | 1.2 deg | 0.009 | 0.43 m (0.21-0.62) |
+| Mokapu 215, 5 July 0630 | 0.8 deg | 0.2 | bare |
+| Midway 201, 5 July 0638 | 26.3 deg | 0.015 | bare |
+| Howland SSE or NNW, 5 July 1105 | 8.0 deg, inside the sector | 0.78 | bare |
+| Wake 144, 5 July 1223 | 3.8 deg | 0.0006 | 0.19 m (0-0.43) |
+
+The two bearings that point most exactly at Gardner were taken an hour and a half after high water, with a
+quarter to two thirds of a metre of water over the strip in every combination, and each had under a 1%
+chance of being heard at all by TIGHAR's figures. Only the Howland bearing passes all three questions, and it
+is a 22-degree compass sector that also holds Baker, Apia and Tutuila. Mokapu's 215 passes two (bare reef,
+0.8 degrees) with a one-in-five reception chance.
+
+So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
+have sent and those stations could hardly have heard.
 
 ## Rerun
 
