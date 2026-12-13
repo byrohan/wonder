@@ -1,0 +1,426 @@
+{
+ "rule": "reception probability 0.5 or more (TIGHAR's figure) and no more than 0.10 m of water on the reef strip at that minute",
+ "by_rating": {
+  "credible": {
+   "entries": 57,
+   "can_arrive": 21,
+   "can_be_sent": 42,
+   "both": 20,
+   "neither": 14
+  },
+  "uncertain": {
+   "entries": 24,
+   "can_arrive": 14,
+   "can_be_sent": 16,
+   "both": 12,
+   "neither": 6
+  },
+  "not": {
+   "entries": 34,
+   "can_arrive": 9,
+   "can_be_sent": 18,
+   "both": 6,
+   "neither": 13
+  }
+ },
+ "core_by_day": {
+  "3": 14,
+  "4": 11,
+  "5": 9,
+  "6": 1,
+  "7": 2,
+  "9": 1
+ },
+ "core_by_site": {
+  "Howland, Baker, Itasca": 29,
+  "Nauru, Samoa, two ships": 8,
+  "Oahu (Mokapu, Honolulu, Wailupe)": 1
+ },
+ "core_by_rating": {
+  "credible": 20,
+  "not": 6,
+  "uncertain": 12
+ },
+ "core": [
+  {
+   "id": "30530IA",
+   "gmt": "03 July 0530",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.99,
+   "depth_m": 0.0,
+   "content": "Weak unreadable voice on 3105."
+  },
+  {
+   "id": "30555PU",
+   "gmt": "03 July 0555",
+   "rating": "uncertain",
+   "who": "Pan American Airways radio direction fin",
+   "freq": "3105.0",
+   "p": 0.57,
+   "depth_m": 0.0,
+   "content": ""
+  },
+  {
+   "id": "30555IA",
+   "gmt": "03 July 0555",
+   "rating": "credible",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.99,
+   "depth_m": 0.0,
+   "content": ""
+  },
+  {
+   "id": "30600AS",
+   "gmt": "03 July 0600",
+   "rating": "credible",
+   "who": "HMS Achilles , British Royal Navy warshi",
+   "freq": "3105.0",
+   "p": 0.94,
+   "depth_m": 0.0,
+   "content": "Achilles heard a station transmitting in voice on 3105 kHz at 0600Z July 3, requesting an unknown station to send dashes. Achilles then heard a second transmitt"
+  },
+  {
+   "id": "30600NW",
+   "gmt": "03 July 0600",
+   "rating": "credible",
+   "who": "Cargo Liner New Zealand Star, Blue Star ",
+   "freq": "3105.0",
+   "p": 0.94,
+   "depth_m": 0.0,
+   "content": "\u201cSteamer New Zealand 1200 miles from Howland Island reports hearing dashes on 3105.\u201d"
+  },
+  {
+   "id": "30604IA",
+   "gmt": "03 July 0604",
+   "rating": "credible",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.99,
+   "depth_m": 0.0,
+   "content": "Itasca heard a signal sounding \u201csomething like generator start and then stop\u201d on 3105 at 0604Z and again at 0605Z."
+  },
+  {
+   "id": "30607IA",
+   "gmt": "03 July 0607",
+   "rating": "credible",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.99,
+   "depth_m": 0.0,
+   "content": "Itasca continued to hear signals apparently responding to the 0600Z request for Earhart to send dashes (see Identifier 30542IA ). There were unreadable signals,"
+  },
+  {
+   "id": "30831NA",
+   "gmt": "03 July 0831",
+   "rating": "credible",
+   "who": "Nauru Radio (Amalgamated Wireless statio",
+   "freq": "6210.0",
+   "p": 0.88,
+   "depth_m": 0.0,
+   "content": "Nauru reported hearing fairly strong signals, voice not intelligible, no hum of plane in background but voice similar to that emitted from the plane in flight t"
+  },
+  {
+   "id": "30833IA",
+   "gmt": "03 July 0833",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.89,
+   "depth_m": 0.0,
+   "content": "Itasca heard weak and unreadable signals. Later log entries indicate this was a voice signal."
+  },
+  {
+   "id": "30837IA",
+   "gmt": "03 July 0837",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.89,
+   "depth_m": 0.0,
+   "content": "Itasca continues to hear weak voice signals on 3105."
+  },
+  {
+   "id": "30843NA",
+   "gmt": "03 July 0843",
+   "rating": "credible",
+   "who": "Nauru Radio (Amalgamated Wireless statio",
+   "freq": "6210.0",
+   "p": 0.88,
+   "depth_m": 0.0,
+   "content": "Nauru reported hearing fairly strong signals, voice not intelligible, no hum of plane in background but voice similar to that emitted from the plane in flight t"
+  },
+  {
+   "id": "30843IA",
+   "gmt": "03 July 0843",
+   "rating": "credible",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.89,
+   "depth_m": 0.0,
+   "content": "Itasca still hears unreadable voice signals."
+  },
+  {
+   "id": "30854NA",
+   "gmt": "03 July 0854",
+   "rating": "credible",
+   "who": "Nauru Radio (Amalgamated Wireless statio",
+   "freq": "6210.0",
+   "p": 0.88,
+   "depth_m": 0.0,
+   "content": "Nauru reported hearing fairly strong signals, voice not intelligible, no hum of plane in background but voice similar to that emitted from the plane in flight t"
+  },
+  {
+   "id": "30900IA",
+   "gmt": "03 July 0900",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.89,
+   "depth_m": 0.0,
+   "content": "Itasca again heard weak, unreadable, voice signals."
+  },
+  {
+   "id": "40645IA",
+   "gmt": "04 July 0645",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3110.0",
+   "p": 0.87,
+   "depth_m": 0.0,
+   "content": "Itasca logged hearing a weak signal with possible voice modulation on 3110 kHz."
+  },
+  {
+   "id": "40650HD",
+   "gmt": "04 July 0650",
+   "rating": "credible",
+   "who": "Amateur radio operator",
+   "freq": "3105.0",
+   "p": 0.96,
+   "depth_m": 0.0,
+   "content": "The Howland amateur operator informed Itasca \u2013 in a delayed report at 09:46 Z on July 5 \u2013 that the amateur radio operator on Baker Island (30 miles south southe"
+  },
+  {
+   "id": "40653IA",
+   "gmt": "04 July 0653",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3110.0",
+   "p": 0.96,
+   "depth_m": 0.0,
+   "content": "Itasca heard the same signal as #40650HD above, very weak."
+  },
+  {
+   "id": "40720BR",
+   "gmt": "04 July 0720",
+   "rating": "credible",
+   "who": "Amateur radio operator Paul Yat Lum",
+   "freq": "3105.0",
+   "p": 0.85,
+   "depth_m": 0.0,
+   "content": "The Earhart plane was heard, signal Strength 4 (5 being maximum), Readability 7 (10 being maximum). Details not given. The fact of the reception was relayed to "
+  },
+  {
+   "id": "40850IA",
+   "gmt": "04 July 0850",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.91,
+   "depth_m": 0.0,
+   "content": "A weak carrier was heard, but no voice. Itasca heard this weak carrier continuously until 1300Z on July 4."
+  },
+  {
+   "id": "40851IA",
+   "gmt": "04 July 0851",
+   "rating": "uncertain",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.92,
+   "depth_m": 0.0,
+   "content": "Itasca heard two carrier signals, but no voice, near 3105 kHz on slightly different frequencies, one slightly stronger than other but both very weak."
+  },
+  {
+   "id": "40854IA",
+   "gmt": "04 July 0854",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.92,
+   "depth_m": 0.0,
+   "content": "Heard one carrier continuously during this period."
+  },
+  {
+   "id": "40936IA",
+   "gmt": "04 July 0936",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.92,
+   "depth_m": 0.0,
+   "content": "Itasca still hears a continuous carrier near 3105 kHz, very weak, in severe atmospheric noise."
+  },
+  {
+   "id": "41005IA",
+   "gmt": "04 July 1005",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.91,
+   "depth_m": 0.0,
+   "content": "Itasca still hears a carrier signal on 3105 kHz, but very weak now."
+  },
+  {
+   "id": "41057IA",
+   "gmt": "04 July 1057",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.74,
+   "depth_m": 0.06,
+   "content": "Itasca hears a weak unreadable Morse code signal, shifting in frequency, very close to 3105 kHz."
+  },
+  {
+   "id": "41059IA",
+   "gmt": "04 July 1059",
+   "rating": "not",
+   "who": "Itasca",
+   "freq": "3105.0",
+   "p": 0.74,
+   "depth_m": 0.06,
+   "content": "Itasca still hears the weak carrier, shifting in frequency (Identifier 41012PU above), but the Morse code signal has stopped."
+  },
+  {
+   "id": "50700TA",
+   "gmt": "05 July 0700",
+   "rating": "credible",
+   "who": "U.S. Navy radio station",
+   "freq": "3105.0",
+   "p": 0.86,
+   "depth_m": 0.0,
+   "content": "Tutuila heard a series of 4 dashes."
+  },
+  {
+   "id": "50714TA",
+   "gmt": "05 July 0714",
+   "rating": "credible",
+   "who": "U.S. Navy radio station",
+   "freq": "3105.0",
+   "p": 0.86,
+   "depth_m": 0.0,
+   "content": "Tutuila heard a series of 4 dashes."
+  },
+  {
+   "id": "50727TA",
+   "gmt": "05 July 0727",
+   "rating": "credible",
+   "who": "U.S. Navy radio station",
+   "freq": "3105.0",
+   "p": 0.86,
+   "depth_m": 0.0,
+   "content": "Tutuila heard a series of 8 dashes, four of which were very strong, and also heard voice which was not distinguishable."
+  },
+  {
+   "id": "50907HD",
+   "gmt": "05 July 0907",
+   "rating": "uncertain",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.84,
+   "depth_m": 0.0,
+   "content": "In an exchange with the Itasca at 1003Z, July 5, Howland said they had heard carrier signal, with a man\u2019s voice, from 2137 to 2153 Howland local time on July 4."
+  },
+  {
+   "id": "50908HD",
+   "gmt": "05 July 0908",
+   "rating": "credible",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.88,
+   "depth_m": 0.0,
+   "content": "A man\u2019s voice, very weak, was heard."
+  },
+  {
+   "id": "50910BR",
+   "gmt": "05 July 0910",
+   "rating": "credible",
+   "who": "Ham radio operator",
+   "freq": "3105.0",
+   "p": 0.85,
+   "depth_m": 0.0,
+   "content": "The time cited above is the time at which the Coast Guard Commander, Hawaiian Section (COMHAWSEC) informed the Itasca that Baker Island had heard a voice transm"
+  },
+  {
+   "id": "50916HD",
+   "gmt": "05 July 0916",
+   "rating": "credible",
+   "who": "Ham radio operator K6GNW",
+   "freq": "3105.0",
+   "p": 0.85,
+   "depth_m": 0.0,
+   "content": "Howland Island heard Earhart call Itasca at 0916Z. Howland said that Baker Island also heard the Earhart plane at that time."
+  },
+  {
+   "id": "50925HD",
+   "gmt": "05 July 0925",
+   "rating": "uncertain",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.93,
+   "depth_m": 0.0,
+   "content": "Howland heard a weak carrier, but no modulation."
+  },
+  {
+   "id": "51105HD",
+   "gmt": "05 July 1105",
+   "rating": "credible",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.78,
+   "depth_m": 0.0,
+   "content": "An unidentified continuous wave signal was heard. No call sign was heard. A direction finder bearing of either south-southeast or north-northwest was obtained u"
+  },
+  {
+   "id": "60812HD",
+   "gmt": "06 July 0812",
+   "rating": "uncertain",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.96,
+   "depth_m": 0.0,
+   "content": "Howland heard a weak, unreadable voice signal."
+  },
+  {
+   "id": "71125HD",
+   "gmt": "07 July 1125",
+   "rating": "credible",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.5,
+   "depth_m": 0.0,
+   "content": "Two long dashes were heard, \u201cwith weak voice in background.\u201d"
+  },
+  {
+   "id": "71220HD",
+   "gmt": "07 July 1220",
+   "rating": "credible",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.5,
+   "depth_m": 0.0,
+   "content": "A weak carrier, with modulation, i.e. voice, was heard."
+  },
+  {
+   "id": "90844HD",
+   "gmt": "09 July 0844",
+   "rating": "uncertain",
+   "who": "Itasca detachment",
+   "freq": "3105.0",
+   "p": 0.73,
+   "depth_m": 0.0,
+   "content": "Weak voice signal."
+  }
+ ]
+}

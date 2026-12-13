@@ -501,6 +501,30 @@ nights. A pilot who saw the water might also have landed wheels-up, with the sam
 What this ignores: higher patches of reef a few metres across, spray and planing effects on the drag, and how
 much speed could be shed before the wheels sank in.
 
+## 23. A core set chosen by physics, not by judgement
+
+`core_set.py` puts every reception in the catalog, whatever its rating, through two conditions for a signal
+from an aircraft standing on the Gardner reef: it could arrive (TIGHAR's own reception probability is 0.5 or
+more) and it could be sent (no more than 0.10 m of water on the reef strip at that minute).
+
+| rating | entries | could arrive | could be sent | both | neither |
+|---|---|---|---|---|---|
+| credible | 57 | 21 | 42 | 20 | 14 |
+| uncertain | 24 | 14 | 16 | 12 | 6 |
+| not credible | 34 | 9 | 18 | 6 | 13 |
+
+38 receptions pass both. All but one were heard in the central Pacific: 29 by Itasca and the men on Howland
+and Baker, 8 by Nauru, Samoa and two ships. By night: 14 on 3 July, 11 on 4 July, 9 on 5 July, then 1, 2, 0, 1.
+Almost all are weak carriers, dashes or unreadable voice on 3105 kHz. Two name the aircraft: Baker Island,
+4 July 0720 GMT ("the Earhart plane was heard", strength 4, readability 7), and Howland, 5 July 0916 GMT
+("heard Earhart call Itasca", Baker hearing it too). None of the 38 carries a position or a readable sentence.
+Every message with content, the "281" message, Betty's notebook and the other home listeners, falls outside
+the core, because its path had under a 5% chance.
+
+So the part of the radio evidence that passes a physical test says "a weak voice and dashes on her night
+frequency, heard within 400 nm of the Phoenix Islands, for three nights". It does not say where. The full
+table is in `out/core_set.csv`.
+
 ## Rerun
 
     pip install -r requirements.txt
