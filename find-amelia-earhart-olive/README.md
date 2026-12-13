@@ -852,6 +852,13 @@ reach the beach dry-shod at once, but the way was open some eight hours later an
 (Two earlier commits of this paragraph were wrong: the first had the low reef awash at low water, the second
 gave the opening as "an hour or so".)
 
+One consequence matters for the radio tests of sections 3, 23 and 30. They assume the aircraft stayed on the
+strip, where the tide decides when an engine can run. If it was moved to the beach at that first evening
+opening, the tide no longer limits its transmissions at all. And no reception that TIGHAR rates credible
+predates the opening: the first is at 0555 GMT on 3 July (`out/core_set.csv`). So the tide tests bite on
+the reef form of a Gardner landing only. The beach form escapes them, at the price of standing on open sand
+in front of the scrub.
+
 What it means for the story: an aircraft that stayed dry while the reef was flooded would have been on open
 sand in front of the scrub, where the Navy flyers of 9 July were looking. An aircraft out on the reef would
 have had water round it at the hours of the best bearings (section 30). Neither is ruled out by this; it
