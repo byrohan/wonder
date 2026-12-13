@@ -72,3 +72,9 @@ At 50 km tolerance all eight variable-windage settings peak at the southeastern 
 [Recovered CSIRO Part IV paths and daily counts](SWATHS.md) · [Figure](results/swaths.png)
 
 For the report's example near 30.5°S, the four published clouds spend an average of 0.89 to 2.49 days inside reconstructed bands over five days, depending mainly on wind response. Run `python3 swath_check.py` for the offline table audit.
+
+## Recheck with the dated AMSA surface search layer
+
+[Vector comparison and duplicate features](SAR.md) · [Daily totals](results/sar_bran.csv)
+
+Use these updated counts in preference to the chart estimates. The largest change is on 29 March in BRAN2016. The vectors add 34 positions near a boundary. Run `python3 sar_check.py` for an offline audit.

@@ -1,5 +1,7 @@
 # Five days of surface searching at the CSIRO example point
 
+**Update** — [The AMSA vector layer](SAR.md) changes the BRAN2016 low-windage count on March 29 from 19 to 53. Use the vector totals for geographic membership. The chart exercise below is retained to show its error.
+
 **At 30.5°S, 97.86°E the published simulations give very different opportunities by wind response.** In both BRAN versions, every 1.2% path enters the plotted search bands at least once. At 3%, 47 paths in one version and 23 in the other miss all five days at the reference time. A band can be many kilometres wider than the distance at which crews could spot an object.
 
 ![Five-day footprints and simulated positions](results/swaths.png)
