@@ -1,0 +1,27 @@
+{
+ "M2": {
+  "gardner_amplitude": 488.987,
+  "mckean_over_gardner_amplitude": 0.982,
+  "mckean_later_by_min": -5.1
+ },
+ "S2": {
+  "gardner_amplitude": 198.957,
+  "mckean_over_gardner_amplitude": 0.996,
+  "mckean_later_by_min": -2.1
+ },
+ "N2": {
+  "gardner_amplitude": 117.087,
+  "mckean_over_gardner_amplitude": 0.973,
+  "mckean_later_by_min": -3.3
+ },
+ "K1": {
+  "gardner_amplitude": 46.053,
+  "mckean_over_gardner_amplitude": 0.918,
+  "mckean_later_by_min": 25.8
+ },
+ "O1": {
+  "gardner_amplitude": 31.566,
+  "mckean_over_gardner_amplitude": 0.909,
+  "mckean_later_by_min": 12.6
+ }
+}

@@ -919,7 +919,9 @@ down on a bare reef anywhere near the south end of the line, Gardner's north-wes
 McKean offers only the island itself. That is a point for Gardner over its neighbour, not for a dry landing:
 sections 6, 14 and 30 still apply.
 
-Limits: the tide at McKean is taken as Gardner's (the two are close, but this is not checked); McKean's reef
+Limits: the tide at McKean is taken as Gardner's. In the ocean tide model the main constituent at McKean has
+98% of Gardner's height and comes 5 minutes earlier (the solar one: 99.6%, 2 minutes), so the error is a
+centimetre or two (`out/mckean_tide.json`). McKean's reef
 is narrow, so surf covers much of it and may hide flat reef beneath; 10 m pixels.
 
 ## Rerun
