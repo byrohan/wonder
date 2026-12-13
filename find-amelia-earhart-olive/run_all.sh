@@ -66,3 +66,5 @@ python3 seastate.py          # fetches the ships' weather table (0.2 MB) from ti
 python3 lee.py               # reads the whole-atoll image stack made by atoll_fetch.py
 python3 calls281.py          # fetches the radio logs (0.5 MB) and the ships' table from tighar.org
 python3 press_reef.py        # reads 59 newspaper pages from loc.gov, a few seconds apart (about 15 minutes)
+python3 who_heard_words.py
+python3 template281.py

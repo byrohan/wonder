@@ -30,6 +30,8 @@ import urllib.parse
 import pymupdf
 import requests
 
+from jmsg import records
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 OUT = os.path.join(HERE, "out")
@@ -93,29 +95,22 @@ def text(p):
 
 def official():
     """Official messages before the reception that put the aircraft on land or south of the equator."""
-    d = os.path.join(DATA, "jacobson")
-    os.makedirs(d, exist_ok=True)
-    p = os.path.join(d, "MSG8.PDF")
-    if not os.path.exists(p):
-        open(p, "wb").write(get(MSG8, None).content)
-    t = re.sub(r"\s+", " ", "\n".join(pg.get_text() for pg in pymupdf.open(p)))
     seen, out = set(), []
-    for txt, z, who in sorted(re.findall(r"Text: (.*?)_{5,}\s*Dztzf (\d{12})(\w*)", t), key=lambda a: a[1]):
+    for r in records("MSG8.PDF"):
+        txt, z = r["text"], r["gmt"]
         if not ("193707021900" <= z < HEARD) or txt[:60] in seen:
             continue
         hit = [k for k, rx in TERMS.items() if re.search(rx, txt, re.I)]
         if hit and re.search(r"EARHART|PLANE", txt):
             seen.add(txt[:60])
-            out.append({"gmt": z, "from": who, "terms": hit, "text": txt[:330]})
+            out.append({"gmt": z, "from": r["from"], "terms": hit, "text": txt[:330]})
     return out
 
 
 def relay():
     """How the official messages recorded the Wyoming reception, in time order."""
-    t = re.sub(r"\s+", " ", "\n".join(pg.get_text() for pg in pymupdf.open(os.path.join(DATA, "jacobson", "MSG8.PDF"))))
-    out = [{"gmt": z, "from": who, "text": txt[:260]} for txt, z, who in
-           sorted(re.findall(r"Text: (.*?)_{5,}\s*Dztzf (\d{12})(\w*)", t), key=lambda a: a[1]) if re.search(RELAY, txt)]
-    return out[:2]
+    return [{"gmt": r["gmt"], "from": r["from"], "text": r["text"][:260]}
+            for r in records("MSG8.PDF") if re.search(RELAY, r["text"])][:2]
 
 
 def main():

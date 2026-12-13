@@ -1,0 +1,274 @@
+{
+ "credible_receptions": 57,
+ "ids_in_table_not_found_credible": [],
+ "listener_by_content": {
+  "search station": {
+   "none": 38,
+   "call": 8,
+   "speech": 0,
+   "state": 1
+  },
+  "home": {
+   "none": 0,
+   "call": 1,
+   "speech": 3,
+   "state": 6
+  }
+ },
+ "state_words_at_search_stations": [
+  "51130WE"
+ ],
+ "state_words_at_home": [
+  "30800LE",
+  "31900PX",
+  "41500RH",
+  "50916CS",
+  "52130KK",
+  "71230LC"
+ ],
+ "home_listeners_with_state_words": 6,
+ "fisher_p_state_words_go_with_home_listeners": 3.7785685311825854e-05,
+ "home_state_nm_from_gardner_min_max": [
+  3859,
+  6330
+ ],
+ "home_state_tighar_probability_min_max": [
+  0.0004,
+  0.05
+ ],
+ "search_station_tighar_probability_median": 0.2,
+ "state_words_first_written_after_1937": [
+  "30800LE",
+  "71230LC"
+ ],
+ "word_bearing_entries": [
+  {
+   "id": "30607IA",
+   "who": "Itasca",
+   "where": "Central Pacific",
+   "listener": "search station",
+   "content": "call",
+   "said": "the word 'Earhart'",
+   "tighar_probability": 0.99,
+   "first_record_year": 1937,
+   "first_record": "radio log, same hour",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "30800LE",
+   "who": "Mrs. Mabel Larremore",
+   "where": "Amarillo, Texas",
+   "listener": "home",
+   "content": "state",
+   "said": "down on an uncharted island, part on land, part in water; navigator injured",
+   "tighar_probability": 0.0083,
+   "first_record_year": 1990,
+   "first_record": "letter to TIGHAR, 11 October 1990",
+   "nm_from_gardner": 4727
+  },
+  {
+   "id": "31900PX",
+   "who": "Nina Paxton",
+   "where": "Ashland, Kentucky",
+   "listener": "home",
+   "content": "state",
+   "said": "down in ocean; on or near little island; water all around; very dark",
+   "tighar_probability": 0.003,
+   "first_record_year": 1937,
+   "first_record": "Ashland Daily Independent, 9 July",
+   "nm_from_gardner": 5666
+  },
+  {
+   "id": "40650HD",
+   "who": "Amateur radio operator",
+   "where": "Howland Island",
+   "listener": "search station",
+   "content": "call",
+   "said": "plane heard, no content given",
+   "tighar_probability": 0.96,
+   "first_record_year": 1937,
+   "first_record": "official message, a day later",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "40720BR",
+   "who": "Amateur radio operator Paul Yat Lum",
+   "where": "Baker Island",
+   "listener": "search station",
+   "content": "call",
+   "said": "plane heard, 'details not given'",
+   "tighar_probability": 0.85,
+   "first_record_year": 1937,
+   "first_record": "official message",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "41031PU",
+   "who": "Pan American Airways radio direction finding stati",
+   "where": "Mokapu Point, Oahu",
+   "listener": "search station",
+   "content": "call",
+   "said": "a man's voice: '31'",
+   "tighar_probability": 0.004,
+   "first_record_year": 1937,
+   "first_record": "Pan American memo, 10 July",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "41500RH",
+   "who": "Dana Randolph",
+   "where": "Rock Springs, Wyoming",
+   "listener": "home",
+   "content": "state",
+   "said": "ship is on a reef south of the equator (southeast of Howland in the Navy's record)",
+   "tighar_probability": 0.016,
+   "first_record_year": 1937,
+   "first_record": "official message, eight hours later",
+   "nm_from_gardner": 4509
+  },
+  {
+   "id": "41500CB",
+   "who": "Mrs. Ernest Crabb",
+   "where": "Toronto, Canada",
+   "listener": "home",
+   "content": "speech",
+   "said": "fragments of a man and a woman talking",
+   "tighar_probability": 0.009,
+   "first_record_year": 1937,
+   "first_record": "Toronto Daily Star, 5 July",
+   "nm_from_gardner": 5820
+  },
+  {
+   "id": "50910BR",
+   "who": "Ham radio operator",
+   "where": "Baker Island (30 miles south of Howland ",
+   "listener": "search station",
+   "content": "call",
+   "said": "KHAQQ to NRUI",
+   "tighar_probability": 0.85,
+   "first_record_year": 1937,
+   "first_record": "official message, same hour",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "50916HD",
+   "who": "Ham radio operator K6GNW",
+   "where": "Howland Island",
+   "listener": "search station",
+   "content": "call",
+   "said": "Earhart calling Itasca",
+   "tighar_probability": 0.85,
+   "first_record_year": 1937,
+   "first_record": "radio log, 30 minutes later",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "50916CS",
+   "who": "Howard Coons",
+   "where": "San Francisco",
+   "listener": "home",
+   "content": "state",
+   "said": "still alive, better hurry, tell husband all right",
+   "tighar_probability": 0.05,
+   "first_record_year": 1937,
+   "first_record": "United Press, 5 July",
+   "nm_from_gardner": 3859
+  },
+  {
+   "id": "51130WE",
+   "who": "Navy radio station Wailupe",
+   "where": "Oahu",
+   "listener": "search station",
+   "content": "state",
+   "said": "281 north Howland call KHAQQ ... don't hold with us much longer above water shut off",
+   "tighar_probability": 0.006,
+   "first_record_year": 1937,
+   "first_record": "official message, 40 minutes later",
+   "nm_from_gardner": 1844
+  },
+  {
+   "id": "51200ME",
+   "who": "Unnamed ham radio operator",
+   "where": "Melbourne, Australia",
+   "listener": "home",
+   "content": "call",
+   "said": "signed off as 'Mrs. Putnam'",
+   "tighar_probability": 0.002,
+   "first_record_year": 1937,
+   "first_record": "Melbourne Argus, 10 July",
+   "nm_from_gardner": 2976
+  },
+  {
+   "id": "51417CV",
+   "who": "COMFRANDIV",
+   "where": "San Francisco",
+   "listener": "search station",
+   "content": "call",
+   "said": "'NRUI' in Morse, then four dashes",
+   "tighar_probability": 0.007,
+   "first_record_year": 1937,
+   "first_record": "official message",
+   "nm_from_gardner": null
+  },
+  {
+   "id": "51700CB",
+   "who": "Mrs. Ernest Crabb",
+   "where": "Toronto, Canada",
+   "listener": "home",
+   "content": "speech",
+   "said": "more fragments, same listener",
+   "tighar_probability": 4e-05,
+   "first_record_year": 1937,
+   "first_record": "Toronto Daily Star, 6 July",
+   "nm_from_gardner": 5820
+  },
+  {
+   "id": "52130KK",
+   "who": "Betty Klenck",
+   "where": "St. Petersburg, Florida",
+   "listener": "home",
+   "content": "state",
+   "said": "a notebook of phrases: water knee deep, names, numbers",
+   "tighar_probability": 0.0013,
+   "first_record_year": 1937,
+   "first_record": "a notebook kept at the time; made public in 2000; day of reception uncertain",
+   "nm_from_gardner": 5634
+  },
+  {
+   "id": "61400CB",
+   "who": "Mrs. Ernest Crabb",
+   "where": "Toronto, Canada",
+   "listener": "home",
+   "content": "speech",
+   "said": "more fragments, same listener",
+   "tighar_probability": 0.003,
+   "first_record_year": 1937,
+   "first_record": "Toronto Daily Star, 6 July",
+   "nm_from_gardner": 5820
+  },
+  {
+   "id": "71230LC",
+   "who": "Thelma Lovelace",
+   "where": "St. Stephens, New Brunswick, Canada",
+   "listener": "home",
+   "content": "state",
+   "said": "taken in water, navigator badly hurt, can't hold on much longer",
+   "tighar_probability": 0.0004,
+   "first_record_year": 1991,
+   "first_record": "correspondence with TIGHAR, 1991",
+   "nm_from_gardner": 6330
+  },
+  {
+   "id": "80718HD",
+   "who": "Itasca detachment",
+   "where": "Howland Island",
+   "listener": "search station",
+   "content": "call",
+   "said": "'talk of Earhart'",
+   "tighar_probability": 0.89,
+   "first_record_year": 1937,
+   "first_record": "radio log",
+   "nm_from_gardner": null
+  }
+ ]
+}

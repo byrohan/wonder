@@ -82,7 +82,7 @@ the working is in brackets.
   the swell coming from the south-east, the far side of the island. Satellite passes show that in June to
   August the strip is the quietest reef on the atoll: no foam beside it in half the passes. [47]
 - A null, in Gardner's favour: the "281 north" message was not an echo of the searchers' own messages. None
-  of 241 earlier official messages holds its number or its distinctive words. [45]
+  of 244 earlier official messages holds its number or its distinctive words. [45]
 - But its ordinary words were on the air from the search itself in that hour. Inside the hour of the
   reception the Itasca keyed, for the first time, a call to the aircraft with the words KHAQQ, HOWLAND and
   NORTH in it, and her own bearing from Howland as the hour began was 281 degrees true. The call asked
@@ -93,6 +93,14 @@ the working is in brackets.
   reached a mid-Pacific coral reef" with their radio on land; 7 of the 12 papers read for that day reported
   distress signals heard. The Wyoming reception ("ship is on a reef") came at 8 a.m. on Sunday 4 July.
   TIGHAR rules out a hoax there on the ground that printed news of the signals had not reached the town. [49]
+- Every credible reception that says where the aircraft was or what state it was in came from the public,
+  bar one. Of 47 credible receptions by ships, island parties, the Navy, the Coast Guard and Pan American, one
+  has such words (the "281" message). Of 10 by home listeners, 6 do, heard 3,900 to 6,300 nm from Gardner at
+  TIGHAR's own odds of 0.05 or less; two of the six were first written down in 1990 and 1991. [50]
+- The opening of the 281 message had a model on the search's own radio net. At 1840 GMT on 3 July the Coast
+  Guard sent the Itasca and Hawaii an Oakland amateur's claim of an SOS from "point 225 NNW of Howland
+  Island". The Coast Guard later found that amateur's reports false. 41 hours later Hawaii copied
+  "281 north Howland". [51]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1404,15 +1412,15 @@ error on the arm bones is a range, not a measurement.
 The 281 message is the best single item for Gardner (section 15). Section 21 found that receptions rated
 credible tend to follow the searchers' own transmissions, so `echo281.py` asks whether this one could be
 scraps of official traffic copied as if from the aircraft. It reads the Jacobson database of 1937 messages
-(483 distinct messages, 1 to 8 July) and looks in the 241 sent between 2 July and 1130 GMT on 5 July for
+(486 distinct messages, 1 to 8 July) and looks in the 244 sent between 2 July and 1130 GMT on 5 July for
 each word of the message.
 
-- NORTH, HOWLAND, CALL and KHAQQ are common in the earlier traffic (27, 79, 26 and 17 messages), as they
+- NORTH, HOWLAND, CALL and KHAQQ are common in the earlier traffic (15, 56, 14 and 13 messages), as they
   would be in any search.
 - The words that carry the message are not there at all: 281, HOLD, WITH US, MUCH LONGER, ABOVE WATER and
-  SHUT OFF appear in no earlier message. BEYOND appears in two, about the Itasca's fuel. No earlier message
+  SHUT OFF appear in no earlier message. BEYOND appears in one, about the Itasca's fuel. No earlier message
   holds more than one of the seven.
-- The number first appears in the traffic at 1312 GMT, after the reception, and then in 24 messages as the
+- The number first appears in the traffic at 1312 GMT, after the reception, and then in 16 messages as the
   Navy passed it on.
 
 So the 281 message was not an echo of logged official traffic. This attempt to explain it away fails, and
@@ -1420,6 +1428,11 @@ it stays where section 15 left it: a real reception of somebody's Morse, with a 
 Gardner's latitude, sent with the word "north", and with a 0.6% chance by TIGHAR's own figure of reaching
 Hawaii from Gardner. The database holds service messages, not commercial broadcasts or amateur traffic, so a
 hoax or a broadcast is not tested here.
+
+*Corrected on 13 December 2026.* The counts above were 483, 241, 27, 79, 26, 17, two and 24. The first
+version of the script gave some archive copies of a message the time of the next message in the file
+(`jmsg.py` now reads one text and one time per record). The finding did not change. Section 51 adds what
+this test missed: it looked for words, not for the form of the opening.
 
 ## 46. Where the objects stand (from the published record, not measured here)
 
@@ -1613,6 +1626,81 @@ regional archives refused automated reading, so what reached Rock Springs is not
 not searchable at all. What the test removes is the claim that the content could only have come from the
 aircraft: "on a reef", "radio on land" and "south of Howland" were the published guess of the Coast Guard
 and of Earhart's own advisers before anyone reported hearing them.
+
+## 50. Who heard the words
+
+The picture of an aircraft on a reef with the water rising does not come from the receptions as a whole. It
+comes from the few that carry words. `who_heard_words.py` sorts the 57 receptions TIGHAR rates credible by
+who heard them and by what they held. The second sort is by hand from the catalog's "Content" field; every
+word-bearing entry is listed in `out/who_heard_words.json` so the sorting can be checked.
+
+| heard by | receptions | nothing readable | a call sign or a word or two | scraps of talk, no content | words about the aircraft's place or state |
+|---|---|---|---|---|---|
+| the search: ships, Howland and Baker, Navy, Coast Guard, Pan American, Nauru | 47 | 38 | 8 | 0 | **1** |
+| home listeners | 10 | 0 | 1 | 3 | **6** |
+
+- The one search-station entry with such words is the 281 message (sections 15, 45, 48, 51).
+- The six from home listeners (Texas, Kentucky, Wyoming, San Francisco, Florida, New Brunswick) were heard
+  3,859 to 6,330 nm from Gardner. TIGHAR's own probability that a signal from Gardner reached them is 0.0004
+  to 0.05. For the search stations the median is 0.2, and 0.85 to 0.99 for Howland, Baker and the Itasca.
+- Words about place or state go with home listeners far beyond chance (Fisher exact p = 0.00004).
+- First written record: two of the six date from 1990 and 1991 (letters to TIGHAR); one is a notebook whose
+  day is uncertain; one was printed a week later; two were reported the same day or the next (Wyoming,
+  section 49, and a United Press item).
+- What the trained operators near the islands logged when they did get a readable signal: the aircraft's
+  call sign, "Earhart", "talk of Earhart", once a man's voice. Never a place, a reef, water or an injury.
+
+So "on a reef, water rising, navigator hurt" is the testimony of six members of the public a quarter of the
+way round the world, on household sets, at odds TIGHAR itself puts at 5% or less each. The stations that
+could hear the central Pacific well heard that somebody was transmitting. That is the part section 23 kept
+as physically sound, and it says nothing about where.
+
+Limits. Sorting content by hand involves judgement at the edges (the San Francisco item, "still alive,
+better hurry", is counted as state). The split does not show the home listeners were wrong, and long-range
+reception on harmonics does happen. It shows where the content comes from.
+
+## 51. The form of "281 north Howland" was on the net two days earlier
+
+Section 48 found the Itasca keying HOWLAND, NORTH and KHAQQ in the hour the 281 message was copied.
+`template281.py` asks about the opening itself, a number followed by NORTH HOWLAND. It reads the 238 official
+messages sent between 1900 GMT on 2 July and the reception, and the radio logs.
+
+| GMT | from, to | text |
+|---|---|---|
+| 3 July 1840 | Coast Guard San Francisco, to the Itasca and the Coast Guard's Hawaiian Section | an Oakland amateur reports by telephone: heard SOS calls on about 86 metres, "POINT TWO TWENTY FIVE NNW WEST OF HOWLAND ISLAND ASK PUTNAM TO FLY KITE" |
+| 4 July 0104 | Hawaiian Section | the Navy flying boat turned back "ABOUT 420 MILES NORTH HOWLAND" |
+| 4 July 0215 | Itasca (press message) | searching "HUNDRED FIFTY MILES NORTHWEST HOWLAND" |
+| **5 July 1130-1230** | **copied at Navy Radio Wailupe, Hawaii** | **"281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER ABOVE WATER SHUT OFF"** |
+| 6 July 0530 | Navy, Great Lakes | a Wilmette, Illinois listener: "WE CANNOT LAST MORE THAN THREE HOURS LONGER POSITION 42 MILES NORTH HOWLAND ISLAND" |
+| 6 July 1040 | Coast Guard San Francisco | "considerable belief" in a report of 3 July: KHAQQ, then on the key "225 GARBLED OFF HOWLAND BATTERY VERY WEAK CANT LAST LONG" |
+| 6 July 1625 | Coast Guard San Francisco | the same Oakland amateur: "NRUI NRUI KHAQQ TWO EIGHT ONE NORTH HOWLAND CANNOT HOLD MUCH LONGER ... WE ABOVE WATER" |
+
+**What this shows**
+
+1. *A position for the aircraft in this form was already in the search's traffic.* "<number> <north> ...
+   Howland", said to come from the aircraft, went to the Itasca and to Hawaii 41 hours before Hawaii copied
+   "281 north Howland". It is the only earlier message that places the aircraft that way.
+2. *Its source was an amateur whose reports the Coast Guard found false.* TIGHAR's catalog calls him a
+   hoaxer: his licence had lapsed, and an investigation of his later report found it untrue. The same man
+   then reported "281 north Howland" back with additions on 6 July.
+3. *The form was the net's own idiom.* Distances "north Howland", with no "of", are how the search itself
+   wrote (the 420-mile message). The Itasca read the 281 message as 281 miles north at once and steamed there.
+4. *The remaining words are still unexplained.* DONT HOLD WITH US, MUCH LONGER, ABOVE WATER, SHUT OFF and
+   BEYOND are in no earlier message and no logged transmission. "Battery very weak can't last long", joined
+   to the 225 report, is first written on 6 July, after the 281 message was public, so it cannot be shown to
+   come first. A United Press story of 5 July has a Washington State listener hearing "can't last much
+   longer" at an hour before Hawaii's copy; which of the two was reported first is not established.
+
+Put with section 48, each part of the opening "281 NORTH HOWLAND CALL KHAQQ" now has a source in the search's
+own traffic: the form from the 3 July report, the words from the Itasca's call of that hour, and a bearing of
+281 degrees for the Itasca herself. For an aircraft on Gardner, 350 nm south-south-east of Howland, "north
+Howland" has no meaning at all.
+
+**What this does not show.** Nobody is shown to have sent the 281 message. The number 225 is not 281. A
+hoaxer on the mainland, somebody on the net, and the aircraft herself (north of Howland) all remain open;
+Wailupe gave no frequency and no bearing was taken on it. What the record removes is the idea that the
+message's form could only have come from the aircraft: it had been supplied to the search two days before,
+by a source the Coast Guard itself rejected.
 
 ## Rerun
 

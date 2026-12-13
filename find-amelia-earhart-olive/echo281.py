@@ -22,6 +22,8 @@ import re
 import pymupdf
 import requests
 
+import jmsg
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data", "jacobson")
 OUT = os.path.join(HERE, "out")
@@ -46,14 +48,12 @@ def text(name):
 
 def records():
     seen, out = set(), []
-    for name in ("MSG8.PDF", "MSG9.PDF"):
-        for m in re.finditer(r"Text: (.*?)_{5,}\s*Dztzf (\d{12})(\w*)", text(name)):
-            body, stamp, src = m.group(1).strip(), m.group(2), m.group(3)
-            key = (stamp, body[:80])
-            if key not in seen:
-                seen.add(key)
-                out.append({"gmt": stamp, "from": src, "text": body})
-    return sorted(out, key=lambda r: r["gmt"])
+    for r in jmsg.records("MSG8.PDF", "MSG9.PDF"):
+        key = (r["gmt"], r["text"][:80])
+        if key not in seen:
+            seen.add(key)
+            out.append(r)
+    return out
 
 
 def has(tok, s):
