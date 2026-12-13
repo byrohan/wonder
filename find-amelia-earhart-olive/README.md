@@ -35,6 +35,9 @@ the working is in brackets.
   high ground on the reef to stand on. [32] The only ground that stays dry is the beach: an unbroken band of
   sand about 20 to 30 m wide, in open view from the air. The way to it from the strip was on bare rock only
   for a few hours round each low water; on 2 July that closed before the last radio message. [33]
+- A qualifier on all the tide tests here: they bind an aircraft that stayed on the reef. One moved to the
+  beach at the first evening low water could transmit at any tide, and no credible reception predates that
+  chance. The beach form of the story is limited by the 9 July overflight instead, not by the tide. [33]
 - On an ordinary high water the breaking surf is a line about 10 m wide at the reef edge, 50 m short of the
   strip. An aircraft on the strip stood in still water, neither dry nor pounded. [34]
 
