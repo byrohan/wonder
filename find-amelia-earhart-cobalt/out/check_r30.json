@@ -1,0 +1,226 @@
+[
+ {
+  "track": "direct",
+  "scenario": "forecast/no-fix",
+  "forecast": "Fleet Air Base forecast (ESE 13.5, then ENE 18): R25",
+  "along_5_50_95": [
+   -5.7,
+   78.3,
+   160.9
+  ],
+  "share_NNW": 0.938,
+  "share_within_20nm": 0.098,
+  "share_beyond_40nm_SSE": 0.01,
+  "meets_line_gmt_h": 19.0
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg ENE 20",
+  "along_5_50_95": [
+   -30.4,
+   54.8,
+   138.0
+  ],
+  "share_NNW": 0.856,
+  "share_within_20nm": 0.178,
+  "share_beyond_40nm_SSE": 0.034,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg E by N 20",
+  "along_5_50_95": [
+   -69.1,
+   17.5,
+   101.9
+  ],
+  "share_NNW": 0.633,
+  "share_within_20nm": 0.282,
+  "share_beyond_40nm_SSE": 0.135,
+  "meets_line_gmt_h": 19.2
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg E 20",
+  "along_5_50_95": [
+   -108.3,
+   -20.1,
+   65.6
+  ],
+  "share_NNW": 0.348,
+  "share_within_20nm": 0.278,
+  "share_beyond_40nm_SSE": 0.352,
+  "meets_line_gmt_h": 19.2
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/fix",
+  "forecast": "Fleet Air Base forecast (ESE 13.5, then ENE 18): R25",
+  "along_5_50_95": [
+   2.4,
+   47.8,
+   98.9
+  ],
+  "share_NNW": 0.958,
+  "share_within_20nm": 0.151,
+  "share_beyond_40nm_SSE": 0.001,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg ENE 20",
+  "along_5_50_95": [
+   5.2,
+   51.0,
+   102.7
+  ],
+  "share_NNW": 0.966,
+  "share_within_20nm": 0.129,
+  "share_beyond_40nm_SSE": 0.0,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg E by N 20",
+  "along_5_50_95": [
+   -20.1,
+   25.8,
+   75.0
+  ],
+  "share_NNW": 0.824,
+  "share_within_20nm": 0.369,
+  "share_beyond_40nm_SSE": 0.009,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "direct",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg E 20",
+  "along_5_50_95": [
+   -45.5,
+   0.6,
+   47.9
+  ],
+  "share_NNW": 0.51,
+  "share_within_20nm": 0.528,
+  "share_beyond_40nm_SSE": 0.075,
+  "meets_line_gmt_h": 19.2
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/no-fix",
+  "forecast": "Fleet Air Base forecast (ESE 13.5, then ENE 18): R25",
+  "along_5_50_95": [
+   -10.0,
+   74.9,
+   158.1
+  ],
+  "share_NNW": 0.929,
+  "share_within_20nm": 0.107,
+  "share_beyond_40nm_SSE": 0.013,
+  "meets_line_gmt_h": 19.0
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg ENE 20",
+  "along_5_50_95": [
+   -32.4,
+   53.0,
+   136.5
+  ],
+  "share_NNW": 0.848,
+  "share_within_20nm": 0.182,
+  "share_beyond_40nm_SSE": 0.037,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg E by N 20",
+  "along_5_50_95": [
+   -70.9,
+   16.2,
+   100.5
+  ],
+  "share_NNW": 0.623,
+  "share_within_20nm": 0.285,
+  "share_beyond_40nm_SSE": 0.142,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/no-fix",
+  "forecast": "take-off message, second leg E 20",
+  "along_5_50_95": [
+   -110.6,
+   -21.6,
+   64.2
+  ],
+  "share_NNW": 0.337,
+  "share_within_20nm": 0.273,
+  "share_beyond_40nm_SSE": 0.364,
+  "meets_line_gmt_h": 19.2
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/fix",
+  "forecast": "Fleet Air Base forecast (ESE 13.5, then ENE 18): R25",
+  "along_5_50_95": [
+   1.2,
+   46.7,
+   98.2
+  ],
+  "share_NNW": 0.954,
+  "share_within_20nm": 0.16,
+  "share_beyond_40nm_SSE": 0.001,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg ENE 20",
+  "along_5_50_95": [
+   4.4,
+   50.3,
+   102.1
+  ],
+  "share_NNW": 0.965,
+  "share_within_20nm": 0.134,
+  "share_beyond_40nm_SSE": 0.0,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg E by N 20",
+  "along_5_50_95": [
+   -20.8,
+   25.3,
+   74.4
+  ],
+  "share_NNW": 0.819,
+  "share_within_20nm": 0.374,
+  "share_beyond_40nm_SSE": 0.009,
+  "meets_line_gmt_h": 19.1
+ },
+ {
+  "track": "via 90 nm south of Nauru",
+  "scenario": "forecast/fix",
+  "forecast": "take-off message, second leg E 20",
+  "along_5_50_95": [
+   -46.6,
+   -0.2,
+   47.5
+  ],
+  "share_NNW": 0.497,
+  "share_within_20nm": 0.525,
+  "share_beyond_40nm_SSE": 0.079,
+  "meets_line_gmt_h": 19.2
+ }
+]

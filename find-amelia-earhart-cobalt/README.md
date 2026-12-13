@@ -131,6 +131,10 @@ Raw downloads go to `data/` (not committed).
     `check_r28.py`: identical numbers, all inside one ensemble spread) suggests 20CRv3 has about
     3 kt too much northward wind. With that removed the medians become +42 (no fix), +30 (fix
     1100-1400; 86 % NNW, 33 % within 20 nm) and -15 (measured wind, unchanged).
+    The answer also depends on which forecast he trusted (another agent's R30, re-run in
+    `check_r30.py`): with the forecast radioed after take-off (ESE 25 kt, then E to ENE 20 kt)
+    the no-fix median is +55 (second leg ENE), +18 (E by N) or -20 (E), and with one fix +51,
+    +26 or +1. A track bent toward Nauru (item 13) changes none of these by more than 3 nm.
 
 11. **Could she see a ship at night, and which one** (`visibility.py`, `sighting2d.py`). At 1030 GMT
     it was about 2130 local at both ships: Sun 48 deg and Moon 44-46 deg below the horizon. The
