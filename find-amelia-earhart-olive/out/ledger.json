@@ -1,0 +1,199 @@
+{
+ "draws": 200000,
+ "note": "a synthesis with judged ranges where nothing is measured; not a measurement",
+ "share_5_25_50_75_95": {
+  "S: sea near Howland": [
+   0.9649,
+   0.9915,
+   0.9972,
+   0.9991,
+   0.9998
+  ],
+  "L: sea, on the way down the line": [
+   0.0002,
+   0.0005,
+   0.0016,
+   0.0047,
+   0.016
+  ],
+  "G1: Gardner, reef landing and radio": [
+   0.0,
+   0.0,
+   0.0001,
+   0.0005,
+   0.0061
+  ],
+  "G2: Gardner, wrecked there, no radio": [
+   0.0,
+   0.0001,
+   0.0004,
+   0.0018,
+   0.0135
+  ]
+ },
+ "gardner_either_way": [
+  0.0,
+  0.0002,
+  0.0007,
+  0.0029,
+  0.021
+ ],
+ "share_of_draws_with_gardner_over_half": 0.0001,
+ "share_of_draws_with_gardner_over_a_tenth": 0.0061,
+ "lines": {
+  "turned for Gardner at all": {
+   "low": 0.1,
+   "high": 0.5,
+   "kind": "judged",
+   "basis": "her last message says she was running north and south on the line; no message speaks of leaving"
+  },
+  "of those, turned early (on meeting the line) and not after the 2013 message": {
+   "low": 0.2,
+   "high": 0.8,
+   "kind": "judged",
+   "basis": "the 2013 message was logged at full strength, which an early turn has to explain"
+  },
+  "early turn: fuel reaches Gardner": {
+   "low": 0.6,
+   "high": 0.75,
+   "kind": "measured",
+   "basis": "section 6: 68%"
+  },
+  "late turn: fuel reaches Gardner": {
+   "low": 0.22,
+   "high": 0.36,
+   "kind": "measured",
+   "basis": "section 6: 29%"
+  },
+  "early turn: strength 5 at 2013 after strength 4 at 1815": {
+   "low": 0.25,
+   "high": 0.45,
+   "kind": "measured",
+   "basis": "section 14: a third pass; looser with an unsteady link, section 27"
+  },
+  "late turn: the same": {
+   "low": 0.0006,
+   "high": 0.03,
+   "kind": "measured",
+   "basis": "sections 13, 22: usable reef in at most 0.06%; water 0.20 to 0.52 m noses over 97% or more"
+  },
+  "early turn: reef lets her land with an engine left": {
+   "low": 0.02,
+   "high": 0.4,
+   "kind": "measured",
+   "basis": "sections 13, 14, 22: reef bare in 0 to 13% of arrivals; median water 0.12 to 0.25 m, which noses over 60 to 97%"
+  },
+  "wrecked in the water at Gardner, someone gets ashore": {
+   "low": 0.3,
+   "high": 0.8,
+   "kind": "judged",
+   "basis": "a nose-over at 50 kt in half a metre of water, 200 m from a beach"
+  },
+  "silent on 6210 all the way to Gardner": {
+   "low": 0.007,
+   "high": 0.5,
+   "kind": "measured",
+   "basis": "section 57: 0.7% if she called as she had been; the top of the range allows a transmitter that did not work on 6210 at all"
+  },
+  "silent after 2013 in a sea ending": {
+   "low": 0.7,
+   "high": 0.9,
+   "kind": "measured",
+   "basis": "section 56: 68 to 81% are down by 2115; still flying, the silence has an 18% chance"
+  },
+  "G1: fuel to run an engine for the hours on the air": {
+   "low": 0.3,
+   "high": 0.8,
+   "kind": "measured",
+   "basis": "section 28"
+  },
+  "radio record of 2 to 7 July, G1 against no aircraft transmitting": {
+   "low": 0.5,
+   "high": 30.0,
+   "kind": "judged",
+   "basis": "for: the 281 message matches Gardner's latitude (2 to 8% by chance, section 15) and the bearings fit Gardner best with one set aside (29). against: half the credible receptions had under 1% chance of being heard (17), they follow the searchers' own calls (21), the direction finder could not tell the Itasca from Gardner (43), and the words of 281 were on the air that hour (48, 51)"
+  },
+  "G1: aircraft gone and nobody seen on 9 July": {
+   "low": 0.01,
+   "high": 0.2,
+   "kind": "judged",
+   "basis": "sections 19, 33, 37, 47: at most 0.6 m of water on the reef at the flyover; 35 to 37 hours of smooth sea to remove an aircraft that had run an engine two days before; three aircraft circling"
+  },
+  "G2: wreck and survivors not seen on 9 July": {
+   "low": 0.05,
+   "high": 0.4,
+   "kind": "judged",
+   "basis": "a broken aircraft awash is easier to miss than a whole one; people on the beach are not"
+  },
+  "signs of recent habitation reported, Gardner against not": {
+   "low": 1.0,
+   "high": 3.0,
+   "kind": "judged",
+   "basis": "Lambrecht's report; the island had been worked and wrecked on before"
+  },
+  "bones of 1940, Earhart against someone else": {
+   "low": 0.3,
+   "high": 12.0,
+   "kind": "measured",
+   "basis": "section 44: the 2018 ratio of 84 to 154 falls to 1 to 12 once the error in her estimated bone lengths is carried; the examining doctor called them a man's"
+  },
+  "objects at the camp site, Gardner against not": {
+   "low": 1.0,
+   "high": 10.0,
+   "kind": "judged",
+   "basis": "section 46, from the published record: a woman's things of the 1930s; the sextant box is accounted for"
+  },
+  "no aircraft found at Gardner in thirty years of looking": {
+   "low": 0.2,
+   "high": 0.6,
+   "kind": "judged",
+   "basis": "section 11: the slope below the reef falls at 35 to 41 degrees to 1,000 m and little of it is mapped"
+  },
+  "G2: the same, for a wreck in the shallows": {
+   "low": 0.1,
+   "high": 0.5,
+   "kind": "judged",
+   "basis": "wreckage that never left the reef flat or lagoon has been looked for far harder"
+  },
+  "no aircraft found by sonar near Howland": {
+   "low": 0.63,
+   "high": 0.7,
+   "kind": "measured",
+   "basis": "section 69: the sonar's chance was 30 to 37%"
+  }
+ },
+ "leave_one_out": {
+  "early turn: strength 5 at 2013 after strength 4 at 1815": 0.002,
+  "silent on 6210 all the way to Gardner": 0.0108,
+  "radio record of 2 to 7 July, G1 against no aircraft transmitting": 0.0005,
+  "G1: aircraft gone and nobody seen on 9 July": 0.0028,
+  "G2: wreck and survivors not seen on 9 July": 0.0033,
+  "bones of 1940, Earhart against someone else": 0.0004,
+  "objects at the camp site, Gardner against not": 0.0002,
+  "no aircraft found at Gardner in thirty years of looking": 0.0009,
+  "no aircraft found by sonar near Howland": 0.0004
+ },
+ "judged_lines_all_at_their_most_favourable_to_gardner": {
+  "gardner_either_way": [
+   0.0058,
+   0.0281,
+   0.0883,
+   0.2459,
+   0.6183
+  ],
+  "G1": [
+   0.002,
+   0.0116,
+   0.0407,
+   0.1266,
+   0.4107
+  ],
+  "G2": [
+   0.0027,
+   0.0122,
+   0.0367,
+   0.0963,
+   0.2702
+  ]
+ }
+}

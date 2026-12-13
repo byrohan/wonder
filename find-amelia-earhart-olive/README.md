@@ -196,6 +196,11 @@ the working is in brackets.
 - Itasca's ten miles of smoke lay almost straight back along her incoming track, because of the wind. It
   widened the target across her track by about 2 nm. [25]
 
+- All of the above multiplied out, with wide ranges where nothing is measured: Gardner holds 0.07% in the
+  median draw and under 2.1% in 95 of 100; with every judgement given to it, about 9% (0.6 to 62%). Three
+  measured links carry it: the silence on 6210, the water on the reef, the signal strength at 2013. A
+  synthesis, not a measurement. [71]
+
 **Other hypotheses**
 
 - On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
@@ -2857,6 +2862,59 @@ camera only because it costs a single dive to settle and nothing nearer the mark
 
 **Limits.** One contact only; the same map for the other three aircraft-sized contacts, all in the rocky
 field west-south-west of Howland, would say what is already known of them. Only two dives saw this ground.
+
+## 71. A ledger: every test here that bears on Gardner against the sea, multiplied out
+
+`ledger.py`, `out/ledger.json`, `out/ledger.png`. **This is a synthesis, not a measurement.**
+
+Seventy sections each say something about one link in a chain. This one multiplies the links. Each line
+of the ledger is one thing that is known, with its chance under each of four accounts of 2 July 1937:
+down at sea near Howland (S); turned down the line and ran dry on the way (L); reached Gardner, landed on
+the reef with an engine left and called for days (G1, the published hypothesis); reached Gardner, wrecked
+in the water there, survivors ashore and no radio (G2). Where a section measured the chance, the line
+carries that section's range. Where nothing measures it the line carries a wide judged range and is marked
+so in `out/ledger.json`, which lists every line with its basis. Each range is drawn 200,000 times and the
+lines multiplied.
+
+![the ledger](out/ledger.png)
+
+| account | median share | 5 draws in 100 fall below | 95 draws in 100 fall below |
+|---|---|---|---|
+| S: sea near Howland | 99.7% | 96.5% | 100.0% |
+| L: sea, on the way down the line | 0.16% | 0.02% | 1.6% |
+| G1: Gardner, reef landing and radio | 0.01% | 0.00% | 0.61% |
+| G2: Gardner, wrecked there, no radio | 0.04% | 0.00% | 1.4% |
+Gardner by either route: median 0.07%, and under 2.1% in 95 draws of 100. With every judged line set to the
+end of its range that most favours Gardner (half of all flights turn for it, four in five of those early,
+the radio record 30 to 1 for it, the 1940 objects 10 to 1 for it) and only the measured lines left to
+vary, Gardner's share is 8.8% in the median draw and runs from 0.58% to 61.8%.
+
+What carries it, by leaving one line out at a time (Gardner's median share is 0.07% with all lines in):
+
+| line left out | Gardner's median share |
+|---|---|
+| silent on 6210 all the way to Gardner | 1.1% |
+| G2: wreck and survivors not seen on 9 July | 0.33% |
+| G1: aircraft gone and nobody seen on 9 July | 0.28% |
+| early turn: strength 5 at 2013 after strength 4 at 1815 | 0.20% |
+| no aircraft found at Gardner in thirty years of looking | 0.09% |
+| radio record of 2 to 7 July, G1 against no aircraft transmitting | 0.05% |
+| bones of 1940, Earhart against someone else | 0.04% |
+| no aircraft found by sonar near Howland | 0.04% |
+| objects at the camp site, Gardner against not | 0.02% |
+- **Three measured links do the work, and each is independent of the others.** The silence on 6210 kHz
+  on a path with no skip zone (section 57); the reef under water at every arrival the fuel allows after
+  the last message, and under most arrivals before it (6, 13, 22); and the full-strength signal at 2013
+  from an aircraft that should have been 150 nm down the line (14). The heaviest judged line is the
+  flyover of 9 July, which saw no aircraft and nobody. The bones, the camp site and the radio bearings,
+  where the argument has been held for thirty years, move the answer least.
+- **Gardner is not excluded.** Give it every judgement and it holds about one chance in eleven. The line
+  that would lift it most is the 6210 silence: a transmitter that failed on that frequency alone removes it.
+- The sea ending wins by default, not by a find. It has no physical evidence of its own: a third of the
+  likely sea is searched and empty (section 69).
+
+**Limits.** The lines are treated as independent. The judged ranges are mine. A ledger can only weigh
+accounts that are on it: capture, a crash on another island, and anything not thought of are not.
 
 ## Rerun
 
