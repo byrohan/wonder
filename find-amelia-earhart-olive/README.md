@@ -115,6 +115,12 @@ the working is in brackets.
   over 22 variants). Their failure is weak evidence against a sea ending. Half of what remains needs about
   5,000 sq nm. The densest unsearched patch starts where the coverage stops: 80 to 120 nm NNW of Howland
   along the 157/337 line, 20 nm either side, with 21% (5-27%) of the remaining probability. [53]
+- Two published readings of "strength 5" disagree: within about 100 miles (Nauticos, ground wave) or 80 to
+  210 nm away (TIGHAR, sky wave). The Itasca's log rose from 4 to 5 while the sun climbed; a sky wave would
+  have fallen 4 to 42 dB over that time. The log behaves as a ground wave. On the close reading, with the
+  fuel ending soon, sonar had a 43-45% chance, half the rest fits in 3,200 sq nm, and the largest piece is
+  a strip east of Howland and Baker that no sonar expedition has covered. The box 80-120 nm NNW keeps
+  12-22% under every reading. [54]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1918,6 +1924,84 @@ searches had a 1% chance. South: 95% lies past Baker, toward the Phoenix group, 
 - The arrival draws are stored in `out/where_arrivals.npz` so the script runs without the 20CRv3 wind
   files; delete it and run the cobalt folder's `fetch_20cr.py` to make them afresh.
 
+## 54. Narrowing the map: which reading of "strength 5" the log supports
+
+Section 53 said an absolute range for "strength 5" would narrow the map most. Two are in print, and they
+are nearly opposite:
+
+| reading | mechanism | what it says | source |
+|---|---|---|---|
+| Nauticos, with Collins radio engineers | ground wave | the strength-5 calls put the aircraft within about 100 miles of Howland | a 2020 talk by one of the engineers, as reported second-hand; the figures are under a non-disclosure agreement |
+| TIGHAR, "The 3105 Donut" (2008) | sky wave | at the last strength-5 call the aircraft was "at least 80 and perhaps as much as 210 nautical miles" away | TIGHAR Tracks 24(4) |
+
+Neither can be checked from what is published. But the two mechanisms differ in a way the Itasca's log can
+test without any calibration. `skywave_trend.py` does it.
+
+**The test.** The Itasca logged the 3105 kHz voice at strength 3 at 1744 GMT, 4 at 1815, and 5 at 1912,
+1928 and 2013. The sun rose at Howland at 1746. A ground wave over sea is indifferent to the sun and grows
+as the aircraft closes. A sky wave at 3 MHz crosses the D region twice, and its absorption grows as the sun
+climbs: by the standard formula (George and Bradley; IONCAP, ITU-R Report 252) the loss straight up is 4 dB
+at 1744, 7 at 1815, 14 at 1912 and 21 at 2013 for the sunspot number of mid-1937, more on a slant.
+
+| aircraft at the strength-5 calls | ground wave, against the 1815 level | sky wave at 1912, against 1815 | sky wave at 2013, against 1815 |
+|---|---|---|---|
+| 10 nm from Howland | +24 dB | -2 dB | -10 dB |
+| 40 nm | +11 | -4 | -11 |
+| 87 nm | +2 | -8 | -17 |
+| 150 nm | -7 | -15 | -27 |
+| 210 nm | -14 | -23 | -39 |
+
+(Aircraft 200 nm out at 1744 and 100 at 1815, by its own words; E-layer hop, sunspot number 115.)
+
+- Over 192 combinations (four pairs of early distances, eight strength-5 distances, E or F layer, sunspot
+  number 80, 115 or 150) a sky wave at 2013 is weaker than at 1815 in every one: by 4 dB at best, and by 11
+  to 42 dB at 87 to 210 nm, which is most of TIGHAR's range. The log went up, from 4 to 5.
+- At a fixed distance a sky wave falls 7 to 17 dB between 1912 and 2013. The log has 5 at both.
+- A ground wave rises whenever the aircraft is closer than it was at 1815, by up to 32 dB.
+
+So the strength log behaves as a ground wave does and not as a sky wave does. That supports the mechanism
+behind the "close" reading and goes against the "donut". It does not confirm the 100-mile figure itself.
+
+**What each reading does to the map** (share of the probability remaining after the sonar searches, in
+three candidate areas that together cover 6,900 sq nm; grey cells left out):
+
+| reading | sonar would have found it | half of the rest fits in | north box, 1,600 sq nm | east strip, 2,300 sq nm | south box, 3,000 sq nm | beyond 140 nm NNW |
+|---|---|---|---|---|---|---|
+| baseline of section 53 | 29% | 5,000 sq nm | 21% | 16% | 10% | 17% |
+| within 87 nm (100 statute miles) at each strength-5 call | 35% | 4,800 | 15% | 23% | 15% | 7% |
+| the same, and the fuel ends soon after 2013 | 43% | 3,200 | 17% | 30% | 19% | 1% |
+| the same, and Howland easier to see from its east side (sun glare) | 45% | 3,200 | 17% | 23% | 20% | 1% |
+| one full strength step (9 dB) above the 1815 level | 41% | 4,100 | 12% | 24% | 14% | 6% |
+| TIGHAR's donut: 80 to 210 nm away at 2013 | 9% | 3,600 | 22% | 4% | 4% | 40% |
+
+North box: 80 to 120 nm up the line from Howland, 20 nm either side. East strip: from 40 nm SSE to 80 nm
+NNW of Howland, 5 to 30 nm east of the line. South box: 40 to 100 nm down the line, 25 nm either side.
+
+- On the close reading with the fuel ending soon, the sonar searches had a 43 to 45% chance, and half of
+  what remains fits in 3,200 sq nm instead of 5,000. The far north-north-west empties (1%).
+- **The east strip becomes the largest piece (23 to 30%).** Every sonar expedition worked west of the
+  islands; the grey stops at Howland and Baker. This is the model having no east-west preference
+  (section 53), tempered by the glare variant: an aircraft east of Howland looks down-sun at the island and
+  is more likely to see it, which takes the strip from 30% to 23%.
+- **The north box is the one area that holds up under every reading: 12 to 22%**, including the donut.
+- Adding the 1937 surface search changes little. If the aircraft floated and the Itasca had an even chance
+  of seeing it within 7 nm of her track of 2 and 3 July (Pink's R33: from about 7 nm SSE to 60 nm NNW of
+  Howland along the line), the figures move by a point or two. That water is mostly inside the grey already.
+
+**Limits.**
+
+- The strength scale is an operator's ear, in whole numbers, and it tops out at 5. A signal far above the
+  threshold for 5 could fall 7 to 17 dB and still be logged 5. The comparison with 1815, logged 4, does not
+  have that escape.
+- The absorption formula is a monthly median. Day-to-day absorption varies by a few dB.
+- The early distances are the aircraft's own words; four pairs were tried.
+- A mixed case (a sky wave before sunrise, a ground wave after) is consistent with all of this and is the
+  usual picture. It is the daylight strength-5 calls that the test speaks to.
+- "Within 100 miles" is reported second-hand from a talk; the unit is not stated. 87 and 100 nm were both
+  run.
+- The three areas are fixed rectangles chosen from the baseline map, not optimised. `out/where.json`
+  (key `section_54`) has every figure.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1969,5 +2053,7 @@ and `winds.py` first; then run the eight by hand.
 - Purdue University, 18 October 2026, on the Taraia Object expedition: https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis/
 - National Geographic, August 2019, on the Nautilus search: https://www.nationalgeographic.com/culture/article/tantalizing-clue-marks-end-amelia-earhart-expedition
 - Penn State, 2022, on neutron imaging of 2-2-V-1: https://news.engr.psu.edu/2022/beck-daniel-microplastics-research-amelia-earhart-mystery.aspx
+- "The 3105 Donut", TIGHAR Tracks 24(4), October 2008: https://tighar.org/Publications/TTracks/2008Vol_24/1008.pdf (read through a 2026 summary: https://gardnerghost.blogspot.com/2026/02/earhart-radio-part-i-3105-donut.html, which also reports the Nauticos/Collins figure)
+- Nauticos, radio test announcement, 2020: https://nauticos.com/team-to-conduct-radio-tests-for-clues-to-the-final-flight-of-amelia-earhart/
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

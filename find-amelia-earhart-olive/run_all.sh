@@ -70,3 +70,4 @@ python3 who_heard_words.py
 python3 template281.py
 python3 carrier_nights.py
 python3 where.py             # fetches the Nauticos chart (0.8 MB); about 90 seconds
+python3 skywave_trend.py

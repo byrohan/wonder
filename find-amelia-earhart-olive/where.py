@@ -67,7 +67,10 @@ BASE = dict(
     see=(0.9, 5.0, 15.0),      # chance of being seen or seeing Howland inside 5 nm, falling to zero at 15 nm
     see_baker=(0.6, 3.0, 10.0),
     pd=0.9,                    # chance the sonar searches would have found a wreck inside the grey area
-    erode=0, registration="islands")
+    erode=0, registration="islands",
+    s5_window=None,            # (nearest, farthest nm from Howland, which strength-5 calls): an absolute reading of strength 5
+    surface=None,
+    glare=None)                # (reach from the east side, reach from the west side): the island is easier to see down-sun              # (chance, along from, along to, half width): the Itasca's surface search of 2-3 July (R33)
 VARIANTS = {
     "baseline": {},
     "navigation: no fix after Nukumanu": dict(scen_weights=(1, 0, 0, 0)),
@@ -94,6 +97,24 @@ VARIANTS = {
     "sonar finds 98% inside the grey": dict(pd=0.98),
     "grey area shrunk by one pixel all round": dict(erode=1),
     "chart registered as in R108 (4.7212 px/nm, 0.816 deg)": dict(registration="r108"),
+}
+
+# Section 54: readings of the radio and the surface search that are not one-at-a-time changes of a guess.
+EXTRA = {
+    "radio: one full strength step (9 dB) above the 1815 level": dict(strength_margin_db=9.0),
+    "Nauticos/Collins reading: within 87 nm (100 statute miles) at every strength-5 call": dict(s5_window=(0.0, 87.0, "all")),
+    "the same reading in nautical miles: within 100 nm": dict(s5_window=(0.0, 100.0, "all")),
+    "TIGHAR 'donut' reading: 80 to 210 nm away at the 2013 call": dict(s5_window=(80.0, 210.0, "last"), strength_margin_db=None),
+    "within 87 nm, and the fuel ends soon after 2013": dict(s5_window=(0.0, 87.0, "all"), soon_share=1.0),
+    "within 87 nm, fuel ends soon, and afloat for the Itasca to find (50%)": dict(s5_window=(0.0, 87.0, "all"), soon_share=1.0, surface=(0.5, -7.0, 60.0, 7.0)),
+    "baseline plus afloat for the Itasca to find (50%)": dict(surface=(0.5, -7.0, 60.0, 7.0)),
+    "sun glare: Howland seen from 20 nm on its east side, 8 nm on its west": dict(glare=(20.0, 8.0)),
+    "within 87 nm, fuel ends soon, and sun glare": dict(s5_window=(0.0, 87.0, "all"), soon_share=1.0, glare=(20.0, 8.0)),
+}
+AREAS = {   # three candidate areas in line coordinates: along from, along to, across from, across to (nm); grey cells are left out
+    "north box (80 to 120 nm up the line, 20 nm either side)": (80.0, 120.0, -20.0, 20.0),
+    "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": (-40.0, 80.0, 5.0, 30.0),
+    "south box (40 to 100 nm down the line, 25 nm either side)": (-100.0, -40.0, -25.0, 25.0),
 }
 
 
@@ -201,6 +222,7 @@ def simulate(along, P, rng, E):
     pos = p0.copy()
     cpa_h = np.full(n, 1e9)
     cpa_b = np.full(n, 1e9)
+    side = np.zeros(n)                                     # nm across the line (toward 067) at the closest pass of Howland
     marks = {}
     dt = 1.0 / 60
     # inbound, before arrival: straight in on 078
@@ -208,7 +230,9 @@ def simulate(along, P, rng, E):
         back = np.clip(t_arr - t, 0, None)
         q_ = p0 - (back * g_in)[:, None] * U078
         on = back > 0
-        cpa_h = np.where(on, np.minimum(cpa_h, np.hypot(q_[:, 0], q_[:, 1])), cpa_h)
+        dq = np.hypot(q_[:, 0], q_[:, 1])
+        side = np.where(on & (dq < cpa_h), q_[:, 0] * U067[0] + q_[:, 1] * U067[1], side)
+        cpa_h = np.where(on, np.minimum(cpa_h, dq), cpa_h)
         cpa_b = np.where(on, np.minimum(cpa_b, np.hypot(q_[:, 0] - BAKER_XY[0], q_[:, 1] - BAKER_XY[1])), cpa_b)
     d1815 = np.hypot(*(p0 - (np.clip(t_arr - T_1815, 0, None) * g_in)[:, None] * U078).T)
     t = 18.75
@@ -224,6 +248,7 @@ def simulate(along, P, rng, E):
         pos = pos + (step * (direction * v + w_along))[:, None] * U337 + (step * drift)[:, None] * U067
         dh = np.hypot(pos[:, 0], pos[:, 1])
         db = np.hypot(pos[:, 0] - BAKER_XY[0], pos[:, 1] - BAKER_XY[1])
+        side = np.where(fly & (dh < cpa_h), pos[:, 0] * U067[0] + pos[:, 1] * U067[1], side)
         cpa_h = np.where(fly, np.minimum(cpa_h, dh), cpa_h)
         cpa_b = np.where(fly, np.minimum(cpa_b, db), cpa_b)
         for ts in T_S5:
@@ -238,7 +263,14 @@ def simulate(along, P, rng, E):
     if P["strength_margin_db"] is not None:
         for ts in T_S5:
             w *= (E(s5[ts]) - E(d1815)) >= P["strength_margin_db"]
+    if P["s5_window"] is not None:
+        lo_, hi_, which = P["s5_window"]
+        for ts in (T_S5 if which == "all" else T_S5[-1:]):
+            w *= (s5[ts] >= lo_) & (s5[ts] <= hi_)
     for cpa, (p_, r0, r1) in ((cpa_h, P["see"]), (cpa_b, P["see_baker"])):
+        if P["glare"] is not None and cpa is cpa_h:
+            r1 = np.where(side > 0, P["glare"][0], P["glare"][1])
+            r0 = r1 / 3.0
         w *= 1.0 - p_ * np.clip((r1 - cpa) / (r1 - r0), 0, 1)
     margin = P["strength_margin_db"] or 0.0
     radio = np.all([(E(s5[ts]) - E(d1815)) >= margin for ts in T_S5], axis=0)
@@ -257,6 +289,12 @@ def run(P, arr, E, seed=1937):
         inside = h.sum() / max(w.sum(), 1e-12)
         grid += wt * h / len(end)                       # keeps each case's own likelihood: cases that fit worse count for less
         diag[s] = dict(share_passing_radio_test=round(d["radio_pass"], 3), mean_weight=round(float(w.mean()), 4), share_inside_map=round(float(inside), 4))
+    if P["surface"] is not None:
+        p_, a0, a1, hw = P["surface"]
+        xc = (X_EDGES[:-1] + X_EDGES[1:]) / 2
+        yc = (Y_EDGES[:-1] + Y_EDGES[1:]) / 2
+        al, ac = to_line(*np.meshgrid(xc, yc))
+        grid = grid * np.where((al >= a0) & (al <= a1) & (np.abs(ac) <= hw), 1.0 - p_, 1.0)
     return grid / grid.sum(), diag
 
 
@@ -326,6 +364,12 @@ def regions(post, cov):
     out = {k: round(float(post[m].sum()), 3) for k, m in r.items()}
     box = (al >= BOX[0]) & (al < BOX[1]) & (np.abs(ac) < BOX[2])
     out["the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)"] = round(float(post[box].sum()), 3)
+    areas = {}
+    for k, (a0, a1, c0, c1) in AREAS.items():
+        m = (~grey) & (al >= a0) & (al < a1) & (ac >= c0) & (ac < c1)
+        areas[k] = dict(share=round(float(post[m].sum()), 3), sq_nm=int(m.sum() * CELL ** 2))
+        areas[k]["share_per_1000_sq_nm"] = round(areas[k]["share"] / areas[k]["sq_nm"] * 1000, 3)
+    out["candidate_areas"] = areas
     return out, dict(grey_along_from_nm=round(a_lo), grey_along_to_nm=round(a_hi))
 
 
@@ -343,7 +387,7 @@ def main():
     res = dict(grid_cell_nm=CELL, variants={})
     base_post = base_blocks = None
     rows = []
-    for name, ch in VARIANTS.items():
+    for name, ch in list(VARIANTS.items()) + list(EXTRA.items()):
         P = dict(BASE, **ch)
         key = (P["registration"], P["erode"])
         if key not in masks:
@@ -360,8 +404,11 @@ def main():
             res["chart"] = dict(fit, **ext)
         s["share_in_baseline_top20_blocks"] = round(float(sum(b.get(k, 0.0) for k in base_top)), 3)
         s["top20_blocks_shared_with_baseline"] = len(set(top) & set(base_top))
-        res["variants"][name] = s
-        rows.append((name, set(top)))
+        if name in EXTRA:
+            res.setdefault("section_54", {})[name] = s
+        else:
+            res["variants"][name] = s
+            rows.append((name, set(top)))
         print("%-58s found-by-sonar %.2f | after: along %s across %s | NNW %.2f east %.2f | half in %d sq nm | top20 shared %d" % (
             name[:58], s["chance_sonar_would_have_found_it"], s["after_sonar_along_nm_p10_p50_p90"], s["after_sonar_across_nm_p10_p50_p90"],
             s["after_sonar_share_NNW_of_howland"], s["after_sonar_share_east_of_line"], s["sq_nm_holding_half"], s["top20_blocks_shared_with_baseline"]))
@@ -384,16 +431,24 @@ def main():
     turning = [n for n in res["variants"] if not n.startswith("one way")]
     res["regions_after_sonar_baseline_min_max"] = {
         k: [res["variants"]["baseline"]["regions_after_sonar"][k]] + [f([res["variants"][n]["regions_after_sonar"][k] for n in turning]) for f in (min, max)]
-        for k in res["variants"]["baseline"]["regions_after_sonar"]}
+        for k in res["variants"]["baseline"]["regions_after_sonar"] if k != "candidate_areas"}
     res["chance_sonar_would_have_found_it_min_max"] = [f([res["variants"][n]["chance_sonar_would_have_found_it"] for n in turning]) for f in (min, max)]
     res["sq_nm_holding_half_min_max"] = [f([res["variants"][n]["sq_nm_holding_half"] for n in turning]) for f in (min, max)]
     for k, v in res["regions_after_sonar_baseline_min_max"].items():
         print("%-45s baseline %.3f  range %.3f-%.3f" % (k, *v))
+    print("baseline candidate areas:", res["variants"]["baseline"]["regions_after_sonar"]["candidate_areas"])
     print("found by sonar, range over variants with turning:", res["chance_sonar_would_have_found_it_min_max"], "| half-area:", res["sq_nm_holding_half_min_max"])
     res["variants_run"] = len(rows)
     res["baseline_top_blocks"] = out_rows[:15]
     res["blocks_in_top20_of_every_variant"] = [r for r in out_rows if r["in_top20_of_variants"] == len(rows)]
     res["blocks_in_top20_of_at_least_80pct"] = sum(r["in_top20_of_variants"] >= 0.8 * len(rows) for r in out_rows)
+    print()
+    for n, v in res["section_54"].items():
+        print(n)
+        print("   found by sonar %.2f | half in %d sq nm | along %s | %s" % (
+            v["chance_sonar_would_have_found_it"], v["sq_nm_holding_half"], v["after_sonar_along_nm_p10_p50_p90"],
+            ", ".join("%s %.2f" % (k.split(",")[0].split("(")[0].strip()[:26], x) for k, x in v["regions_after_sonar"].items() if k != "candidate_areas")))
+        print("   " + " | ".join("%s: %.3f in %d sq nm (%.3f per 1000)" % (k.split("(")[0].strip(), a["share"], a["sq_nm"], a["share_per_1000_sq_nm"]) for k, a in v["regions_after_sonar"]["candidate_areas"].items()))
     json.dump(res, open(os.path.join(O, "where.json"), "w"), indent=1)
     figure(base_prior, base_post, base_cov, out_rows)
 

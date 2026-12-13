@@ -49,7 +49,24 @@
     "beyond its north end, up to 60 nm further": 0.341,
     "beyond that, further north-north-west": 0.17,
     "beyond its south end (past Baker)": 0.171,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.208
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.208,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.208,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.13
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.162,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.07
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.101,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.034
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.258,
    "top20_blocks_shared_with_baseline": 20
@@ -87,7 +104,24 @@
     "beyond its north end, up to 60 nm further": 0.429,
     "beyond that, further north-north-west": 0.281,
     "beyond its south end (past Baker)": 0.067,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.256
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.256,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.256,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.16
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.111,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.048
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.038,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.013
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.303,
    "top20_blocks_shared_with_baseline": 15
@@ -125,7 +159,24 @@
     "beyond its north end, up to 60 nm further": 0.398,
     "beyond that, further north-north-west": 0.159,
     "beyond its south end (past Baker)": 0.111,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.249
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.249,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.249,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.156
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.17,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.073
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.064,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.021
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.303,
    "top20_blocks_shared_with_baseline": 18
@@ -163,7 +214,24 @@
     "beyond its north end, up to 60 nm further": 0.158,
     "beyond that, further north-north-west": 0.049,
     "beyond its south end (past Baker)": 0.414,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.092
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.092,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.092,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.058
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.197,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.085
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.254,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.085
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.139,
    "top20_blocks_shared_with_baseline": 4
@@ -201,7 +269,24 @@
     "beyond its north end, up to 60 nm further": 0.269,
     "beyond that, further north-north-west": 0.088,
     "beyond its south end (past Baker)": 0.225,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.168
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.168,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.168,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.105
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.21,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.091
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.134,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.045
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.223,
    "top20_blocks_shared_with_baseline": 15
@@ -254,7 +339,24 @@
     "beyond its north end, up to 60 nm further": 0.401,
     "beyond that, further north-north-west": 0.207,
     "beyond its south end (past Baker)": 0.133,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.27
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.27,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.27,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.169
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.117,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.05
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.085,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.028
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.332,
    "top20_blocks_shared_with_baseline": 15
@@ -307,7 +409,24 @@
     "beyond its north end, up to 60 nm further": 0.275,
     "beyond that, further north-north-west": 0.136,
     "beyond its south end (past Baker)": 0.198,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.122
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.122,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.122,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.076
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.15,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.065
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.085,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.028
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.154,
    "top20_blocks_shared_with_baseline": 14
@@ -360,7 +479,24 @@
     "beyond its north end, up to 60 nm further": 0.391,
     "beyond that, further north-north-west": 0.144,
     "beyond its south end (past Baker)": 0.116,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.245
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.245,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.245,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.153
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.171,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.074
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.08,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.027
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.298,
    "top20_blocks_shared_with_baseline": 18
@@ -413,7 +549,24 @@
     "beyond its north end, up to 60 nm further": 0.235,
     "beyond that, further north-north-west": 0.18,
     "beyond its south end (past Baker)": 0.309,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.132
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.132,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.132,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.083
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.146,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.063
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.145,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.048
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.172,
    "top20_blocks_shared_with_baseline": 16
@@ -466,7 +619,24 @@
     "beyond its north end, up to 60 nm further": 0.377,
     "beyond that, further north-north-west": 0.183,
     "beyond its south end (past Baker)": 0.132,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.235
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.235,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.235,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.147
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.15,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.065
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.078,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.026
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.284,
    "top20_blocks_shared_with_baseline": 18
@@ -519,7 +689,24 @@
     "beyond its north end, up to 60 nm further": 0.311,
     "beyond that, further north-north-west": 0.158,
     "beyond its south end (past Baker)": 0.206,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.187
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.187,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.187,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.117
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.172,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.074
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.122,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.041
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.236,
    "top20_blocks_shared_with_baseline": 18
@@ -572,7 +759,24 @@
     "beyond its north end, up to 60 nm further": 0.403,
     "beyond that, further north-north-west": 0.582,
     "beyond its south end (past Baker)": 0.0,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.18
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.18,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.18,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.113
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.013,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.006
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.0,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.0
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.169,
    "top20_blocks_shared_with_baseline": 3
@@ -625,7 +829,24 @@
     "beyond its north end, up to 60 nm further": 0.001,
     "beyond that, further north-north-west": 0.0,
     "beyond its south end (past Baker)": 0.951,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.001
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.001,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.001,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.001
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.033,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.014
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.241,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.08
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.006,
    "top20_blocks_shared_with_baseline": 0
@@ -678,7 +899,24 @@
     "beyond its north end, up to 60 nm further": 0.309,
     "beyond that, further north-north-west": 0.153,
     "beyond its south end (past Baker)": 0.155,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.176
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.176,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.176,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.11
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.234,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.101
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.085,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.028
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.226,
    "top20_blocks_shared_with_baseline": 13
@@ -731,7 +969,24 @@
     "beyond its north end, up to 60 nm further": 0.28,
     "beyond that, further north-north-west": 0.126,
     "beyond its south end (past Baker)": 0.165,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.052
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.052,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.052,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.032
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.003,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.001
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.023,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.008
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.05,
    "top20_blocks_shared_with_baseline": 2
@@ -784,7 +1039,24 @@
     "beyond its north end, up to 60 nm further": 0.376,
     "beyond that, further north-north-west": 0.104,
     "beyond its south end (past Baker)": 0.167,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.261
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.261,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.261,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.163
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.194,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.084
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.124,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.041
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.327,
    "top20_blocks_shared_with_baseline": 19
@@ -837,7 +1109,24 @@
     "beyond its north end, up to 60 nm further": 0.309,
     "beyond that, further north-north-west": 0.23,
     "beyond its south end (past Baker)": 0.176,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.158
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.158,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.158,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.099
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.131,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.056
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.082,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.027
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.193,
    "top20_blocks_shared_with_baseline": 18
@@ -890,7 +1179,24 @@
     "beyond its north end, up to 60 nm further": 0.326,
     "beyond that, further north-north-west": 0.284,
     "beyond its south end (past Baker)": 0.166,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.189
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.189,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.189,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.118
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.117,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.05
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.084,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.028
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.229,
    "top20_blocks_shared_with_baseline": 17
@@ -943,7 +1249,24 @@
     "beyond its north end, up to 60 nm further": 0.271,
     "beyond that, further north-north-west": 0.096,
     "beyond its south end (past Baker)": 0.199,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.163
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.163,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.163,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.102
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.212,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.091
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.119,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.04
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.222,
    "top20_blocks_shared_with_baseline": 14
@@ -996,7 +1319,24 @@
     "beyond its north end, up to 60 nm further": 0.299,
     "beyond that, further north-north-west": 0.144,
     "beyond its south end (past Baker)": 0.203,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.184
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.184,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.184,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.115
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.182,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.078
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.126,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.042
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.237,
    "top20_blocks_shared_with_baseline": 17
@@ -1049,7 +1389,24 @@
     "beyond its north end, up to 60 nm further": 0.378,
     "beyond that, further north-north-west": 0.196,
     "beyond its south end (past Baker)": 0.14,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.229
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.229,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.229,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.143
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.139,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.06
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.079,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.026
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.274,
    "top20_blocks_shared_with_baseline": 17
@@ -1102,7 +1459,24 @@
     "beyond its north end, up to 60 nm further": 0.312,
     "beyond that, further north-north-west": 0.156,
     "beyond its south end (past Baker)": 0.157,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.19
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.19,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.19,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.119
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.149,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.064
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.093,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.031
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.236,
    "top20_blocks_shared_with_baseline": 18
@@ -1155,7 +1529,24 @@
     "beyond its north end, up to 60 nm further": 0.354,
     "beyond that, further north-north-west": 0.176,
     "beyond its south end (past Baker)": 0.178,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.216
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.216,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.216,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.135
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.168,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.072
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.105,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.035
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.267,
    "top20_blocks_shared_with_baseline": 20
@@ -1208,7 +1599,24 @@
     "beyond its north end, up to 60 nm further": 0.335,
     "beyond that, further north-north-west": 0.167,
     "beyond its south end (past Baker)": 0.169,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.205
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.205,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.205,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.128
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.164,
+      "sq_nm": 2372,
+      "share_per_1000_sq_nm": 0.069
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.1,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.033
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.254,
    "top20_blocks_shared_with_baseline": 20
@@ -1261,7 +1669,24 @@
     "beyond its north end, up to 60 nm further": 0.341,
     "beyond that, further north-north-west": 0.168,
     "beyond its south end (past Baker)": 0.172,
-    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.209
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.209,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.208,
+      "sq_nm": 1592,
+      "share_per_1000_sq_nm": 0.131
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.16,
+      "sq_nm": 2304,
+      "share_per_1000_sq_nm": 0.069
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.102,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.034
+     }
+    }
    },
    "share_in_baseline_top20_blocks": 0.258,
    "top20_blocks_shared_with_baseline": 20
@@ -1281,6 +1706,638 @@
   "grey_area_sq_nm": 4092,
   "grey_along_from_nm": -37,
   "grey_along_to_nm": 80
+ },
+ "section_54": {
+  "radio: one full strength step (9 dB) above the 1815 level": {
+   "prior_share_on_grey": 0.455,
+   "chance_sonar_would_have_found_it": 0.409,
+   "after_sonar_share_still_on_grey": 0.101,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -67,
+    10,
+    119
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -29,
+    -1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.567,
+   "after_sonar_share_east_of_line": 0.491,
+   "after_sonar_share_within_40nm_of_howland": 0.339,
+   "sq_nm_holding_half": 4128,
+   "sq_nm_holding_90pct": 16296,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.2,
+     "mean_weight": 0.093,
+     "share_inside_map": 0.999
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.267,
+     "mean_weight": 0.106,
+     "share_inside_map": 0.9996
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.249,
+     "mean_weight": 0.0702,
+     "share_inside_map": 0.9991
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.289,
+     "mean_weight": 0.0884,
+     "share_inside_map": 0.9993
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.102,
+    "beside the grey, east side": 0.335,
+    "beside the grey, west side": 0.067,
+    "beyond its north end, up to 60 nm further": 0.204,
+    "beyond that, further north-north-west": 0.063,
+    "beyond its south end (past Baker)": 0.23,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.117,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.117,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.073
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.238,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.103
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.137,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.046
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.181,
+   "top20_blocks_shared_with_baseline": 6
+  },
+  "Nauticos/Collins reading: within 87 nm (100 statute miles) at every strength-5 call": {
+   "prior_share_on_grey": 0.391,
+   "chance_sonar_would_have_found_it": 0.352,
+   "after_sonar_share_still_on_grey": 0.08,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -75,
+    20,
+    125
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -25,
+    5,
+    25
+   ],
+   "after_sonar_share_NNW_of_howland": 0.591,
+   "after_sonar_share_east_of_line": 0.571,
+   "after_sonar_share_within_40nm_of_howland": 0.275,
+   "sq_nm_holding_half": 4808,
+   "sq_nm_holding_90pct": 20008,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.1697,
+     "share_inside_map": 0.9989
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.999
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2186,
+     "share_inside_map": 0.9991
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2537,
+     "share_inside_map": 0.9992
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.081,
+    "beside the grey, east side": 0.316,
+    "beside the grey, west side": 0.048,
+    "beyond its north end, up to 60 nm further": 0.238,
+    "beyond that, further north-north-west": 0.072,
+    "beyond its south end (past Baker)": 0.246,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.148,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.148,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.092
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.235,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.101
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.151,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.05
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.206,
+   "top20_blocks_shared_with_baseline": 12
+  },
+  "the same reading in nautical miles: within 100 nm": {
+   "prior_share_on_grey": 0.378,
+   "chance_sonar_would_have_found_it": 0.34,
+   "after_sonar_share_still_on_grey": 0.076,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -73,
+    39,
+    133
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -25,
+    3,
+    25
+   ],
+   "after_sonar_share_NNW_of_howland": 0.629,
+   "after_sonar_share_east_of_line": 0.553,
+   "after_sonar_share_within_40nm_of_howland": 0.242,
+   "sq_nm_holding_half": 4892,
+   "sq_nm_holding_90pct": 20448,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.2239,
+     "share_inside_map": 0.9991
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.3071,
+     "share_inside_map": 0.9988
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2384,
+     "share_inside_map": 0.9991
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2761,
+     "share_inside_map": 0.9991
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.077,
+    "beside the grey, east side": 0.283,
+    "beside the grey, west side": 0.047,
+    "beyond its north end, up to 60 nm further": 0.278,
+    "beyond that, further north-north-west": 0.086,
+    "beyond its south end (past Baker)": 0.228,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.177,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.177,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.111
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.212,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.091
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.138,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.046
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.231,
+   "top20_blocks_shared_with_baseline": 15
+  },
+  "TIGHAR 'donut' reading: 80 to 210 nm away at the 2013 call": {
+   "prior_share_on_grey": 0.105,
+   "chance_sonar_would_have_found_it": 0.094,
+   "after_sonar_share_still_on_grey": 0.016,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -72,
+    125,
+    206
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -20,
+    0,
+    20
+   ],
+   "after_sonar_share_NNW_of_howland": 0.867,
+   "after_sonar_share_east_of_line": 0.509,
+   "after_sonar_share_within_40nm_of_howland": 0.02,
+   "sq_nm_holding_half": 3604,
+   "sq_nm_holding_90pct": 19472,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4601,
+     "share_inside_map": 0.9898
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.326,
+     "share_inside_map": 0.9925
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.1455,
+     "share_inside_map": 0.9934
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.1458,
+     "share_inside_map": 0.9932
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.016,
+    "beside the grey, east side": 0.048,
+    "beside the grey, west side": 0.016,
+    "beyond its north end, up to 60 nm further": 0.4,
+    "beyond that, further north-north-west": 0.398,
+    "beyond its south end (past Baker)": 0.122,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.222,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.222,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.139
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.037,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.016
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.042,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.014
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.252,
+   "top20_blocks_shared_with_baseline": 13
+  },
+  "within 87 nm, and the fuel ends soon after 2013": {
+   "prior_share_on_grey": 0.478,
+   "chance_sonar_would_have_found_it": 0.43,
+   "after_sonar_share_still_on_grey": 0.111,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -66,
+    8,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    5,
+    21
+   ],
+   "after_sonar_share_NNW_of_howland": 0.547,
+   "after_sonar_share_east_of_line": 0.595,
+   "after_sonar_share_within_40nm_of_howland": 0.368,
+   "sq_nm_holding_half": 3152,
+   "sq_nm_holding_90pct": 10888,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.1798,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.2645,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2313,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2677,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.113,
+    "beside the grey, east side": 0.385,
+    "beside the grey, west side": 0.029,
+    "beyond its north end, up to 60 nm further": 0.219,
+    "beyond that, further north-north-west": 0.008,
+    "beyond its south end (past Baker)": 0.246,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.169,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.169,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.106
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.3,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.129
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.19,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.063
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.247,
+   "top20_blocks_shared_with_baseline": 9
+  },
+  "within 87 nm, fuel ends soon, and afloat for the Itasca to find (50%)": {
+   "prior_share_on_grey": 0.455,
+   "chance_sonar_would_have_found_it": 0.409,
+   "after_sonar_share_still_on_grey": 0.102,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -67,
+    7,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    6,
+    22
+   ],
+   "after_sonar_share_NNW_of_howland": 0.539,
+   "after_sonar_share_east_of_line": 0.596,
+   "after_sonar_share_within_40nm_of_howland": 0.357,
+   "sq_nm_holding_half": 3068,
+   "sq_nm_holding_90pct": 10792,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.1798,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.2645,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2313,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2677,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.103,
+    "beside the grey, east side": 0.381,
+    "beside the grey, west side": 0.03,
+    "beyond its north end, up to 60 nm further": 0.225,
+    "beyond that, further north-north-west": 0.009,
+    "beyond its south end (past Baker)": 0.253,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.173,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.173,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.108
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.305,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.131
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.195,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.065
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.254,
+   "top20_blocks_shared_with_baseline": 10
+  },
+  "baseline plus afloat for the Itasca to find (50%)": {
+   "prior_share_on_grey": 0.305,
+   "chance_sonar_would_have_found_it": 0.274,
+   "after_sonar_share_still_on_grey": 0.056,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -63,
+    82,
+    164
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.723,
+   "after_sonar_share_east_of_line": 0.523,
+   "after_sonar_share_within_40nm_of_howland": 0.171,
+   "sq_nm_holding_half": 4924,
+   "sq_nm_holding_90pct": 21592,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.056,
+    "beside the grey, east side": 0.212,
+    "beside the grey, west side": 0.041,
+    "beyond its north end, up to 60 nm further": 0.345,
+    "beyond that, further north-north-west": 0.172,
+    "beyond its south end (past Baker)": 0.174,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.211,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.211,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.132
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.162,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.07
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.103,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.034
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.261,
+   "top20_blocks_shared_with_baseline": 20
+  },
+  "sun glare: Howland seen from 20 nm on its east side, 8 nm on its west": {
+   "prior_share_on_grey": 0.349,
+   "chance_sonar_would_have_found_it": 0.314,
+   "after_sonar_share_still_on_grey": 0.067,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -65,
+    81,
+    163
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -25,
+    -2,
+    22
+   ],
+   "after_sonar_share_NNW_of_howland": 0.716,
+   "after_sonar_share_east_of_line": 0.458,
+   "after_sonar_share_within_40nm_of_howland": 0.178,
+   "sq_nm_holding_half": 5104,
+   "sq_nm_holding_90pct": 21496,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4628,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.4177,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.281,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.3213,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.068,
+    "beside the grey, east side": 0.201,
+    "beside the grey, west side": 0.043,
+    "beyond its north end, up to 60 nm further": 0.341,
+    "beyond that, further north-north-west": 0.168,
+    "beyond its south end (past Baker)": 0.179,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.209,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.209,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.131
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.129,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.056
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.107,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.036
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.251,
+   "top20_blocks_shared_with_baseline": 16
+  },
+  "within 87 nm, fuel ends soon, and sun glare": {
+   "prior_share_on_grey": 0.504,
+   "chance_sonar_would_have_found_it": 0.454,
+   "after_sonar_share_still_on_grey": 0.121,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -67,
+    6,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    -1,
+    21
+   ],
+   "after_sonar_share_NNW_of_howland": 0.537,
+   "after_sonar_share_east_of_line": 0.487,
+   "after_sonar_share_within_40nm_of_howland": 0.368,
+   "sq_nm_holding_half": 3232,
+   "sq_nm_holding_90pct": 10792,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.1908,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.2805,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2632,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.3025,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.122,
+    "beside the grey, east side": 0.364,
+    "beside the grey, west side": 0.029,
+    "beyond its north end, up to 60 nm further": 0.222,
+    "beyond that, further north-north-west": 0.009,
+    "beyond its south end (past Baker)": 0.254,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.173,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.173,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.108
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.232,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.1
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.197,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.066
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.231,
+   "top20_blocks_shared_with_baseline": 10
+  }
  },
  "regions_after_sonar_baseline_min_max": {
   "on the grey (searched)": [
