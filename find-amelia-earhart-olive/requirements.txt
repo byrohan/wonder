@@ -12,3 +12,4 @@ pystac-client
 pyproj
 proplib-lfmf
 Pillow
+PyIRI

@@ -117,7 +117,7 @@ the working is in brackets.
   along the 157/337 line, 20 nm either side, with 21% (5-27%) of the remaining probability. [53]
 - Two published readings of "strength 5" disagree: within about 100 miles (Nauticos, ground wave) or 80 to
   210 nm away (TIGHAR, sky wave). The Itasca's log rose from 4 to 5 while the sun climbed; a sky wave would
-  have fallen 4 to 42 dB over that time. The log behaves as a ground wave. On the close reading, with the
+  have fallen 3 to 39 dB over that time. The log behaves as a ground wave. On the close reading, with the
   fuel ending soon, sonar had a 43-45% chance, half the rest fits in 3,200 sq nm, and the largest piece is
   a strip east of Howland and Baker that no sonar expedition has covered. The box 80-120 nm NNW keeps
   12-22% under every reading. [54]
@@ -130,6 +130,10 @@ the working is in brackets.
   quarter-to calls in the hours before. Still flying within hearing, that silence has an 18% chance
   through 2115. In the model 68% of aircraft are down by 2115, against 24% from fuel alone, and the area
   holding half the remaining probability falls from 7,000 to 4,900 sq nm with no guess about fuel. [56]
+- The same silence bears on Gardner. There was no skip zone on 6210 that morning (F2 critical frequency
+  about 11 MHz against 6.21), and a Gardner-bound aircraft calling on 6210 would have put a signal at the
+  Itasca within 8 dB of the best Lae had the day before. Calling as it had been, it goes unheard through
+  2315 GMT with a chance of 0.7%. The Gardner flight needs three hours without a call on 6210. [57]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1954,18 +1958,21 @@ at 1744, 7 at 1815, 14 at 1912 and 21 at 2013 for the sunspot number of mid-1937
 
 | aircraft at the strength-5 calls | ground wave, against the 1815 level | sky wave at 1912, against 1815 | sky wave at 2013, against 1815 |
 |---|---|---|---|
-| 10 nm from Howland | +24 dB | -2 dB | -10 dB |
+| 10 nm from Howland | +24 dB | -3 dB | -10 dB |
 | 40 nm | +11 | -4 | -11 |
-| 87 nm | +2 | -8 | -17 |
-| 150 nm | -7 | -15 | -27 |
-| 210 nm | -14 | -23 | -39 |
+| 87 nm | +2 | -7 | -16 |
+| 150 nm | -7 | -14 | -26 |
+| 210 nm | -14 | -21 | -36 |
 
 (Aircraft 200 nm out at 1744 and 100 at 1815, by its own words; E-layer hop, sunspot number 115.)
 
-- Over 192 combinations (four pairs of early distances, eight strength-5 distances, E or F layer, sunspot
-  number 80, 115 or 150) a sky wave at 2013 is weaker than at 1815 in every one: by 4 dB at best, and by 11
-  to 42 dB at 87 to 210 nm, which is most of TIGHAR's range. The log went up, from 4 to 5.
-- At a fixed distance a sky wave falls 7 to 17 dB between 1912 and 2013. The log has 5 at both.
+- Over 288 combinations (four pairs of early distances; eight strength-5 distances; an E hop, an F hop, or
+  an F hop early and an E hop late; sunspot number 80, 115 or 150) a sky wave at 2013 is weaker than at
+  1815 in every one: by 3 dB at best, and by 9 to 39 dB at 87 to 210 nm, which is most of TIGHAR's range.
+  The log went up, from 4 to 5.
+- At a fixed distance a sky wave falls 7 to 16 dB between 1912 and 2013. The log has 5 at both.
+- (Corrected after first publication: the absorption for an F hop now uses that ray's own angle, and the
+  mixed case was added. The figures first published were 4 dB at best, 11 to 42 dB, and 7 to 17 dB.)
 - A ground wave rises whenever the aircraft is closer than it was at 1815, by up to 32 dB.
 
 So the strength log behaves as a ground wave does and not as a sky wave does. That supports the mechanism
@@ -2122,6 +2129,63 @@ slot, with the fuel left to the endurance model alone (no share forced to end so
 - The Itasca is held at Howland. She got under way to search during the third hour of the watch.
 - The 2145 slot falls in the 35-minute gap; the 90% is generous there and matters little after 2115.
 
+## 57. A flight to Gardner calling on 6210 would have been heard: there was no skip zone
+
+Section 56 ended on a gap: the silence after 2013 says "down early, or gone". The Gardner hypothesis is the
+"gone": about three more hours of flight, 350 nm south-south-east. The aircraft had just said it would
+repeat on 6210 kHz, its daytime frequency, and the Itasca was listening there. The usual reply is that the
+ship was inside the skip zone of 6210. `gardner_6210.py` tests that.
+
+**No skip zone.** A skip zone exists only where the ionosphere cannot turn a wave back at a steep angle,
+which needs the F2 critical frequency to be below the working frequency. PyIRI (the International
+Reference Ionosphere's monthly climatology) gives, for 2 July over the Howland-Gardner path between 2015
+and 2315 GMT:
+
+| solar activity (F10.7) | lowest F2 critical frequency | skip zone on 6.21 MHz |
+|---|---|---|
+| 70 (solar minimum) | 6.8 MHz | none, at any distance |
+| 110 | 9.2 MHz | none |
+| 154 (mid-1937, sunspot number about 110) | 11.1 MHz | none |
+
+Mid-morning at the equator near solar maximum the critical frequency is nearly twice 6.21 MHz. A 6210
+signal goes up and comes straight back down at every distance from zero outward.
+
+**The signal would have been as strong as the one Lae heard.** The afternoon before, Lae heard this
+transmitter on 6210 at 0418, 0519 and 0718 GMT (2:18, 3:19 and 5:18 pm at Lae, Chater's report), at about
+450, 560 and 770 nm, and said the signals were growing stronger toward dusk. The same
+one-hop model (the stronger of an E or F2 hop, D-region absorption at the ray's angle) puts the signal at
+the Itasca from a Gardner-bound aircraft:
+
+| slot (GMT) | distance from the Itasca | against Lae's strongest (0718) | against Lae's weakest (0519) | 3105 kHz on the same path |
+|---|---|---|---|---|
+| 2115 | 78 to 174 nm | 0 to +1 dB | +33 to +34 dB | 11 to 28 dB weaker |
+| 2215 | 193 to 304 nm | -6 to -3 | +28 to +30 | 38 to 64 dB weaker |
+| 2315 | 308 to 348 nm | -8 to -7 | +25 to +26 | 70 to 80 dB weaker |
+
+**So the silence bears on Gardner too.** With the call rates of section 56 (0.8 at a quarter past, 0.4 at
+a quarter to) and the Itasca's logged watch on 6210 (2106 to 2122, 2200, 2215, 2242 to 2254, 2312), an
+aircraft flying to Gardner and calling on 6210 as it had said goes unheard through 2315 with a chance of
+0.7%.
+
+- The Gardner flight therefore needs one more thing: that the crew made no calls on 6210 for three hours
+  after saying they would, or that the transmitter did not work on 6210 that morning, or that they went
+  back to 3105, which by mid-morning could not carry that far (the last column).
+- The last of these has some support: the Itasca told the aircraft at 2017 to stay on 3105, though
+  nothing shows the aircraft heard it. Voice from the ship had not been heard all morning.
+
+**Limits.**
+
+- PyIRI is a monthly median built from later decades. Day-to-day critical frequencies vary by 15 to 20%;
+  it would take a fall of 40% to open a skip zone at mid-1937 activity.
+- The comparison with Lae is of fields, not of receivers. Lae's operator and the Itasca's had different
+  sets, aerials and noise.
+- Lae logged nothing intelligible in the aircraft's first four hours, at shorter range; Chater put that
+  down to local interference. A fault that showed only at short range would also fit it.
+- The aircraft's distances from Lae assume a steady ground speed to its 0718 position report.
+- Chater's report also says the 6210 carrier was "very rough" on the test flight of 1 July.
+- Flat-earth geometry, one hop, no deviative absorption; ground speeds of 115 and 130 kt and three start
+  points were run. `out/gardner_6210.json` has every case.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2177,5 +2241,7 @@ and `winds.py` first; then run the eight by hand.
 - Nauticos, radio test announcement, 2020: https://nauticos.com/team-to-conduct-radio-tests-for-clues-to-the-final-flight-of-amelia-earhart/
 - ETOPO 2022, 15 arc-second global relief, NOAA NCEI, through NOAA's ERDDAP: https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.html
 - Jacobson database, radio logs of 2 July 1937 (RAD0702.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOLOG/RAD0702.PDF
+- Eric Chater's report of 25 July 1937 (Lae): https://tighar.org/Projects/Earhart/Archives/Documents/Chater_Report.html
+- PyIRI, a Python implementation of the International Reference Ionosphere (Forsythe et al., US Naval Research Laboratory): https://github.com/victoriyaforsythe/PyIRI
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

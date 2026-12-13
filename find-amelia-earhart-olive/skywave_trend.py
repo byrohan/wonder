@@ -46,7 +46,7 @@ def sky(d_nm, gmt_h, r12=115.0, h_km=110.0):
     """Relative sky-wave field in dB for one hop of ground length d_nm reflected at h_km, the aircraft west of Howland."""
     d = d_nm * NM_KM
     path = 2.0 * np.hypot(d / 2.0, h_km)
-    sec = np.hypot(d / 2.0, 100.0) / 100.0                     # incidence at the 100 km absorbing height
+    sec = np.hypot(d / 2.0, h_km) / h_km                       # secant of the ray's own angle from the vertical
     mid_lon = HOWLAND[1] - (d / 2.0) / (111.2 * np.cos(np.radians(HOWLAND[0])))
     chi = zenith(gmt_h, HOWLAND[0], mid_lon)
     i = (1 + 0.0037 * r12) * np.clip(np.cos(np.radians(0.881 * chi)), 0, None) ** 1.3
@@ -78,16 +78,23 @@ def main():
                     row["sky"]["%s layer, R12 %d" % (name, r)] = dict(d1815_minus_1744=round(float(s15 - s44), 1), d1912_minus_1815=round(float(s12 - s15), 1),
                                                                     d2013_minus_1815=round(float(s13 - s15), 1), d2013_minus_1912=round(float(s13 - s12), 1))
                     worst["sky"] = max(worst["sky"], float(s13 - s15))
+                # the E layer cannot turn 3 MHz back near sunrise but can two hours later: F2 hop early, E hop at 2013
+                x = float(sky(d5, TIMES["2013"], r, 110.0)[0] - sky(d15, TIMES["1815"], r, 300.0)[0])
+                row["sky"]["F early then E, R12 %d" % r] = dict(d2013_minus_1815=round(x, 1))
+                worst["sky"] = max(worst["sky"], x)
             out["cases"].append(row)
             if (d44, d15) == (200, 100):
                 e, f = row["sky"]["E layer, R12 115"], row["sky"]["F layer, R12 115"]
                 print("%5d %5d %6d |  %+6.1f %+6.1f | %+6.1f %+6.1f %+6.1f | %+6.1f" % (d44, d15, d5, g1, g2, e["d1815_minus_1744"], e["d1912_minus_1815"], e["d2013_minus_1815"], f["d2013_minus_1815"]))
     out["sky_wave_2013_minus_1815_dB_best_case_over_all_rows"] = round(worst["sky"], 1)
-    out["sky_wave_2013_minus_1912_dB_range"] = [round(min(v["d2013_minus_1912"] for c in out["cases"] for v in c["sky"].values()), 1),
-                                                round(max(v["d2013_minus_1912"] for c in out["cases"] for v in c["sky"].values()), 1)]
+    same = [v["d2013_minus_1912"] for c in out["cases"] for v in c["sky"].values() if "d2013_minus_1912" in v]
+    out["sky_wave_2013_minus_1912_dB_range"] = [round(min(same), 1), round(max(same), 1)]
+    far = [v["d2013_minus_1815"] for c in out["cases"] if c["nm_at_strength_5"] >= 87 for v in c["sky"].values()]
+    out["sky_wave_2013_minus_1815_dB_at_87_to_210_nm"] = [round(min(far), 1), round(max(far), 1)]
+    print("sky wave, 2013 minus 1815, aircraft 87 to 210 nm away at 2013:", out["sky_wave_2013_minus_1815_dB_at_87_to_210_nm"])
     out["ground_wave_S5_minus_1815_dB_when_closer"] = [round(min(c["ground_S5_minus_1815_dB"] for c in out["cases"] if c["nm_at_strength_5"] < c["nm_at_1815"]), 1),
                                                        round(max(c["ground_S5_minus_1815_dB"] for c in out["cases"]), 1)]
-    print("\nsky wave, 2013 minus 1815: the most favourable of %d combinations is %+.1f dB (logged: strength 4 -> 5)" % (len(out["cases"]) * 6, worst["sky"]))
+    print("\nsky wave, 2013 minus 1815: the most favourable of %d combinations is %+.1f dB (logged: strength 4 -> 5)" % (len(out["cases"]) * 9, worst["sky"]))
     print("sky wave, 2013 minus 1912 at the same distance (logged: 5 and 5):", out["sky_wave_2013_minus_1912_dB_range"])
     print("ground wave, strength-5 position minus the 1815 position, when closer:", out["ground_wave_S5_minus_1815_dB_when_closer"])
     json.dump(out, open(os.path.join(O, "skywave_trend.json"), "w"), indent=1)
