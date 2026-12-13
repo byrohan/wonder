@@ -116,3 +116,26 @@ I enumerated all corrections by multiples of an hour, one per device, requiring 
 If the order was entered within an hour of arrival and the check closed within an hour of the charge, **only 19:04 / 20:12 / 20:18** survives. That would require subtracting 12 hours from the register and adding one to the card. This is a testable candidate, not a recovered timestamp. It does not establish the cause of either clock error. At ±3 minutes of additional error per device a card time as early as 19:15 is again possible. The output includes 48 combinations of order delay, minimum service time and closing delay, plus anchor removals. No probability is assigned to the choices.
 
 An independent card authorization timestamp could test the candidate. The check close does not tell us when the diners left. None of these clock corrections transfers to the employee time cards.
+
+## Does the call pattern identify an evening drive?
+
+Run `python3 episodes.py`. The issue was already argued in the [civil questioning](https://walraven.org/simpson/nov25-96.html) at lines 627–687. The new test omits each combination of assumptions in turn and compares *all* the candidate pairs to two separate events later in the narrative.
+
+The [interview text](https://walraven.org/simpson/oj-stmnt.html) at lines 438–461 and [deposition readback](https://walraven.org/simpson/oj_depo8.html) at 2876–2891 disagree on the content of the messages. Both put calls before a check for messages, followed by a return to Kaelin. The parking estimate was around eight and a burger run is discussed. The screen uses these four assumptions.
+
+* **after** — the calls are after the recital. Allow any time from 18:30.
+* **mobile** — both are from the cellular line. This is an interpretation of the reported drive, not a subscriber location fix.
+* **forwarded** — the subsequent check coincides with one of the two forwarded events, at 18:56 and 20:55. [Carrier evidence](https://walraven.org/simpson/jun21.html) at 2518–2555 establishes incoming calls forwarded without an answer. The [civil questioning](https://walraven.org/simpson/nov25-96.html) at 136–213 describes home-line entries at both times. Those matches cannot prove who called, logged in or heard anything.
+* **meal** — he returned to Kaelin before their food trip. [Kaelin](https://walraven.org/simpson/nov19-96.html) at 1926–1946 identifies his 21:37 phone entry as a callback after that trip. This is a deliberately generous upper bound, allowing zero time to make the trip.
+
+The modeled attempts come from [Nov 22](https://walraven.org/simpson/nov22-96.html) at 5233–5275, 5991–6021, Nov 25 at 74–96, 201–213, 972–1020 and the carrier. The two home-line calls at 20:58 and 20:59 are given inconsistent destinations in questioning. They are left unspecified.
+
+| Pair | Fewest assumptions that must be dropped to pass the screen |
+|---|---|
+| 14:12–13 and 14:23–24 mobile, each local then Florida | after |
+| 20:58–59 house | mobile and forwarded |
+| 22:03 mobile, local then Florida | forwarded and meal |
+
+The middle afternoon attempts are included too. The output collapses duplicate pair labels in the table of relaxations. No pair on the same line passes all four requirements even without any proximity restriction. For the 22:03 pair, the first possible start is at least **67 minutes 1 second** after the last possible start of the later forwarded event, on the same carrier minute convention. A uniform clock correction cannot reverse the order. It is also at least **25 minutes 1 second** after the latest callback start if the two systems agree. Both differences use whole seconds and the most favorable endpoints.
+
+Simpson raised confusion between days and the earlier golf trip in the deposition at 2202–2215 and 2784–2807. He also described an outgoing greeting on her own machine (Nov 25 at 326–361). Those are alternatives to examine. Passing this relaxed screen does not show that the afternoon is what he remembered. Neither the bill nor the repetition locates the 22:03 phone. A missing call, a different answering system or a recollection combining separate events is outside this four-condition model.
