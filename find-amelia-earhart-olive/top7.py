@@ -30,9 +30,9 @@ def main():
     kx = 60 * np.cos(np.radians(where.HOWLAND[0]))
     xy = lambda lat, lon: ((lon - where.HOWLAND[1]) * kx, (lat - where.HOWLAND[0]) * 60)
     fig, ax = plt.subplots(figsize=(9, 10.5))
-    ax.set_facecolor("#eef3f7")
+    ax.set_facecolor("#f7f9fc")
     show = np.ma.masked_less(gaussian_filter(after, 1.0), after.max() * 0.03)
-    ax.imshow(show, origin="lower", extent=[xe[0], xe[-1], ye[0], ye[-1]], cmap="YlOrRd", alpha=0.85, vmax=np.quantile(after, 0.9995), zorder=1)
+    ax.imshow(show, origin="lower", extent=[xe[0], xe[-1], ye[0], ye[-1]], cmap="BuPu", alpha=0.9, vmax=np.quantile(after, 0.9995), zorder=1)
     ax.contourf(xc, yc, gaussian_filter(cov.astype(float), 1.0), levels=[0.5, 2], colors=["#9aa3ab"], alpha=0.55, zorder=2)
     ax.text(-27, 22, "already searched\nby sonar\n(2002 to 2017)", color="#4a5258", fontsize=10, ha="center", va="center", style="italic", zorder=3)
     order = json.load(open(os.path.join(O, "plan_all.json")))["order"][:N]
