@@ -1001,6 +1001,14 @@ sand. So today the beach is backed by open scrub, not trees, and the short-shado
 3 to 8 m of a 20 to 30 m beach. On today's vegetation the shadow does not hide an aircraft; the "easier to
 believe" reading above needs trees at the back of the beach in 1937 that are not there now.
 
+What the flyers' own report adds (Lambrecht, 16 July 1937, on tighar.org; see Sources). The planes scouted at
+1,000 feet, three miles apart, in excellent weather with thirty miles' visibility; he judged a rubber boat
+would have been seen five miles off. Over Gardner they circled and zoomed repeatedly, saw signs of recent
+habitation (not described or located), saw the steamer wreck at the western end, and saw no aircraft. He gives
+no altitude over Gardner, no time of day beyond a 0700 catapult, and says nothing of trees beyond "tropical
+vegetation" with coconut groves here and there. Repeated circling means the beach was seen from several
+directions, which a shadow a few metres deep does not defeat.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1030,3 +1038,4 @@ and `winds.py` first; then run the eight by hand.
 - Island coordinates from Wikipedia.
 - Nino 3.4 index from HadISST, NOAA Physical Sciences Laboratory.
 - Sentinel-2 tile 1NEA (Howland and Baker), same source as above.
+- Lambrecht, "Aircraft Search of Earhart Plane", 16 July 1937: https://tighar.org/Projects/Earhart/Archives/Documents/Lambrecht's_Report.html
