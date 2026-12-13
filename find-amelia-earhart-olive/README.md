@@ -99,7 +99,7 @@ the working is in brackets.
   TIGHAR's own odds of 0.05 or less; two of the six were first written down in 1990 and 1991. [50]
 - The opening of the 281 message had a model on the search's own radio net. At 1840 GMT on 3 July the Coast
   Guard sent the Itasca and Hawaii an Oakland amateur's claim of an SOS from "point 225 NNW of Howland
-  Island". The Coast Guard later found that amateur's reports false. 41 hours later Hawaii copied
+  Island". The Coast Guard found his next report false. 41 hours after the first, Hawaii copied
   "281 north Howland". [51]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
@@ -1645,7 +1645,7 @@ word-bearing entry is listed in `out/who_heard_words.json` so the sorting can be
   to 0.05. For the search stations the median is 0.2, and 0.85 to 0.99 for Howland, Baker and the Itasca.
 - Words about place or state go with home listeners far beyond chance (Fisher exact p = 0.00004).
 - First written record: two of the six date from 1990 and 1991 (letters to TIGHAR); one is a notebook whose
-  day is uncertain; one was printed a week later; two were reported the same day or the next (Wyoming,
+  day is uncertain; one was printed six days later; two were reported the same day or the next (Wyoming,
   section 49, and a United Press item).
 - What the trained operators near the islands logged when they did get a readable signal: the aircraft's
   call sign, "Earhart", "talk of Earhart", once a man's voice. Never a place, a reef, water or an injury.
@@ -1680,9 +1680,10 @@ messages sent between 1900 GMT on 2 July and the reception, and the radio logs.
 1. *A position for the aircraft in this form was already in the search's traffic.* "<number> <north> ...
    Howland", said to come from the aircraft, went to the Itasca and to Hawaii 41 hours before Hawaii copied
    "281 north Howland". It is the only earlier message that places the aircraft that way.
-2. *Its source was an amateur whose reports the Coast Guard found false.* TIGHAR's catalog calls him a
-   hoaxer: his licence had lapsed, and an investigation of his later report found it untrue. The same man
-   then reported "281 north Howland" back with additions on 6 July.
+2. *Its source was an amateur the Coast Guard came to reject.* On 6 July the same man reported "281 north
+   Howland" back with additions; six hours later the Coast Guard wired that the report was "definitely
+   determined" false and his reputation "extremely dubious". TIGHAR's catalog calls him a hoaxer and notes
+   that his licence had lapsed.
 3. *The form was the net's own idiom.* Distances "north Howland", with no "of", are how the search itself
    wrote (the 420-mile message). The Itasca read the 281 message as 281 miles north at once and steamed there.
 4. *The remaining words are still unexplained.* DONT HOLD WITH US, MUCH LONGER, ABOVE WATER, SHUT OFF and
