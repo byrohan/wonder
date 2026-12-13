@@ -197,3 +197,28 @@ more disturbed. The first storm-level interval (Kp 5) came at 1200 GMT on 9 July
 2 July (1937 mean 191) and rose to 320 by 10 July. No geomagnetic disturbance is available to explain the
 failure of two-way radio, or to discredit the reception reports of 3 to 5 July. Flare-driven fade-outs, which
 last minutes to an hour, are not in these indices.
+
+## 9. What "dry" means here, and a check that could not be run
+
+`reef_swir.py` repeats the reef fit in shortwave infrared (Sentinel-2 band 11), which millimetres of water
+absorb. The strip is as dark as open water in that band at every tide, low water included (brightness within
+-56 to +32 counts of open sea in all six sea-level bins, while near-infrared falls from 1,236 to 168). So the
+reef flat is wet even at low water: a film of water or wet algal turf. "Dry" in sections 5 to 7 means "no more
+than a film", the state in which near-infrared is at its plateau; it does not mean a dry surface.
+
+The natural independent check is NASA's ICESat-2 laser altimeter, which crossed the island 46 times (tracks
+1372 and 0297 mostly; `data/cmr_atl03.json` lists them). Its data services now need a login, which this run
+did not use. Someone with an Earthdata account could measure the reef height directly against the sea surface
+in the same pass.
+
+## 10. Two time windows
+
+`windows_1937.py` reads the water over the reef strip in two windows.
+
+- **2100-2315 GMT, each day 2-9 July.** TIGHAR's table assigns these hours to "Betty's notebook" (undated
+  notes by a Florida listener, which speak of rising water). Water stood over the strip in those hours, and
+  was rising, only on 2 July (0 to 0.22-0.35 m) and slightly on 3 July (0 to 0.04-0.17 m). On 4 to 9 July the
+  strip was at its low-water state throughout. On no day did it reach knee depth (0.45 m) in that window.
+- **Morning of 9 July** (USS Colorado's planes over Gardner). From 1800 to 2000 GMT the strip was under
+  0.42-0.71 m of water (0.29-0.58 m with the lower 1937 sea level); it was down to a film by 2100-2130. I have
+  not fixed the minute of the overflight; the ship's time zone decides which end of this applies.

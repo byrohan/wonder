@@ -17,4 +17,6 @@ python3 reef_sensitivity.py
 python3 atoll_fetch.py  # about 2 minutes
 python3 atoll.py
 python3 spaceweather.py
+python3 reef_swir.py
+python3 windows_1937.py
 # python3 arrival.py   # needs the neighbouring find-amelia-earhart-cobalt folder and its data

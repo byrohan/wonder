@@ -1,0 +1,50 @@
+{
+ "band": "B11 (1610 nm), 20 m",
+ "clear_passes": 116,
+ "strip_pixels": 210,
+ "pixels_with_a_clean_hinge": 0,
+ "sea_level_bins_m": [
+  [
+   -0.9,
+   -0.4
+  ],
+  [
+   -0.4,
+   -0.2
+  ],
+  [
+   -0.2,
+   0.0
+  ],
+  [
+   0.0,
+   0.2
+  ],
+  [
+   0.2,
+   0.4
+  ],
+  [
+   0.4,
+   0.9
+  ]
+ ],
+ "swir_brightness_above_open_sea_by_bin": [
+  -34,
+  -56,
+  2,
+  -20,
+  21,
+  32
+ ],
+ "near_infrared_brightness_above_open_sea_by_bin": [
+  1236,
+  1040,
+  804,
+  461,
+  298,
+  168
+ ],
+ "open_sea_swir_median": 328,
+ "reading": "In shortwave infrared the strip is as dark as open water at every tide, low water included: its surface is wet (a film of water or wet algal turf) even when the near-infrared shows it at its brightest. So this band cannot time the flooding, and 'dry' in reef.py means no more than a film of water, not a dry surface."
+}
