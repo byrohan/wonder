@@ -7,11 +7,16 @@ from shapely.geometry import Polygon,shape
 from olive_core import BAKER,HOWLAND
 from ship_windows import LOC,CORNERS,H,ROT
 
+LOC={**LOC,'joint':((13,24),(20,5)),'NW83':((83,-13),(10,10)),
+     'shared':((20,24),(6,1))}
 ORDER=[
+ ('joint','East corridor across chart scales','Common choice across Olive and nine regional cases under 15 survey treatments.','lane',True),
+ ('NW83','Northwest with revised chart','Olive model under the R381 survey registration. Compare with the northwest rim.','alt',True),
+ ('shared','Common 24 square NM','Geometrical intersection only. It contains a very small fraction of the model outcomes.','east',False),
  ('core','Eastern overlap','Overlap of E16 and E32. Check NOAA sounding provenance.','east',True),
  ('mid','Eastern midpoint','Forecast steering with regional wind transfers.','east',True),
- ('adaptive','East corridor','Common area across 45 regional wind and steering cases.','lane',True),
- ('G2','Northwest rim','Alternative if drift informs a revised position.','alt',True),
+ ('adaptive','East with steering changes','Common area across 45 regional wind and steering cases.','lane',False),
+ ('G2','Northwest rim','Alternative if drift informs a revised position.','alt',False),
  ('B26','Southwest of Baker','Persistent wind error control and a drift alternative.','alt',True),
  ('pairEast','East member of pair','Compared jointly with the northwest rim.','east',False),
  ('constant','Forecast corridor','Preferred relative to individual optima in nine forecast cases.','lane',False),
@@ -56,6 +61,8 @@ def save(prefix):
     g={f['properties']['id']:shape(f['geometry']) for f in json.loads(geo.read_text())['features']}
     assert g['E16'].intersection(g['E32']).symmetric_difference(g['core']).area*3600<.0001
     assert abs(g['adaptive'].intersection(g['constant']).area*3600-56.)<.0001
+    sub=g['core'].intersection(g['constant']).intersection(g['adaptive']).intersection(g['joint'])
+    assert sub.symmetric_difference(g['shared']).area*3600<.0001
     kml=ET.Element('{'+NS+'}kml');doc=add(kml,'Document')
     add(doc,'name','Howland | Historical survey review');add(doc,'description',CAVEAT+' '+LINK)
     for kind,col in COLORS.items():
@@ -81,7 +88,11 @@ def save(prefix):
     ET.ElementTree(kml).write(prefix+'.kml',encoding='UTF-8',xml_declaration=True)
     marks=ET.parse(prefix+'.kml').findall('.//{*}Placemark')
     assert len(marks)==len(fs)
-    for f,e in zip(fs,marks):
+    lookup={e.findtext('{*}name'):e for e in marks}
+    assert len(lookup)==len(fs)
+    for f in fs:
+        e=lookup[f['properties']['name']]
+        assert e.findtext('{*}visibility')==str(int(f['properties']['visible']))
         coords=[list(map(float,v.split(',')[:2])) for v in e.findtext('.//{*}coordinates').split()]
         g=f['geometry'];origin=g['coordinates']
         np.testing.assert_allclose(coords,[origin] if g['type']=='Point' else origin[0],atol=1.e-9,rtol=0.)
