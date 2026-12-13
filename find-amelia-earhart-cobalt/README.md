@@ -20,19 +20,24 @@ Nothing here locates the aircraft. What the work does establish, with the caveat
 * **The ship.** A British steamer's logbook in ICOADS puts it 62-72 nm south of Nauru at 1030 GMT
   2 July, when Nauru heard Earhart say "a ship in sight ahead". A State Department telegram of 3 July
   relays Nauru naming the ship as the Myrtlebank, "at least 60 miles south of Nauru", arrived at
-  daybreak; the logbook ship arrives two hours before sunrise (items 1, 8, 13).
+  daybreak; the logbook ship arrives two hours before sunrise (items 1, 8, 13). Newspaper
+  shipping notices for the Myrtlebank (left Auckland 24 June, left Nauru 3 July for Lyttelton) match
+  the logbook voyage, so the logbook ship is very probably the Myrtlebank (item 16).
 * **Timing against geometry.** At steady airspeed a 1030 pass of USS Ontario leaves the aircraft
   about 215 nm short of Howland at 1912 GMT, when she said "we must be on you"; a pass of the steamer
   fits that call (item 9). But the steamer lay 66 nm off the direct track and ordinary ship's lights
   carry about 12 nm at night, so on a direct track Ontario is 25 times the likelier sighting
   (items 10, 11). A track bent 4-9 nm toward Nauru removes the conflict, but only if the navigator
   believed the lighter of the two wind forecasts; Earhart's own "wind 23 knots" suggests he did not
-  (item 13 and its stress tests). The question is open.
+  (item 13 and its stress tests). If the airspeed rose by about 14 kt after 1030 GMT the Ontario
+  reading also meets the line on time, with the tanks dry near 2047 GMT against 2213 for the steamer
+  reading (item 15). The question is open.
 * **Winds.** The reanalysis has the flight-level wind from 086-096 at 20-22 kt, matching her report
   of 23 kt. Three independent observations (Nauru balloon, Ontario's and Itasca's bridge logs) say
   it has 3-4 kt too much northward wind on that day (items 2, 10).
 * **Which side of Howland.** Depends on the forecast the navigator trusted and on whether he got a
-  star fix: medians run from 78 nm NNW to 20 nm SSE of the island (item 10).
+  star fix: medians run from 78 nm NNW to 20 nm SSE of the island (item 10). With the wind
+  corrected and the crew's own wind report, 5-30 nm NNW (item 14).
 * **Fuel.** Tanks dry at a median 2224-2400 GMT; fuel to reach Gardner (Nikumaroro) in 28-45 % of
   draws whichever ship she saw (items 3, 12).
 
