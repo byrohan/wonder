@@ -21,6 +21,7 @@ python3 spaceweather.py
 python3 reef_swir.py
 python3 windows_1937.py
 python3 overflight.py
+python3 daybyday.py
 python3 seabed.py
 python3 msg281.py
 python3 water_messages.py

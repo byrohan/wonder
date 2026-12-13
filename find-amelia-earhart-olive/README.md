@@ -409,3 +409,26 @@ High water was at 1810 GMT, so the planes arrived one to two and a half hours in
 0.6 m of water at most. An aircraft standing on its wheels there is about 3 m tall. The tide could not have
 hidden an intact aircraft from the planes; if it had been on that reef it was gone, or broken up, by then.
 Lambrecht described the Norwich City as lying "high and almost dry".
+
+## 20. Day by day on the reef strip
+
+`daybyday.py` tabulates each GMT day (no sea-level change; the lower 1937 sea level takes about 0.13 m off
+every depth and adds about 1.5 hours of bare reef a day).
+
+| day | hours bare | bare and dark | deepest water | hours over 0.5 m | credible receptions | with strip bare | with over 0.3 m |
+|---|---|---|---|---|---|---|---|
+| 2 July | 13.3 | 5.3 | 0.42 m | 0 | 0 | | |
+| 3 July | 13.2 | 5.0 | 0.49 m | 0 | 14 | 13 | 1 |
+| 4 July | 13.2 | 5.0 | 0.58 m | 2.0 | 13 | 6 | 7 |
+| 5 July | 12.3 | 5.7 | 0.66 m | 2.8 | 25 | 19 | 3 |
+| 6 July | 12.2 | 6.5 | 0.73 m | 4.5 | 1 | 0 | 1 |
+| 7 July | 12.3 | 6.5 | 0.76 m | 5.3 | 3 | 3 | 0 |
+| 8 July | 12.2 | 6.5 | 0.75 m | 5.3 | 1 | 0 | 0 |
+| 9 July | 12.3 | 6.5 | 0.71 m | 5.2 | 0 | | |
+
+The reef offered five to six and a half dark, bare hours every night, so the tide never shut the transmitter
+out for a whole night. The high waters grew through the week: nothing over 0.5 m on 2-3 July, more than five
+hours a day over 0.5 m from 7 July. The credible receptions fall away over the same days (25 on 5 July, then
+1, 3, 1 and none). That is what the Gardner account expects of an aircraft being swamped; it is also what a
+wave of public attention that peaks and fades would give. On 4 July more than half the credible receptions
+(7 of 13) were logged with over 0.3 m of water on the strip.
