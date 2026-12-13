@@ -332,3 +332,22 @@ from the equator in nautical miles.
   0.37 m at 1300 (with the lower 1937 sea level: none at 1200, 0.10 m at 1230, 0.25 m at 1300). A given hour
   holds the start of a flood about 8% of the time. A message about being unable to stay "above water" could
   also have been called a match at high water, so the two figures should not simply be multiplied.
+
+## 16. The other messages that speak of water
+
+Section 15 looked at one message because it is famous. `water_messages.py` takes every catalog entry whose
+reported content mentions water, a reef, sinking and the like (11 entries, 5 of them rated credible) and reads
+the water over the reef strip at the logged time.
+
+| credible entry | logged (GMT) | says | water over the strip |
+|---|---|---|---|
+| Larremore, Texas | 3 July 0800-0845 | "partially on land, part in water" | bare; flooding starts 1.8 h later |
+| Paxton, Kentucky | 3 July 1900 | "Water all around. Very dark." | bare, at dead low water; daylight at Gardner |
+| Randolph, Wyoming | 4 July 1500-1525 | "Ship is on a reef south of the equator" | 0.49 m, falling |
+| Navy Radio Wailupe | 5 July 1130-1230 | "...above water shut off" | bare, flooding starts 0.5 h later |
+| Lovelace, New Brunswick | 7 July 1230 | "we have taken in water" | bare; flooding starts 1.2 h later |
+
+One of five was logged with the water rising over the next hour; a random hour does that 22-26% of the time,
+so one in five is what chance gives. The Wailupe timing of section 15 stands as a single coincidence, not as
+part of a pattern. The Paxton report conflicts with Gardner twice over: it was logged at low water, about
+80 minutes after sunrise there.

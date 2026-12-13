@@ -1,0 +1,297 @@
+{
+ "words": "water|reef|knee|sink|afloat|float|wet|tide|flood|surf|wading",
+ "cases": {
+  "no_sea_level_change": {
+   "chance": {
+    "share_of_hours_with_flood_onset_within_1h_after": 0.092,
+    "share_with_water_rising_over_next_hour": 0.258,
+    "share_with_strip_bare_now": 0.525
+   },
+   "messages": [
+    {
+     "id": "30800LE",
+     "gmt": "03 July 0800",
+     "z_field": "0800-0845 July 3 (times estimated from i",
+     "who": "Mrs. Mabel Larremore",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 1.83,
+     "content": "\u201cOn the first night of Amelia Earhart\u2019s disappearance I heard her SOS loud and clear, not on the frequency but on the one President Roosevelt said she might use. Her message stated the plane was down on an uncharted isla"
+    },
+    {
+     "id": "31900PX",
+     "gmt": "03 July 1900",
+     "z_field": "1900 July 3",
+     "who": "Nina Paxton",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 3.67,
+     "content": "Mrs. Paxton claimed to have heard Earhart say \u201cdown in ocean,\u201d then \u201con or near little island at a point near \u2026,\u201d then something about \u201cdirectly northeast,\u201d and \u201cour plane about out of gas. Water all around. Very dark.\u201d "
+    },
+    {
+     "id": "41330MC",
+     "gmt": "04 July 1330",
+     "z_field": "1330 July 4",
+     "who": "Walter McMenamy, Karl Pierson and \u201cBo\u201d McKneely",
+     "rating": "not",
+     "depth_m": 0.56,
+     "depth_1h_later_m": 0.55,
+     "rising": false,
+     "hours_to_nearest_flood_onset": -2.67,
+     "content": "Pearson said \u201cWe heard nothing decipherable during the night, and at 5:30 (8:30 am Chicago time) the carrier waive faded out. Just before that we heard a voice definitely that of a woman and sounding like the voice I had"
+    },
+    {
+     "id": "41500RH",
+     "gmt": "04 July 1500",
+     "z_field": "1500-1525 (approx) July 4",
+     "who": "Dana Randolph",
+     "rating": "credible",
+     "depth_m": 0.49,
+     "depth_1h_later_m": 0.29,
+     "rising": false,
+     "hours_to_nearest_flood_onset": -4.17,
+     "content": "According to the local newspaper, Randolph heard a woman say \u201cThis is Amelia Earhart. Ship is on a reef south of the equator. Station KH9QQ\u201d at about 0800 MST. The woman then began to give her location, but the signal fa"
+    },
+    {
+     "id": "50916HN",
+     "gmt": "05 July 0916",
+     "z_field": "0916 July 5",
+     "who": "Earnest Henderson",
+     "rating": "not",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 2.73,
+     "content": "The United Press (UP) wire service story cited in Identifier 50916CS above reported that at 5:16 a.m. EST, Henderson also simultaneously heard a signal apparently from Earhart. Henderson reported to have said he heard \u201c5"
+    },
+    {
+     "id": "51130WE",
+     "gmt": "05 July 1130",
+     "z_field": "1130-1230 July 5",
+     "who": "Navy radio station Wailupe",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.23,
+     "rising": true,
+     "hours_to_nearest_flood_onset": 0.5,
+     "content": "The following Morse code transmission, consisting of fragmentary phrases, with extremely poor keying, was copied by three Navy operators: \u201c281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER ABOVE WAT"
+    },
+    {
+     "id": "60831RL",
+     "gmt": "06 July 0831",
+     "z_field": "0831 July 6",
+     "who": "Charles L. Russell",
+     "rating": "not",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 4.32,
+     "content": "Russell informed the U.S. Army Adjutant General, in Washington, D.C. that he heard a weak voice signal at 0331 EST, from a station he thought might be Earhart, with call sign \u201cWHAQQ\u201d or \u201cW8AQQ,\u201d saying \u201cwe are 150 miles "
+    },
+    {
+     "id": "61435ML",
+     "gmt": "06 July 1435",
+     "z_field": "1435 July 6",
+     "who": "Charles Miguel",
+     "rating": "not",
+     "depth_m": 0.58,
+     "depth_1h_later_m": 0.72,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -1.75,
+     "content": "COMFRANDIV received a report from \u201camateur Oakland\u201d (a contextual reference to Charles Miguel, who previously reported an alleged Earhart signal \u2013 31455ML above), who claimed to have heard \u201cNRUI NRUI KHAQQ TWO EIGHT ONE "
+    },
+    {
+     "id": "70330TN",
+     "gmt": "07 July 0330",
+     "z_field": "0330-0340 July 7",
+     "who": "W. H. Tippin, amateur radio operator W5SFQ",
+     "rating": "not",
+     "depth_m": 0.53,
+     "depth_1h_later_m": 0.58,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -1.83,
+     "content": "Tippin claimed to have heard pairs of dashes on 3105, repeated at intervals for ten minutes, apparently responding to the request by Honolulu Columbia Broadcasting station KGMB the previous night, for Earhart to send two"
+    },
+    {
+     "id": "71230LC",
+     "gmt": "07 July 1230",
+     "z_field": "1230 July 7",
+     "who": "Thelma Lovelace",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 1.17,
+     "content": "Thelma was listening to shortwave on her DeForest-Crosley radio sometime before 8 a.m. as her husband was getting ready for work. While tuning around a frequency where she usually heard a program of Japanese music every "
+    },
+    {
+     "id": "71430ML",
+     "gmt": "07 July 1430",
+     "z_field": "1430 July 7",
+     "who": "Charles Miguel",
+     "rating": "not",
+     "depth_m": 0.33,
+     "depth_1h_later_m": 0.62,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -0.83,
+     "content": "Miguel said he heard a feeble voice, that could have been from either a man or a woman, saying \u201cNRUI ...NRUI...KHAQQ calling ... on a coral reef southwest of an unknown island ... we are OK,\u201d then the message faded out \u201c"
+    }
+   ],
+   "credible_n": 5,
+   "credible_rising": 1,
+   "credible_onset_within_1h_after": 1,
+   "all_n": 11,
+   "all_rising": 4
+  },
+  "kanton_trend_back_to_1937": {
+   "chance": {
+    "share_of_hours_with_flood_onset_within_1h_after": 0.09,
+    "share_with_water_rising_over_next_hour": 0.223,
+    "share_with_strip_bare_now": 0.601
+   },
+   "messages": [
+    {
+     "id": "30800LE",
+     "gmt": "03 July 0800",
+     "z_field": "0800-0845 July 3 (times estimated from i",
+     "who": "Mrs. Mabel Larremore",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 2.33,
+     "content": "\u201cOn the first night of Amelia Earhart\u2019s disappearance I heard her SOS loud and clear, not on the frequency but on the one President Roosevelt said she might use. Her message stated the plane was down on an uncharted isla"
+    },
+    {
+     "id": "31900PX",
+     "gmt": "03 July 1900",
+     "z_field": "1900 July 3",
+     "who": "Nina Paxton",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 4.17,
+     "content": "Mrs. Paxton claimed to have heard Earhart say \u201cdown in ocean,\u201d then \u201con or near little island at a point near \u2026,\u201d then something about \u201cdirectly northeast,\u201d and \u201cour plane about out of gas. Water all around. Very dark.\u201d "
+    },
+    {
+     "id": "41330MC",
+     "gmt": "04 July 1330",
+     "z_field": "1330 July 4",
+     "who": "Walter McMenamy, Karl Pierson and \u201cBo\u201d McKneely",
+     "rating": "not",
+     "depth_m": 0.44,
+     "depth_1h_later_m": 0.42,
+     "rising": false,
+     "hours_to_nearest_flood_onset": -2.17,
+     "content": "Pearson said \u201cWe heard nothing decipherable during the night, and at 5:30 (8:30 am Chicago time) the carrier waive faded out. Just before that we heard a voice definitely that of a woman and sounding like the voice I had"
+    },
+    {
+     "id": "41500RH",
+     "gmt": "04 July 1500",
+     "z_field": "1500-1525 (approx) July 4",
+     "who": "Dana Randolph",
+     "rating": "credible",
+     "depth_m": 0.36,
+     "depth_1h_later_m": 0.16,
+     "rising": false,
+     "hours_to_nearest_flood_onset": -3.67,
+     "content": "According to the local newspaper, Randolph heard a woman say \u201cThis is Amelia Earhart. Ship is on a reef south of the equator. Station KH9QQ\u201d at about 0800 MST. The woman then began to give her location, but the signal fa"
+    },
+    {
+     "id": "50916HN",
+     "gmt": "05 July 0916",
+     "z_field": "0916 July 5",
+     "who": "Earnest Henderson",
+     "rating": "not",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 3.07,
+     "content": "The United Press (UP) wire service story cited in Identifier 50916CS above reported that at 5:16 a.m. EST, Henderson also simultaneously heard a signal apparently from Earhart. Henderson reported to have said he heard \u201c5"
+    },
+    {
+     "id": "51130WE",
+     "gmt": "05 July 1130",
+     "z_field": "1130-1230 July 5",
+     "who": "Navy radio station Wailupe",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.1,
+     "rising": true,
+     "hours_to_nearest_flood_onset": 0.83,
+     "content": "The following Morse code transmission, consisting of fragmentary phrases, with extremely poor keying, was copied by three Navy operators: \u201c281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER ABOVE WAT"
+    },
+    {
+     "id": "60831RL",
+     "gmt": "06 July 0831",
+     "z_field": "0831 July 6",
+     "who": "Charles L. Russell",
+     "rating": "not",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 4.65,
+     "content": "Russell informed the U.S. Army Adjutant General, in Washington, D.C. that he heard a weak voice signal at 0331 EST, from a station he thought might be Earhart, with call sign \u201cWHAQQ\u201d or \u201cW8AQQ,\u201d saying \u201cwe are 150 miles "
+    },
+    {
+     "id": "61435ML",
+     "gmt": "06 July 1435",
+     "z_field": "1435 July 6",
+     "who": "Charles Miguel",
+     "rating": "not",
+     "depth_m": 0.45,
+     "depth_1h_later_m": 0.59,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -1.42,
+     "content": "COMFRANDIV received a report from \u201camateur Oakland\u201d (a contextual reference to Charles Miguel, who previously reported an alleged Earhart signal \u2013 31455ML above), who claimed to have heard \u201cNRUI NRUI KHAQQ TWO EIGHT ONE "
+    },
+    {
+     "id": "70330TN",
+     "gmt": "07 July 0330",
+     "z_field": "0330-0340 July 7",
+     "who": "W. H. Tippin, amateur radio operator W5SFQ",
+     "rating": "not",
+     "depth_m": 0.4,
+     "depth_1h_later_m": 0.45,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -1.5,
+     "content": "Tippin claimed to have heard pairs of dashes on 3105, repeated at intervals for ten minutes, apparently responding to the request by Honolulu Columbia Broadcasting station KGMB the previous night, for Earhart to send two"
+    },
+    {
+     "id": "71230LC",
+     "gmt": "07 July 1230",
+     "z_field": "1230 July 7",
+     "who": "Thelma Lovelace",
+     "rating": "credible",
+     "depth_m": 0.0,
+     "depth_1h_later_m": 0.0,
+     "rising": false,
+     "hours_to_nearest_flood_onset": 1.5,
+     "content": "Thelma was listening to shortwave on her DeForest-Crosley radio sometime before 8 a.m. as her husband was getting ready for work. While tuning around a frequency where she usually heard a program of Japanese music every "
+    },
+    {
+     "id": "71430ML",
+     "gmt": "07 July 1430",
+     "z_field": "1430 July 7",
+     "who": "Charles Miguel",
+     "rating": "not",
+     "depth_m": 0.21,
+     "depth_1h_later_m": 0.49,
+     "rising": true,
+     "hours_to_nearest_flood_onset": -0.5,
+     "content": "Miguel said he heard a feeble voice, that could have been from either a man or a woman, saying \u201cNRUI ...NRUI...KHAQQ calling ... on a coral reef southwest of an unknown island ... we are OK,\u201d then the message faded out \u201c"
+    }
+   ],
+   "credible_n": 5,
+   "credible_rising": 1,
+   "credible_onset_within_1h_after": 1,
+   "all_n": 11,
+   "all_rising": 4
+  }
+ }
+}
