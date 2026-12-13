@@ -30,3 +30,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def guard_mask():
+    """The cloud and shadow guard of main(), for other scripts."""
+    when, tide, an, nir, red, blue = load(); ok, sea = clear_scenes(nir, red, blue); wr, wc = [int(round(v)) for v in rowcol(*WRECK)]; n = len(when)
+    off = np.array([np.percentile(nir[i, wr - 75:wr - 5, wc - 40:wc - 22].astype(float), 90) - sea[i] for i in range(n)])
+    lr = np.array([np.median(red[i, wr - 70:wr - 10, wc + 40:wc + 60]) for i in range(n)]); ln = np.array([np.median(nir[i, wr - 70:wr - 10, wc + 40:wc + 60]) for i in range(n)])
+    return ok & (off < 250) & (lr < 1.4 * np.median(lr[ok])) & (ln > 0.8 * np.median(ln[ok]))

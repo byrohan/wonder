@@ -1,0 +1,42 @@
+{
+ "all clear passes, tide plus gauge": {
+  "passes": 53,
+  "strip_pixels_fitted": 574,
+  "z_median_m": 0.02,
+  "z_p10_p90_m": [
+   -0.4,
+   0.08
+  ],
+  "z_max_m": 0.2
+ },
+ "all clear passes, tide only": {
+  "passes": 116,
+  "strip_pixels_fitted": 538,
+  "z_median_m": -0.04,
+  "z_p10_p90_m": [
+   -0.36,
+   0.1
+  ],
+  "z_max_m": 0.16
+ },
+ "after the cloud guard, tide plus gauge": {
+  "passes": 31,
+  "strip_pixels_fitted": 514,
+  "z_median_m": 0.02,
+  "z_p10_p90_m": [
+   -0.24,
+   0.08
+  ],
+  "z_max_m": 0.26
+ },
+ "after the cloud guard, tide only": {
+  "passes": 73,
+  "strip_pixels_fitted": 572,
+  "z_median_m": -0.02,
+  "z_p10_p90_m": [
+   -0.3,
+   0.12
+  ],
+  "z_max_m": 0.26
+ }
+}

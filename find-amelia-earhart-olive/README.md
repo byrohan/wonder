@@ -868,6 +868,17 @@ With the guard, none of the 17 passes at +0.3 m or more shows the strip brighter
 (3 of 26 without it, all cloud), and 14 of 17 show it under a quarter. The result of section 31 does not
 depend on the clouded passes.
 
+`refit_guarded.py` repeats the fitted reef level of section 5 on the guarded passes only:
+
+| passes used | sea level from | passes | strip pixels fitted | median flooding level | 10th to 90th percentile | highest |
+|---|---|---|---|---|---|---|
+| all clear | tide plus gauge | 53 | 574 | +0.02 m | -0.40 to +0.08 | +0.20 |
+| all clear | tide only | 116 | 538 | -0.04 m | -0.36 to +0.10 | +0.16 |
+| after the guard | tide plus gauge | 31 | 514 | +0.02 m | -0.24 to +0.08 | +0.26 |
+| after the guard | tide only | 73 | 572 | -0.02 m | -0.30 to +0.12 | +0.26 |
+
+The strip level of +0.02 m, on which the arrival and bearing results rest, is unchanged.
+
 ## Rerun
 
     pip install -r requirements.txt
