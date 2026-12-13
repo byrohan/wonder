@@ -21,7 +21,9 @@ the working is in brackets.
   of 36 combinations of reef level, tide timing and sea level (median water 0.2 to 0.5 m). [6, 13]
 - Itasca logged strength 4 at 1815 GMT and strength 5 at 2013. With a ground-wave model that puts the aircraft
   closer at 2013 than at 1815, which two thirds of the earlier runs down the line fail. The rest find a bare
-  reef in 0 to 13% of cases. A landing in shallow water is not excluded. [14]
+  reef in 0 to 13% of cases. [14]
+- A rough estimate puts the water depth that noses a wheels-down landing over at about 0.11 m (0.06 to
+  0.19 m). The arrivals above meet 0.12 to 0.5 m. [22]
 - On 9 July the Navy planes flew over with at most 0.6 m of water on the reef. The tide did not hide an intact
   aircraft. [19]
 
@@ -480,6 +482,24 @@ searchers themselves (Itasca, Navy and Coast Guard stations, the Honolulu broadc
 A genuine reply and a mistaken hearing of the searchers' own traffic both put a reception just after a call,
 and a rater who counts "answered a request" as a mark of credibility produces the same coupling. The number
 does not choose between them. It does say that the credible set is tied to what the searchers were sending.
+
+## 22. Could she have landed in the water that was there?
+
+Sections 13 and 14 leave a landing in shallow water open. `noseover.py` is an order-of-magnitude estimate, not
+a measurement: a tailwheel aircraft tips onto its nose when the drag of water on the main wheels, acting below
+the centre of gravity, outweighs the weight acting behind the wheels plus the elevator's tail-down force.
+With every input drawn from a stated range (mass, tyre width, drag coefficient, centre of gravity, touchdown at
+50-60 kt), the depth that noses the aircraft over at touchdown is 0.11 m in the median draw (5-95%: 0.06 to
+0.19 m). In 0.10 m of water 40% of draws nose over; in 0.15 m, 82%; in 0.20 m, 97%.
+
+- Arrivals after the 2013 GMT message meet a median 0.20 to 0.52 m: on this estimate, a nose-over.
+- The earlier arrivals that pass the radio test meet a median 0.12 to 0.25 m (0.04 to 0.44 m over the 36
+  combinations): more likely a nose-over than not.
+
+A nose-over bends the propellers, and the Gardner account needs an engine running to feed the radio for five
+nights. A pilot who saw the water might also have landed wheels-up, with the same result for the engines.
+What this ignores: higher patches of reef a few metres across, spray and planing effects on the drag, and how
+much speed could be shed before the wheels sank in.
 
 ## Rerun
 

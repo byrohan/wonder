@@ -1,0 +1,54 @@
+{
+ "inputs": "mass 3200-3700 kg; tyre width 0.30-0.38 m; Cd 0.6-1.0; CG height 1.3-1.7 m; CG 0.4-0.9 m behind the wheels; tail arm 5.5-6.5 m; touchdown 50-60 kt; tail-down force up to 15% of weight at touchdown, falling with speed squared",
+ "cases": {
+  "at touchdown speed": {
+   "depth_m_p5_p25_p50_p75_p95": [
+    0.057,
+    0.084,
+    0.109,
+    0.138,
+    0.187
+   ]
+  },
+  "at half touchdown speed": {
+   "depth_m_p5_p25_p50_p75_p95": [
+    0.181,
+    0.246,
+    0.305,
+    0.374,
+    0.49
+   ]
+  }
+ },
+ "share_of_draws_nosing_over_at_touchdown_in": {
+  "0.03 m": 0.0,
+  "0.05 m": 0.024,
+  "0.10 m": 0.404,
+  "0.15 m": 0.823,
+  "0.20 m": 0.971,
+  "0.25 m": 0.997,
+  "0.30 m": 1.0
+ },
+ "water_met": {
+  "turns SSE at once on meeting the line": {
+   "median_depth_m": [
+    0.12,
+    0.25
+   ],
+   "over_36_combinations": [
+    0.04,
+    0.44
+   ]
+  },
+  "turns SSE after the 2013 GMT message": {
+   "median_depth_m": [
+    0.25,
+    0.37
+   ],
+   "over_36_combinations": [
+    0.2,
+    0.52
+   ]
+  }
+ }
+}
