@@ -1,0 +1,191 @@
+{
+ "place": "Tarawa lagoon anchorage, north of Betio",
+ "passes": [
+  {
+   "when": "2023-08-28",
+   "cloud_pct": 97.8,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-09-02",
+   "cloud_pct": 41.5,
+   "vessels_found": 3,
+   "of_which_25_to_45_m": 1
+  },
+  {
+   "when": "2023-09-07",
+   "cloud_pct": 14.7,
+   "vessels_found": 3,
+   "of_which_25_to_45_m": 1
+  },
+  {
+   "when": "2023-09-12",
+   "cloud_pct": 78.4,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-09-17",
+   "cloud_pct": 94.7,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-09-22",
+   "cloud_pct": 67.8,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-09-27",
+   "cloud_pct": 59.4,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-10-02",
+   "cloud_pct": 7.5,
+   "vessels_found": 3,
+   "of_which_25_to_45_m": 1
+  },
+  {
+   "when": "2023-10-07",
+   "cloud_pct": 22.6,
+   "vessels_found": 4,
+   "of_which_25_to_45_m": 1
+  },
+  {
+   "when": "2023-10-12",
+   "cloud_pct": 4.9,
+   "vessels_found": 3,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-10-17",
+   "cloud_pct": 94.8,
+   "vessels_found": 1,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-10-22",
+   "cloud_pct": 100,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-10-27",
+   "cloud_pct": 81.6,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-11-01",
+   "cloud_pct": 87.2,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-11-06",
+   "cloud_pct": 58.5,
+   "vessels_found": 1,
+   "of_which_25_to_45_m": 1
+  },
+  {
+   "when": "2023-11-11",
+   "cloud_pct": 100.0,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-11-16",
+   "cloud_pct": 37.5,
+   "vessels_found": 4,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-11-21",
+   "cloud_pct": 21.1,
+   "vessels_found": 4,
+   "of_which_25_to_45_m": 2
+  },
+  {
+   "when": "2023-11-26",
+   "cloud_pct": 99.0,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-01",
+   "cloud_pct": 98.3,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-06",
+   "cloud_pct": 90.4,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-11",
+   "cloud_pct": 80.5,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-16",
+   "cloud_pct": 67.6,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-21",
+   "cloud_pct": 100,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2023-12-26",
+   "cloud_pct": 22.4,
+   "vessels_found": 5,
+   "of_which_25_to_45_m": 3
+  },
+  {
+   "when": "2023-12-31",
+   "cloud_pct": 100.0,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2024-01-05",
+   "cloud_pct": 13.9,
+   "vessels_found": 2,
+   "of_which_25_to_45_m": 0
+  },
+  {
+   "when": "2024-01-10",
+   "cloud_pct": 45.0,
+   "vessels_found": 0,
+   "of_which_25_to_45_m": 0
+  }
+ ],
+ "passes_in_all": 28,
+ "passes_with_a_vessel_found": 11,
+ "passes_under_half_cloud": 10,
+ "passes_under_half_cloud_with_a_vessel_found": 9,
+ "vessels_of_25_to_45_m_found": 10,
+ "of_which_compact": 8,
+ "their_lit_pixels": [
+  6,
+  9,
+  10,
+  11,
+  11,
+  12,
+  12,
+  13,
+  18,
+  20
+ ]
+}

@@ -207,6 +207,12 @@ the working is in brackets.
   59 nm but the Sun line only 2.6 nm, and the line the crew reported flying is the Sun's. With the wrong
   date that was actually to hand (Lae's 3 July) the error is to the east, not the west. [72]
 
+- That search has no public footprint, but its ship can be looked for from orbit. In 1,377 Sentinel-2 passes
+  round Howland (2022 to 2026) four compact, solid, vessel-sized objects lie on open water, and all four fall
+  in the two seasons the firm was at sea. Two are one vessel that stayed five days in mid-November 2023
+  about 28 nm east-south-east of Howland, in a strip this map counts as unsearched (3.7% of what remains
+  within 10 nm). The vessel is not identified. [73]
+
 - On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
   the Marshalls is reached in 7 to 17% of draws, Jaluit in 3 to 9%. [12]
 - Weather logs put one Japanese merchant ship at Jaluit from 3 to 6 July; it came from Ponape and went back
@@ -2967,6 +2973,101 @@ the jump, the planets and the direction.
 **Limits.** I could not load the theory's own website, so its claims are taken from press and a science
 magazine's summary, which itself gives the error as east. Nothing here says where the aircraft is.
 
+## 73. The search ships, from orbit
+
+`ships.py`, `out/ships.json`, `out/ships.csv`, `out/ships.png`, `out/ships_chips.png`, `out/ships_control.json`.
+
+Section 67 could only bound the 2023 search, because its footprint is not public. But a search ship is
+steel on a dark sea, and Sentinel-2 photographs a band of sea round Howland and Baker every five days at
+10 m: about 177.8W to 175.1W and 0.6S to 1.2N, so 71 nm west of Howland at most and almost nothing north of
+it. The ship of 2023 is reported as a 110-foot (33 m) vessel. That is three or four pixels.
+
+**Method.** The 20 m near-infrared band of each pass is read over HTTP and searched for lone, sharp, small
+bright objects on dark water. For each one kept, a 640 m square is read in four 10 m bands. A vessel has to
+be (a) solid: the four bands are taken up to two seconds apart from slightly different angles, and
+something that sits still on the surface has the same shape in all of them (lowest correlation between any
+two bands 0.88 or more), which sun glint has not; (b) vessel-sized and compact, a dozen lit pixels at most;
+(c) on open water, not in a field of cloud and shadow, where a small puff of cloud passes the other tests;
+(d) in a quiet pass, not one with hundreds of such objects (glint or sensor noise).
+
+Passes read: all nine tiles for 25 August 2023 to 10 January 2024 (the search), for the same months of
+2022 (a control, fixed before looking), and for 25 August to 20 December 2024 (the firm's return); and the
+three tiles along the middle of the band for every pass in the archive, six in 2019 and then June 2022 to
+December 2026. 1,377 passes, 302 days for the middle tiles.
+
+| | |
+|---|---|
+| lone objects kept at 20 m | 20,507 |
+| measured at 10 m | 14,845 |
+| solid and vessel-sized | 41 |
+| of those: in a field of cloud | 29 |
+| in a pass of glint or noise | 6 |
+| on open water but diffuse (a puff) | 2 |
+| **compact, on open water, in a quiet pass** | **4** |
+
+| pass (22:15 GMT) | position | from Howland | size at 10 m | colour (blue, green, red, near-infrared) |
+|---|---|---|---|---|
+| 14 November 2023 | 0.6050N 176.2082W | 27 nm at 116 degrees | 24 x 12 m | 555, 686, 941, 935 |
+| 19 November 2023 | 0.5352N 176.1867W | 30 nm at 122 degrees | 22 x 8 m | 577, 636, 986, 958 |
+| 24 October 2024 | 0.9290N 177.4189W | 49 nm at 279 degrees | 22 x 7 m | 1283, 1819, 1781, 1622 |
+| 29 October 2024 | 0.2491N 177.0284W | 42 nm at 216 degrees | 21 x 11 m | 1424, 1577, 1709, 1546 |
+
+(Sizes are widths at half brightness, which run under the true length for a hull this small.)
+
+**All four fall inside the two seasons the firm was at sea.** None in the 2022 control season over the same
+nine tiles (28 days of passes), none on the 251 other days over the middle tiles. Counting only the middle
+tiles, where every day was read, and counting the November pair once, two appearances fell in seasons that
+make up 51 of 302 days: 3% by chance. The firm said in November 2024 that it had been back to its target
+and found rock (reported 25 and 26 November); the two sightings of 2024 are from the weeks just before.
+One search-engine summary gives 1 November for the return to the target; I could not confirm that date on
+a page I could read.
+
+**The two of November 2023 are one vessel that stayed.** Five days apart they lie 4.4 nm apart, and their
+colour in the four bands agrees within 7% (a reddish object; cloud and foam are white, glint is any
+colour). No wake shows at 10 m. A ship on passage does not stay within 4 nm for five days. Had it been at
+that spot it would have been caught on 9 November with a chance of about 50%, on 29 November about 30%
+and on 9 December about 80%, and it was not: so it had most likely gone by 9 December, and when it came
+is not bracketed.
+
+**Where that is on the map.** 27 to 30 nm east-south-east of Howland is not where the search was reported
+to be. It is in the strip east of the island that section 69 ranks among the leading unsearched ground: the
+block it sat in holds 0.94% of what remains, the four blocks within 10 nm hold 3.7%, the seven within
+20 nm 6.6%. None of it is in the Waitt or Nauticos coverage.
+
+**Control.** The same code on every pass over the Tarawa lagoon anchorage in the 2023 season finds vessels
+on 9 of the 10 passes under half cloud and on 11 of 28 in all; of the ten it classes as 25 to 45 m, eight
+pass the compactness test.
+
+**How much would have been caught.** The found vessels' own 20 m signatures were planted at 60,559 random
+places in the 464 passes of the two seasons, dimmed under cloud. 35% are kept in 2023, 39% in 2024. A
+vessel staying put anywhere in 11,300 sq nm of the band would have been kept at least once in the 2023
+season, a median of 6 times. In the band 25 to 70 nm west of Howland the chance is 0.30 per pass day, so a
+ship working there for 30 days is missed with a chance of 12% and for 45 days 4%. None was seen there in
+2023.
+
+**Reading.**
+
+- A vessel of the reported size worked for at least five days in mid-November 2023 about 28 nm
+  east-south-east of Howland. If it was the search ship, part of the 2023 survey lies east of the island,
+  on ground this map still counts as unsearched, and nothing was reported from it. That would take up to
+  3.7% (within 10 nm) off what remains and move weight to the other leading blocks. It is one question to
+  put to the firm: was the ground round 0.57N 176.20W surveyed in November 2023?
+- The 2023 ship did not spend most of its hundred days in the imaged band west of Howland. That agrees with
+  a survey centred on its target 87 nm west, outside the band, which section 67 found takes about 3% from
+  the map.
+- In 2024 a vessel was 49 nm west of Howland on 24 October and one was 42 nm south-west on 29 October, and
+  none was caught near either place in September or early October, with catch chances of 35 to 100% a
+  pass. If these were the firm's ship, the return was short.
+
+**Limits.** Nothing here names a vessel: there is no identification signal in an image, and patrol ships,
+yachts and fishing boats on passage also cross this sea. The identification rests on timing, on size and
+on the November vessel staying put. The two sightings of 2024 may be two vessels. A white vessel inside a
+field of cloud cannot be told from a puff and is rejected, so the count of four is a floor. The planting
+tests the 20 m stage and the setting, not the 10 m measurements. The band ends 71 nm west of Howland and
+at 1.2N: the north-west rim of section 60, the map's other leading ground, is outside it. Landsat 8 and 9
+reach further north and west at 30 m, and one nearly clear pass (17 November 2023) was tried: 28 lone
+bright objects in a 55 km square and no way to pick a 33 m hull among them, so it is not used.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2974,7 +3075,8 @@ magazine's summary, which itself gives the error as east. Nothing here says wher
 
 About twelve minutes for everything up to section 58, most of it small downloads. Sections 59 to 64 use the
 Waitt sonar from MGDS: the grids (0.45 GB) for 59 and 60, the images (8.7 GB, and some hours of computing)
-for 61 to 63, and about 50 GB of raw files fetched and deleted in turn for 64 to 66, 68 and 70. `where_pooled.py`,
+for 61 to 63, and about 50 GB of raw files fetched and deleted in turn for 64 to 66, 68 and 70. Section 73
+reads about 20 GB of Sentinel-2 bands over HTTP, keeps 70 MB and takes about two hours. `where_pooled.py`,
 `waitt_relook.py`, `where_other.py` and `where_final.py` run from the files already in `out/` without any of
 that. Outputs go to `out/`. `data/`
 is not in git.
@@ -2993,6 +3095,14 @@ and `winds.py` first; then run the eight by hand.
   Information" (Brandenburg, 2006).
 - ICOADS Release 3.1 marine reports (NOAA NCEI).
 - Sentinel-2 L2A cloud-optimised images, AWS Open Data, through the Earth Search catalog (Element 84).
+  Contains modified Copernicus Sentinel data, 2019 to 2026.
+- Landsat 8 and 9 Collection 2 Level-2 (USGS), through the Microsoft Planetary Computer catalog (one pass, section 73).
+- Press reports on the 2023 and 2024 sonar expeditions: the vessel and season,
+  https://www.aol.com/news/explorers-found-amelia-earharts-watery-100027871.html ; the search area "roughly a
+  hundred miles west" and the plan to return, National Geographic, 30 January 2024,
+  https://www.nationalgeographic.com/history/article/amelia-earhart-airplane-sonar-image ; the target found to
+  be rock, https://www.cbsnews.com/news/sonar-not-amelia-earhart-plane-rock-formation-exploration-team and
+  https://www.npr.org/2024/11/25/nx-s1-5205033/amelia-earhart-plane-rock-formation .
 - NOAA NCEI multibeam bathymetry mosaic.
 - NTIA Institute for Telecommunication Sciences, LF/MF ground-wave model (`proplib-lfmf`).
 - GFZ Potsdam Kp index; SILSO sunspot number (Royal Observatory of Belgium).

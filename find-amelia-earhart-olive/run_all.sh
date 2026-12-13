@@ -95,3 +95,6 @@ python3 where_final.py
 python3 waitt_site.py   # 14 raw files, 0.3 GB
 python3 ledger.py
 python3 dateline.py
+python3 ships.py scan && python3 ships.py chips && python3 ships.py   # 20 GB read over HTTP, about two hours
+python3 ships.py control
+python3 ships.py plant && python3 ships.py
