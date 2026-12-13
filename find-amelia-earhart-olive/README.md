@@ -1009,6 +1009,59 @@ no altitude over Gardner, no time of day beyond a 0700 catapult, and says nothin
 vegetation" with coconut groves here and there. Repeated circling means the beach was seen from several
 directions, which a shadow a few metres deep does not defeat.
 
+## 38. What the surveyors of 1938 wrote down
+
+The New Zealand Pacific Aviation Survey camped on Gardner's north-west corner from 1 December 1938 to
+5 February 1939, seventeen months after the disappearance, and mapped the ground behind the very beach of
+section 33. Its engineer's report (E. W. Lee, 28 March 1939) and contour plan are on tighar.org (see Sources).
+Four things in them can be set against the measurements here. `survey_1938.py` does the arithmetic.
+
+**The tide.** Lee wrote that an ordinary spring tide rises 5 feet, and named "the ordinary spring tide of 6th
+December"; his plan marks that high water at 5.00 feet above its datum. The tide model used here for July
+1937, run for his dates:
+
+| day | hindcast range |
+|---|---|
+| 5 December 1938 | 4.71 ft |
+| 6 December | 5.05 ft |
+| 7 December | 5.19 ft |
+| 8 December | 5.17 ft |
+| the five spring tides of the stay | 5.19, 4.36, 5.52, 4.29, 5.81 ft; mean 5.03 ft |
+
+So an observer on the island in 1938 and this hindcast agree on the size of the tide to within an inch or
+two. That is the first check of the model against Gardner itself in the 1930s; everything else rests on a gauge
+at Kanton from 1949 on and on satellite images. It tests the height of the tide, not its timing.
+
+**The reef.** Stores were landed on the reef edge by the wreck and carried "about 12 chains" to shore: 241 m.
+Scaling the contour plan by its own bar gives 235 to 250 m from the edge of the reef to the shore there (read
+off a small scan, so rough). The satellite measure in section 34 is 260 m. The beach has not moved by more
+than about 20 m. Lee also wrote that the reef was very slippery and hard to walk on even unladen, and that
+the carriers kept falling into pools. That is the surface an aircraft would have had to cross to the beach.
+
+**The ground behind the beach.** Most of the surveyed corner lay so low that it went under water at high
+spring tides; the plan shows a coral ridge along the western shore with low ground behind it. So dry ground
+there was the beach and its ridge, not the interior.
+
+**The trees.** Lee: the island was densely wooded with buka and kanawa trees and mao and ren scrub, the buka
+up to 60 feet high and 16 to 18 feet round, on coral ridges. A member of the party remembered scrub about
+three metres high, and the party's photograph at the camp shows leafless scrub two or three times a man's
+height. Section 37 found open low scrub behind the beach today; that is not what stood there in 1938. Shadow
+during the overflight of 9 July 1937, by where the tall trees stood:
+
+| GMT | 60 ft trees at the back of the sand | 60 ft trees 20 m back | 3 m scrub |
+|---|---|---|---|
+| 1913 | 49 m | 29 m | 8 m |
+| 1930 | 39 m | 19 m | 7 m |
+| 2000 | 29 m | 9 m | 5 m |
+| 2030 | 22 m | 2 m | 4 m |
+| 2048 | 18 m | 0 m | 3 m |
+
+The beach is 20 to 30 m wide. TIGHAR gives the time of the photograph taken from one of the planes over
+Gardner as about 0830, which is 1930 to 2000 GMT for the ship's likely time zones. With buka at the back of
+the sand the whole beach was in shade then; with a 20 m fringe of scrub in front of the trees, 9 to 19 m of
+it. The reports do not say how near the sand the tall trees stood, and that is now the number that matters.
+An aerial photograph of that shore from 1938 or 1939 would give it.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1039,3 +1092,7 @@ and `winds.py` first; then run the eight by hand.
 - Nino 3.4 index from HadISST, NOAA Physical Sciences Laboratory.
 - Sentinel-2 tile 1NEA (Howland and Baker), same source as above.
 - Lambrecht, "Aircraft Search of Earhart Plane", 16 July 1937: https://tighar.org/Projects/Earhart/Archives/Documents/Lambrecht's_Report.html
+- Lee, engineer's report on Gardner Island, NZ Pacific Aviation Survey, 28 March 1939, and contour plan: https://tighar.org/Projects/Earhart/Archives/Documents/New_Zealand_Survey_Report/gardnerreport.html
+- Gibson, general report of the survey, 28 February 1939: https://tighar.org/Projects/Earhart/Archives/Documents/New_Zealand_Survey_Report/generalreport.html
+- Hay's journal (a later recollection): https://tighar.org/Projects/Earhart/Archives/Documents/Hay_Journal/hayjournal.html
+- "A View to the Sea", TIGHAR Tracks 11(4), 1995, for the time of the 9 July 1937 photograph: https://tighar.org/Publications/TTracks/11_4/ViewSea.html
