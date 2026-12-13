@@ -795,6 +795,28 @@ this search to see. An earlier draft of this README said "beach, not reef
 flat" on the strength of the fitted pixels alone; this section replaces that. The steadiness threshold and
 the 60 m rule are choices, and a raised spot under 10 m across would not show.
 
+## 33. The beach beside the strip
+
+If the reef was under water, the beach was the only dry ground. `beach.py` measures the bare sand beside the
+strip, 100 to 700 m north of the wreck, in the 26 clear passes with the sea 0.30 m or more above its mean.
+Sand is bright in red and in near infrared; scrub is dark in red; water is dark in both.
+
+| red brightness above | beach width, 10th / 50th / 90th percentile of 60 rows | rows 30 m or wider | unbroken length |
+|---|---|---|---|
+| 1800 | 20 / 30 / 71 m | 36 | 600 m |
+| 2000 | 20 / 20 / 61 m | 26 | 600 m |
+| 2300 | 10 / 20 / 40 m | 12 | 600 m |
+
+So today there is an unbroken band of dry sand along the whole strip, typically 20 to 30 m wide and wider
+(40 to 80 m) at the north end. A Lockheed 10E spans 16.8 m. The band is wide enough to hold one, though at 10 m
+a pixel the width is good to about one pixel, the slope is not measured, and this is the beach of 2022 to 2026,
+not of 1937.
+
+What it means for the story: an aircraft that stayed dry while the reef was flooded would have been on open
+sand in front of the scrub, where the Navy flyers of 9 July were looking. An aircraft out on the reef would
+have had water round it at the hours of the best bearings (section 30). Neither is ruled out by this; it
+narrows what a Gardner landing has to look like.
+
 ## Rerun
 
     pip install -r requirements.txt
