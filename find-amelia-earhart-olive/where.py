@@ -321,7 +321,7 @@ def simulate(along, P, rng, E):
             w *= (E(s5[ts]) - E(d1815)) >= P["strength_margin_db"]
     if P["s5_window"] is not None:
         lo_, hi_, which = P["s5_window"]
-        for ts in (T_S5 if which == "all" else T_S5[-1:]):
+        for ts in (T_S5 if which == "all" else T_S5[1:2] if which == "1928" else T_S5[-1:]):
             w *= (s5[ts] >= lo_) & (s5[ts] <= hi_)
     for cpa, (p_, r0, r1) in ((cpa_h, P["see"]), (cpa_b, P["see_baker"])):
         if P["glare"] is not None and cpa is cpa_h:

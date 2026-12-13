@@ -184,6 +184,11 @@ the working is in brackets.
   totals). Placed correctly, 592 sq nm counted as searched are not: the sonar's chance falls from 35% to
   31%, the north-west rim comes 5 nm nearer Howland (four of the first seven blocks, 1.64N to 2.08N), and
   the block 8 nm west of Baker rises from 14th to 2nd. The map is still a flat rim. [75]
+- How close "strength 5" was is the one number that would narrow the map: with no limit an even chance
+  needs 6,300 sq nm of new search, inside 87 nm 5,400, inside 40 nm 2,800, inside 20 nm 1,000. Loose
+  readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
+  2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
+  8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -3225,6 +3230,56 @@ do choose, but they rest on two totals published by Nauticos and on this folder'
 ground. Sections 53 to 74 are left as published, on the island placing; their figures move by the amounts
 in the table above.
 
+## 76. The one number that would narrow the map: how close "strength 5" was
+
+`where_radio.py`, `out/where_radio.json`, `out/where_radio.png`.
+
+Section 53 said an absolute range for the Itasca's "strength 5" would narrow the map more than anything
+else, and section 54 settled on "within 87 nm at each of the three loud calls" (1912, 1928 and 2013 GMT).
+In December 2026 Nauticos, announcing a fourth expedition, put its own reading more tightly: its tests
+with rebuilt radios place the aircraft just out of visual range of the Itasca at 0800 ship's time, which
+is the 1928 call. It gives no distance. This section runs the map for a range of answers, on the chart as
+placed in section 75 (eight pooled runs each, 1.9 million flights).
+
+| "strength 5" means | flights that survive every test, against no limit | sonar's chance | half of what remains fits in (sq nm) | of what remains: within 30 nm of Howland | on the north-west rim | east of the line | first ten-mile block |
+|---|---|---|---|---|---|---|---|
+| within 20 nm at all three calls | 0.8% | 42% | 1,020 | 59% | 7% | 42% | 0.544N 176.596W (5.7%) |
+| 30 nm | 5.4% | 40% | 1,956 | 47% | 8% | 50% | 0.674N 176.289W (3.2%) |
+| 40 nm | 14.6% | 37% | 2,820 | 36% | 9% | 53% | 0.828N 176.354W (2.4%) |
+| 60 nm | 39.2% | 34% | 4,308 | 25% | 12% | 50% | 1.135N 176.484W (1.7%) |
+| 87 nm (the map of section 75) | 69.2% | 31% | 5,412 | 18% | 17% | 45% | 1.135N 176.484W (1.2%) |
+| 150 nm | 96.3% | 27% | 6,056 | 13% | 20% | 42% | 2.078N 177.247W (1.4%) |
+| no limit | 100.0% | 26% | 6,324 | 12% | 19% | 42% | 2.078N 177.247W (1.3%) |
+| within 20 nm at the 1928 call only | 8.9% | 37% | 2,852 | 32% | 16% | 43% | 0.172N 176.619W (2.2%) |
+| 30 nm at 1928 only | 22.4% | 34% | 3,800 | 27% | 16% | 47% | 0.172N 176.619W (1.8%) |
+| 40 nm at 1928 only | 36.4% | 32% | 4,584 | 22% | 16% | 47% | 1.135N 176.484W (1.5%) |
+
+![the map under four readings](out/where_radio.png)
+
+**Reading.**
+
+- The area a search must cover to have an even chance runs from 6,300 sq nm with no limit to 1,000 with
+  the aircraft held inside 20 nm. No other open quantity in this folder moves the map by a factor of six.
+- The leading ground changes with it. With no limit or a loose one it is the north-west rim, 75 to 85 nm up
+  the line. At 60 nm and under it is the east and north-east side of Howland, 15 to 25 nm out, where nothing
+  has been searched. Held inside 20 nm at all three calls it is the unsearched water between Howland and Baker
+  (0.544N 176.596W and 0.391N 176.531W, 5.7% and 5.0%).
+- If only the 1928 call is pinned, which is all the Nauticos statement says, and pinned inside 20 or 30 nm,
+  the first block is the one 8 nm west of Baker (0.172N 176.619W), which is mostly unsurveyed and holds the
+  contact of section 70. The north-west rim keeps 16%.
+- The tight readings are hard to hold together with nobody seeing anything. Inside 20 nm for the whole hour
+  keeps under 1 flight in 100 of those that pass with no limit; inside 30 nm, 5 in 100; inside 20 nm at 1928
+  alone, 9 in 100. That is the model saying an aircraft that close for that long would usually have seen
+  the island or been seen, not that the reading is wrong.
+- So the measurement to ask for is Nauticos's own: the distance its radio tests give for strength 5, with
+  its spread. With that number the map above picks its row. Their three earlier expeditions worked the
+  west and north-west; if their figure is 40 nm or less, half of what remains is east of the line through
+  the island, where no one has searched, and under a tenth is on the north-west rim.
+
+**Limits.** The limit is a hard cut, not a likelihood. The sighting model (seen inside 5 nm, never beyond
+15; 20 and 8 nm with glare) is a guess with large consequences at short range. Eight runs give block
+shares good to about 0.1 points.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -3303,6 +3358,10 @@ and `winds.py` first; then run the eight by hand.
 - Jacobson database, radio logs of 2 July 1937 (RAD0702.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOLOG/RAD0702.PDF
 - Eric Chater's report of 25 July 1937 (Lae): https://tighar.org/Projects/Earhart/Archives/Documents/Chater_Report.html
 - PyIRI, a Python implementation of the International Reference Ionosphere (Forsythe et al., US Naval Research Laboratory): https://github.com/victoriyaforsythe/PyIRI
+- Nauticos, home page (read 13 December 2026): 1,860 sq nm surveyed in its expeditions of 2002, 2006 and 2017,
+  3,610 with the 2009 survey; the aircraft "just outside visual range" of the Itasca at 0800: https://nauticos.com/
+- Fox News report of 2 December 2026 on the planned fourth Nauticos expedition, as carried at
+  https://www.jammin999fm.com/2026/12/02/new-amelia-earhart-search-planned-by-explorer-after-island-theory-fails-pretty-confident/
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Deep Sea Vision's survey and target, from press reports: NPR, 29 January 2024 (https://www.npr.org/2024/01/29/1227574179/amelia-earharts-lost-plane-howland-island) and 25 November 2024 (https://www.npr.org/2024/11/25/nx-s1-5205033/amelia-earhart-plane-rock-formation); PBS NewsHour (https://www.pbs.org/newshour/nation/has-amelia-earharts-vanished-plane-finally-been-found).
 - Waitt Institute for Discovery, press release on the 2009 search (PR Newswire): https://www.prnewswire.com/news-releases/the-waitt-institute-for-discovery-publishes-results-from-largest-ever-private-deepwater-search-82143657.html
