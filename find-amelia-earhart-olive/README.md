@@ -3083,6 +3083,56 @@ at 1.2N: the north-west rim of section 60, the map's other leading ground, is ou
 reach further north and west at 30 m, and one nearly clear pass (17 November 2023) was tried: 28 lone
 bright objects in a 55 km square and no way to pick a 33 m hull among them, so it is not used.
 
+## 74. Does the satellite bound the survey with no public footprint?
+
+`where_seen.py`, `out/where_seen.json`, `out/where_seen.csv`, `out/where_seen.png`.
+
+Section 67 bounded the 2023 survey by trying every rectangle that holds its sonar target. Section 73 adds
+that no vessel was seen west of Howland in that season. This section puts the two together: for each of
+45,637 rectangles of 3,930 sq nm holding the point 87 nm west of Howland, the number of sightings expected
+had the ship spent 60 days spread over it (from the planting of section 73, with 0.7 for the 10 m stage),
+and so the chance of the none that were seen. Rectangles are weighted by that chance.
+
+| share of the remaining map inside the rectangle | median | 95th percentile | most |
+|---|---|---|---|
+| every rectangle alike (as section 67, on the map of section 69) | 2.1% | 12.6% | 18.5% |
+| weighted by the absence of sightings | 0.9% | 12.5% | 18.5% |
+
+- No rectangle is ruled out at 95% (1% are with 80 days and 0.8). The target lies 16 nm beyond the band's
+  west edge and the band stops at 1.2N, so most of any rectangle can lie outside it.
+- The weight does move: rectangles lying wholly 40 nm or more west of Howland go from 55.6% to 69.9% of the
+  total, and those reaching nearer than 40 nm inside the band from 40.0% to 23.9%. The first kind hold 1.3% of
+  the map on average.
+- The rectangle that would hurt most (82 to 26 nm west, 28 to 98 nm north, 18.5% of the map) lies wholly north of
+  the band: the satellite says nothing about it.
+- Expected loss from the map: 2.9% (2.7% to 3.1% over the three cases). Section 67 had 3.0%.
+
+The four vessels of section 73 on the map of section 69:
+
+| seen | from Howland | chance the earlier surveys had of finding an aircraft there | share of the map within 10 nm |
+|---|---|---|---|
+| 2023-11-14 | 24 nm east, 12 nm south | 0.0 | 3.0% |
+| 2023-11-19 | 26 nm east, 16 nm south | 0.0 | 2.9% |
+| 2024-10-24 | 48 nm west, 7 nm north | 0.0 | 1.1% |
+| 2024-10-29 | 25 nm west, 34 nm south | 0.9 | 0.7% |
+
+The vessel of 29 October 2024 was over ground the Nauticos chart already shows as covered. The other three
+were over ground no published survey reached.
+
+Taking the weighted survey off the map removes 2.9%; taking 9 nm round the November 2023 vessel as well
+(250 sq nm, five days' work) removes 5.0% in all. The order of the leading blocks barely changes: the first
+becomes 0.019N 176.554W (1.22%), and the two on the north-west rim (2.078N 177.247W and 2.013N 177.400W) stay within 0.03
+points of it. After both, 46% of what remains lies east of Howland's meridian and 44% north of 1.2N.
+
+**Reading.** The satellite does not bound the 2023 survey. It says the ship did not spend its weeks inside
+the band, which moves weight to ground far to the west where this map holds little, and it leaves the
+north-west rim exactly as uncertain as before. The map is flat enough that neither the unpublished survey
+nor the ground round the November vessel changes where to look: about 1.2% per ten-mile block along a rim,
+with nearly half of it north of 1.2N where neither the published surveys nor the satellite reach.
+
+**Limits.** A rectangle is a stand-in for an unknown shape. The 10 m stage of the vessel test is a factor
+here, not a simulation. The vessels are not identified.
+
 ## Rerun
 
     pip install -r requirements.txt

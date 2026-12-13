@@ -1,0 +1,352 @@
+{
+ "rectangles": 45637,
+ "area_sq_nm": 3930.0,
+ "share_of_the_map_inside": {
+  "unweighted": {
+   "median": 0.0214,
+   "ninety_fifth": 0.1258,
+   "most": 0.1853
+  }
+ },
+ "cases": {
+  "central": {
+   "days_on_the_ground": 60,
+   "second_stage_keeps": 0.7,
+   "rectangles_ruled_out_at_95_pct": 0.0,
+   "share_inside_weighted": {
+    "mean": 0.0319,
+    "median": 0.0093,
+    "ninety_fifth": 0.125
+   },
+   "most_among_rectangles_not_ruled_out": 0.1853,
+   "that_rectangle": {
+    "west_edge_nm": -82.0,
+    "east_edge_nm": -26.0,
+    "south_edge_nm": 28.0,
+    "north_edge_nm": 98.2,
+    "share_of_it_inside_the_satellite_band": 0.0,
+    "chance_of_no_sighting": 1.0
+   },
+   "chance_of_no_sighting_for_the_worst_rectangle_of_section_67": 1.0,
+   "expected_removed_from_the_map": 0.0288
+  },
+  "short stay, weak second stage": {
+   "days_on_the_ground": 45,
+   "second_stage_keeps": 0.5,
+   "rectangles_ruled_out_at_95_pct": 0.0,
+   "share_inside_weighted": {
+    "mean": 0.0344,
+    "median": 0.0132,
+    "ninety_fifth": 0.1249
+   },
+   "most_among_rectangles_not_ruled_out": 0.1853,
+   "that_rectangle": {
+    "west_edge_nm": -82.0,
+    "east_edge_nm": -26.0,
+    "south_edge_nm": 28.0,
+    "north_edge_nm": 98.2,
+    "share_of_it_inside_the_satellite_band": 0.0,
+    "chance_of_no_sighting": 1.0
+   },
+   "chance_of_no_sighting_for_the_worst_rectangle_of_section_67": 1.0,
+   "expected_removed_from_the_map": 0.0309
+  },
+  "long stay": {
+   "days_on_the_ground": 80,
+   "second_stage_keeps": 0.8,
+   "rectangles_ruled_out_at_95_pct": 0.011,
+   "share_inside_weighted": {
+    "mean": 0.0302,
+    "median": 0.0069,
+    "ninety_fifth": 0.1255
+   },
+   "most_among_rectangles_not_ruled_out": 0.1853,
+   "that_rectangle": {
+    "west_edge_nm": -82.0,
+    "east_edge_nm": -26.0,
+    "south_edge_nm": 28.0,
+    "north_edge_nm": 98.2,
+    "share_of_it_inside_the_satellite_band": 0.0,
+    "chance_of_no_sighting": 1.0
+   },
+   "chance_of_no_sighting_for_the_worst_rectangle_of_section_67": 1.0,
+   "expected_removed_from_the_map": 0.0272
+  }
+ },
+ "where_the_weight_lies_central": {
+  "rectangles whose east edge is 40 nm or more west of Howland": {
+   "prior": 0.556,
+   "after": 0.699,
+   "mean_share_of_map": 0.0132
+  },
+  "rectangles wholly north of 20 nm north of Howland (1.14N), reaching east of 40 nm west": {
+   "prior": 0.044,
+   "after": 0.062,
+   "mean_share_of_map": 0.1113
+  },
+  "the rest (reaching into the band nearer than 40 nm west)": {
+   "prior": 0.4,
+   "after": 0.239
+  }
+ },
+ "vessels_on_the_map": [
+  {
+   "when": "2023-11-14",
+   "lat": 0.605,
+   "lon": -176.2082,
+   "nm_east_of_howland": 24.5,
+   "nm_north_of_howland": -12.1,
+   "earlier_surveys_chance_of_finding_an_aircraft_there": 0.0,
+   "map_share_within_5_nm_pct": 0.8,
+   "map_share_within_10_nm_pct": 3.05
+  },
+  {
+   "when": "2023-11-19",
+   "lat": 0.5352,
+   "lon": -176.1867,
+   "nm_east_of_howland": 25.8,
+   "nm_north_of_howland": -16.3,
+   "earlier_surveys_chance_of_finding_an_aircraft_there": 0.0,
+   "map_share_within_5_nm_pct": 0.8,
+   "map_share_within_10_nm_pct": 2.92
+  },
+  {
+   "when": "2024-10-24",
+   "lat": 0.929,
+   "lon": -177.4189,
+   "nm_east_of_howland": -48.1,
+   "nm_north_of_howland": 7.3,
+   "earlier_surveys_chance_of_finding_an_aircraft_there": 0.0,
+   "map_share_within_5_nm_pct": 0.29,
+   "map_share_within_10_nm_pct": 1.06
+  },
+  {
+   "when": "2024-10-29",
+   "lat": 0.2491,
+   "lon": -177.0284,
+   "nm_east_of_howland": -24.7,
+   "nm_north_of_howland": -33.5,
+   "earlier_surveys_chance_of_finding_an_aircraft_there": 0.9,
+   "map_share_within_5_nm_pct": 0.1,
+   "map_share_within_10_nm_pct": 0.72
+  }
+ ],
+ "scenarios": {
+  "as published (section 69)": {
+   "taken_from_the_map": 0.0,
+   "east_of_howland": 0.463,
+   "beyond_45_nm_west": 0.182,
+   "north_of_1_2N": 0.436,
+   "top_blocks": [
+    {
+     "rank": 1,
+     "lat": 2.013,
+     "lon": -177.4,
+     "share_pct": 1.2,
+     "nm_east_of_howland": -47.0,
+     "nm_north_of_howland": 72.4
+    },
+    {
+     "rank": 2,
+     "lat": 2.078,
+     "lon": -177.247,
+     "share_pct": 1.18,
+     "nm_east_of_howland": -37.8,
+     "nm_north_of_howland": 76.3
+    },
+    {
+     "rank": 3,
+     "lat": 0.019,
+     "lon": -176.554,
+     "share_pct": 1.16,
+     "nm_east_of_howland": 3.8,
+     "nm_north_of_howland": -47.3
+    },
+    {
+     "rank": 4,
+     "lat": 0.981,
+     "lon": -176.419,
+     "share_pct": 1.14,
+     "nm_east_of_howland": 11.9,
+     "nm_north_of_howland": 10.5
+    },
+    {
+     "rank": 5,
+     "lat": 1.135,
+     "lon": -176.484,
+     "share_pct": 1.12,
+     "nm_east_of_howland": 7.9,
+     "nm_north_of_howland": 19.7
+    },
+    {
+     "rank": 6,
+     "lat": 1.353,
+     "lon": -176.396,
+     "share_pct": 1.1,
+     "nm_east_of_howland": 13.2,
+     "nm_north_of_howland": 32.8
+    },
+    {
+     "rank": 7,
+     "lat": 0.674,
+     "lon": -176.289,
+     "share_pct": 1.08,
+     "nm_east_of_howland": 19.7,
+     "nm_north_of_howland": -7.9
+    },
+    {
+     "rank": 8,
+     "lat": 0.828,
+     "lon": -176.354,
+     "share_pct": 1.07,
+     "nm_east_of_howland": 15.8,
+     "nm_north_of_howland": 1.3
+    }
+   ]
+  },
+  "less the 2023 survey as the satellite leaves it": {
+   "taken_from_the_map": 0.0288,
+   "east_of_howland": 0.475,
+   "beyond_45_nm_west": 0.169,
+   "north_of_1_2N": 0.429,
+   "top_blocks": [
+    {
+     "rank": 1,
+     "lat": 0.019,
+     "lon": -176.554,
+     "share_pct": 1.19,
+     "nm_east_of_howland": 3.8,
+     "nm_north_of_howland": -47.3
+    },
+    {
+     "rank": 2,
+     "lat": 2.078,
+     "lon": -177.247,
+     "share_pct": 1.19,
+     "nm_east_of_howland": -37.8,
+     "nm_north_of_howland": 76.3
+    },
+    {
+     "rank": 3,
+     "lat": 2.013,
+     "lon": -177.4,
+     "share_pct": 1.19,
+     "nm_east_of_howland": -47.0,
+     "nm_north_of_howland": 72.4
+    },
+    {
+     "rank": 4,
+     "lat": 0.981,
+     "lon": -176.419,
+     "share_pct": 1.17,
+     "nm_east_of_howland": 11.9,
+     "nm_north_of_howland": 10.5
+    },
+    {
+     "rank": 5,
+     "lat": 1.135,
+     "lon": -176.484,
+     "share_pct": 1.13,
+     "nm_east_of_howland": 7.9,
+     "nm_north_of_howland": 19.7
+    },
+    {
+     "rank": 6,
+     "lat": 1.353,
+     "lon": -176.396,
+     "share_pct": 1.11,
+     "nm_east_of_howland": 13.2,
+     "nm_north_of_howland": 32.8
+    },
+    {
+     "rank": 7,
+     "lat": 0.674,
+     "lon": -176.289,
+     "share_pct": 1.11,
+     "nm_east_of_howland": 19.7,
+     "nm_north_of_howland": -7.9
+    },
+    {
+     "rank": 8,
+     "lat": 0.828,
+     "lon": -176.354,
+     "share_pct": 1.1,
+     "nm_east_of_howland": 15.8,
+     "nm_north_of_howland": 1.3
+    }
+   ]
+  },
+  "less that and 9 nm round the November 2023 vessel": {
+   "taken_from_the_map": 0.0502,
+   "east_of_howland": 0.463,
+   "beyond_45_nm_west": 0.173,
+   "north_of_1_2N": 0.439,
+   "top_blocks": [
+    {
+     "rank": 1,
+     "lat": 0.019,
+     "lon": -176.554,
+     "share_pct": 1.22,
+     "nm_east_of_howland": 3.8,
+     "nm_north_of_howland": -47.3
+    },
+    {
+     "rank": 2,
+     "lat": 2.078,
+     "lon": -177.247,
+     "share_pct": 1.22,
+     "nm_east_of_howland": -37.8,
+     "nm_north_of_howland": 76.3
+    },
+    {
+     "rank": 3,
+     "lat": 2.013,
+     "lon": -177.4,
+     "share_pct": 1.22,
+     "nm_east_of_howland": -47.0,
+     "nm_north_of_howland": 72.4
+    },
+    {
+     "rank": 4,
+     "lat": 0.981,
+     "lon": -176.419,
+     "share_pct": 1.19,
+     "nm_east_of_howland": 11.9,
+     "nm_north_of_howland": 10.5
+    },
+    {
+     "rank": 5,
+     "lat": 1.135,
+     "lon": -176.484,
+     "share_pct": 1.16,
+     "nm_east_of_howland": 7.9,
+     "nm_north_of_howland": 19.7
+    },
+    {
+     "rank": 6,
+     "lat": 1.353,
+     "lon": -176.396,
+     "share_pct": 1.14,
+     "nm_east_of_howland": 13.2,
+     "nm_north_of_howland": 32.8
+    },
+    {
+     "rank": 7,
+     "lat": 0.828,
+     "lon": -176.354,
+     "share_pct": 1.12,
+     "nm_east_of_howland": 15.8,
+     "nm_north_of_howland": 1.3
+    },
+    {
+     "rank": 8,
+     "lat": 1.2,
+     "lon": -176.331,
+     "share_pct": 1.11,
+     "nm_east_of_howland": 17.2,
+     "nm_north_of_howland": 23.6
+    }
+   ]
+  }
+ }
+}

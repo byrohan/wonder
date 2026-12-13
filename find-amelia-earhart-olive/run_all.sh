@@ -99,3 +99,4 @@ python3 ships.py scan && python3 ships.py chips && python3 ships.py   # 20 GB re
 python3 ships.py control
 python3 ships.py plant && python3 ships.py
 python3 nightlights.py fetch && python3 nightlights.py   # 513 small images, 0.9 GB kept in data/dnb
+python3 where_seen.py
