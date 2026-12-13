@@ -36,10 +36,10 @@ class Grid(ct.Structure):
 @lru_cache(None)
 def grid(model,depth=0,shift=0.5):
     with np.load(D/(model+'.npz')) as z:
-        raw=z['wind'] if model=='wind' else z['raw']
+        raw=z['wind'] if model in ('wind','april_wind') else z['raw']
         assert sha(raw.tobytes())==(R/(model+'.sha256')).read_text().strip()
         t=(z['time']-ORIGIN)/np.timedelta64(1,'D')
-        if model=='wind':
+        if model in ('wind','april_wind'):
             return Grid(t,z['x'],z['y'],raw)
         assert depth in (0,15)
         j=int(np.argmin(abs(z['z']+depth)))
@@ -80,7 +80,7 @@ def track(xy,start,stop,model,depth=15,percent=0,left=0,*,shift=.5,hours=3,order
         p=ptr(noise)
     else:
         p,group,b=None,0,0
-    engine()(ct.byref(grid(model,depth,shift)),ct.byref(grid('wind')),ptr(a),ptr(out),n,hours/24,order,p,group,b)
+    engine()(ct.byref(grid(model,depth,shift)),ct.byref(grid('april_wind' if model.startswith('april_') else 'wind')),ptr(a),ptr(out),n,hours/24,order,p,group,b)
     return out
 
 

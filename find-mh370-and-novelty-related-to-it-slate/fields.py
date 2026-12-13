@@ -12,7 +12,7 @@ from acquire import D, R, OCEAN, fetch, zget, sha
 dates = np.arange('2014-03-07','2014-04-04',dtype='datetime64[D]')
 
 
-def ocean(model, dates=dates, depths=(0,15), output=None):
+def ocean(model, dates=dates, depths=(0,15), output=None, bounds=(-37.25,-14.5,68,111)):
     meta = json.loads(zget(model,'.zmetadata'))['metadata']
     def read(name,*idx):
         spec = meta[name+'/.zarray']
@@ -28,8 +28,8 @@ def ocean(model, dates=dates, depths=(0,15), output=None):
     t = np.datetime64('1950-01-01T00') + t.astype('timedelta64[h]')
     groups = [np.searchsorted(t.astype('datetime64[D]'),dates),
               np.abs(z[None,:]+np.asarray(depths)[:,None]).argmin(1),
-              np.where((y>=-37.25)&(y<=-14.5))[0],
-              np.where((x>=68)&(x<=111))[0]]
+              np.where((y>=bounds[0])&(y<=bounds[1]))[0],
+              np.where((x>=bounds[2])&(x<=bounds[3]))[0]]
     assert np.array_equal(t[groups[0]].astype('datetime64[D]'),dates)
     out = np.empty(tuple(map(len,groups))+(2,),dtype=np.int16)
     print(model, out.shape, z[groups[1]], t[groups[0][0]], x[groups[3][0]], y[groups[2][0]],flush=True)
@@ -56,7 +56,7 @@ def ocean(model, dates=dates, depths=(0,15), output=None):
     return digest
 
 
-def wind():
+def wind(dates=dates,output='wind'):
     components = []
     for name in ['uwnd','vwnd']:
         f = name+'.10m.gauss.2014.nc'
@@ -73,7 +73,7 @@ def wind():
             components.append(arr[:,::-1])
     w = np.stack(components,axis=-1)
     print('wind',t[I][[0,-1]],w.shape,sha(w.tobytes()),flush=True)
-    np.savez(D/'wind.npz',time=t[I],x=lon[K],y=lat[J][::-1],wind=w)
+    np.savez(D/(output+'.npz'),time=t[I],x=lon[K],y=lat[J][::-1],wind=w)
     return sha(w.tobytes())
 
 

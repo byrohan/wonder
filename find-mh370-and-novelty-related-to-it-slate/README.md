@@ -84,3 +84,9 @@ Use these updated counts in preference to the chart estimates. The largest chang
 [Eight comparisons and a counterexample](REPLAY.md) · [Fresh runs](results/replay_stress.csv)
 
 Seven settings retain the ordering seen in BRAN at 30.5°S. The GLORYS12 shallowest level with lower dispersion reverses it. Run `python3 replay_check.py` for an offline audit.
+
+## Did real drifters enter the mapped areas as predicted?
+
+[Matched buoy test](BUOY.md) · [Figure](results/buoy.png)
+
+A drogued buoy was inside the March 31 area at all four six-hourly fixes. Both passive near-15 m simulations from March 8 missed that area. Run `python3 buoy_check.py` to audit the matched 679 buoy-days.
