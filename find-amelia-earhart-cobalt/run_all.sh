@@ -10,5 +10,8 @@ python3 -m venv .venv
 .venv/bin/python ships.py            # reanalysis vs ship winds; the Nauru-bound ship at 1030 GMT
 .venv/bin/python celestial.py        # sun line, sunrise, Moon cut
 .venv/bin/python flight.py           # airspeed / fuel Monte Carlo, Gardner reach
+.venv/bin/python ships_wide.py       # the Nauru ship's whole voyage; ships near Howland and Gardner in July
+.venv/bin/python fetch_20cr_v2.py    # older reanalysis version, for the cross-check
+.venv/bin/python winds_crosscheck.py
 .venv/bin/python check_bearings.py   # own-code re-run of Vermilion R9 and R3
 echo "done - see out/*.json and out/*.png"

@@ -1,0 +1,40 @@
+{
+ "20CRv3": {
+  "headwind_leg1_kt": 14.6,
+  "headwind_leg2_kt": 20.6,
+  "cross_right_leg2_kt": -5.5,
+  "mean_wind_08_18gmt_from_deg": 93,
+  "mean_wind_08_18gmt_kt": 21.6,
+  "at_0718_fix_8000ft": {
+   "from_deg": 93,
+   "kt": 19.7
+  },
+  "howland_1912_1000ft": {
+   "from_deg": 85,
+   "kt": 14.5
+  },
+  "howland_1912_8000ft": {
+   "from_deg": 85,
+   "kt": 20.1
+  }
+ },
+ "20CRv2": {
+  "headwind_leg1_kt": 15.4,
+  "headwind_leg2_kt": 19.7,
+  "cross_right_leg2_kt": -4.4,
+  "mean_wind_08_18gmt_from_deg": 90,
+  "mean_wind_08_18gmt_kt": 20.2,
+  "at_0718_fix_8000ft": {
+   "from_deg": 96,
+   "kt": 19.0
+  },
+  "howland_1912_1000ft": {
+   "from_deg": 87,
+   "kt": 14.7
+  },
+  "howland_1912_8000ft": {
+   "from_deg": 91,
+   "kt": 21.5
+  }
+ }
+}

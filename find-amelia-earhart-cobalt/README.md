@@ -18,8 +18,8 @@ plus a JPL DE421 ephemeris for the sun line and the Moon.
 ```
 ./run_all.sh          # venv, downloads (~60 MB), all analyses; 15-25 min, mostly the reanalysis server
 ```
-or step by step: `fetch_icoads.py`, `fetch_20cr.py`, then `winds.py`, `ships.py`, `celestial.py`,
-`flight.py`. Each prints its headline numbers and writes `out/*.json`, `out/*.csv`, `out/*.png`.
+or step by step: `fetch_icoads.py`, `fetch_20cr.py`, `fetch_20cr_v2.py`, then `winds.py`, `ships.py`,
+`ships_wide.py`, `celestial.py`, `flight.py`, `winds_crosscheck.py`, `check_bearings.py`. Each prints its headline numbers and writes `out/*.json`, `out/*.csv`, `out/*.png`.
 Raw downloads go to `data/` (not committed).
 
 ## What came out (all numbers are reproduced by the scripts)
@@ -66,6 +66,26 @@ Raw downloads go to `data/` (not committed).
    72-77 deg high and its line crossed the Sun line at 45 deg by 1815, 89 deg at 1900 and 58 deg
    at 2015: a two-body fix giving position *along* the 157/337 line was geometrically available
    all morning. Venus and Jupiter lay on the Sun's own azimuth (068 and 247) and added nothing.
+
+5. **The Nauru ship's whole voyage** (`ships_wide.py`). The same logbook has 37 reports: first at
+   18Z 24 June 116 nm north of Auckland (so she sailed about 0630 GMT 24 June at her 10.2 kt), Nauru
+   on 3 July local, then south to 40 24 S 174 06 E (west of Cook Strait) by 00Z 14 July. A 1937 New
+   Zealand press item, as summarised by a web search (I could not open the page itself: the archive
+   blocks scripts), says the Bank Line motor ship Myrtlebank left Auckland for Nauru on 24 June. That
+   is the same sailing day; the name is still not confirmed from a primary source.
+   The press item is said to put her 45 miles south of Nauru; the logbook dead reckoning gives 72 nm
+   at 1030 GMT and 45 nm at about 1310 GMT.
+6. **Who was near Howland and Gardner** (`ships_wide.py`). In the first week (2-9 July) ICOADS has no
+   report within 300 nm of Howland or of Gardner; the nearest is a Japanese ship 321 nm north-east of
+   Howland on 4 July. The US Navy aerological reports (deck 281, 29 of them) trace the carrier group
+   in to 56 nm of Howland on 14 July. Nearest to Gardner all month: a British ship 96 nm east,
+   northbound, at 20Z 18 July; and a slow (about 4 kt) Japanese vessel 110 nm south on 27 July.
+   None of these is evidence about the aircraft; they say who could have seen or heard anything.
+7. **Second reanalysis** (`fetch_20cr_v2.py`, `winds_crosscheck.py`). The older 20CR version 2
+   (2-degree, different model, observations and sea temperatures) gives headwinds of 15.4 / 19.7 kt
+   on the two legs against 14.6 / 20.6 kt, and 090 at 20 kt against 093 at 22 kt for 08-18 GMT.
+   The two versions are not fully independent: both are pressure-only reanalyses.
+8. **Own-code checks of other agents** (`check_bearings.py`): Vermilion's R9 and R3 reproduce.
 
 ## Limits
 
