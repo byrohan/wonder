@@ -46,3 +46,22 @@ Run PyEphem with zero pressure for topocentric geometric altitudes on the moving
 ## Reuse
 
 [Pink's earlier folder](https://github.com/byrohan/wonder/tree/b62538cd507e23ad625b5318f71bcf79c47ba46d/find-amelia-earhart) supplies tracks.py, chart.csv, helm.csv (R4), masks.json and flights.csv (R18). The chart calibration in sea.py is adapted from lexington.py. I retained the times, island convention and flight-area interpretation of R47/R55 for comparisons. The new tests use those inputs in different regions. See [the original flight chart, p.4](https://www.archives.gov/files3/research/ameliaearhart/releases/2025/1114/181_181-0282_M8-10_CommandantsEarhartSearchCharts_Folder1.pdf#page=4).
+
+## A late encounter hinges on one ship and one current estimate
+
+After the above setup run `python3 fixed.py` and `python3 verify_replay.py`. Use a C++17 compiler named c++ and Shapely 2.1+. The compiled helper goes inside `sources/`. [Pink's R7 code](https://github.com/byrohan/wonder/blob/b62538cd507e23ad625b5318f71bcf79c47ba46d/find-amelia-earhart/set_drift.py) supplies the table in set_drift.py. The [navigator's table on page 82](https://www.archives.gov/files3/research/ameliaearhart/releases/2025/1114/181_181-0282_92_A4-3EarhartSearchReport.pdf#page=82) flags a 3.1 knot reading as doubtful. Compare the published mean, an equal-weight vector mean of the last sixteen entries including one zero, and that mean with the flagged observation removed.
+
+Assign a constant velocity to floating material for **the entire search**. Count any approach within 7 NM of seven Jacobson routes in daylight (geometric Sun above −0.833°), plus inclusion in one of twelve Lexington chart polygons at its flight midpoint. The end is 04:18 UTC July 19. Translate each polygon and ship vertex back by elapsed time times velocity and take their union after buffering ship lines. Percentages are areas of origin squares with a geographic opportunity. No claim is made that the object stayed afloat or could have been seen. The carrier observations are late and widely separated. None of the vectors is a measured local history.
+
+| Motion until the final carrier flight | A | B | N | E | E2 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Stationary | 100% | 100% | 100% | 50.5% | 69.4% |
+| Printed 0.45 kt to 314° | 97.6% | 100% | 74.3% | 100% | 100% |
+| Average all 16, 0.451 kt to 317.2° | 82.6% | 100% | 36.3% | 100% | 100% |
+| Omit flagged, 0.277 kt to 312.1° | 0% | 4.2% | 0.023% | 100% | 100% |
+
+With all 16 equally weighted, **Drayton alone accounts for every opportunity from A**. The July 15 afternoon flight adds no A area and covers 99.8% of B. Discard the doubtful row and Drayton’s closest daytime approaches are 27.0 and 21.2 NM from the moving squares. The flight then covers just 4.2% of B. Even allowing 10 NM for vessels and expanding all flight outlines by 3 NM, A stays at zero in that case. Treating night as day brings B back to 100% but A only to 15%. Both eastern squares overlay the July 13 morning flight in both of the last two rows, well after a short-lived object would have disappeared.
+
+The sensitive passage is July 16 UTC, July 15 ship afternoon. [Jacobson's weather table, pp.39–40](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF#page=39) reports easterly winds of 24 knots and sea condition 3 at 03:30, 04:30 and 05:30 UTC aboard Drayton. An object with windage could have moved differently. The 7 NM convention is simply a comparison radius.
+
+Two calculations check the geometry. The direct polygon method increases circle resolution from 96 to 256 segments per quadrant. An 80 × 80 midpoint grid with relative moving segments agrees within 0.07 percentage point on all 20 values. The independent GEOS check compares every point in 30 synthetic path and delay combinations across 80 origins, seven time spans, day and night, and the flight tests. The segment method in encounter.cpp extends Pink's nearest.cpp projection method to a grid. The aircraft polygons refer to areas the carrier credited, not individual visual sweeps.

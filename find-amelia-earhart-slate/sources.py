@@ -8,6 +8,7 @@ NODC = ("https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/"
 JAC = 'https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/'
 ICO = 'https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/'
 HASH = {
+    'weather.pdf': '605ec808f57aaa51fb732e3308bb1b7e7b4003f309f4d03ffbcfa62962a7fe7f',
     'ocean01.gz': '5010bc91ac13dcfcd6aa169856494fd7aad98b42db3e821993699fe54fd4e4c5',
     'ocean02.gz': '774ae22afbd3c01eac53d80efacdc6da3e1b6bbb7e525d5680f32c1a339ff233',
     'ocean03.gz': '013a273147275d1323d849a0c60db757fe5d87c23073e23f5cf5925e6816a78a',
@@ -45,7 +46,9 @@ HASH = {
 def fetch(name):
     path = Path('sources') / name
     if not path.exists():
-        if name.startswith('nodc/'):
+        if name=='weather.pdf':
+            url = JAC+'WEATHER/WEATHER.PDF'
+        elif name.startswith('nodc/'):
             url = NODC+'data/sfcsd'+path.name
         elif name.startswith('nav/'):
             url = JAC+'NAVIG/'+path.name.upper()
