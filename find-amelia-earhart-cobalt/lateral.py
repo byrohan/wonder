@@ -70,7 +70,7 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=No
         nlat, nlon = step(lat, lon, ax + u, ay + v); nblat, nblon = step(blat, blon, ax + bu, ay + bv)
         a0, _ = line_coord(lat, lon); a1, al1 = line_coord(nlat, nlon)
         hit = (~done) & (a0 < 0) & (a1 >= 0)
-        along[hit] = al1[hit]; t_cross[hit] = t + DT; done |= hit
+        along[hit] = al1[hit]; t_cross[hit] = round(t + DT, 6); done |= hit   # rounded so that '<= 19.3' includes the 1918 step
         lat, lon, blat, blon = nlat, nlon, nblat, nblon; t += DT
         if abs(t - 10.5) < DT / 2: snap = dict(lat=lat.copy(), lon=lon.copy())
         if t < 14:
