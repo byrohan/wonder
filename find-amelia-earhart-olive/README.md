@@ -716,7 +716,7 @@ atoll bare once the sea is 0.16 m above its mean (sections 5 and 7). The disagre
 reef, and that is the thing measured here.
 
 Was there higher ground to stand on? Section 32 looks, without fitting. Away from the upper shore it finds
-no steady dry ground on the reef flat at such sea levels (the 125 candidate pixels turn out to be land).
+at most 125 pixels of steady dry ground at such sea levels, and the two largest patches of those are land.
 
 So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
 have sent and those stations could hardly have heard.
@@ -765,8 +765,9 @@ No patch is 300 m long. The largest is 180 m by 23 m on the south coast (4.6858 
 the Norwich City wreck is 40 m by 20 m, about 780 m to its north-east (4.6552 S 174.5401 W).
 
 Looked at directly, both named patches are not reef at all. In the images below each sits behind the beach, on
-thinly vegetated land that the vegetation mask missed. So the count of 125 is an upper bound made of land
-pixels, and the search finds no steady dry ground on the reef flat itself.
+thinly vegetated land that the vegetation mask missed. I drew only these two, the largest and the nearest to
+the wreck; the other candidates are 67 m long or less and were not inspected. So 125 is an upper bound, and
+the two places most worth a look are not reef.
 
 ![North-west corner of Gardner in near infrared at low sea level (two passes) and at +0.45 m](out/high_ground_nw.png)
 
@@ -777,7 +778,8 @@ red circle is the "patch" of the table, behind the beach.*
 ![South coast at low sea level (two passes) and at +0.44 m](out/high_ground_south.png)
 
 So with the sea 0.3 m or more above its mean, as it was when the Midway 175 and Mokapu 213 bearings were
-taken, an aircraft on Gardner was either in water or up on the beach. An earlier draft of this README said "beach, not reef
+taken, an aircraft on Gardner was in water or up on the beach, unless it stood on a spot too small for
+this search to see. An earlier draft of this README said "beach, not reef
 flat" on the strength of the fitted pixels alone; this section replaces that. The steadiness threshold and
 the 60 m rule are choices, and a raised spot under 10 m across would not show.
 
