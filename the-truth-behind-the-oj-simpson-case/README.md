@@ -225,3 +225,29 @@ Of 71 entries, 69 agree by number and summed quantity. The [Syms list on p.435](
 **There is a break between years.** All 21 orders from 1990 containing several size 12 rows repeat a style code within the order. None of the 18 such orders from 1991–93 does. A particularly clear example on p.464 is ten identical size 12 lines for 86986, each reading “1 of 1”. We cannot tell if these point to separate pairs, a printing issue, or detail lost in the report. The four New York Bloomingdale's rows all fall in 1991 and have no such within-order repetition.
 
 The [criminal testimony](https://walraven.org/simpson/jun19.html) at lines 2870–2888 and 4321–4337 distinguishes distribution and returns. The [civil testimony](https://walraven.org/simpson/nov20-96.html) at 5673–5679 speaks of 299 sold from 1991 through 1993. I cannot derive 299 distinct sales from these records. By order year, 116 of the 296 units are from 1990. Of the remaining 180, 137 are at locations marked for closeouts. Part 1 p.429 explains that these could be unsold stock from other stores. There is no justification here for either deducting all 137 or counting each as a new pair. Distribution, resale and distinct wearers are different quantities.
+
+## Independent tests against retail records
+
+Run `python3 retail.py`. These are cross-checks using stores where the FBI obtained additional records. Matching by style, store and dates has limits. No individual pair has a serial number here.
+
+**California.** [The supplier sheet, p.465](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=465) repeats 36587 (olive Lyon) six times at each location. [The FBI review of store records, Part 3 pp.41–43](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=41) gives approximately November 16, 1990, as the receipt date, the invoice day on both supplier entries. It also mentions a redacted November 30 order. The link is conditional.
+
+| Store | Size 12 on printout | Size 12 received | Olive size 12 received | Days until first and last listed sales |
+|---|---:|---:|---:|---:|
+| Costa Mesa | 6 | 4 | 1 | 31–107 |
+| San Francisco | 12 | 9 | 1 | 36–143 |
+
+The retail dispositions balance exactly by store and color, counting both pairs in a January 12 sale and only the March 19 size 12 side of an exchange. Three pairs sold in December **1990**. Whatever population was counted in civil testimony, real sales precede the stated 1991–93 interval. There is no basis for applying a correction factor from these two stores across the country.
+
+**Denver.** [Two size 12 Lorenzo receipts](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=48) at the same store line up by color with [the two supplier entries](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=467). The customers' initial phone order dates were unknown.
+
+| Color | Retail sale, 1992 | Supplier order | Invoice | Price |
+|---|---|---|---|---:|
+| Blue | July 16 | July 17 | July 20 | $195 |
+| Brown | Sept 15 | Sept 16 | Sept 17 | $185 |
+
+Both retail dates are **one day earlier** than the corresponding supplier order, and two to four days before invoicing. [Baton Rouge, pp.58–59](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=58) separately describes an order placed March 11, 1991, recorded the next day by the supplier. That comparison involves a retailer invoice, not a consumer sale. For Huntington the four printed size 12 rows are model 36520 (Lyon), while the lone [indexed sale, p.99](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=99) was described as Lorenzo. The two sources could cover different inventory.
+
+**What survives for New York?** A short interval alone cannot tell us whether the brown pair had already been promised to someone or whether earlier pairs were still available. The actual Denver prices vary from the $160 courtroom estimate. Their sum would leave $3 unexplained before tax, even if one transferred both prices across stores and years. None of the three possible two-pair combinations matches $383. The dates and prices highlight uncertainty. They do not identify a shopping basket.
+
+[An October 1994 check at Bloomingdale's](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=99) found no record by size or style, though the buyer remembered Lorenzo. [Part 3 p.183](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-03/at_download/file#page=183) says Los Angeles police would keep the interview notes. [Cochran's reference to $38 slippers](https://walraven.org/simpson/jun20.html) at 67–76 and 125–130 supplies no transaction date, so I cannot link it to the November charge. The specific remaining targets are the original itemized merchant copy, the interview notes and any dated return record.
