@@ -288,3 +288,25 @@ usable when bare, or with up to 0.10 m of water.
 
 So the measurement separates the two cases cleanly. A landing on a bare or nearly bare reef requires that the
 aircraft was already well down the line when it sent the 2013 GMT message that Itasca logged at full strength.
+
+## 14. Signal strength as a ruler
+
+`strength.py` uses Itasca's own strength figures: 3 at 1744 GMT, 4 at 1815 ("about 100 miles out"), and 5, the
+top of the scale, at 1912, 1928-30 and 2013. After sunrise a 3105 kHz signal over sea travels as a ground wave.
+NTIA's public LF/MF model gives the fall-off from the level at 20 nm: 11 dB at 60 nm, 18 dB at 100 nm, 25 dB at
+150 nm, 31 dB at 200 nm, 37 dB at 250 nm. The test needs no calibration: same aircraft, same transmitter, same
+receiver, so strength 5 at 2013 against strength 4 at 1815 means the aircraft was closer at 2013.
+
+- Flights that turn down the line on first meeting it and reach Gardner: at 2013 GMT they are a median 145 nm
+  from Howland (5-95%: 49 to 309 nm), against 90 nm at 1815. Their signal at 2013 would be a median 8 dB
+  *weaker* than when it was logged at strength 4. Two thirds of them fail the test.
+- The third that pass met the line late and to the north-north-west (20 to 109 nm up the line, 1848 to 1918
+  GMT) and reach Gardner at 2202 to 2251 GMT. With the central reef level and tide none finds the reef bare
+  (median water 0.25 m; 0.12 m with the lower 1937 sea level). Over the 36 combinations of section 13 the bare
+  share is 0 to 13% (it was 1 to 69% without the radio test); with up to 0.10 m of water allowed, 0 to 88%.
+- Flights that leave after the 2013 message pass the test nine times in ten and are unchanged: no usable reef.
+
+Things that would loosen this: the operator's gain setting, the aircraft's antenna pattern as its heading
+changed, and a strength scale judged by ear. Things that tighten it: any sky wave left at 1815, half an hour
+after sunrise, and any extra height at 1815 both made the 1815 signal stronger than the ground wave alone.
+The model's limit for antenna height is 50 m, used here for an aircraft at 1,000 ft.

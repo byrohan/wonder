@@ -10,3 +10,4 @@ skyfield
 rasterio
 pystac-client
 pyproj
+proplib-lfmf

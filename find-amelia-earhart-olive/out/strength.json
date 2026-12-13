@@ -1,0 +1,368 @@
+{
+ "itasca_strengths": {
+  "1744": 3,
+  "1815": 4,
+  "1912": 5,
+  "1928": 5,
+  "2013": 5
+ },
+ "ground_wave_3105kHz_sea": {
+  "nm": [
+   5.0,
+   10.0,
+   20.0,
+   30.0,
+   40.0,
+   60.0,
+   80.0,
+   100.0,
+   125.0,
+   150.0,
+   175.0,
+   200.0,
+   250.0,
+   300.0,
+   350.0,
+   400.0,
+   500.0
+  ],
+  "dB_uV_per_m_10W": [
+   70.0,
+   63.8,
+   57.5,
+   53.6,
+   50.7,
+   46.3,
+   42.7,
+   39.6,
+   36.1,
+   32.8,
+   29.7,
+   26.6,
+   20.8,
+   15.1,
+   9.5,
+   4.1,
+   -6.7
+  ],
+  "drop_from_20nm_dB": {
+   "60": 11.2,
+   "100": 17.9,
+   "150": 24.7,
+   "200": 30.9,
+   "250": 36.7,
+   "300": 42.4
+  }
+ },
+ "n": 116509,
+ "rules": {
+  "turns SSE at once on meeting the line": {
+   "reach_gardner": 79218,
+   "nm_from_howland_at_1815_p5_p50_p95": [
+    13,
+    90,
+    152
+   ],
+   "nm_at_1912_p5_p50_p95": [
+    5,
+    47,
+    170
+   ],
+   "nm_at_2013_p5_p50_p95": [
+    49,
+    145,
+    309
+   ],
+   "field_at_2013_minus_field_at_1815_dB_p5_p50_p95": [
+    -42.7,
+    -7.9,
+    15.9
+   ],
+   "tests": {
+    "closer at 2013 than at 1815 (strength 5 against strength 4)": {
+     "share_of_those_reaching": 0.3274,
+     "n": 25935,
+     "arrival_gmt_h_p5_p50_p95": [
+      22.04,
+      22.35,
+      22.85
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      20,
+      61,
+      109
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.8,
+      19.2,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.25
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.2967,
+      "median_depth_m": 0.12
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.133
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.8771
+      ],
+      "median_depth_m_min_max": [
+       0.04,
+       0.44
+      ]
+     }
+    },
+    "at least 6 dB stronger at 2013 than at 1815": {
+     "share_of_those_reaching": 0.1905,
+     "n": 15089,
+     "arrival_gmt_h_p5_p50_p95": [
+      22.22,
+      22.5,
+      22.93
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      35,
+      70,
+      115
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.9,
+      19.2,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.27
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0636,
+      "median_depth_m": 0.14
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.0102
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.789
+      ],
+      "median_depth_m_min_max": [
+       0.07,
+       0.46
+      ]
+     }
+    },
+    "at least 6 dB stronger, and within 6 dB of the 1912 level": {
+     "share_of_those_reaching": 0.1557,
+     "n": 12336,
+     "arrival_gmt_h_p5_p50_p95": [
+      22.28,
+      22.54,
+      22.96
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      47,
+      75,
+      117
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.9,
+      19.2,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.28
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0259,
+      "median_depth_m": 0.15
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.002
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.7425
+      ],
+      "median_depth_m_min_max": [
+       0.08,
+       0.46
+      ]
+     }
+    }
+   }
+  },
+  "turns SSE after the 2013 GMT message": {
+   "reach_gardner": 33738,
+   "nm_from_howland_at_1815_p5_p50_p95": [
+    30,
+    104,
+    155
+   ],
+   "nm_at_1912_p5_p50_p95": [
+    8,
+    46,
+    96
+   ],
+   "nm_at_2013_p5_p50_p95": [
+    7,
+    45,
+    95
+   ],
+   "field_at_2013_minus_field_at_1815_dB_p5_p50_p95": [
+    0.0,
+    9.6,
+    24.2
+   ],
+   "tests": {
+    "closer at 2013 than at 1815 (strength 5 against strength 4)": {
+     "share_of_those_reaching": 0.9039,
+     "n": 30496,
+     "arrival_gmt_h_p5_p50_p95": [
+      23.06,
+      23.49,
+      23.99
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      2,
+      46,
+      96
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.4,
+      19.0,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.37
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.25
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.0
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.0006
+      ],
+      "median_depth_m_min_max": [
+       0.2,
+       0.52
+      ]
+     }
+    },
+    "at least 6 dB stronger at 2013 than at 1815": {
+     "share_of_those_reaching": 0.6931,
+     "n": 23383,
+     "arrival_gmt_h_p5_p50_p95": [
+      23.04,
+      23.46,
+      23.96
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      -1,
+      42,
+      91
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.7,
+      19.1,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.37
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.24
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.0
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.0004
+      ],
+      "median_depth_m_min_max": [
+       0.2,
+       0.52
+      ]
+     }
+    },
+    "at least 6 dB stronger, and within 6 dB of the 1912 level": {
+     "share_of_those_reaching": 0.6931,
+     "n": 23383,
+     "arrival_gmt_h_p5_p50_p95": [
+      23.04,
+      23.46,
+      23.96
+     ],
+     "nm_along_line_where_met_p5_p50_p95": [
+      -1,
+      42,
+      91
+     ],
+     "met_line_gmt_h_p5_p50_p95": [
+      18.7,
+      19.1,
+      19.3
+     ],
+     "no_sea_level_change": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.37
+     },
+     "kanton_trend_back_to_1937": {
+      "share_with_strip_bare": 0.0,
+      "share_up_to_0p10m": 0.0,
+      "median_depth_m": 0.24
+     },
+     "over_36_combinations": {
+      "bare_reef_share_min_max": [
+       0.0,
+       0.0
+      ],
+      "up_to_0p10m_share_min_max": [
+       0.0,
+       0.0004
+      ],
+      "median_depth_m_min_max": [
+       0.2,
+       0.52
+      ]
+     }
+    }
+   }
+  }
+ }
+}
