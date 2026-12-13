@@ -1295,7 +1295,7 @@ slightly above 3105 kHz. In the same minutes four other receivers logged a carri
 
 | receiver | GMT, 5 July | as logged | record |
 |---|---|---|---|
-| SS Moorby, at sea north-west of Howland | reported 1157 | "continuous carrier wave 3105 kcs been going last couple of hours" | message file 422 |
+| SS Moorby, at sea about 4.5 N, north of Howland (her longitude is disputed, R73) | reported 1157 | "continuous carrier wave 3105 kcs been going last couple of hours" | message file 422 |
 | Itasca | 1029-1044, 1047-1105, 1107-1124 | a smoother carrier slightly high in frequency; then "one carrier on continuously" with two or three code signals | radio log 1262, 1264, 1265 |
 | Midway | from 1103 | strong, steady, unmodulated, bearing 175, "continued for over two hours" | radio log 1753 |
 | Howland | 1105 | weak carrier, SSE or NNW | radio log 1499 |
