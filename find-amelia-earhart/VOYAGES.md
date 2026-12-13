@@ -1,0 +1,23 @@
+# A ship’s barometer across five years of weather cards
+
+**The July card pair is part of a nine-voyage sequence.** Dates and positions permit one ship to have made all nine. The last pair, 39294 and 39295, takes the trace into 1938, when the route changes from the familiar New Zealand return to the Australian coast. A different endpoint makes this an interesting test of the association with *Myrtlebank*.
+
+This extends Butter’s R76 and R78 on [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). The calculation is independent code. The first eight pairs came from that work. I searched the full five calendar years with both numbering conventions and tested every candidate as a reference. The tolerances are exploratory.
+
+## New checks against contemporary records
+
+* Card 0KK4IB begins 39294 on 18 January 1938 at 18 GMT, 32°55′S 174°27′E, course 352°, speed field 11. [The Otago Daily Times postal notice, 15 January 1938](https://paperspast.natlib.govt.nz/newspapers/ODT19380115.2.52) names *Myrtlebank* for mail from Auckland to Nauru and Ocean Island. The indexed text is evidence of a planned sailing. The newspaper scan was inaccessible here.
+* 0KKLM9 on January 25 is south of Ocean Island. 0KKSVP on January 28 is southwest of Nauru. The 72-hour gap permits different port sequences. The first and second pressure medians are 3.500 and 2.957 hPa. July gives 3.511 and 2.971.
+* 0KLBO2 on February 5 at 06 GMT is at 31°52′S 152°53′E, heading 192°, speed field 11, off New South Wales. A named Australian arrival or an original meteorological header would be a valuable independent test. A specific dock or destination cannot be inferred here.
+* Additional checks on earlier legs include the [August 17 arrival reported on August 18](https://paperspast.natlib.govt.nz/newspapers/ESD19370818.2.16), [September 7 Nauru departure](https://paperspast.natlib.govt.nz/newspapers/ODT19370916.2.77), and [October 11 departure](https://paperspast.natlib.govt.nz/newspapers/ESD19371020.2.14). Local calendar dates may differ from GMT.
+
+## Procedure and controls
+
+Run `python3 voyage_chain.py` from this directory with Python 3.10+ and curl. No external Python packages required. Allow about 0.7 GB for 60 public monthly files from [NOAA ICOADS final untrimmed R3.1.0](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/). The download checks SHA-256 and respects a delay between requests. Set OCEAN_ROOT to reuse downloads. UK deck 216 is sparse at the margins of 1935–39. Months without observations add nothing to the test.
+
+1. Decode [Parker & Jackson, Tables 1 and 2](https://www.ncei.noaa.gov/sites/default/files/2025-08/Preparation%20on%20Historical%20Marine%20Data%20and%20Metadata.pdf#page=63). Use the original supplemental fields. Keep 10+ usable pressures per leg. For each, take corrected pressure minus raw pressure multiplied by (1 − 0.00264 cos(2 latitude) − 0.000163 (T in kelvin − 273.15)). This residual folds together several terms including estimated height effects, calibration and rounding.
+2. Of 456,889 reports screened, 8,931 folios qualify. Form blank/A or consecutive blank/blank pairs. Of 5,392 candidate pairs, 25 match both July medians to 0.10 hPa. Demand a positive gap at most 14 days between legs and enough time to cover the great-circle distance at 13 kt. This leaves 14. These gap checks use endpoints of all usable dated positions, including cards without usable pressure.
+3. Link a pair to a later one if at most 21 days intervene, again allowing up to 13 kt. No port names, destination box or newspaper dates enter. The longest July-matching path is **37493 → 37584 → 37914 → 38183 → 38398 → 38615 → 39068 → 39069 → 39294**. Removing those nine leaves five isolated pairs. A 14-day linking limit yields seven. A 0.05 hPa tolerance yields six at either interval. The 21-day result holds with a 500 NM limit between pairs, becomes eight at 250 NM and collapses to one at 100 NM.
+4. Test **all 2,037** time-and-distance feasible references using each pair's own two pressure medians and requiring that the chain include the reference. At 0.10 hPa and 21 days, 766 have a chain of nine or longer. Limit to the 90 pairs with a drop of 0.34–0.74 hPa, roughly July’s drop ±0.2, and six have such a chain. Repeated legs and common instruments make these controls dependent. Neither fraction estimates a probability of identification.
+
+The graph checks gaps. It does not validate every individual day’s navigation or exclude several similarly equipped vessels on the same trade. The [July encounter](ARRIVAL.md) and [the flight](TIMING.md) remain separate questions. A name for the logs would still leave the ship in Earhart’s message unresolved.
