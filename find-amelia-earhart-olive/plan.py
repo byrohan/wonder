@@ -2,8 +2,8 @@
 """A search order that does not depend on how the radio is read.
 
 Section 76: how close "strength 5" puts the aircraft is the one number that moves the map most, and it is not
-public.  This builds the map for seven readings (inside 20, 30, 40, 60, 87, 150 nm at the three strength-5
-calls, and no limit), cuts each into 10 nm blocks along the 157/337 line, and looks for the set of N blocks
+public.  This builds the map for ten readings (inside 20, 30, 40, 60, 87, 150 nm at the three strength-5
+calls, no limit, and inside 20, 30, 40 nm at the 1928 GMT exchange only), cuts each into 10 nm blocks along the 157/337 line, and looks for the set of N blocks
 whose worst case over the readings is best: the set that keeps the largest share of what the best N blocks
 for each reading would have held.
 
@@ -21,8 +21,11 @@ from where_pooled import unnoticed
 H = os.path.dirname(os.path.abspath(__file__))
 O = os.path.join(H, "out")
 RUNS = 8
-READINGS = (20.0, 30.0, 40.0, 60.0, 87.0, 150.0, None)
-NAMES = ["inside %g nm" % r if r else "no limit" for r in READINGS]
+# the limit at all three strength-5 calls, and (last three) at the 1928 GMT exchange only: the one time the aircraft
+# is known to have heard the ship, which is what the 2020 field tests are reported to have measured
+READINGS = ((20.0, "all"), (30.0, "all"), (40.0, "all"), (60.0, "all"), (87.0, "all"), (150.0, "all"), (None, "all"),
+            (20.0, "1928"), (30.0, "1928"), (40.0, "1928"))
+NAMES = [("inside %g nm" % r if r else "no limit") + ("" if w == "all" else " at 1928 only") for r, w in READINGS]
 SIZES = (5, 10, 20, 40)
 
 
@@ -36,9 +39,9 @@ def maps():
     un = unnoticed()
     fs = np.load(os.path.join(O, "where_final_outline.npz"))["found_share"].astype(float)
     out = []
-    for lim in READINGS:
+    for lim, which in READINGS:
         P = dict(where.BASE, **where.CONS["consolidated"])
-        P["s5_window"] = None if lim is None else (0.0, lim, "all")
+        P["s5_window"] = None if lim is None else (0.0, lim, which)
         rng = np.random.default_rng(1937)
         g = np.zeros_like(fs)
         for k in range(RUNS):
@@ -46,7 +49,7 @@ def maps():
             g += where.run(P, a, E, seed=5000 + k)[0]
         post = g * un * (1 - fs)
         out.append(post / post.sum())
-        print("map", lim)
+        print("map", lim, which)
     np.savez_compressed(cache, **{"m%d" % i: m.astype("float32") for i, m in enumerate(out)})
     return out
 
