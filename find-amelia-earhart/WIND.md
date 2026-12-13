@@ -48,3 +48,19 @@ Keep the 31 June–August drogued trajectories per rain site from [R35](BUOYS.md
 Do not expect monotonic counts. Faster drift can take an object out of a flight area before the flight. At 3% leeway, using Lexington in place of 20CR adds five July 14 and three July 15 successes with no losses. At 2%, the extra displacement in NM for July 14 is (−16.4, +2.0) with the grid or (−28.2, +9.2) with Lexington. July 15 gives (−14.2, +3.2) or (−25.0, +7.6). The gap centroids are typically far from the ships. Median distances from Lexington are 188 and 125 NM respectively. Even within 120 NM of each centroid the pooled ship reports average 5.66 and 6.68 kt more westward wind, based on 99 and 129 readings. These subsets overlap.
 
 Interpolated bridge series have at most three-hour gaps. The main run uses five-minute trapezoids, storing extra motion at each six-hour buoy point. `check_leeway.py` integrates again at one-minute resolution or finer and interpolates the extra displacement directly at each flight midpoint. The 3% counts for both rain sites using the grid, Lexington and the fleet average agree with the main run. The July 13 eastern polygon has one borderline Lexington classification that flips from below threshold to above it at 3% (5 to 6 of 23). The fixed-direction control agrees with the original velocity-shift code to less than 0.00001 percentage point. This is a numerical check, not a calibration to 1937 surface drift.
+
+### Pilot matching on the weather, 1991–2007
+
+Would selecting modern tracks with winds more like those in 1937 change the result? The small sample gives **opposite indications depending on the historical wind source**.
+
+I completed 13 modern year pairs of 20CRv3 wind subsets in chronological order within the session. This is a partial sample through 2007. Later starts, including a July 14 success in 2010, are missing here. The main comparisons above include all R35 tracks. Use the existing ship and buoy caches, or run the entire sequence above first, then run `python3 match_wind.py`. The additional NOAA requests are serial and resumable and can take over an hour. This produces `out/match-2007.csv`. Data array digests are in `winds.sha256`. For an extension through 2015 use `--through 2015`. Later arrays are not in the checked manifest. 20CRv3 ends in 2015.
+
+For each eligible summer start in the period, compare east and north wind components every three hours from that start to the last three-hour point within the replay. Rank by the square root of the mean squared vector difference. Use the modern model at the fixed start point and the 1937 model at the fixed gap centroid, matching elapsed times. Separately substitute the carrier’s interpolated historical wind series. Use the closest third by wind match, rounding up. No drift outcome enters that calculation. Report the number of trajectories carrying at least 90% of the gap into subsequent midpoint flight areas with no added leeway.
+
+| Area | All early-year starts | Five closest to reconstructed winds | Five closest to carrier winds |
+|---|---:|---:|---:|
+| July 13 east | 5/15 | 3/5 | 3/5 |
+| July 14 rain | 2/15 | 0/5 | 2/5 |
+| July 15 rain | 1/14 | 0/5 | 1/5 |
+
+Both July 14 qualifying tracks are from August 1999 and the only qualifying July 15 track is from August 2007. With the model as historical target, the July 14 successes rank ninth and tenth, the July 15 success sixth. Against the carrier series they rank second, third and first respectively. Changing to the difference of mean vectors or sampling modern wind along the drifter instead of at a fixed point leaves the counts against the model unchanged. Adding 3% of the Lexington wind for leeway makes the last two rows 1/5 and 1/5 for matching the model, 3/5 and 2/5 for matching the carrier. The carrier often lay far from the centroids. Neither ranking is a proxy for measured currents in 1937. These few shared years do not support a strong inference.

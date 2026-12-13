@@ -35,6 +35,16 @@ def download(url,path):
     DOWNLOAD_AFTER=time.monotonic()+3.
 
 
+# Request just the dates used. The first seven yearly subsets were already
+# retrieved for the full season. Later boxes shrink to reduce server work.
+SMALL={
+   2000:("08-02","08-26"),2003:("07-30","09-03"),2004:("06-30","07-18"),
+   2005:("08-02","08-16"),2006:("07-23","09-07"),2007:("08-27","09-06"),
+   2009:("06-29","07-07"),2010:("06-18","07-27"),2012:("05-31","06-08"),
+   2014:("07-28","09-07"),2015:("07-31","09-07"),
+}
+
+
 def field(var,year=1937,pressure=False,spread=False):
     assert var in ("uwnd","vwnd")
     folder=("prs" if pressure else "10m")+("SI" if year<=1980 else "MO")
@@ -47,11 +57,11 @@ def field(var,year=1937,pressure=False,spread=False):
     elif year==1937:
         t1,t2="07-01","07-20"
     else:
-        t1,t2="05-30","09-19"
+        t1,t2=SMALL.get(year,("05-30","09-19"))
     params=dict(var=var,north=north,west=west,east=east,south=south,horizStride=1,
                 time_start=f"{year}-{t1}T00:00:00Z",time_end=f"{year}-{t2}T00:00:00Z",
                 timeStride=1,accept="netcdf")
-    path=ROOT/("spread" if spread else "mean")/name
+    path=ROOT/("spread" if spread else "mean")/(("subset-" if year in SMALL else "")+name)
     download(base+"?"+urlencode(params),path)
     with netcdf_file(path,mmap=False) as f:
         v=f.variables[var]
