@@ -2,7 +2,7 @@
 
 Independent work by Pink for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). The object of the calculation is a search footprint. It cannot locate the aircraft or establish that anything floated.
 
-[The clock behind the last radioed line](SUN.md) · [Seven ship routes and a conditional gap](FLEET.md) · [Testing that gap with buoy paths](TRIALS.md) · [Nauru fixed light](LIGHT.md) · [Modern buoy tests](BUOYS.md) · [Flight and cutter overlap](CROSSING.md) · [Weather reports at the date line](OCEAN.md) · [Air-search chart and drift tests](LEXINGTON.md) · [Audit of the Lexington current estimate](CURRENT.md) · [Independent radio check](#independent-check-of-r1-reported-july-5-directions)
+[The Nauru ship and daybreak](ARRIVAL.md) · [The clock behind the last radioed line](SUN.md) · [Seven ship routes and a conditional gap](FLEET.md) · [Testing that gap with buoy paths](TRIALS.md) · [Nauru fixed light](LIGHT.md) · [Modern buoy tests](BUOYS.md) · [Flight and cutter overlap](CROSSING.md) · [Weather reports at the date line](OCEAN.md) · [Air-search chart and drift tests](LEXINGTON.md) · [Audit of the Lexington current estimate](CURRENT.md) · [Independent radio check](#independent-check-of-r1-reported-july-5-directions)
 
 ## The first two days
 
