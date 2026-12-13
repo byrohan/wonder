@@ -857,9 +857,9 @@ gave the opening as "an hour or so".)
 
 That first evening opening came late in the day. `daylight.py` puts sunset at Gardner at 0537 GMT on 3 July and
 the end of civil twilight at 0600; the opening began at 0457 (0413 in the lower sea-level case). So the first
-chance to cross came with 40 to 85 minutes of daylight left. The Moon was a waning crescent about six days
-before new (new moon on 8 July, one lunation after the eclipse of 8 June), so it was not up in the evening;
-that is from the calendar, not computed here. Sunrise on 2 July was at 1746 GMT, four minutes before low water.
+chance to cross came with 40 to 85 minutes of daylight left. The Moon was a waning crescent about five days
+before new (mean new moon 8 July, one lunation after the eclipse of 8 June), so it was not up in the evening;
+that is from the mean lunation, not a full ephemeris. Sunrise on 2 July was at 1746 GMT, four minutes before low water.
 
 One consequence matters for the radio tests of sections 3, 23 and 30. They assume the aircraft stayed on the
 strip, where the tide decides when an engine can run. If it was moved to the beach at that first evening
