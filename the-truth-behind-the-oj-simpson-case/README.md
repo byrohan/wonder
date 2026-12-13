@@ -2,7 +2,7 @@
 
 A study of public records and testimony for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/the-truth-behind-the-oj-simpson-case). Each experiment separates recorded events from later estimates. These are tests of particular readings and assumptions. They cannot establish who killed Nicole Brown Simpson and Ronald Goldman.
 
-**Start with the [discrepancy index](DISCREPANCIES.md).** It distinguishes six changes in Simpson's accounts from nine cross-witness differences and fifteen issues elsewhere. The order of the kitchen visit is the most consequential unresolved change I found. The index includes benign and uncertain differences. It is a reading guide, not a score. Run `python3 ledger.py` for an integrity check of the index and the linked CITES tables. The research notes below describe the separate checks on scans, audio and carrier data.
+**Start with the [discrepancy index](DISCREPANCIES.md).** It covers 42 questions, including eight changes within Simpson's accounts, fifteen differences with other witnesses and nineteen issues elsewhere. Entries 31–42 extend the original 30 with checks of the voicemail service, luggage, car ride and interrupted call. The order of the kitchen visit is the most consequential unresolved change I found. The index includes benign and uncertain differences. It is a reading guide, not a score. Run `python3 ledger.py` for an integrity check of the index and the linked CITES tables. The research notes below describe the separate checks on scans, audio and carrier data.
 
 ## Run
 
