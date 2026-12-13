@@ -1,0 +1,25 @@
+{
+ "logbook_first_report": "1937-06-24 18:00Z",
+ "nm_from_auckland": 116,
+ "left_auckland_about": "1937-06-24 06:36:14.799525Z",
+ "last_report_before_nauru": "1937-07-02 00:00Z",
+ "nm_south_of_nauru_then": 174,
+ "arrives_nauru_about": "1937-07-02 17:00:39.708663Z",
+ "first_report_after_nauru": "1937-07-03 18:00Z",
+ "nm_from_nauru_then": 113,
+ "left_nauru_about": "1937-07-03 06:56:42.291141Z",
+ "logbook_last_report": "1937-07-14 00:00Z",
+ "last_position": [
+  -40.4,
+  174.1
+ ],
+ "nm_to_lyttelton": 202,
+ "reaches_lyttelton_about": "1937-07-14 19:49:12.470287Z",
+ "reports": 37,
+ "median_speed_kt": 10.2,
+ "newspapers": {
+  "left_auckland_for_nauru": "24 June 1937",
+  "left_nauru_for_lyttelton": "3 July 1937 (due 11 July)",
+  "read_at_first_hand": false
+ }
+}

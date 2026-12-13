@@ -264,6 +264,15 @@ Raw downloads go to `data/` (not committed).
     `check_r46.py` re-runs R46: which ship the Nauru track favours flips with the believed
     first-leg wind alone (13.5 kt favours the steamer, 25 kt favours Ontario).
 
+16. **The logbook ship is very probably the Myrtlebank** (`myrtlebank.py`). The unnamed ICOADS
+    logbook (ID 379140) implies the ship left Auckland about 0636 GMT 24 June, reached Nauru
+    about 1700 GMT 2 July, left Nauru about 0700 GMT 3 July and was entering Cook Strait, 202 nm
+    from Lyttelton, at 0000 GMT 14 July. New Zealand newspapers of 1937 (Papers Past) report
+    that the Myrtlebank left Auckland for Nauru on 24 June and left Nauru on 3 July for
+    Lyttelton. Both dates and the destination agree. The newspaper facts come from
+    search-engine summaries; the archive refuses scripted reading and the pages have not been
+    read at first hand here.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial
