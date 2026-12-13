@@ -743,5 +743,9 @@
    "skip_zone": false
   }
  ],
- "chance_of_silence_if_calling_on_6210_to_gardner": 0.0072
+ "chance_of_silence_if_calling_on_6210_to_gardner": 0.0072,
+ "from_2115_only": {
+  "rates_from_1745": 0.0112,
+  "rates_from_the_whole_night": 0.0179
+ }
 }

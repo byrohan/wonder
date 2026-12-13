@@ -151,6 +151,7 @@ CONS = {
     "consolidated, no glare": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), across_sd=18.0),
     "consolidated, one way north": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=1.0),
     "consolidated, one way south": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=0.0),
+    "consolidated, call rates from the whole night": dict(soon_share=0.0, silence=(0.78, 0.25, 0.9, 2000.0), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
     "consolidated, silence heard only to 150 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
 }
 SILENCE.update(CONS)

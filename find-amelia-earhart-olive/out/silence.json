@@ -53,6 +53,121 @@
  ],
  "chance_of_call_quarter_past": 0.8,
  "chance_of_call_quarter_to": 0.4,
+ "whole_night": {
+  "slots": [
+   {
+    "slot": "1415",
+    "heard": true,
+    "logged_at": [
+     "1415"
+    ]
+   },
+   {
+    "slot": "1445",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "1515",
+    "heard": true,
+    "logged_at": [
+     "1515"
+    ]
+   },
+   {
+    "slot": "1545",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "1615",
+    "heard": true,
+    "logged_at": [
+     "1623",
+     "1625"
+    ]
+   },
+   {
+    "slot": "1645",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "1715",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "1745",
+    "heard": true,
+    "logged_at": [
+     "1744",
+     "1745"
+    ]
+   },
+   {
+    "slot": "1815",
+    "heard": true,
+    "logged_at": [
+     "1815",
+     "1816",
+     "1817"
+    ]
+   },
+   {
+    "slot": "1845",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "1915",
+    "heard": true,
+    "logged_at": [
+     "1912"
+    ]
+   },
+   {
+    "slot": "1945",
+    "heard": false,
+    "logged_at": []
+   },
+   {
+    "slot": "2015",
+    "heard": true,
+    "logged_at": [
+     "2013"
+    ]
+   }
+  ],
+  "chance_of_call_quarter_past": 0.78,
+  "chance_of_call_quarter_to": 0.25,
+  "silence": [
+   {
+    "slot": "2045",
+    "chance_of_silence_if_still_flying_in_range": 0.775
+   },
+   {
+    "slot": "2115",
+    "chance_of_silence_if_still_flying_in_range": 0.232
+   },
+   {
+    "slot": "2145",
+    "chance_of_silence_if_still_flying_in_range": 0.18
+   },
+   {
+    "slot": "2215",
+    "chance_of_silence_if_still_flying_in_range": 0.054
+   },
+   {
+    "slot": "2245",
+    "chance_of_silence_if_still_flying_in_range": 0.042
+   },
+   {
+    "slot": "2315",
+    "chance_of_silence_if_still_flying_in_range": 0.013
+   }
+  ]
+ },
  "watch_after_2013": {
   "total": 32,
   "naming_6210": [

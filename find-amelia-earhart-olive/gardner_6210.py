@@ -135,6 +135,16 @@ def main():
         out["skip"].append(dict(f107=round(f107), lowest_foF2_MHz=round(lo, 1), skip_zone=bool(lo < 6.21)))
         print("  F10.7 %3d: lowest foF2 %.1f MHz -> %s" % (f107, lo, "skip zone possible" if lo < 6.21 else "no skip zone at any distance"))
     out["chance_of_silence_if_calling_on_6210_to_gardner"] = round(surv, 4)
+    alt = 1.0
+    for t, p in SLOTS:
+        if t > 20.75:                                      # the 2045 slot is inside ground-wave range anyway
+            alt *= 1 - (0.78 if p == 0.8 else 0.25) * LISTEN[t]
+    first = 1.0
+    for t, p in SLOTS:
+        if t > 20.75:
+            first *= 1 - p * LISTEN[t]
+    out["from_2115_only"] = dict(rates_from_1745=round(first, 4), rates_from_the_whole_night=round(alt, 4))
+    print("\nunheard on 6210 from 2115 to 2315: %.3f with the call rates from 1745, %.3f with those from the whole night" % (first, alt))
     json.dump(out, open(os.path.join(O, "gardner_6210.json"), "w"), indent=1)
 
 

@@ -2125,7 +2125,12 @@ slot, with the fuel left to the endurance model alone (no share forced to end so
 
 **Limits.**
 
-- Three slots of each kind is a small sample; halving the chance of a call is in the table.
+- Three slots of each kind is a small sample; halving the chance of a call is in the table. The whole
+  night from the first call heard (1415) gives a larger one: 6 of 7 quarter-past slots heard (only 1715
+  missed) and 1 of 6 quarter-to slots, so a quarter past was the schedule and 1745 was an extra call.
+  Those rates (0.78 and 0.25) put the silence at 0.23 through 2115, 0.05 through 2215 and 0.013 through
+  2315. Before 1745 a missed slot may be propagation and not a missed call, which is why the table above
+  uses the later slots.
 - The silence cannot tell an aircraft in the water from a failed transmitter or a crew that stopped
   calling.
 - The 150 nm range is a round figure: the Itasca logged strength 3 when the aircraft gave its distance as
@@ -2169,7 +2174,8 @@ the Itasca from a Gardner-bound aircraft:
 **So the silence bears on Gardner too.** With the call rates of section 56 (0.8 at a quarter past, 0.4 at
 a quarter to) and the Itasca's logged watch on 6210 (2106 to 2122, 2200, 2215, 2242 to 2254, 2312), an
 aircraft flying to Gardner and calling on 6210 as it had said goes unheard through 2315 with a chance of
-0.7%.
+0.7%. Leaving out the 2045 slot, when it would still have been inside ground-wave range, the chance is
+1.1%; with the call rates from the whole night (6 of 7 quarter-past slots), 1.8%.
 
 - The Gardner flight therefore needs one more thing: that the crew made no calls on 6210 for three hours
   after saying they would, or that the transmitter did not work on 6210 that morning, or that they went
@@ -2204,7 +2210,7 @@ Sections 54 to 57 each changed one thing. This puts them together (`where.py`, v
 
 ![consolidated map](out/where_consolidated.png)
 
-| | consolidated | range over six variants |
+| | consolidated | range over seven variants |
 |---|---|---|
 | down by 2115 GMT | 81% | 50 to 81% |
 | published sonar would have found it | 36% | 31 to 42% |
@@ -2218,8 +2224,8 @@ Sections 54 to 57 each changed one thing. This puts them together (`where.py`, v
 | still on it (missed) | 9% | 7 to 11% |
 | more than 140 nm NNW | 3% | 3 to 10% |
 
-(Variants: side spread 10 nm; within 100 nm; no radio range; half as likely to call; no glare; silence
-heard only to 150 nm.)
+(Variants: side spread 10 nm; within 100 nm; no radio range; half as likely to call; call rates from the
+whole night; no glare; silence heard only to 150 nm.)
 
 **What the map looks like.** It is a rim around the area already searched, not a spot. No 10 nm square
 holds more than 1.3%; the best 16 hold 17% and the best 40 hold 38% (`out/where_consolidated.csv`, with
@@ -2229,8 +2235,7 @@ coordinates). Three places stand out, in this order:
    Nothing published has been searched there. Top squares near 1.05 N 176.27 W, 1.20 N 176.33 W and
    0.89 N 176.20 W.
 2. **The north-west rim**, 60 to 90 nm up the line and 10 to 30 nm west of it, just beyond the mosaic's
-   edge: near 2.01 N 177.40 W and 1.80 N 177.49 W. Seven of seven variants keep the first of these in
-   their top 20.
+   edge: near 2.01 N 177.40 W and 1.80 N 177.49 W. Every variant keeps the first of these in its top 20.
 3. **South-west of Baker**, 40 to 50 nm down the line and 20 to 30 nm west of it: near 0.02 N 176.55 W.
    This is seamount-flank ground (section 55).
 

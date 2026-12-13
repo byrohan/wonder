@@ -4935,6 +4935,85 @@
    ],
    "likelihood": 0.01901075
   },
+  "consolidated, call rates from the whole night": {
+   "prior_share_on_grey": 0.393,
+   "chance_sonar_would_have_found_it": 0.354,
+   "after_sonar_share_still_on_grey": 0.082,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -72,
+    12,
+    106
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -35,
+    -3,
+    29
+   ],
+   "after_sonar_share_NNW_of_howland": 0.567,
+   "after_sonar_share_east_of_line": 0.469,
+   "after_sonar_share_within_40nm_of_howland": 0.265,
+   "sq_nm_holding_half": 5016,
+   "sq_nm_holding_90pct": 17548,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.648,
+     "mean_weight": 0.057247,
+     "share_inside_map": 0.9999
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.691,
+     "mean_weight": 0.086056,
+     "share_inside_map": 0.9999
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.679,
+     "mean_weight": 0.086425,
+     "share_inside_map": 0.9999
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.724,
+     "mean_weight": 0.098982,
+     "share_inside_map": 0.9999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.082,
+    "beside the grey, east side": 0.319,
+    "beside the grey, west side": 0.115,
+    "beyond its north end, up to 60 nm further": 0.194,
+    "beyond that, further north-north-west": 0.031,
+    "beyond its south end (past Baker)": 0.258,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.106,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.106,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.066
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.208,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.09
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.14,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.047
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.144,
+   "top20_blocks_shared_with_baseline": 7,
+   "end_time_shares": [
+    0.4223,
+    0.3359,
+    0.1101,
+    0.082,
+    0.0354,
+    0.0143
+   ],
+   "likelihood": 0.0821775
+  },
   "consolidated, silence heard only to 150 nm": {
    "prior_share_on_grey": 0.388,
    "chance_sonar_would_have_found_it": 0.349,

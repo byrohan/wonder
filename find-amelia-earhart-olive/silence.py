@@ -26,6 +26,7 @@ D = os.path.join(H, "data", "rad0702")
 O = os.path.join(H, "out")
 URL = "https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOLOG/RAD0702.PDF"
 HEARD = re.compile(r"^(KHAQQ CLNG|KHAQQ TO ITASCA|WANTS BEARING|ABOUT TWO HUNDRED|PSE TAKE BEARING|I WILL MAKE)")
+NIGHT = re.compile(r"HEARD EARHART|EARHART HEARD|ABLE HEAR EARHART|HRD EARHART PLANE|EARHART BROKE IN")
 LISTEN = re.compile(r"LSN|LISTENING|TUNING|\bNIL\b|\bNI FROM|NOTHING|NO SIGS|UNH")
 LISTEN_SLOTS = 0.9          # chance the ship would log a call made in a slot, given the watch below
 
@@ -73,6 +74,27 @@ def main():
     p15, p45 = (k15 + 1) / (n15 + 2), (k45 + 1) / (n45 + 2)
     print("quarter past: %d of %d heard -> %.2f | quarter to: %d of %d heard -> %.2f (rule of succession)" % (k15, n15, p15, k45, n45, p45))
 
+    # the whole night, from the first call heard (1415): before 1745 a missed slot may be propagation, not a missed call
+    heard_n = sorted({r["gmt"] for r in R if r["source"] in ("BELLARTS", "ITASCA1") and "1400" <= r["gmt"] <= "2100"
+                      and (HEARD.search(r["literal"]) or NIGHT.search(r["literal"]))})
+    night = []
+    for h in range(14, 21):
+        for mm in (15, 45):
+            t = h * 60 + mm
+            if t <= 20 * 60 + 15:
+                hit = [x for x in heard_n if -5 <= mins(x) - t <= 12]
+                night.append(dict(slot="%02d%02d" % (h, mm), heard=bool(hit), logged_at=hit))
+    a15 = [s_["heard"] for s_ in night if s_["slot"].endswith("15")]
+    a45 = [s_["heard"] for s_ in night if s_["slot"].endswith("45")]
+    q15, q45 = (sum(a15) + 1) / (len(a15) + 2), (sum(a45) + 1) / (len(a45) + 2)
+    print("\nwhole night from 1415: " + "  ".join("%s%s" % (s_["slot"], "+" if s_["heard"] else "-") for s_ in night))
+    print("quarter past: %d of %d heard -> %.2f | quarter to: %d of %d heard -> %.2f" % (sum(a15), len(a15), q15, sum(a45), len(a45), q45))
+    surv_n, rows_n = 1.0, []
+    for hh, mm in ((20, 45), (21, 15), (21, 45), (22, 15), (22, 45), (23, 15)):
+        surv_n *= 1 - (q45 if mm == 45 else q15) * LISTEN_SLOTS
+        rows_n.append(dict(slot="%02d%02d" % (hh, mm), chance_of_silence_if_still_flying_in_range=round(surv_n, 3)))
+    print("  with those rates, silence through 2115: %.3f, through 2215: %.3f, through 2315: %.3f" % (rows_n[1]["chance_of_silence_if_still_flying_in_range"], rows_n[3]["chance_of_silence_if_still_flying_in_range"], surv_n))
+
     watch = [r for r in R if r["source"] in ("BELLARTS", "ITASCA1", "ITASCA2") and r["gmt"] > "2013" and LISTEN.search(r["literal"])]
     by = dict(total=len(watch), naming_6210=[r["gmt"] for r in watch if re.search(r"62[01]\d", r["literal"])],
               naming_3105=[r["gmt"] for r in watch if "3105" in r["literal"]])
@@ -95,6 +117,7 @@ def main():
         rows.append(dict(slot="%02d%02d" % (hh, mm), chance_a_call_is_logged=round(p, 2), chance_of_silence_if_still_flying_in_range=round(surv, 3)))
         print("  still flying and in range through %02d%02d: silence has chance %.3f" % (hh, mm, surv))
     json.dump(dict(calls_logged=times, slots=slots, chance_of_call_quarter_past=round(p15, 2), chance_of_call_quarter_to=round(p45, 2),
+                   whole_night=dict(slots=night, chance_of_call_quarter_past=round(q15, 2), chance_of_call_quarter_to=round(q45, 2), silence=rows_n),
                    watch_after_2013=by, longest_gap_minutes=max(gaps)[0], silence=rows,
                    first_entries_naming_6210=[dict(gmt=r["gmt"], literal=r["literal"][:160]) for r in first6210]),
               open(os.path.join(O, "silence.json"), "w"), indent=1)
