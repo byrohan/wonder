@@ -3620,6 +3620,16 @@ sonar, on ground that only the 2023 and 2024 work can have touched. Nothing here
 navigator of Noonan's standing allowing no drift at all is the extreme case; half the wind left out already
 puts a third of what remains out there.
 
+**How much to give it.** The tests do not tell the cases apart, so the answer is whatever one believed
+beforehand. If p is the chance that the whole wind was left out, the share of what remains lying west of
+the charted ground is about 14% + 38% x p: 18% at one chance in ten, 33% at even odds. On the one piece
+of their practice that day that survives, the 07:18 GMT position report carried a wind, "23 knots", so
+the wind was being worked out in flight eleven hours earlier (the first-task folder reads the same report
+in its section on the forecast). That is a reason to keep p small, not a measurement of it. I also checked
+whether the vessel of 29 October 2024, which lay on ground Waitt had surveyed, sat over one of the 2009
+sonar's contacts: the nearest are half a mile off, weak, and absent from the raw records (section 64's
+"gone"), at a density below the survey's average. Nothing there.
+
 **Limits.** One change at a time. The wind is the reanalysis wind of section 53 (14.5 kt from the east at
 1,000 ft), not a measured one. The 2023 rectangles are those of section 67.
 
