@@ -1,0 +1,221 @@
+{
+ "grid": "3 arc-seconds (about 92 m)",
+ "surveys": [
+  "Melville 1999 (AVON02MV)",
+  "Okeanos Explorer 2017 (EX1701, EX1703)",
+  "Falkor 2017 (FK171005)"
+ ],
+ "coverage": {
+  "0-250 m from reef edge": {
+   "cells": 535,
+   "share_mapped": 0.06,
+   "median_depth_m": 220
+  },
+  "250-500 m from reef edge": {
+   "cells": 578,
+   "share_mapped": 0.21,
+   "median_depth_m": 341
+  },
+  "500-1000 m from reef edge": {
+   "cells": 1300,
+   "share_mapped": 0.31,
+   "median_depth_m": 563
+  },
+  "1000-2000 m from reef edge": {
+   "cells": 3137,
+   "share_mapped": 0.55,
+   "median_depth_m": 941
+  },
+  "2000-5000 m from reef edge": {
+   "cells": 13830,
+   "share_mapped": 0.97,
+   "median_depth_m": 1751
+  }
+ },
+ "shallowest_sounding_m": 159,
+ "off_the_strip": [
+  {
+   "from_reef_edge_m": [
+    0,
+    250
+   ],
+   "cells": 20,
+   "mapped": 9,
+   "depth_m": 236,
+   "slope_deg": 34.6
+  },
+  {
+   "from_reef_edge_m": [
+    250,
+    500
+   ],
+   "cells": 21,
+   "mapped": 21,
+   "depth_m": 375,
+   "slope_deg": 35.5
+  },
+  {
+   "from_reef_edge_m": [
+    500,
+    750
+   ],
+   "cells": 22,
+   "mapped": 22,
+   "depth_m": 540,
+   "slope_deg": 36.0
+  },
+  {
+   "from_reef_edge_m": [
+    750,
+    1000
+   ],
+   "cells": 23,
+   "mapped": 23,
+   "depth_m": 718,
+   "slope_deg": 40.7
+  },
+  {
+   "from_reef_edge_m": [
+    1000,
+    1250
+   ],
+   "cells": 24,
+   "mapped": 24,
+   "depth_m": 955,
+   "slope_deg": 38.7
+  },
+  {
+   "from_reef_edge_m": [
+    1250,
+    1500
+   ],
+   "cells": 25,
+   "mapped": 25,
+   "depth_m": 1122,
+   "slope_deg": 31.8
+  },
+  {
+   "from_reef_edge_m": [
+    1500,
+    1750
+   ],
+   "cells": 29,
+   "mapped": 29,
+   "depth_m": 1271,
+   "slope_deg": 29.2
+  },
+  {
+   "from_reef_edge_m": [
+    1750,
+    2000
+   ],
+   "cells": 27,
+   "mapped": 27,
+   "depth_m": 1397,
+   "slope_deg": 24.5
+  },
+  {
+   "from_reef_edge_m": [
+    2000,
+    2250
+   ],
+   "cells": 30,
+   "mapped": 30,
+   "depth_m": 1502,
+   "slope_deg": 23.2
+  },
+  {
+   "from_reef_edge_m": [
+    2250,
+    2500
+   ],
+   "cells": 31,
+   "mapped": 31,
+   "depth_m": 1609,
+   "slope_deg": 22.4
+  },
+  {
+   "from_reef_edge_m": [
+    2500,
+    2750
+   ],
+   "cells": 32,
+   "mapped": 32,
+   "depth_m": 1714,
+   "slope_deg": 23.1
+  },
+  {
+   "from_reef_edge_m": [
+    2750,
+    3000
+   ],
+   "cells": 32,
+   "mapped": 32,
+   "depth_m": 1818,
+   "slope_deg": 23.4
+  },
+  {
+   "from_reef_edge_m": [
+    3000,
+    3250
+   ],
+   "cells": 35,
+   "mapped": 35,
+   "depth_m": 1918,
+   "slope_deg": 21.8
+  },
+  {
+   "from_reef_edge_m": [
+    3250,
+    3500
+   ],
+   "cells": 35,
+   "mapped": 35,
+   "depth_m": 2018,
+   "slope_deg": 22.4
+  },
+  {
+   "from_reef_edge_m": [
+    3500,
+    3750
+   ],
+   "cells": 37,
+   "mapped": 37,
+   "depth_m": 2112,
+   "slope_deg": 21.0
+  },
+  {
+   "from_reef_edge_m": [
+    3750,
+    4000
+   ],
+   "cells": 39,
+   "mapped": 39,
+   "depth_m": 2207,
+   "slope_deg": 20.8
+  }
+ ],
+ "off_the_strip_first_mapped": {
+  "distance_from_reef_edge_m": 147,
+  "depth_m": 196
+ },
+ "mean_slope_reef_edge_to_first_sounding_deg": 53.1,
+ "nearest_seabed_gentler_than_20_deg": {
+  "distance_from_reef_edge_m": 2458,
+  "depth_m": 1646
+ },
+ "nearest_seabed_gentler_than_15_deg": {
+  "distance_from_reef_edge_m": 2458,
+  "depth_m": 1646
+ },
+ "nearest_seabed_gentler_than_10_deg": {
+  "distance_from_reef_edge_m": 7652,
+  "depth_m": 3412
+ },
+ "distance_to_200_m_depth": 158,
+ "distance_to_500_m_depth": 581,
+ "distance_to_1000_m_depth": 1164,
+ "distance_to_1500_m_depth": 2119,
+ "distance_to_2000_m_depth": 3309,
+ "distance_to_3000_m_depth": 6213
+}

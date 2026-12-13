@@ -222,3 +222,24 @@ in the same pass.
 - **Morning of 9 July** (USS Colorado's planes over Gardner). From 1800 to 2000 GMT the strip was under
   0.42-0.71 m of water (0.29-0.58 m with the lower 1937 sea level); it was down to a film by 2100-2130. I have
   not fixed the minute of the overflight; the ship's time zone decides which end of this applies.
+
+## 11. The seabed below the reef strip
+
+`seabed.py` fetches NOAA's mosaic of archived ship sonar (3 arc-seconds, about 92 m) around the island. Four
+cruises contribute: Melville 1999, Okeanos Explorer (two legs) and Falkor in 2017. The 2019 Nautilus survey of
+the island is not in the archive.
+
+- Coverage by distance from the reef edge: 6% of the seabed within 250 m is mapped, 21% at 250-500 m, 31% at
+  500-1,000 m, 55% at 1-2 km, 97% at 2-5 km. The shallowest sounding anywhere is 159 m.
+- Off the reef strip north of the Norwich City the mapping comes closest: the first sounding is 147 m from the
+  reef edge at 196 m depth, a mean drop of 53 degrees from the edge.
+- From there the slope holds 35-41 degrees down to about 1,000 m (1.2 km out), 25-32 degrees to 1,400 m, and
+  first eases below 20 degrees at about 1,650 m depth, 2.5 km from the reef. 500 m depth is 0.6 km out,
+  1,000 m is 1.2 km, 2,000 m is 3.3 km.
+
+At this grid size ledges smaller than about 100 m do not show, and such ledges are where the Norwich City's own
+debris lies. With that limit: the public soundings show no broad resting place for wreckage off the strip above
+about 1,650 m. TIGHAR's 2012 plan was sonar to 1,500 m and video to 1,000 m, and its log calls 722 m "near
+maximum" for the vehicle.
+
+Seabed sonar mosaic: https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_mosaic/ImageServer (NOAA NCEI). TIGHAR 2012 expedition plan and log: https://www.tighar.org/Publications/TTracks/2012Vol_28/June_2012.pdf , https://tighar.org/Projects/Earhart/Niku7/niku7dailies3.html
