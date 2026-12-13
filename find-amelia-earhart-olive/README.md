@@ -87,3 +87,24 @@ About two minutes after the downloads. Outputs go to `out/`. `data/` is not in g
 - utide (Codiga's unified tidal analysis, Python version).
 - TIGHAR: Post-Loss Radio Signal Catalog (Brandenburg and Gillespie); "Post-Loss Signal Statistics with Tide
   Information" (Brandenburg, 2006).
+
+## 4. Ships in the Marshall Islands, from weather logs
+
+`marshalls.py` reads ICOADS Release 3.1, the archive of ship weather reports built for climate research, which
+includes the Japanese Kobe Collection of merchant-ship logs. It lists every report from 25 June to 31 July 1937
+inside 0-16 N, 158-176 E: 87 reports, 76 of them from five Japanese ships.
+
+- One Japanese ship (ICOADS id 437352, no name in the data) is logged every six hours from Yokohama (12 June)
+  to Palau, Truk, Ponape and Jaluit, and back the same way to Yokohama (24 July): 128 reports. It was at Ponape
+  from 28 June to 1 July, reached Jaluit at 2100 GMT on 3 July and left at 0900 GMT on 6 July, heading west.
+  Its easternmost logged position is 169.4 E, 24 nm from Jaluit and 154 nm from Mili.
+- No other report in the archive falls within 300 nm of Mili between 1 and 20 July.
+- A second Japanese ship (437221) came north from New Zealand, lay near Ocean Island from 1 to 6 July (no reports
+  while there), then went on to Japan.
+- The mail ship's own weather on the way in, 2-3 July at 5 N, 164-169 E: wind from the north-east, 9 to 13 kt,
+  visibility good.
+
+What this is worth: a dated, positioned record, made for another purpose, of the one merchant ship that served
+Jaluit in the week of the disappearance, and it did not go toward Mili. What it cannot say: the archive holds
+merchant ships that kept weather logs. Naval vessels (the survey ship usually named in the Mili story) are not
+in it, and a ship in port made no reports, so local trips of a day or two from Jaluit would not show.

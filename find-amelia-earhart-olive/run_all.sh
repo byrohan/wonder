@@ -9,3 +9,4 @@ python3 gardner_tide.py
 python3 validate_tide.py
 python3 signals_tide.py
 python3 tighar_compare.py
+python3 marshalls.py
