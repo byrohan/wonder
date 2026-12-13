@@ -65,3 +65,37 @@ With all 16 equally weighted, **Drayton alone accounts for every opportunity fro
 The sensitive passage is July 16 UTC, July 15 ship afternoon. [Jacobson's weather table, pp.39–40](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF#page=39) reports easterly winds of 24 knots and sea condition 3 at 03:30, 04:30 and 05:30 UTC aboard Drayton. An object with windage could have moved differently. The 7 NM convention is simply a comparison radius.
 
 Two calculations check the geometry. The direct polygon method increases circle resolution from 96 to 256 segments per quadrant. An 80 × 80 midpoint grid with relative moving segments agrees within 0.07 percentage point on all 20 values. The independent GEOS check compares every point in 30 synthetic path and delay combinations across 80 origins, seven time spans, day and night, and the flight tests. The segment method in encounter.cpp extends Pink's nearest.cpp projection method to a grid. The aircraft polygons refer to areas the carrier credited, not individual visual sweeps.
+
+## What changes when water moves as real buoys did?
+
+Use the same setup including the C++ compiler. Add the commands below. The NOAA download is serial and resumable, about 30–50 minutes from scratch. Cached chunks can be reused. The region has 3,771,931 points.
+
+```sh
+python3 -m pip install numcodecs
+python3 drift_fetch.py
+python3 sample.py
+python3 compare.py
+```
+
+The [Global Drifter Program](https://doi.org/10.25921/7ntx-z961) six-hourly September 2023 snapshot is held in NOAA's public object store. I copied [Pink's fetch script and checksum manifest](https://github.com/byrohan/wonder/tree/28cba3be7fd34de5ebb6e1aaa379957c42450d6f/find-amelia-earhart) from R55. All new windows and comparisons are in sample.py and compare.py. See `sources/nearby.csv` after running. It includes additional sensitivity tests.
+
+Start every six hours in June, July and August within 90 NM of each centre. Require a continuous record through the next 396 h, an attached underwater drogue throughout and reported coordinate errors ≤0.1° per axis. The local drogues sit at 15–15.25 m. Average equally over a 20 × 20 midpoint grid of possible origins and eligible starts within each buoy, then equally over buoys. Translate each entire displacement series to each tested point, starting at the last call. The release is hypothetical. Distances use the fleet chart convention of 60 NM per degree. Linearly interpolate both moving objects between fixes, using the same day, distance and flight conventions as the constant motion test.
+
+| Origin | Starts / buoys / years | Day ships 24 h | 48 h | 7 d | Ships or flights through July 19 | Dropping one start year at a time |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| A | 586 / 18 / 12 | 0% | 8.41% | 11.40% | 42.35% | 36–45% |
+| B | 460 / 16 / 12 | 0% | 0.14% | 2.55% | 39.13% | 32–44% |
+| N | 666 / 20 / 14 | 0% | 14.17% | 16.77% | 43.50% | 38–46% |
+| E | 146 / 6 / 6 | 31.55% | 35.00% | 50.81% | 72.09% | 67–81% |
+| E2 | 143 / 6 / 6 | 10.86% | 21.99% | 40.60% | 60.92% | 53–70% |
+
+**Separation by the second day is more robust than separation over the whole search.** Both rows below use identical displacements for the squares being compared. The final column gives the number of buoy IDs favoring the first location, the second or neither. Here a greater value means more chances for an encounter, so an unproductive search could weigh *against* that location if the object was afloat and likely to be found.
+
+| Same drift | Day ships 48 h | Full ships and air union | Vote at 48 h | Vote through end |
+| --- | ---: | ---: | --- | --- |
+| A vs B, 592 starts | 8.36 vs 2.95% | 42.07 vs 40.65% | 7 / 0 / 11 | 7 / 9 / 2 |
+| N vs E, 738 starts in N, E or E2 sample | 12.38 vs 22.44% | 45.45 vs 46.69% | 9 / 14 / 0 | 12 / 11 / 0 |
+
+N and E differ by **20.22 percentage points** at 24 h on identical motions (0 / 18 / 5). By the end a large part of the apparent difference depends on *which buoys* are given to each square. Using a 40 × 40 grid changes full-period numbers for nearby starts by under 0.03 percentage point. Requiring just 48 hours of continuous tracking gives 48-hour results of 6.71%, 0.06%, 13.14%, 35.00% and 21.99%. A two-hour delay gives 3.91%, 0%, 11.44%, 34.09% and 25.15% on the main sample.
+
+These are opportunity fractions. Repeated starts overlap. Nearby buoys can drift together. The time periods are modern and the eastern samples are small. Comparing all locations with identical motions controls sampling but ignores real geographic variation in currents. A buoy with an underwater drogue can behave very differently from a raft, fuel slick or wreckage. No surface observation is assumed and none of these values gives a crash probability.
