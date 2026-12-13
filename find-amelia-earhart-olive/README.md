@@ -715,6 +715,11 @@ The satellite measurement puts the highest reef strip at +0.02 m, and finds no 3
 atoll bare once the sea is 0.16 m above its mean (sections 5 and 7). The disagreement is the height of the
 reef, and that is the thing measured here.
 
+Was there higher reef to stand on? In the whole-atoll map of section 7, of the 9,744 reef pixels whose
+flooding level could be fitted (28% of the reef within 300 m of the open sea), the highest floods at +0.26 m;
+eight flood at +0.20 m or above and none at +0.30 m. Ground that was dry with the sea at +0.48 m was ground
+that does not flood at all in eleven years of images: beach, not reef flat.
+
 So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
 have sent and those stations could hardly have heard.
 
