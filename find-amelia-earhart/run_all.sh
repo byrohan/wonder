@@ -1,0 +1,14 @@
+#!/bin/bash
+# Reproduce everything from a fresh clone.  Needs python3 (3.10+) and internet.  ~60 MB of public data.
+set -e
+cd "$(dirname "$0")"
+python3 -m venv .venv
+.venv/bin/pip install -q -r requirements.txt
+.venv/bin/python fetch_icoads.py     # ICOADS R3.1 ship reports, June+July 1937 (NOAA NCEI, 24 MB)
+.venv/bin/python fetch_20cr.py       # 20CRv3 wind subset (NOAA PSL OPeNDAP; the server can take 10-15 min)
+.venv/bin/python winds.py            # winds along the route, required airspeed per leg
+.venv/bin/python ships.py            # reanalysis vs ship winds; the Nauru-bound ship at 1030 GMT
+.venv/bin/python celestial.py        # sun line, sunrise, Moon cut
+.venv/bin/python flight.py           # airspeed / fuel Monte Carlo, Gardner reach
+[ -f tides_radio.py ] && .venv/bin/python tides_radio.py || true
+echo "done - see out/*.json and out/*.png"

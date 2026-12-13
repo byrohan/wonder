@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+xarray
+netCDF4
+requests
+skyfield
+matplotlib

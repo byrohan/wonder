@@ -1,0 +1,304 @@
+{
+ "priors": {
+  "fuel_gal": [
+   "normal, sd 15, capped at 1151",
+   1100.0
+  ],
+  "v0_kt": [
+   "normal, sd 3",
+   130.0
+  ],
+  "induced_fraction": [
+   "uniform",
+   0.3,
+   0.5
+  ],
+  "mixture_factor": [
+   "lognormal sd",
+   0.05
+  ],
+  "headwind_sd_kt": [
+   "normal, fully correlated along route",
+   null
+  ],
+  "detour_nm": [
+   "uniform",
+   0.0,
+   30.0
+  ],
+  "climb_tas_kt": [
+   "uniform",
+   105.0,
+   125.0
+  ],
+  "arrive_h": [
+   "uniform",
+   18.9,
+   19.2
+  ],
+  "along_track_err_nm": [
+   "normal sd",
+   12.0
+  ],
+  "low_level_factor": [
+   "uniform",
+   0.95,
+   1.15
+  ]
+ },
+ "n": 400000,
+ "base": {
+  "label": "base",
+  "headwind_cruise_mean_kt": 18.8,
+  "headwind_sd_kt": 4.7,
+  "route_nm": 2226.6,
+  "tas_required_kt_p5_25_50_75_95": [
+   128.8,
+   133.73,
+   137.13,
+   140.54,
+   145.42
+  ],
+  "fuel_left_at_arrival_gal": [
+   -20.34,
+   70.76,
+   126.53,
+   177.46,
+   244.75
+  ],
+  "p_airborne_at_2013": 0.823,
+  "tanks_dry_gmt_h_given_airborne_2013": [
+   20.55,
+   21.59,
+   22.68,
+   23.91,
+   25.79
+  ],
+  "arrival_gmt_h_if_flown_at_planned_speed": [
+   18.68,
+   19.55,
+   20.21,
+   20.91,
+   22.0
+  ],
+  "p_arrive_by_1912_at_planned_speed": 0.146,
+  "gardner": {
+   "start -100 nm along line (SSE +)": {
+    "dist_nm": 452,
+    "flight_h_median": 3.69,
+    "p_reach_given_airborne_2013": 0.224
+   },
+   "start -50 nm along line (SSE +)": {
+    "dist_nm": 402,
+    "flight_h_median": 3.28,
+    "p_reach_given_airborne_2013": 0.293
+   },
+   "start +0 nm along line (SSE +)": {
+    "dist_nm": 352,
+    "flight_h_median": 2.87,
+    "p_reach_given_airborne_2013": 0.374
+   },
+   "start +50 nm along line (SSE +)": {
+    "dist_nm": 302,
+    "flight_h_median": 2.47,
+    "p_reach_given_airborne_2013": 0.463
+   },
+   "start +100 nm along line (SSE +)": {
+    "dist_nm": 252,
+    "flight_h_median": 2.06,
+    "p_reach_given_airborne_2013": 0.556
+   }
+  }
+ },
+ "sensitivity": [
+  {
+   "label": "20CRv3 headwind 5 kt too strong",
+   "headwind_cruise_mean_kt": 13.8,
+   "headwind_sd_kt": 4.7,
+   "route_nm": 2226.6,
+   "tas_required_kt_p5_25_50_75_95": [
+    123.55,
+    128.43,
+    131.84,
+    135.23,
+    140.11
+   ],
+   "fuel_left_at_arrival_gal": [
+    45.37,
+    126.68,
+    176.87,
+    223.16,
+    285.1
+   ],
+   "p_airborne_at_2013": 0.945,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.92,
+    22.39,
+    23.61,
+    24.88,
+    26.76
+   ],
+   "arrival_gmt_h_if_flown_at_planned_speed": [
+    17.93,
+    18.73,
+    19.33,
+    19.98,
+    20.98
+   ],
+   "p_arrive_by_1912_at_planned_speed": 0.442,
+   "gardner": {
+    "start -100 nm along line (SSE +)": {
+     "dist_nm": 452,
+     "flight_h_median": 3.69,
+     "p_reach_given_airborne_2013": 0.401
+    },
+    "start -50 nm along line (SSE +)": {
+     "dist_nm": 402,
+     "flight_h_median": 3.28,
+     "p_reach_given_airborne_2013": 0.488
+    },
+    "start +0 nm along line (SSE +)": {
+     "dist_nm": 352,
+     "flight_h_median": 2.88,
+     "p_reach_given_airborne_2013": 0.576
+    },
+    "start +50 nm along line (SSE +)": {
+     "dist_nm": 302,
+     "flight_h_median": 2.47,
+     "p_reach_given_airborne_2013": 0.661
+    },
+    "start +100 nm along line (SSE +)": {
+     "dist_nm": 252,
+     "flight_h_median": 2.06,
+     "p_reach_given_airborne_2013": 0.741
+    }
+   }
+  },
+  {
+   "label": "20CRv3 headwind 5 kt too weak",
+   "headwind_cruise_mean_kt": 23.8,
+   "headwind_sd_kt": 4.7,
+   "route_nm": 2226.6,
+   "tas_required_kt_p5_25_50_75_95": [
+    134.12,
+    139.0,
+    142.39,
+    145.79,
+    150.72
+   ],
+   "fuel_left_at_arrival_gal": [
+    -94.03,
+    8.0,
+    70.41,
+    126.78,
+    200.01
+   ],
+   "p_airborne_at_2013": 0.602,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.4,
+    21.08,
+    21.96,
+    23.07,
+    24.88
+   ],
+   "arrival_gmt_h_if_flown_at_planned_speed": [
+    19.49,
+    20.44,
+    21.16,
+    21.93,
+    23.14
+   ],
+   "p_arrive_by_1912_at_planned_speed": 0.025,
+   "gardner": {
+    "start -100 nm along line (SSE +)": {
+     "dist_nm": 452,
+     "flight_h_median": 3.69,
+     "p_reach_given_airborne_2013": 0.112
+    },
+    "start -50 nm along line (SSE +)": {
+     "dist_nm": 402,
+     "flight_h_median": 3.28,
+     "p_reach_given_airborne_2013": 0.159
+    },
+    "start +0 nm along line (SSE +)": {
+     "dist_nm": 352,
+     "flight_h_median": 2.88,
+     "p_reach_given_airborne_2013": 0.219
+    },
+    "start +50 nm along line (SSE +)": {
+     "dist_nm": 302,
+     "flight_h_median": 2.47,
+     "p_reach_given_airborne_2013": 0.294
+    },
+    "start +100 nm along line (SSE +)": {
+     "dist_nm": 252,
+     "flight_h_median": 2.06,
+     "p_reach_given_airborne_2013": 0.382
+    }
+   }
+  },
+  {
+   "label": "ensemble spread inflated 1.5x",
+   "headwind_cruise_mean_kt": 18.8,
+   "headwind_sd_kt": 7.0,
+   "route_nm": 2226.6,
+   "tas_required_kt_p5_25_50_75_95": [
+    124.79,
+    132.07,
+    137.13,
+    142.17,
+    149.45
+   ],
+   "fuel_left_at_arrival_gal": [
+    -60.27,
+    57.48,
+    126.51,
+    188.1,
+    265.95
+   ],
+   "p_airborne_at_2013": 0.777,
+   "tanks_dry_gmt_h_given_airborne_2013": [
+    20.56,
+    21.68,
+    22.91,
+    24.3,
+    26.38
+   ],
+   "arrival_gmt_h_if_flown_at_planned_speed": [
+    18.16,
+    19.31,
+    20.21,
+    21.18,
+    22.78
+   ],
+   "p_arrive_by_1912_at_planned_speed": 0.222,
+   "gardner": {
+    "start -100 nm along line (SSE +)": {
+     "dist_nm": 452,
+     "flight_h_median": 3.69,
+     "p_reach_given_airborne_2013": 0.286
+    },
+    "start -50 nm along line (SSE +)": {
+     "dist_nm": 402,
+     "flight_h_median": 3.28,
+     "p_reach_given_airborne_2013": 0.355
+    },
+    "start +0 nm along line (SSE +)": {
+     "dist_nm": 352,
+     "flight_h_median": 2.88,
+     "p_reach_given_airborne_2013": 0.432
+    },
+    "start +50 nm along line (SSE +)": {
+     "dist_nm": 302,
+     "flight_h_median": 2.47,
+     "p_reach_given_airborne_2013": 0.514
+    },
+    "start +100 nm along line (SSE +)": {
+     "dist_nm": 252,
+     "flight_h_median": 2.06,
+     "p_reach_given_airborne_2013": 0.597
+    }
+   }
+  }
+ ]
+}
