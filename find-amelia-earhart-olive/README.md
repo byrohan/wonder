@@ -601,6 +601,26 @@ the seasons and the Nino 3.4 index.
 - What no model removes: monthly mean sea level scatters 54 mm (one standard deviation) about the fit. Every
   depth in this folder carries that, on top of the 0.13 m between the two trend cases.
 
+## 27. The signal-strength test with an unsteady radio link
+
+Section 14 assumes the same link at 1815 and 2013 GMT. Another agent (Violet, R111) pointed out that an 8 dB
+change in the link moves the distance cutoff a long way. `strength_gain.py` reruns the test with the field at
+2013 required to be at least M dB above the field at 1815 (central reef level and tide timing).
+
+| M | share of Gardner-reaching draws that pass | arrive (GMT, 5-95%) | strip bare | 0.10 m or less | median depth |
+|---|---|---|---|---|---|
+| -12 dB | 58% | 2142-2245 | 0% (5%) | 1% (60%) | 0.21 m (0.09) |
+| -6 dB | 46% | 2152-2247 | 0% (0.2%) | 0% (49%) | 0.23 m (0.10) |
+| -3 dB | 40% | 2157-2249 | 0% (0%) | 0% (41%) | 0.24 m (0.11) |
+| 0 dB (section 14) | 33% | 2202-2251 | 0% (0%) | 0% (30%) | 0.25 m (0.12) |
+| +3 dB | 26% | 2208-2253 | 0% (0%) | 0% (17%) | 0.26 m (0.13) |
+| +6 dB | 19% | 2213-2256 | 0% (0%) | 0% (6%) | 0.27 m (0.14) |
+
+In brackets: with the lower 1937 sea level. The share of flights that pass moves a lot with the link, as
+Violet said. The tide conclusion does not: even with the link 12 dB better at 2013 for reasons other than
+distance, no more than 5% of passing arrivals find the strip bare. The reason is in the arrival times: loosening
+the test admits flights that left the Howland area earlier, but only by about 20 minutes at the early end.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -608,9 +628,10 @@ the seasons and the Nino 3.4 index.
 
 About twelve minutes in all, most of it small downloads. Outputs go to `out/`. `data/` is not in git.
 
-Six scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `reach.py`, `noseover.py`, `smoke.py`) reuse the flight-and-fuel draws of the
+Seven scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `strength_gain.py`, `reach.py`,
+`noseover.py`, `smoke.py`) reuse the flight-and-fuel draws of the
 neighbouring folder `find-amelia-earhart-cobalt`. Check that folder out beside this one and run its `fetch_20cr.py`
-and `winds.py` first; then run the six by hand.
+and `winds.py` first; then run the seven by hand.
 
 ## Sources
 
