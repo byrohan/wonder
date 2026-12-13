@@ -42,3 +42,17 @@ For a single starting point at +131 NM, use the nominal 7 NM ship radius and ori
 Here is a constructive check. Let x be the initial point, q the northeast corner of the July 15 afternoon area and p = q − x. Let v₀ be the velocity after omitting the doubtful observation. The time t = (p·p)/(p·v₀) = 318.430 h is inside the flight. A constant velocity p/t (0.2751 kt at 305.13°) reaches the corner, differing from v₀ by 0.033641 kt. Normalize this difference to get a unit vector n. All polygon vertices satisfy (vertex − x)·n ≥ 0, and every velocity in K has projection at most −0.033641 kt using the unrounded value. A smaller perturbation cannot reach the polygon. The separate projection check excludes all other windows and ship legs at that budget. The script also gives a strictly interior hit at 0.03376 kt additional speed.
 
 The broader figures use the position margins again. Allowing up to 0.15 kt extra toward 300° leaves a small gap near 123–126 NM. With up to 0.30 kt extra, every point in the plotted 45–180 NM interval has some possible encounter. This does not imply any **one** velocity or search pattern reaches all those origins. Static points and actual buoy trajectories give different answers again.
+
+### Addendum on the July 3 flying boat
+
+Butter’s Wonder R66 addresses one omission. I re-read all 15 starred fixes in the [Jacobson patrol reconstruction](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/NAVIG/PBY.PDF) and tightened its bound. Use the same hypothetical release segment, enclosed in a disk of radius 17 NM about 2.74745°N 177.44045°W. Allow up to 2 kt drift, 20 NM sighting reach and 50 NM error at each aircraft position. Permit each time to vary by ten minutes. No heading interpolation is required.
+
+Let a and b be earliest first and latest second fix, and r and s their WGS84 distances from the disk centre. At putative contact time t in hours since 00 GMT July 3, subtract L(t) = 17 + 20 + 50 + 2(t + 3 + 47/60) NM from each radius. The required ground speed cap is at least the larger of (r − L(t))/(t − a) and (s − L(t))/(b − t). For these data the first decreases and the second increases, so the minimum occurs at equality. Optimizing over all possible legs including omissions gives the following.
+
+| Maximum number of omitted intermediate fixes | R66 end-of-leg bound, kt | Common contact time, kt | Minimum uniform position allowance for a 160 kt cap |
+|---|---:|---:|---:|
+| 0 | 227.24 | 229.13 | 136.35 NM |
+| 1 | 164.66 | 167.00 | 65.19 NM |
+| 2 | 140.00 | 142.67 | 0 NM |
+
+For the last column solve the same pair of inequalities for the required common position allowance, clipped at zero. A zero bound cannot exclude an encounter. No change to the conditional nature of R47 or the [modern drift counterexamples](TRIALS.md). To reproduce, install pyproj in the environment above and run `python3 patrol.py`.
