@@ -150,3 +150,23 @@ more than 0.3 m; at none or one was the water above the 24 inch (0.61 m) propell
 Limits. `z` is the ocean tide level at which a pixel begins to be covered under ordinary surf, which is the right
 quantity for "was there water on it", but it is not a surveyed height. It assumes Gardner's sea level moves with
 Kanton's, and that the reef surface is where it was in 1937. Ten-metre pixels cannot see a single dry lane.
+
+## 6. Fuel, flight time and tide together
+
+`arrival.py` joins the flight-and-fuel Monte Carlo of the neighbouring folder `find-amelia-earhart-cobalt`
+(380,000 draws) with sections 1 and 5. For each draw that has the fuel to reach Gardner by turning down the
+157/337 line, it takes the arrival time and reads the water over the reef strip at that moment.
+
+Draws that meet the line by 1918 GMT and are still flying at 2013 (116,509; these fit the radio record):
+
+| when she turns for Gardner | can reach it | arrival, GMT (5%-50%-95%) | strip dry on arrival | water over the strip (5%-50%-95%) |
+|---|---|---|---|---|
+| at once on meeting the line | 68% | 2032 - 2149 - 2239 | 16% (43% with the 1937 sea-level trend) | 0 - 0.15 - 0.29 m (0 - 0.03 - 0.16 m) |
+| after the 2013 GMT message | 29% | 2303 - 2328 - 2358 | 0% (0%) | 0.34 - 0.37 - 0.39 m (0.21 - 0.24 - 0.26 m) |
+
+So a landing on a dry reef needs her to have left the Howland area well before her last message, in which she
+said she was still on the line near the island. Leaving after that message, every arrival that the fuel allows
+(33,778 draws) meets 8 to 15 inches of water over the strip, about an hour before high water.
+
+To rerun: check out both folders, run the cobalt folder's `run_all.sh` first (it fetches the wind data), then
+`python3 arrival.py` here.
