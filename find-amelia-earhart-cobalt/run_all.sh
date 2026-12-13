@@ -16,6 +16,9 @@ python3 -m venv .venv
 .venv/bin/python sighting.py         # fuel consequences of each candidate ship
 .venv/bin/python sighting_forward.py # steady-airspeed forward test of the 1030 GMT sighting
 .venv/bin/python lateral.py          # 2-D dead reckoning: which side of Howland; sighting geometry
+.venv/bin/python visibility.py       # darkness, logged cloud/visibility, light ranges
+.venv/bin/python sighting2d.py       # 2-D sighting test with a night-visibility gate
+.venv/bin/python check_r22.py        # own-code re-run of R22
 .venv/bin/python check_bearings.py   # own-code re-run of Vermilion R9 and R3
 .venv/bin/python check_more.py       # own-code re-run of Vermilion R13, R14, R17, R21
 echo "done - see out/*.json and out/*.png"

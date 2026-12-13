@@ -1,0 +1,203 @@
+{
+ "draws": 380000,
+ "prior": "position time uniform 0530-0718 GMT; TAS normal(133, 7) kt; forecast-wind steering with one star fix",
+ "gates": [
+  {
+   "ship": "ontario",
+   "radius_nm": 6,
+   "share_of_draws": 0.05026,
+   "n": 19097,
+   "tas_kt": [
+    119.45,
+    130.29,
+    140.93
+   ],
+   "at_nukumanu_position_gmt_h": [
+    6.6,
+    7.0,
+    7.3
+   ],
+   "reaches_line_gmt_h": [
+    19.4,
+    20.5,
+    21.93
+   ],
+   "reaches_line_gmt": "2030",
+   "nm_along_line_plus_NNW": [
+    61.31,
+    89.52,
+    119.57
+   ],
+   "share_on_line_by_1918": 0.0229
+  },
+  {
+   "ship": "steamer",
+   "radius_nm": 6,
+   "share_of_draws": 0.00157,
+   "n": 597,
+   "tas_kt": [
+    120.19,
+    129.66,
+    140.68
+   ],
+   "at_nukumanu_position_gmt_h": [
+    5.5,
+    6.0,
+    6.7
+   ],
+   "reaches_line_gmt_h": [
+    18.6,
+    19.6,
+    20.8
+   ],
+   "reaches_line_gmt": "1936",
+   "nm_along_line_plus_NNW": [
+    94.11,
+    130.93,
+    165.04
+   ],
+   "share_on_line_by_1918": 0.2915
+  },
+  {
+   "ship": "ontario",
+   "radius_nm": 12,
+   "share_of_draws": 0.11576,
+   "n": 43987,
+   "tas_kt": [
+    119.63,
+    130.48,
+    141.1
+   ],
+   "at_nukumanu_position_gmt_h": [
+    6.6,
+    7.1,
+    7.3
+   ],
+   "reaches_line_gmt_h": [
+    19.4,
+    20.5,
+    21.9
+   ],
+   "reaches_line_gmt": "2030",
+   "nm_along_line_plus_NNW": [
+    52.46,
+    83.8,
+    122.45
+   ],
+   "share_on_line_by_1918": 0.0271
+  },
+  {
+   "ship": "steamer",
+   "radius_nm": 12,
+   "share_of_draws": 0.00468,
+   "n": 1778,
+   "tas_kt": [
+    120.54,
+    130.48,
+    141.64
+   ],
+   "at_nukumanu_position_gmt_h": [
+    5.59,
+    6.0,
+    6.7
+   ],
+   "reaches_line_gmt_h": [
+    18.58,
+    19.5,
+    20.7
+   ],
+   "reaches_line_gmt": "1930",
+   "nm_along_line_plus_NNW": [
+    88.8,
+    123.58,
+    161.0
+   ],
+   "share_on_line_by_1918": 0.3324
+  },
+  {
+   "ship": "ontario",
+   "radius_nm": 35,
+   "share_of_draws": 0.27002,
+   "n": 102606,
+   "tas_kt": [
+    119.72,
+    130.52,
+    141.17
+   ],
+   "at_nukumanu_position_gmt_h": [
+    6.6,
+    7.1,
+    7.3
+   ],
+   "reaches_line_gmt_h": [
+    19.4,
+    20.5,
+    22.0
+   ],
+   "reaches_line_gmt": "2030",
+   "nm_along_line_plus_NNW": [
+    17.66,
+    62.25,
+    121.23
+   ],
+   "share_on_line_by_1918": 0.0246
+  },
+  {
+   "ship": "steamer",
+   "radius_nm": 35,
+   "share_of_draws": 0.06688,
+   "n": 25415,
+   "tas_kt": [
+    122.39,
+    132.56,
+    143.61
+   ],
+   "at_nukumanu_position_gmt_h": [
+    5.6,
+    6.1,
+    6.8
+   ],
+   "reaches_line_gmt_h": [
+    18.4,
+    19.3,
+    20.4
+   ],
+   "reaches_line_gmt": "1918",
+   "nm_along_line_plus_NNW": [
+    60.52,
+    92.6,
+    131.16
+   ],
+   "share_on_line_by_1918": 0.4392
+  }
+ ],
+ "prior_share_on_line_by_1918": 0.3652,
+ "odds_ontario_to_steamer_at_6nm": 32.0,
+ "odds_ontario_to_steamer_at_12nm": 24.7,
+ "odds_ontario_to_steamer_at_35nm": 4.0,
+ "on_time_flights": {
+  "share": 0.3652,
+  "pass_ontario_gmt_h": [
+   8.7,
+   9.3,
+   10.1
+  ],
+  "pass_ontario_nm": [
+   3.38,
+   15.23,
+   36.05
+  ],
+  "pass_steamer_gmt_h": [
+   9.8,
+   10.4,
+   11.2
+  ],
+  "pass_steamer_nm": [
+   26.69,
+   55.32,
+   83.95
+  ],
+  "share_within_12nm_of_ontario": 0.3866,
+  "share_within_12nm_of_steamer": 0.0064
+ }
+}

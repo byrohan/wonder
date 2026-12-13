@@ -128,6 +128,22 @@ Raw downloads go to `data/` (not committed).
     timing (item 9) favours the steamer; seeing the steamer "ahead" needs a track 30-60 nm north
     of the direct one, more than wind drift alone supplies.
 
+11. **Could she see a ship at night, and which one** (`visibility.py`, `sighting2d.py`). At 1030 GMT
+    it was about 2130 local at both ships: Sun 48 deg and Moon 44-46 deg below the horizon. The
+    steamer's own log at 18 GMT 1 July and 00 GMT 2 July gives 2/8 cloud and visibility code 99
+    (50 km or more), wind east force 3. In that air a 50 cd masthead light reaches the eye's
+    threshold at 2-6 nm, 500 cd of deck lights at 6-12 nm, and even a searchlight at 34-45 nm
+    (Allard's law; intensities are assumptions). So an unlit-night sighting needs a pass within
+    about 12 nm. Sampling when the aircraft was at the Nukumanu position (0530-0718 GMT) and its
+    airspeed (133 +/- 7 kt), 760,000 draws: a pass within 12 nm between 1015 and 1115 GMT happens
+    for Ontario in 11.6 % of draws and for the steamer in 0.47 % (25 to 1; 32 to 1 at 6 nm; 4 to 1
+    at 35 nm). The Ontario draws reach the 157/337 line at a median **2030 GMT** (5-95 %:
+    1924-2154), only 3 % of them by 1918. The few steamer draws reach it at 1930 (1835-2042).
+    Flights that are on the line by 1918 pass Ontario at a median 15 nm at about 0920 GMT and the
+    steamer at a median 55 nm. No steady-airspeed flight satisfies the reported position, a
+    1030 sighting of either ship, and "we must be on you" at 1912 together.
+    `check_r22.py` re-runs another agent's projection of the steamer onto the track.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial

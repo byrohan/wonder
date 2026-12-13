@@ -1,0 +1,329 @@
+{
+ "sky_at_1030_gmt": {
+  "ontario": {
+   "sun": -48.1,
+   "moon": -45.6,
+   "local_mean_time_h": 21.53
+  },
+  "steamer": {
+   "sun": -49.0,
+   "moon": -43.5,
+   "local_mean_time_h": 21.65
+  }
+ },
+ "logbook_reports_within_450nm_12Z_1Jul_to_00Z_3Jul": {
+  "n": 3,
+  "ships": 2,
+  "cloud_oktas": [
+   2,
+   2,
+   3
+  ],
+  "median_cloud_oktas": 2.0,
+  "visibility_codes": [
+   99,
+   99,
+   99
+  ],
+  "note": "VV 97 = 10-20 km, 98 = 20-50 km, 99 = 50 km or more (WMO code 4377)"
+ },
+ "light_range_nm_allard": {
+  "steamer masthead oil/electric light, about 50 cd (the 1910 rule: visible 5 miles)": {
+   "vis 20 km, threshold 2e-07 lux": 4.1,
+   "vis 20 km, threshold 2e-06 lux": 1.9,
+   "vis 50 km, threshold 2e-07 lux": 5.7,
+   "vis 50 km, threshold 2e-06 lux": 2.3
+  },
+  "working deck lights, about 500 cd (assumed)": {
+   "vis 20 km, threshold 2e-07 lux": 7.3,
+   "vis 20 km, threshold 2e-06 lux": 4.1,
+   "vis 50 km, threshold 2e-07 lux": 11.6,
+   "vis 50 km, threshold 2e-06 lux": 5.7
+  },
+  "a 5,000 cd fixed light, the figure Nauru radioed for its new light (from secondary sources)": {
+   "vis 20 km, threshold 2e-07 lux": 11.2,
+   "vis 20 km, threshold 2e-06 lux": 7.3,
+   "vis 50 km, threshold 2e-07 lux": 20.0,
+   "vis 50 km, threshold 2e-06 lux": 11.6
+  },
+  "a 1,000,000 cd searchlight pointed at the aircraft (no record that either ship did this)": {
+   "vis 20 km, threshold 2e-07 lux": 22.1,
+   "vis 20 km, threshold 2e-06 lux": 17.1,
+   "vis 50 km, threshold 2e-07 lux": 45.3,
+   "vis 50 km, threshold 2e-06 lux": 33.6
+  }
+ },
+ "thresholds": "2e-7 lux = the standard practical threshold for a point light on a dark night; 2e-6 lux = ten times that, for an unalerted pilot looking through a windscreen",
+ "passes": [
+  {
+   "scenario": "forecast/no-fix",
+   "closest_pass_ontario_nm": [
+    3.4,
+    8.5,
+    15.5,
+    24.1,
+    36.9
+   ],
+   "closest_pass_ontario_gmt_h": [
+    9.3,
+    9.4,
+    9.6,
+    9.7,
+    9.8
+   ],
+   "share_passing_within_10nm_of_ontario": 0.3082,
+   "share_passing_within_20nm_of_ontario": 0.6403,
+   "share_passing_within_35nm_of_ontario": 0.9337,
+   "closest_pass_steamer_nm": [
+    25.8,
+    43.4,
+    55.5,
+    67.6,
+    84.9
+   ],
+   "closest_pass_steamer_gmt_h": [
+    10.4,
+    10.6,
+    10.7,
+    10.8,
+    11.1
+   ],
+   "share_passing_within_10nm_of_steamer": 0.0053,
+   "share_passing_within_20nm_of_steamer": 0.0242,
+   "share_passing_within_35nm_of_steamer": 0.1276,
+   "closest_pass_nauru_nm": [
+    97.2,
+    115.0,
+    127.2,
+    139.3,
+    156.5
+   ],
+   "closest_pass_nauru_gmt_h": [
+    10.4,
+    10.6,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "share_passing_within_10nm_of_nauru": 0.0,
+   "share_passing_within_20nm_of_nauru": 0.0,
+   "share_passing_within_35nm_of_nauru": 0.0
+  },
+  {
+   "scenario": "forecast/fix",
+   "closest_pass_ontario_nm": [
+    3.4,
+    8.3,
+    15.5,
+    24.2,
+    36.8
+   ],
+   "closest_pass_ontario_gmt_h": [
+    9.3,
+    9.4,
+    9.5,
+    9.7,
+    9.8
+   ],
+   "share_passing_within_10nm_of_ontario": 0.3091,
+   "share_passing_within_20nm_of_ontario": 0.6408,
+   "share_passing_within_35nm_of_ontario": 0.9337,
+   "closest_pass_steamer_nm": [
+    25.8,
+    43.4,
+    55.5,
+    67.7,
+    84.8
+   ],
+   "closest_pass_steamer_gmt_h": [
+    10.4,
+    10.6,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "share_passing_within_10nm_of_steamer": 0.0054,
+   "share_passing_within_20nm_of_steamer": 0.0229,
+   "share_passing_within_35nm_of_steamer": 0.1257,
+   "closest_pass_nauru_nm": [
+    97.3,
+    115.1,
+    127.3,
+    139.4,
+    156.5
+   ],
+   "closest_pass_nauru_gmt_h": [
+    10.4,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "share_passing_within_10nm_of_nauru": 0.0,
+   "share_passing_within_20nm_of_nauru": 0.0,
+   "share_passing_within_35nm_of_nauru": 0.0
+  },
+  {
+   "scenario": "measured/fix",
+   "closest_pass_ontario_nm": [
+    3.3,
+    8.1,
+    15.4,
+    23.9,
+    36.8
+   ],
+   "closest_pass_ontario_gmt_h": [
+    9.3,
+    9.4,
+    9.5,
+    9.7,
+    9.8
+   ],
+   "share_passing_within_10nm_of_ontario": 0.3169,
+   "share_passing_within_20nm_of_ontario": 0.6451,
+   "share_passing_within_35nm_of_ontario": 0.9347,
+   "closest_pass_steamer_nm": [
+    26.0,
+    43.1,
+    55.4,
+    67.4,
+    84.7
+   ],
+   "closest_pass_steamer_gmt_h": [
+    10.4,
+    10.6,
+    10.7,
+    10.8,
+    11.1
+   ],
+   "share_passing_within_10nm_of_steamer": 0.0059,
+   "share_passing_within_20nm_of_steamer": 0.0238,
+   "share_passing_within_35nm_of_steamer": 0.1287,
+   "closest_pass_nauru_nm": [
+    97.4,
+    114.7,
+    127.1,
+    139.1,
+    156.4
+   ],
+   "closest_pass_nauru_gmt_h": [
+    10.4,
+    10.6,
+    10.7,
+    10.8,
+    11.1
+   ],
+   "share_passing_within_10nm_of_nauru": 0.0,
+   "share_passing_within_20nm_of_nauru": 0.0,
+   "share_passing_within_35nm_of_nauru": 0.0
+  },
+  {
+   "scenario": "forecast/late-fix",
+   "closest_pass_ontario_nm": [
+    3.4,
+    8.3,
+    15.4,
+    23.8,
+    36.8
+   ],
+   "closest_pass_ontario_gmt_h": [
+    9.3,
+    9.4,
+    9.6,
+    9.7,
+    9.8
+   ],
+   "share_passing_within_10nm_of_ontario": 0.3115,
+   "share_passing_within_20nm_of_ontario": 0.6505,
+   "share_passing_within_35nm_of_ontario": 0.9348,
+   "closest_pass_steamer_nm": [
+    25.1,
+    43.1,
+    55.2,
+    67.2,
+    84.8
+   ],
+   "closest_pass_steamer_gmt_h": [
+    10.4,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "share_passing_within_10nm_of_steamer": 0.0066,
+   "share_passing_within_20nm_of_steamer": 0.0267,
+   "share_passing_within_35nm_of_steamer": 0.1328,
+   "closest_pass_nauru_nm": [
+    96.6,
+    114.8,
+    127.0,
+    139.0,
+    156.5
+   ],
+   "closest_pass_nauru_gmt_h": [
+    10.4,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+   ],
+   "share_passing_within_10nm_of_nauru": 0.0,
+   "share_passing_within_20nm_of_nauru": 0.0,
+   "share_passing_within_35nm_of_nauru": 0.0
+  },
+  {
+   "scenario": "forecast/fix (position current at 0718, 128 kt)",
+   "closest_pass_ontario_nm": [
+    3.1,
+    8.0,
+    15.0,
+    24.2,
+    38.0
+   ],
+   "closest_pass_ontario_gmt_h": [
+    10.6,
+    10.8,
+    10.9,
+    11.0,
+    11.3
+   ],
+   "share_passing_within_10nm_of_ontario": 0.3234,
+   "share_passing_within_20nm_of_ontario": 0.6483,
+   "share_passing_within_35nm_of_ontario": 0.9255,
+   "closest_pass_steamer_nm": [
+    22.2,
+    41.1,
+    54.1,
+    67.2,
+    85.8
+   ],
+   "closest_pass_steamer_gmt_h": [
+    11.7,
+    12.0,
+    12.1,
+    12.3,
+    12.6
+   ],
+   "share_passing_within_10nm_of_steamer": 0.0104,
+   "share_passing_within_20nm_of_steamer": 0.0396,
+   "share_passing_within_35nm_of_steamer": 0.159,
+   "closest_pass_nauru_nm": [
+    93.7,
+    112.8,
+    125.8,
+    139.0,
+    157.5
+   ],
+   "closest_pass_nauru_gmt_h": [
+    11.7,
+    12.0,
+    12.1,
+    12.3,
+    12.6
+   ],
+   "share_passing_within_10nm_of_nauru": 0.0,
+   "share_passing_within_20nm_of_nauru": 0.0,
+   "share_passing_within_35nm_of_nauru": 0.0
+  }
+ ]
+}

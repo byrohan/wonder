@@ -20,6 +20,7 @@ from common import *
 
 O = winds.O; rng = np.random.default_rng(157337); N = 20000; DT = 0.1
 HOW = PLACES["Howland"]
+OBJ = {"ontario": ONTARIO, "steamer": (-1.67, 167.28), "nauru": (-0.53, 166.92)}   # ships at 1030 GMT (R10) and Nauru island
 
 def fc_wind(lon):
     """forecast wind as (u, v) in kt: ESE (112.5) 13.5 kt west of 165 E, ENE (67.5) 18 kt east of it"""
@@ -36,9 +37,9 @@ def line_coord(lat, lon):
     a = np.radians(337.0); ux, uy = np.sin(a), np.cos(a)
     return x * uy - y * ux, x * ux + y * uy
 
-def run(scen, t0=6.2, tas_mu=136.0):
+def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False):
     lat = np.full(N, P0718_DM[0]); lon = np.full(N, P0718_DM[1]); blat, blon = lat.copy(), lon.copy()
-    tas = rng.normal(tas_mu, 4, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(0, 4.0, N)
+    tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(0, 4.0, N)
     t_fix = rng.uniform(16, 17, N) if "late" in scen else rng.uniform(11, 14, N)
     has_fix = "no-fix" not in scen
     bu_m = np.zeros(N); bv_m = np.zeros(N); learned = np.zeros(N, bool)
@@ -46,7 +47,7 @@ def run(scen, t0=6.2, tas_mu=136.0):
     frozen = np.zeros(N, bool); hdg_hold = np.zeros(N)
     done = np.zeros(N, bool); along = np.full(N, np.nan); t_cross = np.full(N, np.nan); snap = {}
     t = t0
-    tas = tas + (rng.uniform(-0.25, 0.25, N)) * 0.0   # (start-time scatter is folded into the airspeed prior)
+    cpa = {k: np.full(N, 1e9) for k in OBJ}; t_cpa = {k: np.full(N, np.nan) for k in OBJ}
     while t < 24 and not done.all():
         hpa = ft_to_hpa(np.full(N, float(winds.alt_profile(t))))
         u = winds.sample(winds.U, np.full(N, t), lat, lon, hpa) * MS_TO_KT + eu
@@ -67,6 +68,9 @@ def run(scen, t0=6.2, tas_mu=136.0):
         along[hit] = al1[hit]; t_cross[hit] = t + DT; done |= hit
         lat, lon, blat, blon = nlat, nlon, nblat, nblon; t += DT
         if abs(t - 10.5) < DT / 2: snap = dict(lat=lat.copy(), lon=lon.copy())
+        if t < 14:
+            for k, p in OBJ.items():
+                dk = gc_dist(lat, lon, *p); m = dk < cpa[k]; cpa[k][m] = dk[m]; t_cpa[k][m] = t
         if has_fix:
             f = (t_fix >= t - DT) & (t_fix < t)
             if f.any():
@@ -80,11 +84,14 @@ def run(scen, t0=6.2, tas_mu=136.0):
                share_within_20nm_of_howland=round(float(np.mean(np.abs(al) < 20)), 3), share_beyond_40nm_NNW=round(float(np.mean(al > 40)), 3),
                share_beyond_40nm_SSE=round(float(np.mean(al < -40)), 3))
     if snap:
-        steamer = (-1.67, 167.28)
-        for nm, p in (("ontario", ONTARIO), ("steamer", steamer)):
+        for nm, p in OBJ.items():
             d = gc_dist(snap["lat"], snap["lon"], *p); rel = (gc_bearing(snap["lat"], snap["lon"], *p) - gc_bearing(snap["lat"], snap["lon"], *HOW) + 180) % 360 - 180
             res[f"at_1030_{nm}_range_nm"] = q(d); res[f"at_1030_{nm}_deg_off_nose"] = q(rel)
             res[f"at_1030_{nm}_within_35nm_and_45deg"] = round(float(np.mean((d < 35) & (np.abs(rel) < 45))), 4)
+    for k in OBJ:
+        res[f"closest_pass_{k}_nm"] = q(cpa[k]); res[f"closest_pass_{k}_gmt_h"] = q(t_cpa[k])
+        for lim in (10, 20, 35): res[f"share_passing_within_{lim}nm_of_{k}"] = round(float(np.mean(cpa[k] < lim)), 4)
+    if detail: return dict(tas=tas, cpa=cpa, t_cpa=t_cpa, t_cross=t_cross, along=along)
     return res, along
 
 def main():
