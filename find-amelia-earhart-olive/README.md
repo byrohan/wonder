@@ -823,7 +823,7 @@ not of 1937.
 Getting there is another matter. Section 5's fit puts the reef between the strip and the beach lower than the
 strip: flooding level -0.36 m at 150 to 200 m inshore of the wreck's longitude and -0.40 m at 200 to 300 m
 (90 and 51 pixels fitted, so thinly measured), against +0.02 m on the strip. A direct look agrees
-(`out/moat.json`, cloud-guarded passes, median brightness by distance seaward of the beach):
+(`moat.py`, cloud-guarded passes, median brightness by distance seaward of the beach):
 
 | sea level | passes | 10-30 m | 30-50 m | 50-80 m | 80-120 m | 120-180 m |
 |---|---|---|---|---|---|---|
