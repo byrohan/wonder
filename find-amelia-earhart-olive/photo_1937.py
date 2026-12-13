@@ -49,7 +49,7 @@ def cost(p, X):
     return float(np.mean(np.minimum(np.sqrt(((PTS[:, 0, None] - u[None]) ** 2 + (PTS[:, 1, None] - v[None]) ** 2).min(1)), 25.0)))
 
 def main():
-    a = photo(); mask, origin = island(); edge = mask & ~binary_erosion(mask); rr, cc = np.nonzero(edge); X = np.c_[cc * 10.0 + 5, -(rr * 10.0 + 5), np.zeros(len(rr))][::2]
+    photo(); mask, origin = island(); edge = mask & ~binary_erosion(mask); rr, cc = np.nonzero(edge); X = np.c_[cc * 10.0 + 5, -(rr * 10.0 + 5), np.zeros(len(rr))][::2]
     B = [(5500, 15000), (-9000, 500), (225, 305), (0, 30), (-8, 8), (300, 4000)]; tr = pyproj.Transformer.from_crs(32701, 4326, always_xy=True); rows = []; fits = {}
     for h in HEIGHTS:
         b = min((differential_evolution(lambda q: cost((q[0], q[1], h, q[2], q[3], q[4], q[5]), X), B, seed=s, popsize=30, maxiter=300, tol=1e-8, polish=True) for s in range(3)), key=lambda r: r.fun)
@@ -60,9 +60,9 @@ def main():
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     fig, ax = plt.subplots(1, 3, figsize=(13, 3.6))
     for k, h in enumerate((HEIGHTS[0], best["height_m"], HEIGHTS[-1])):
-        u, v = project(fits[h], X); ax[k].imshow(a[290:540], cmap="gray", extent=(0, 404, 540, 290)); ax[k].plot(u, v, "r.", ms=1); ax[k].plot(PTS[:, 0], PTS[:, 1], "c+", ms=5); ax[k].set_xlim(0, 404); ax[k].set_ylim(540, 290)
+        u, v = project(fits[h], X); ax[k].plot(u, v, "r.", ms=1); ax[k].plot(PTS[:, 0], PTS[:, 1], "b+", ms=6); ax[k].set_xlim(0, 404); ax[k].set_ylim(540, 290)
         ax[k].set_title(f"camera at {round(h / 0.3048)} ft: mean miss {[r for r in rows if r['height_m'] == h][0]['mean_miss_rows']} rows", fontsize=9); ax[k].set_xticks([]); ax[k].set_yticks([])
-    fig.suptitle("9 July 1937 photograph (grey), traced points (blue), today's shoreline seen from the fitted camera (red)", fontsize=9); fig.tight_layout(); fig.savefig(os.path.join(O, "photo_1937.png"), dpi=110)
+    fig.suptitle("Points traced from the 9 July 1937 photograph (blue) and today's shoreline seen from the fitted camera (red); the photograph itself is not reproduced", fontsize=9); fig.tight_layout(); fig.savefig(os.path.join(O, "photo_1937.png"), dpi=110)
 
 if __name__ == "__main__":
     main()
