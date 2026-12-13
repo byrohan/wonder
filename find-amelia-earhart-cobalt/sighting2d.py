@@ -14,10 +14,10 @@ import lateral
 O = lateral.O; T0 = np.arange(5.5, 7.31, 0.1)
 
 def draws(via=None, **kw):
-    rows = {k: [] for k in ("tas", "t0", "t_cross", "along", "cpa_o", "cpa_s", "tc_o", "tc_s")}
+    rows = {k: [] for k in ("tas", "dtas", "t0", "t_cross", "along", "cpa_o", "cpa_s", "tc_o", "tc_s", "s_lat", "s_lon", "s_hdg")}
     for t0 in T0:
         d = lateral.run("forecast/fix", t0=float(t0), tas_mu=133.0, tas_sd=7.0, detail=True, via=via, **kw)
-        rows["tas"].append(d["tas"]); rows["t0"].append(np.full(lateral.N, t0)); rows["t_cross"].append(d["t_cross"]); rows["along"].append(d["along"])
+        rows["tas"].append(d["tas"]); rows["dtas"].append(d["dtas"]); rows["s_lat"].append(d["snap"]["lat"]); rows["s_lon"].append(d["snap"]["lon"]); rows["s_hdg"].append(d["snap"]["hdg"]); rows["t0"].append(np.full(lateral.N, t0)); rows["t_cross"].append(d["t_cross"]); rows["along"].append(d["along"])
         rows["cpa_o"].append(d["cpa"]["ontario"]); rows["cpa_s"].append(d["cpa"]["steamer"]); rows["tc_o"].append(d["t_cpa"]["ontario"]); rows["tc_s"].append(d["t_cpa"]["steamer"])
     return {k: np.concatenate(v) for k, v in rows.items()}
 

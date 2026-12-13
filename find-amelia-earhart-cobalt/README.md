@@ -232,6 +232,22 @@ Raw downloads go to `data/` (not committed).
     of the direct line near 167 E, however it came about. Steamer draws meet the line a median
     62 nm NNW of Howland (35-93) in the base case.
 
+14. **Best-evidence case** (`best_evidence.py`). True wind: the reanalysis less 3.3 kt of northward
+    component (item 10). Believed wind: ESE at the 23 kt Earhart reported at 0718, then the
+    forecast second leg. The forecast radioed after take-off (Jacobson `MSG8.PDF`, record 3006:
+    "winds east south east about twenty five knots to Ontario then east to east north east about
+    20 knot to Howland") was sent to the aircraft three times and Lae had "reason believe Earhart
+    received these" (`MSG11.PDF`). Then the aircraft meets the 157/337 line a median **30 nm NNW**
+    of Howland (5-95 %: 18 SSE to 85 NNW; 32 % within 20 nm) if the second leg was believed ENE,
+    and **5 nm NNW** (46 SSE to 57 NNW; 48 % within 20 nm) if E by N. On a direct track it passes
+    within 12 nm of Ontario at 1015-1115 GMT in only 0.2 % of draws and of the steamer in none:
+    the believed stronger ESE wind holds it south of Ontario. Aimed 90 nm south of Nauru:
+    Ontario 15 %, steamer 1 %; aimed 60 nm south: Ontario 12 %, steamer 12-15 %. So under the
+    best-supported winds any sighting of a ship means the track ran north of the direct line,
+    by some 15-25 nm for Ontario and about 70 nm for the Myrtlebank. Other agents' R49 and R50
+    show the limits: the 23 kt report has no direction, and Itasca's log has the wind due east
+    in the last hours, so the 3.3 kt correction may not hold on the approach.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial

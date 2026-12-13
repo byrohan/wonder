@@ -37,7 +37,7 @@ def line_coord(lat, lon):
     a = np.radians(337.0); ux, uy = np.sin(a), np.cos(a)
     return x * uy - y * ux, x * ux + y * uy
 
-def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=None, start=None):
+def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=None, start=None, speedup_sd=0.0, speedup_mu=0.0):
     start = P0718_DM if start is None else start
     lat = np.full(N, start[0]); lon = np.full(N, start[1]); blat, blon = lat.copy(), lon.copy()
     tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(v_bias, 4.0, N)
@@ -49,7 +49,10 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=No
     done = np.zeros(N, bool); along = np.full(N, np.nan); t_cross = np.full(N, np.nan); snap = {}
     t = t0
     cpa = {k: np.full(N, 1e9) for k in OBJ}; t_cpa = {k: np.full(N, np.nan) for k in OBJ}
+    dtas = rng.normal(speedup_mu, speedup_sd, N) if speedup_sd > 0 else np.zeros(N)   # change of airspeed after 1030 GMT
+    sped = False
     while t < 24 and not done.all():
+        if not sped and t >= 10.5: tas = tas + dtas; sped = True
         hpa = ft_to_hpa(np.full(N, float(winds.alt_profile(t))))
         u = winds.sample(winds.U, np.full(N, t), lat, lon, hpa) * MS_TO_KT + eu
         v = winds.sample(winds.V, np.full(N, t), lat, lon, hpa) * MS_TO_KT + ev
@@ -72,7 +75,7 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=No
         hit = (~done) & (a0 < 0) & (a1 >= 0)
         along[hit] = al1[hit]; t_cross[hit] = round(t + DT, 6); done |= hit   # rounded so that '<= 19.3' includes the 1918 step
         lat, lon, blat, blon = nlat, nlon, nblat, nblon; t += DT
-        if abs(t - 10.5) < DT / 2: snap = dict(lat=lat.copy(), lon=lon.copy())
+        if abs(t - 10.5) < DT / 2: snap = dict(lat=lat.copy(), lon=lon.copy(), hdg=np.degrees(hdg) % 360)
         if t < 14:
             for k, p in OBJ.items():
                 dk = gc_dist(lat, lon, *p); m = dk < cpa[k]; cpa[k][m] = dk[m]; t_cpa[k][m] = t
@@ -96,7 +99,7 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=No
     for k in OBJ:
         res[f"closest_pass_{k}_nm"] = q(cpa[k]); res[f"closest_pass_{k}_gmt_h"] = q(t_cpa[k])
         for lim in (10, 20, 35): res[f"share_passing_within_{lim}nm_of_{k}"] = round(float(np.mean(cpa[k] < lim)), 4)
-    if detail: return dict(tas=tas, cpa=cpa, t_cpa=t_cpa, t_cross=t_cross, along=along)
+    if detail: return dict(snap=snap, dtas=dtas, tas=tas - dtas, cpa=cpa, t_cpa=t_cpa, t_cross=t_cross, along=along)
     return res, along
 
 def main():

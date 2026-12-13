@@ -1,0 +1,218 @@
+[
+ {
+  "belief": "ESE 23 then ENE 18",
+  "aim": "direct",
+  "nm_along_line_plus_NNW": [
+   -18.3,
+   30.6,
+   85.0
+  ],
+  "share_NNW": 0.85,
+  "share_within_20nm_of_howland": 0.316,
+  "share_passing_ontario": 0.0017,
+  "share_passing_steamer": 0.0,
+  "on_time_draws_nm_along_line": [
+   -14.2,
+   27.8,
+   74.7
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ],
+  "steamer_draws_meet_line_gmt_h": null
+ },
+ {
+  "belief": "ESE 23 then ENE 18",
+  "aim": "120 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -18.9,
+   30.0,
+   84.4
+  ],
+  "share_NNW": 0.845,
+  "share_within_20nm_of_howland": 0.322,
+  "share_passing_ontario": 0.0237,
+  "share_passing_steamer": 0.0002,
+  "on_time_draws_nm_along_line": [
+   -14.7,
+   27.4,
+   74.3
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.4,
+   20.6,
+   22.0
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   18.9,
+   19.6,
+   20.7
+  ]
+ },
+ {
+  "belief": "ESE 23 then ENE 18",
+  "aim": "90 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -19.9,
+   29.3,
+   83.6
+  ],
+  "share_NNW": 0.838,
+  "share_within_20nm_of_howland": 0.329,
+  "share_passing_ontario": 0.1477,
+  "share_passing_steamer": 0.0134,
+  "on_time_draws_nm_along_line": [
+   -15.4,
+   26.8,
+   74.0
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.5
+  ]
+ },
+ {
+  "belief": "ESE 23 then ENE 18",
+  "aim": "60 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -20.9,
+   28.6,
+   83.2
+  ],
+  "share_NNW": 0.831,
+  "share_within_20nm_of_howland": 0.335,
+  "share_passing_ontario": 0.1157,
+  "share_passing_steamer": 0.145,
+  "on_time_draws_nm_along_line": [
+   -16.1,
+   26.3,
+   73.8
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.6,
+   20.8,
+   22.2
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   18.3,
+   19.3,
+   20.4
+  ]
+ },
+ {
+  "belief": "ESE 23 then E by N 20",
+  "aim": "direct",
+  "nm_along_line_plus_NNW": [
+   -46.3,
+   5.1,
+   57.2
+  ],
+  "share_NNW": 0.568,
+  "share_within_20nm_of_howland": 0.485,
+  "share_passing_ontario": 0.0016,
+  "share_passing_steamer": 0.0,
+  "on_time_draws_nm_along_line": [
+   -36.5,
+   6.2,
+   51.3
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ],
+  "steamer_draws_meet_line_gmt_h": null
+ },
+ {
+  "belief": "ESE 23 then E by N 20",
+  "aim": "120 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -46.7,
+   4.8,
+   56.9
+  ],
+  "share_NNW": 0.563,
+  "share_within_20nm_of_howland": 0.485,
+  "share_passing_ontario": 0.0225,
+  "share_passing_steamer": 0.0001,
+  "on_time_draws_nm_along_line": [
+   -36.8,
+   6.0,
+   51.3
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.0
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   19.0,
+   19.6,
+   20.7
+  ]
+ },
+ {
+  "belief": "ESE 23 then E by N 20",
+  "aim": "90 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -47.3,
+   4.4,
+   56.7
+  ],
+  "share_NNW": 0.558,
+  "share_within_20nm_of_howland": 0.484,
+  "share_passing_ontario": 0.1465,
+  "share_passing_steamer": 0.008,
+  "on_time_draws_nm_along_line": [
+   -37.3,
+   5.7,
+   51.2
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.5,
+   20.6,
+   22.1
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.5
+  ]
+ },
+ {
+  "belief": "ESE 23 then E by N 20",
+  "aim": "60 nm south of Nauru",
+  "nm_along_line_plus_NNW": [
+   -48.0,
+   4.0,
+   56.6
+  ],
+  "share_NNW": 0.553,
+  "share_within_20nm_of_howland": 0.482,
+  "share_passing_ontario": 0.1161,
+  "share_passing_steamer": 0.1197,
+  "on_time_draws_nm_along_line": [
+   -37.7,
+   5.5,
+   51.3
+  ],
+  "ontario_draws_meet_line_gmt_h": [
+   19.7,
+   20.8,
+   22.3
+  ],
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.4
+  ]
+ }
+]
