@@ -1,0 +1,70 @@
+{
+ "source": "ETOPO 2022 15 arc-second",
+ "steep_means_slope_over_deg": 10.0,
+ "areas": {
+  "the searched (grey) area": {
+   "depth_m_p5_p50_p95": [
+    5014,
+    5298,
+    5462
+   ],
+   "shallowest_m": 4149,
+   "deepest_m": 5561,
+   "share_shallower_than_4000m": 0.0,
+   "slope_deg_p50_p95": [
+    0.8,
+    4.2
+   ],
+   "share_steeper_than_10deg": 0.009,
+   "share_flatter_than_2deg": 0.849
+  },
+  "north box (80 to 120 nm up the line, 20 nm either side)": {
+   "depth_m_p5_p50_p95": [
+    5239,
+    5409,
+    5517
+   ],
+   "shallowest_m": 4732,
+   "deepest_m": 5632,
+   "share_shallower_than_4000m": 0.0,
+   "slope_deg_p50_p95": [
+    0.8,
+    4.5
+   ],
+   "share_steeper_than_10deg": 0.014,
+   "share_flatter_than_2deg": 0.862
+  },
+  "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+   "depth_m_p5_p50_p95": [
+    4806,
+    5376,
+    5484
+   ],
+   "shallowest_m": 2411,
+   "deepest_m": 5565,
+   "share_shallower_than_4000m": 0.015,
+   "slope_deg_p50_p95": [
+    0.7,
+    5.7
+   ],
+   "share_steeper_than_10deg": 0.024,
+   "share_flatter_than_2deg": 0.862
+  },
+  "south box (40 to 100 nm down the line, 25 nm either side)": {
+   "depth_m_p5_p50_p95": [
+    3227,
+    5298,
+    5587
+   ],
+   "shallowest_m": 1064,
+   "deepest_m": 5726,
+   "share_shallower_than_4000m": 0.106,
+   "slope_deg_p50_p95": [
+    2.0,
+    19.1
+   ],
+   "share_steeper_than_10deg": 0.155,
+   "share_flatter_than_2deg": 0.498
+  }
+ }
+}

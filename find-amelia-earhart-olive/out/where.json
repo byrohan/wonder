@@ -23,22 +23,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -93,7 +93,7 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     }
    },
@@ -148,7 +148,7 @@
    "navigation_cases": {
     "forecast/fix": {
      "share_passing_radio_test": 0.706,
-     "mean_weight": 0.4013,
+     "mean_weight": 0.401257,
      "share_inside_map": 0.9985
     }
    },
@@ -203,7 +203,7 @@
    "navigation_cases": {
     "measured/fix": {
      "share_passing_radio_test": 0.705,
-     "mean_weight": 0.2509,
+     "mean_weight": 0.250886,
      "share_inside_map": 0.9987
     }
    },
@@ -258,7 +258,7 @@
    "navigation_cases": {
     "forecast/late-fix": {
      "share_passing_radio_test": 0.745,
-     "mean_weight": 0.2874,
+     "mean_weight": 0.287385,
      "share_inside_map": 0.999
     }
    },
@@ -313,22 +313,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.661,
-     "mean_weight": 0.3995,
+     "mean_weight": 0.399459,
      "share_inside_map": 0.9964
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.709,
-     "mean_weight": 0.3244,
+     "mean_weight": 0.324435,
      "share_inside_map": 0.9979
     },
     "measured/fix": {
      "share_passing_radio_test": 0.711,
-     "mean_weight": 0.1599,
+     "mean_weight": 0.159912,
      "share_inside_map": 0.9991
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.754,
-     "mean_weight": 0.1876,
+     "mean_weight": 0.187629,
      "share_inside_map": 0.9986
     }
    },
@@ -383,22 +383,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.646,
-     "mean_weight": 0.5133,
+     "mean_weight": 0.513279,
      "share_inside_map": 0.9968
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.686,
-     "mean_weight": 0.4927,
+     "mean_weight": 0.492739,
      "share_inside_map": 0.9985
     },
     "measured/fix": {
      "share_passing_radio_test": 0.671,
-     "mean_weight": 0.3679,
+     "mean_weight": 0.367857,
      "share_inside_map": 0.999
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.717,
-     "mean_weight": 0.4106,
+     "mean_weight": 0.410564,
      "share_inside_map": 0.9989
     }
    },
@@ -453,22 +453,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.817,
-     "mean_weight": 0.6619,
+     "mean_weight": 0.661908,
      "share_inside_map": 0.9991
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.864,
-     "mean_weight": 0.616,
+     "mean_weight": 0.615969,
      "share_inside_map": 0.9999
     },
     "measured/fix": {
      "share_passing_radio_test": 0.885,
-     "mean_weight": 0.3556,
+     "mean_weight": 0.355621,
      "share_inside_map": 0.9999
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.921,
-     "mean_weight": 0.4019,
+     "mean_weight": 0.401894,
      "share_inside_map": 0.9998
     }
    },
@@ -523,22 +523,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.478,
-     "mean_weight": 0.2412,
+     "mean_weight": 0.241226,
      "share_inside_map": 0.984
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.46,
-     "mean_weight": 0.194,
+     "mean_weight": 0.194033,
      "share_inside_map": 0.9895
     },
     "measured/fix": {
      "share_passing_radio_test": 0.365,
-     "mean_weight": 0.1181,
+     "mean_weight": 0.118066,
      "share_inside_map": 0.9905
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.388,
-     "mean_weight": 0.1345,
+     "mean_weight": 0.134507,
      "share_inside_map": 0.9905
     }
    },
@@ -593,22 +593,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.534,
-     "mean_weight": 0.3873,
+     "mean_weight": 0.387324,
      "share_inside_map": 0.9962
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.598,
-     "mean_weight": 0.3861,
+     "mean_weight": 0.386106,
      "share_inside_map": 0.9978
     },
     "measured/fix": {
      "share_passing_radio_test": 0.741,
-     "mean_weight": 0.2639,
+     "mean_weight": 0.263922,
      "share_inside_map": 0.9988
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.696,
-     "mean_weight": 0.3106,
+     "mean_weight": 0.310586,
      "share_inside_map": 0.9988
     }
    },
@@ -663,22 +663,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.781,
-     "mean_weight": 0.5157,
+     "mean_weight": 0.515657,
      "share_inside_map": 0.9971
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.811,
-     "mean_weight": 0.4157,
+     "mean_weight": 0.415712,
      "share_inside_map": 0.9984
     },
     "measured/fix": {
      "share_passing_radio_test": 0.664,
-     "mean_weight": 0.234,
+     "mean_weight": 0.234047,
      "share_inside_map": 0.9988
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.797,
-     "mean_weight": 0.2653,
+     "mean_weight": 0.26532,
      "share_inside_map": 0.9988
     }
    },
@@ -733,22 +733,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.005,
-     "mean_weight": 0.0019,
+     "mean_weight": 0.00186,
      "share_inside_map": 0.6819
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.001,
-     "mean_weight": 0.0005,
+     "mean_weight": 0.000498,
      "share_inside_map": 0.7795
     },
     "measured/fix": {
      "share_passing_radio_test": 0.094,
-     "mean_weight": 0.0325,
+     "mean_weight": 0.032452,
      "share_inside_map": 0.7119
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.003,
-     "mean_weight": 0.0017,
+     "mean_weight": 0.001677,
      "share_inside_map": 0.6846
     }
    },
@@ -803,22 +803,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.717,
-     "mean_weight": 0.2702,
+     "mean_weight": 0.27018,
      "share_inside_map": 0.7299
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.511,
-     "mean_weight": 0.175,
+     "mean_weight": 0.175017,
      "share_inside_map": 0.6947
     },
     "measured/fix": {
      "share_passing_radio_test": 0.044,
-     "mean_weight": 0.0148,
+     "mean_weight": 0.014839,
      "share_inside_map": 0.6489
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.114,
-     "mean_weight": 0.0387,
+     "mean_weight": 0.038692,
      "share_inside_map": 0.6523
     }
    },
@@ -873,22 +873,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.657,
-     "mean_weight": 0.4561,
+     "mean_weight": 0.456061,
      "share_inside_map": 0.996
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.703,
-     "mean_weight": 0.4052,
+     "mean_weight": 0.40517,
      "share_inside_map": 0.9977
     },
     "measured/fix": {
      "share_passing_radio_test": 0.701,
-     "mean_weight": 0.2468,
+     "mean_weight": 0.246772,
      "share_inside_map": 0.9991
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.745,
-     "mean_weight": 0.2792,
+     "mean_weight": 0.279175,
      "share_inside_map": 0.9989
     }
    },
@@ -943,22 +943,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.652,
-     "mean_weight": 0.5012,
+     "mean_weight": 0.501163,
      "share_inside_map": 0.985
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.699,
-     "mean_weight": 0.4606,
+     "mean_weight": 0.460643,
      "share_inside_map": 0.9889
     },
     "measured/fix": {
      "share_passing_radio_test": 0.695,
-     "mean_weight": 0.2795,
+     "mean_weight": 0.279546,
      "share_inside_map": 0.9927
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.74,
-     "mean_weight": 0.3316,
+     "mean_weight": 0.331649,
      "share_inside_map": 0.9924
     }
    },
@@ -1013,22 +1013,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.471,
+     "mean_weight": 0.470995,
      "share_inside_map": 0.9999
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.4222,
+     "mean_weight": 0.422236,
      "share_inside_map": 1.0
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.264,
+     "mean_weight": 0.264043,
      "share_inside_map": 1.0
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.3022,
+     "mean_weight": 0.30219,
      "share_inside_map": 1.0
     }
    },
@@ -1083,22 +1083,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4316,
+     "mean_weight": 0.431574,
      "share_inside_map": 0.9923
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.3806,
+     "mean_weight": 0.380557,
      "share_inside_map": 0.9959
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2358,
+     "mean_weight": 0.23578,
      "share_inside_map": 0.9976
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2718,
+     "mean_weight": 0.271791,
      "share_inside_map": 0.9975
     }
    },
@@ -1153,22 +1153,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.7642,
+     "mean_weight": 0.764223,
      "share_inside_map": 0.9858
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.6561,
+     "mean_weight": 0.656134,
      "share_inside_map": 0.9948
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.4154,
+     "mean_weight": 0.415417,
      "share_inside_map": 0.9963
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.4367,
+     "mean_weight": 0.436659,
      "share_inside_map": 0.9968
     }
    },
@@ -1223,22 +1223,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.344,
-     "mean_weight": 0.1961,
+     "mean_weight": 0.196087,
      "share_inside_map": 0.9985
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.399,
-     "mean_weight": 0.1817,
+     "mean_weight": 0.181729,
      "share_inside_map": 0.9993
     },
     "measured/fix": {
      "share_passing_radio_test": 0.393,
-     "mean_weight": 0.1198,
+     "mean_weight": 0.119805,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.442,
-     "mean_weight": 0.1459,
+     "mean_weight": 0.145948,
      "share_inside_map": 0.9992
     }
    },
@@ -1293,22 +1293,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.5196,
+     "mean_weight": 0.519607,
      "share_inside_map": 0.9969
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.5001,
+     "mean_weight": 0.500096,
      "share_inside_map": 0.9983
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.376,
+     "mean_weight": 0.376048,
      "share_inside_map": 0.999
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.4188,
+     "mean_weight": 0.418757,
      "share_inside_map": 0.9991
     }
    },
@@ -1363,22 +1363,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4011,
+     "mean_weight": 0.401073,
      "share_inside_map": 0.9963
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.3311,
+     "mean_weight": 0.331067,
      "share_inside_map": 0.9979
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.1697,
+     "mean_weight": 0.169742,
      "share_inside_map": 0.9988
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2015,
+     "mean_weight": 0.201453,
      "share_inside_map": 0.9989
     }
    },
@@ -1433,22 +1433,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -1503,22 +1503,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -1573,22 +1573,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -1643,22 +1643,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -1730,22 +1730,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.2,
-     "mean_weight": 0.093,
+     "mean_weight": 0.093015,
      "share_inside_map": 0.999
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.267,
-     "mean_weight": 0.106,
+     "mean_weight": 0.10602,
      "share_inside_map": 0.9996
     },
     "measured/fix": {
      "share_passing_radio_test": 0.249,
-     "mean_weight": 0.0702,
+     "mean_weight": 0.070247,
      "share_inside_map": 0.9991
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.289,
-     "mean_weight": 0.0884,
+     "mean_weight": 0.088396,
      "share_inside_map": 0.9993
     }
    },
@@ -1800,22 +1800,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.1697,
+     "mean_weight": 0.169655,
      "share_inside_map": 0.9989
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249523,
      "share_inside_map": 0.999
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2186,
+     "mean_weight": 0.218644,
      "share_inside_map": 0.9991
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2537,
+     "mean_weight": 0.25366,
      "share_inside_map": 0.9992
     }
    },
@@ -1870,22 +1870,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.2239,
+     "mean_weight": 0.223862,
      "share_inside_map": 0.9991
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.3071,
+     "mean_weight": 0.307118,
      "share_inside_map": 0.9988
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2384,
+     "mean_weight": 0.238425,
      "share_inside_map": 0.9991
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2761,
+     "mean_weight": 0.276052,
      "share_inside_map": 0.9991
     }
    },
@@ -1940,22 +1940,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4601,
+     "mean_weight": 0.46014,
      "share_inside_map": 0.9898
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.326,
+     "mean_weight": 0.326024,
      "share_inside_map": 0.9925
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.1455,
+     "mean_weight": 0.145523,
      "share_inside_map": 0.9934
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.1458,
+     "mean_weight": 0.14577,
      "share_inside_map": 0.9932
     }
    },
@@ -2010,22 +2010,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.1798,
+     "mean_weight": 0.179799,
      "share_inside_map": 1.0
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.2645,
+     "mean_weight": 0.264502,
      "share_inside_map": 1.0
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2313,
+     "mean_weight": 0.231258,
      "share_inside_map": 1.0
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2677,
+     "mean_weight": 0.267712,
      "share_inside_map": 1.0
     }
    },
@@ -2080,22 +2080,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.1798,
+     "mean_weight": 0.179799,
      "share_inside_map": 1.0
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.2645,
+     "mean_weight": 0.264502,
      "share_inside_map": 1.0
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2313,
+     "mean_weight": 0.231258,
      "share_inside_map": 1.0
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2677,
+     "mean_weight": 0.267712,
      "share_inside_map": 1.0
     }
    },
@@ -2150,22 +2150,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4511,
+     "mean_weight": 0.45113,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.401,
+     "mean_weight": 0.401038,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2495,
+     "mean_weight": 0.249513,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.2865,
+     "mean_weight": 0.286518,
      "share_inside_map": 0.999
     }
    },
@@ -2220,22 +2220,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.4628,
+     "mean_weight": 0.462814,
      "share_inside_map": 0.9966
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.4177,
+     "mean_weight": 0.417689,
      "share_inside_map": 0.9981
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.281,
+     "mean_weight": 0.280984,
      "share_inside_map": 0.9989
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.3213,
+     "mean_weight": 0.321331,
      "share_inside_map": 0.999
     }
    },
@@ -2290,22 +2290,22 @@
    "navigation_cases": {
     "forecast/no-fix": {
      "share_passing_radio_test": 0.658,
-     "mean_weight": 0.1908,
+     "mean_weight": 0.19084,
      "share_inside_map": 1.0
     },
     "forecast/fix": {
      "share_passing_radio_test": 0.704,
-     "mean_weight": 0.2805,
+     "mean_weight": 0.280452,
      "share_inside_map": 1.0
     },
     "measured/fix": {
      "share_passing_radio_test": 0.702,
-     "mean_weight": 0.2632,
+     "mean_weight": 0.263165,
      "share_inside_map": 1.0
     },
     "forecast/late-fix": {
      "share_passing_radio_test": 0.747,
-     "mean_weight": 0.3025,
+     "mean_weight": 0.302497,
      "share_inside_map": 1.0
     }
    },
@@ -2337,6 +2337,748 @@
    },
    "share_in_baseline_top20_blocks": 0.231,
    "top20_blocks_shared_with_baseline": 10
+  }
+ },
+ "section_55": {
+  "close reading, sun glare, line -20 nm": {
+   "prior_share_on_grey": 0.553,
+   "chance_sonar_would_have_found_it": 0.498,
+   "after_sonar_share_still_on_grey": 0.145,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -74,
+    6,
+    93
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -40,
+    -24,
+    -9
+   ],
+   "after_sonar_share_NNW_of_howland": 0.524,
+   "after_sonar_share_east_of_line": 0.018,
+   "after_sonar_share_within_40nm_of_howland": 0.172,
+   "sq_nm_holding_half": 2392,
+   "sq_nm_holding_90pct": 8956,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.744,
+     "mean_weight": 0.310316,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.794,
+     "mean_weight": 0.473285,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.819,
+     "mean_weight": 0.58959,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.849,
+     "mean_weight": 0.644139,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.144,
+    "beside the grey, east side": 0.061,
+    "beside the grey, west side": 0.275,
+    "beyond its north end, up to 60 nm further": 0.176,
+    "beyond that, further north-north-west": 0.006,
+    "beyond its south end (past Baker)": 0.339,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.078,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.078,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.049
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.004,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.002
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.168,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.056
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.077,
+   "top20_blocks_shared_with_baseline": 1,
+   "likelihood_not_seen_and_radio": 0.5043325,
+   "sonar_miss": 0.502,
+   "relative_likelihood_island_not_seen": 1.95,
+   "relative_likelihood_with_sonar_null": 1.79
+  },
+  "close reading, sun glare, line -10 nm": {
+   "prior_share_on_grey": 0.59,
+   "chance_sonar_would_have_found_it": 0.531,
+   "after_sonar_share_still_on_grey": 0.161,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -74,
+    3,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -30,
+    -14,
+    2
+   ],
+   "after_sonar_share_NNW_of_howland": 0.512,
+   "after_sonar_share_east_of_line": 0.119,
+   "after_sonar_share_within_40nm_of_howland": 0.262,
+   "sq_nm_holding_half": 2380,
+   "sq_nm_holding_90pct": 10216,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.705,
+     "mean_weight": 0.251874,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.753,
+     "mean_weight": 0.378382,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.769,
+     "mean_weight": 0.41892,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.805,
+     "mean_weight": 0.476755,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.161,
+    "beside the grey, east side": 0.163,
+    "beside the grey, west side": 0.119,
+    "beyond its north end, up to 60 nm further": 0.223,
+    "beyond that, further north-north-west": 0.009,
+    "beyond its south end (past Baker)": 0.326,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.15,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.15,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.094
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.039,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.017
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.223,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.074
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.159,
+   "top20_blocks_shared_with_baseline": 5,
+   "likelihood_not_seen_and_radio": 0.38148275,
+   "sonar_miss": 0.469,
+   "relative_likelihood_island_not_seen": 1.47,
+   "relative_likelihood_with_sonar_null": 1.26
+  },
+  "close reading, sun glare, line +0 nm": {
+   "prior_share_on_grey": 0.504,
+   "chance_sonar_would_have_found_it": 0.454,
+   "after_sonar_share_still_on_grey": 0.121,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -67,
+    6,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    -1,
+    21
+   ],
+   "after_sonar_share_NNW_of_howland": 0.537,
+   "after_sonar_share_east_of_line": 0.487,
+   "after_sonar_share_within_40nm_of_howland": 0.368,
+   "sq_nm_holding_half": 3232,
+   "sq_nm_holding_90pct": 10792,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.19084,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.280452,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.263165,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.302497,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.122,
+    "beside the grey, east side": 0.364,
+    "beside the grey, west side": 0.029,
+    "beyond its north end, up to 60 nm further": 0.222,
+    "beyond that, further north-north-west": 0.009,
+    "beyond its south end (past Baker)": 0.254,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.173,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.173,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.108
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.232,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.1
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.197,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.066
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.231,
+   "top20_blocks_shared_with_baseline": 10,
+   "likelihood_not_seen_and_radio": 0.2592385,
+   "sonar_miss": 0.546,
+   "relative_likelihood_island_not_seen": 1.0,
+   "relative_likelihood_with_sonar_null": 1.0
+  },
+  "close reading, sun glare, line +10 nm": {
+   "prior_share_on_grey": 0.289,
+   "chance_sonar_would_have_found_it": 0.26,
+   "after_sonar_share_still_on_grey": 0.057,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -59,
+    8,
+    90
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -2,
+    17,
+    29
+   ],
+   "after_sonar_share_NNW_of_howland": 0.561,
+   "after_sonar_share_east_of_line": 0.879,
+   "after_sonar_share_within_40nm_of_howland": 0.436,
+   "sq_nm_holding_half": 2188,
+   "sq_nm_holding_90pct": 8628,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.603,
+     "mean_weight": 0.187101,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.643,
+     "mean_weight": 0.275763,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.614,
+     "mean_weight": 0.237906,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.667,
+     "mean_weight": 0.261886,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.059,
+    "beside the grey, east side": 0.586,
+    "beside the grey, west side": 0.003,
+    "beyond its north end, up to 60 nm further": 0.149,
+    "beyond that, further north-north-west": 0.006,
+    "beyond its south end (past Baker)": 0.198,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.103,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.103,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.064
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.489,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.211
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.143,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.048
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.205,
+   "top20_blocks_shared_with_baseline": 5,
+   "likelihood_not_seen_and_radio": 0.240664,
+   "sonar_miss": 0.74,
+   "relative_likelihood_island_not_seen": 0.93,
+   "relative_likelihood_with_sonar_null": 1.26
+  },
+  "close reading, sun glare, line +20 nm": {
+   "prior_share_on_grey": 0.134,
+   "chance_sonar_would_have_found_it": 0.121,
+   "after_sonar_share_still_on_grey": 0.025,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -53,
+    10,
+    80
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    11,
+    23,
+    35
+   ],
+   "after_sonar_share_NNW_of_howland": 0.58,
+   "after_sonar_share_east_of_line": 0.984,
+   "after_sonar_share_within_40nm_of_howland": 0.428,
+   "sq_nm_holding_half": 1868,
+   "sq_nm_holding_90pct": 6692,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.54,
+     "mean_weight": 0.219562,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.565,
+     "mean_weight": 0.331896,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.498,
+     "mean_weight": 0.264558,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.555,
+     "mean_weight": 0.299521,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.026,
+    "beside the grey, east side": 0.699,
+    "beside the grey, west side": 0.0,
+    "beyond its north end, up to 60 nm further": 0.1,
+    "beyond that, further north-north-west": 0.003,
+    "beyond its south end (past Baker)": 0.171,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.046,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.046,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.029
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.524,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.226
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.096,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.032
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.126,
+   "top20_blocks_shared_with_baseline": 3,
+   "likelihood_not_seen_and_radio": 0.27888425,
+   "sonar_miss": 0.879,
+   "relative_likelihood_island_not_seen": 1.08,
+   "relative_likelihood_with_sonar_null": 1.73
+  },
+  "close reading, no glare, line -20 nm": {
+   "prior_share_on_grey": 0.55,
+   "chance_sonar_would_have_found_it": 0.495,
+   "after_sonar_share_still_on_grey": 0.143,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -74,
+    9,
+    93
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -40,
+    -25,
+    -11
+   ],
+   "after_sonar_share_NNW_of_howland": 0.531,
+   "after_sonar_share_east_of_line": 0.019,
+   "after_sonar_share_within_40nm_of_howland": 0.149,
+   "sq_nm_holding_half": 2280,
+   "sq_nm_holding_90pct": 8772,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.744,
+     "mean_weight": 0.292085,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.794,
+     "mean_weight": 0.443733,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.819,
+     "mean_weight": 0.551417,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.849,
+     "mean_weight": 0.600065,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.142,
+    "beside the grey, east side": 0.04,
+    "beside the grey, west side": 0.291,
+    "beyond its north end, up to 60 nm further": 0.177,
+    "beyond that, further north-north-west": 0.007,
+    "beyond its south end (past Baker)": 0.344,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.075,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.075,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.047
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.005,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.002
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.165,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.055
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.074,
+   "top20_blocks_shared_with_baseline": 1,
+   "likelihood_not_seen_and_radio": 0.47182499999999994,
+   "sonar_miss": 0.505,
+   "relative_likelihood_island_not_seen": 2.0,
+   "relative_likelihood_with_sonar_null": 1.77
+  },
+  "close reading, no glare, line -10 nm": {
+   "prior_share_on_grey": 0.587,
+   "chance_sonar_would_have_found_it": 0.528,
+   "after_sonar_share_still_on_grey": 0.159,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -74,
+    7,
+    100
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -31,
+    -16,
+    5
+   ],
+   "after_sonar_share_NNW_of_howland": 0.527,
+   "after_sonar_share_east_of_line": 0.147,
+   "after_sonar_share_within_40nm_of_howland": 0.226,
+   "sq_nm_holding_half": 2624,
+   "sq_nm_holding_90pct": 10776,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.705,
+     "mean_weight": 0.223393,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.753,
+     "mean_weight": 0.333386,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.769,
+     "mean_weight": 0.359684,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.805,
+     "mean_weight": 0.406153,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.159,
+    "beside the grey, east side": 0.134,
+    "beside the grey, west side": 0.134,
+    "beyond its north end, up to 60 nm further": 0.231,
+    "beyond that, further north-north-west": 0.009,
+    "beyond its south end (past Baker)": 0.332,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.151,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.151,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.094
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.056,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.024
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.221,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.074
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.165,
+   "top20_blocks_shared_with_baseline": 5,
+   "likelihood_not_seen_and_radio": 0.330654,
+   "sonar_miss": 0.472,
+   "relative_likelihood_island_not_seen": 1.4,
+   "relative_likelihood_with_sonar_null": 1.16
+  },
+  "close reading, no glare, line +0 nm": {
+   "prior_share_on_grey": 0.478,
+   "chance_sonar_would_have_found_it": 0.43,
+   "after_sonar_share_still_on_grey": 0.111,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -66,
+    8,
+    99
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    5,
+    21
+   ],
+   "after_sonar_share_NNW_of_howland": 0.547,
+   "after_sonar_share_east_of_line": 0.595,
+   "after_sonar_share_within_40nm_of_howland": 0.368,
+   "sq_nm_holding_half": 3152,
+   "sq_nm_holding_90pct": 10888,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.179799,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.264502,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.231258,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.267712,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.113,
+    "beside the grey, east side": 0.385,
+    "beside the grey, west side": 0.029,
+    "beyond its north end, up to 60 nm further": 0.219,
+    "beyond that, further north-north-west": 0.008,
+    "beyond its south end (past Baker)": 0.246,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.169,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.169,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.106
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.3,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.129
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.19,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.063
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.247,
+   "top20_blocks_shared_with_baseline": 9,
+   "likelihood_not_seen_and_radio": 0.23581775,
+   "sonar_miss": 0.57,
+   "relative_likelihood_island_not_seen": 1.0,
+   "relative_likelihood_with_sonar_null": 1.0
+  },
+  "close reading, no glare, line +10 nm": {
+   "prior_share_on_grey": 0.273,
+   "chance_sonar_would_have_found_it": 0.246,
+   "after_sonar_share_still_on_grey": 0.054,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -58,
+    7,
+    89
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    2,
+    17,
+    28
+   ],
+   "after_sonar_share_NNW_of_howland": 0.555,
+   "after_sonar_share_east_of_line": 0.919,
+   "after_sonar_share_within_40nm_of_howland": 0.451,
+   "sq_nm_holding_half": 1936,
+   "sq_nm_holding_90pct": 7920,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.603,
+     "mean_weight": 0.202673,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.643,
+     "mean_weight": 0.304756,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.614,
+     "mean_weight": 0.245748,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.667,
+     "mean_weight": 0.287244,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.056,
+    "beside the grey, east side": 0.6,
+    "beside the grey, west side": 0.003,
+    "beyond its north end, up to 60 nm further": 0.141,
+    "beyond that, further north-north-west": 0.005,
+    "beyond its south end (past Baker)": 0.195,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.098,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.098,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.061
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.523,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.225
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.143,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.048
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.217,
+   "top20_blocks_shared_with_baseline": 5,
+   "likelihood_not_seen_and_radio": 0.26010525,
+   "sonar_miss": 0.754,
+   "relative_likelihood_island_not_seen": 1.1,
+   "relative_likelihood_with_sonar_null": 1.46
+  },
+  "close reading, no glare, line +20 nm": {
+   "prior_share_on_grey": 0.142,
+   "chance_sonar_would_have_found_it": 0.128,
+   "after_sonar_share_still_on_grey": 0.027,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -54,
+    9,
+    80
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    11,
+    22,
+    35
+   ],
+   "after_sonar_share_NNW_of_howland": 0.572,
+   "after_sonar_share_east_of_line": 0.988,
+   "after_sonar_share_within_40nm_of_howland": 0.44,
+   "sq_nm_holding_half": 1872,
+   "sq_nm_holding_90pct": 6556,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.54,
+     "mean_weight": 0.238398,
+     "share_inside_map": 1.0
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.565,
+     "mean_weight": 0.365519,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.498,
+     "mean_weight": 0.277101,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.555,
+     "mean_weight": 0.34102,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.028,
+    "beside the grey, east side": 0.698,
+    "beside the grey, west side": 0.0,
+    "beyond its north end, up to 60 nm further": 0.098,
+    "beyond that, further north-north-west": 0.003,
+    "beyond its south end (past Baker)": 0.173,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.047,
+    "candidate_areas": {
+     "north box (80 to 120 nm up the line, 20 nm either side)": {
+      "share": 0.047,
+      "sq_nm": 1600,
+      "share_per_1000_sq_nm": 0.029
+     },
+     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+      "share": 0.536,
+      "sq_nm": 2320,
+      "share_per_1000_sq_nm": 0.231
+     },
+     "south box (40 to 100 nm down the line, 25 nm either side)": {
+      "share": 0.1,
+      "sq_nm": 2996,
+      "share_per_1000_sq_nm": 0.033
+     }
+    }
+   },
+   "share_in_baseline_top20_blocks": 0.139,
+   "top20_blocks_shared_with_baseline": 3,
+   "likelihood_not_seen_and_radio": 0.3055095,
+   "sonar_miss": 0.872,
+   "relative_likelihood_island_not_seen": 1.3,
+   "relative_likelihood_with_sonar_null": 1.98
   }
  },
  "regions_after_sonar_baseline_min_max": {

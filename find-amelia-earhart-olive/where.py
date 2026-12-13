@@ -58,6 +58,7 @@ BOX = (80.0, 120.0, 20.0)                         # the densest unsearched patch
 BASE = dict(
     scen_weights=(0.25, 0.25, 0.25, 0.25),
     across_sd=10.0,            # nm, error of the line of position across the line
+    across_mean=0.0,           # nm toward 067: positive means the aircraft overshot, negative that it fell short
     leg_mean=(0.25, 0.75),     # hours; each aircraft's mean leg length is drawn from this range
     first_north=0.5,           # chance the first leg is flown toward 337
     reversals=True,
@@ -111,6 +112,14 @@ EXTRA = {
     "sun glare: Howland seen from 20 nm on its east side, 8 nm on its west": dict(glare=(20.0, 8.0)),
     "within 87 nm, fuel ends soon, and sun glare": dict(s5_window=(0.0, 87.0, "all"), soon_share=1.0, glare=(20.0, 8.0)),
 }
+# Section 55: east or west.  The close reading with the aircraft's line shifted across (toward 067 is positive, so
+# negative means it fell short of Howland and positive that it overshot), with and without the sun-glare asymmetry.
+CLOSE = dict(s5_window=(0.0, 87.0, "all"), soon_share=1.0)
+EASTWEST = {}
+for _g, _gn in (((20.0, 8.0), "sun glare"), (None, "no glare")):
+    for _m in (-20.0, -10.0, 0.0, 10.0, 20.0):
+        EASTWEST["close reading, %s, line %+d nm" % (_gn, _m)] = dict(CLOSE, glare=_g, across_mean=_m)
+EXTRA.update(EASTWEST)
 AREAS = {   # three candidate areas in line coordinates: along from, along to, across from, across to (nm); grey cells are left out
     "north box (80 to 120 nm up the line, 20 nm either side)": (80.0, 120.0, -20.0, 20.0),
     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": (-40.0, 80.0, 5.0, 30.0),
@@ -203,7 +212,7 @@ def simulate(along, P, rng, E):
     """Fly every aircraft from its arrival to the end of its fuel.  Returns end points (east, north of Howland, nm) and weights."""
     n = len(along)
     t_arr = rng.uniform(18.75, 19.2, n)                    # reaches the believed line between 1845 and the 1912 call
-    across = rng.normal(0, P["across_sd"], n)
+    across = rng.normal(P["across_mean"], P["across_sd"], n)
     p0 = along[:, None] * U337 + across[:, None] * U067
     v = rng.normal(125.0, 8.0, n)
     wu = WIND_U + rng.normal(0, WIND_SD / 1.414, n)
@@ -288,7 +297,7 @@ def run(P, arr, E, seed=1937):
         h, _, _ = np.histogram2d(end[:, 1], end[:, 0], bins=[Y_EDGES, X_EDGES], weights=w)
         inside = h.sum() / max(w.sum(), 1e-12)
         grid += wt * h / len(end)                       # keeps each case's own likelihood: cases that fit worse count for less
-        diag[s] = dict(share_passing_radio_test=round(d["radio_pass"], 3), mean_weight=round(float(w.mean()), 4), share_inside_map=round(float(inside), 4))
+        diag[s] = dict(share_passing_radio_test=round(d["radio_pass"], 3), mean_weight=round(float(w.mean()), 6), share_inside_map=round(float(inside), 4))
     if P["surface"] is not None:
         p_, a0, a1, hw = P["surface"]
         xc = (X_EDGES[:-1] + X_EDGES[1:]) / 2
@@ -404,7 +413,10 @@ def main():
             res["chart"] = dict(fit, **ext)
         s["share_in_baseline_top20_blocks"] = round(float(sum(b.get(k, 0.0) for k in base_top)), 3)
         s["top20_blocks_shared_with_baseline"] = len(set(top) & set(base_top))
-        if name in EXTRA:
+        if name in EASTWEST:
+            s["likelihood_not_seen_and_radio"] = float(np.mean([d["mean_weight"] for d in diag.values()]))
+            res.setdefault("section_55", {})[name] = s
+        elif name in EXTRA:
             res.setdefault("section_54", {})[name] = s
         else:
             res["variants"][name] = s
@@ -449,6 +461,19 @@ def main():
             v["chance_sonar_would_have_found_it"], v["sq_nm_holding_half"], v["after_sonar_along_nm_p10_p50_p90"],
             ", ".join("%s %.2f" % (k.split(",")[0].split("(")[0].strip()[:26], x) for k, x in v["regions_after_sonar"].items() if k != "candidate_areas")))
         print("   " + " | ".join("%s: %.3f in %d sq nm (%.3f per 1000)" % (k.split("(")[0].strip(), a["share"], a["sq_nm"], a["share_per_1000_sq_nm"]) for k, a in v["regions_after_sonar"]["candidate_areas"].items()))
+    print()
+    for gn in ("sun glare", "no glare"):
+        ref = res["section_55"]["close reading, %s, line +0 nm" % gn]
+        for n, v in res["section_55"].items():
+            if gn not in n:
+                continue
+            v["sonar_miss"] = round(1 - v["chance_sonar_would_have_found_it"], 3)
+            v["relative_likelihood_island_not_seen"] = round(v["likelihood_not_seen_and_radio"] / ref["likelihood_not_seen_and_radio"], 2)
+            v["relative_likelihood_with_sonar_null"] = round(v["likelihood_not_seen_and_radio"] * v["sonar_miss"] / (ref["likelihood_not_seen_and_radio"] * (1 - ref["chance_sonar_would_have_found_it"])), 2)
+            ca = v["regions_after_sonar"]["candidate_areas"]
+            print("%-40s not-seen x%.2f | with sonar null x%.2f | sonar chance %.2f | half in %d | N/E/S %s | west of grey %.2f" % (
+                n, v["relative_likelihood_island_not_seen"], v["relative_likelihood_with_sonar_null"], v["chance_sonar_would_have_found_it"],
+                v["sq_nm_holding_half"], " ".join("%.2f" % a["share"] for a in ca.values()), v["regions_after_sonar"]["beside the grey, west side"]))
     json.dump(res, open(os.path.join(O, "where.json"), "w"), indent=1)
     figure(base_prior, base_post, base_cov, out_rows)
 

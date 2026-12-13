@@ -121,6 +121,10 @@ the working is in brackets.
   fuel ending soon, sonar had a 43-45% chance, half the rest fits in 3,200 sq nm, and the largest piece is
   a strip east of Howland and Baker that no sonar expedition has covered. The box 80-120 nm NNW keeps
   12-22% under every reading. [54]
+- East or west of the line is not settled by the evidence in hand: not seeing the island leans west, the
+  sonar null on the west side leans east, and 20 nm short and 20 nm over come out equally likely. The side
+  decides where to look. The north box and the east strip are flat abyssal plain a little over 5,000 m
+  deep, like the area already searched; the south box is 15% steep seamount flank. [55]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2002,6 +2006,55 @@ NNW of Howland, 5 to 30 nm east of the line. South box: 40 to 100 nm down the li
 - The three areas are fixed rectangles chosen from the baseline map, not optimised. `out/where.json`
   (key `section_54`) has every figure.
 
+## 55. East or west of the line, and what the seabed is like
+
+Section 54 left the map resting on one untested guess: that the aircraft was as likely to be east of its
+line through Howland as west of it. Every search since 1937 has assumed it fell short, to the west. This
+section asks what the evidence already in the model says, and adds the depth of the candidate areas.
+
+**East or west.** `where.py` now shifts the aircraft's line across (negative: fell short of Howland;
+positive: overshot) under the close reading of section 54, and reports how likely the two things that are
+known would be: nobody on the aircraft saw Howland or Baker, and the sonar searches found nothing.
+
+| line shifted | island not seen (against no shift) | and sonar found nothing | sonar would have found it | half of the rest fits in | north / east / south areas | west of the grey |
+|---|---|---|---|---|---|---|
+| 20 nm short (west) | 1.9 times as likely | 1.8 | 50% | 2,400 sq nm | 8% / 0% / 17% | 28% |
+| 10 nm short | 1.5 | 1.3 | 53% | 2,400 | 15% / 4% / 22% | 12% |
+| none | 1 | 1 | 45% | 3,200 | 17% / 23% / 20% | 3% |
+| 10 nm over (east) | 0.9 | 1.3 | 26% | 2,200 | 10% / 49% / 14% | 0% |
+| 20 nm over | 1.1 | 1.7 | 12% | 1,900 | 5% / 52% / 10% | 0% |
+
+(Sun-glare variant: Howland seen from 20 nm on its east side, 8 nm on its west. Without glare the first
+column reads 2.0, 1.4, 1, 1.1, 1.3 and the second 1.8, 1.2, 1, 1.5, 2.0.)
+
+- Not seeing the island says the line was off, by about a factor of two for 20 nm, and with glare it leans
+  west. The sonar searches then take that lean away: they covered the west and found nothing.
+- **Taken together the two cancel: 20 nm short and 20 nm over are equally likely (1.8 against 1.7).** The
+  evidence in hand does not choose a side.
+- The side decides almost everything about where to look. If the aircraft was short, half the remaining
+  probability fits in 2,400 sq nm, mostly west of the grey and past Baker, and the east strip is empty. If
+  it was over, half fits in about 2,000 sq nm and half of everything left is in the east strip.
+- The radio cannot help: strength gives distance, not direction, and no bearing was obtained.
+
+**The seabed** (`seabed_where.py`, ETOPO 2022 at 15 arc-seconds):
+
+| area | depth, middle 90% | shallowest | steeper than 10 degrees | flatter than 2 degrees |
+|---|---|---|---|---|
+| the searched (grey) area | 5,010 to 5,460 m | 4,150 m | 0.9% | 85% |
+| north box | 5,240 to 5,520 m | 4,730 m | 1.4% | 86% |
+| east strip | 4,810 to 5,480 m | 2,410 m | 2.4% | 86% |
+| south box | 3,230 to 5,590 m | 1,060 m | 15.5% | 50% |
+
+- The north box and the east strip are the same kind of seabed the sonar teams have already worked:
+  abyssal plain a little over 5,000 m deep, about 86% of it flatter than 2 degrees.
+- The south box is not. It takes in the flanks of Baker and of seamounts to its south: 11% of it is
+  shallower than 4,000 m and 15% steeper than 10 degrees, where a towed sonar is hard to fly and a small
+  target is hard to pick out.
+
+**Limits.** The likelihoods come from this model's visibility guesses (section 53); other guesses were not
+tried here. The shift is applied to the mean of a 10 nm spread. ETOPO away from ship tracks is predicted
+from satellite gravity, so slopes are lower bounds and small seamounts are missing.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2055,5 +2108,6 @@ and `winds.py` first; then run the eight by hand.
 - Penn State, 2022, on neutron imaging of 2-2-V-1: https://news.engr.psu.edu/2022/beck-daniel-microplastics-research-amelia-earhart-mystery.aspx
 - "The 3105 Donut", TIGHAR Tracks 24(4), October 2008: https://tighar.org/Publications/TTracks/2008Vol_24/1008.pdf (read through a 2026 summary: https://gardnerghost.blogspot.com/2026/02/earhart-radio-part-i-3105-donut.html, which also reports the Nauticos/Collins figure)
 - Nauticos, radio test announcement, 2020: https://nauticos.com/team-to-conduct-radio-tests-for-clues-to-the-final-flight-of-amelia-earhart/
+- ETOPO 2022, 15 arc-second global relief, NOAA NCEI, through NOAA's ERDDAP: https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.html
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF
