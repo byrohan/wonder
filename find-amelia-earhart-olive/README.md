@@ -846,6 +846,28 @@ does not put breaking surf on the strip; it does not say what a week of July 193
 The same drawing settles one number in section 31: the single pass there with the strip brighter than half
 its low-tide value at high sea level (24 June 2023) is a cloud over the strip.
 
+## 35. Does stray cloud change the reef result?
+
+Section 34 found small clouds in passes my filter counts as clear. `cloud_guard.py` adds three tests round the
+strip to each pass (open sea off the reef edge not brightened; scrub inland not brightened in red and not
+darkened in near infrared) and recomputes the table of section 31 on the survivors. It uses the plain median
+of the strip's 900 pixels, so its "all passes" column differs a little from section 31's.
+
+| sea level about its mean | all 116 clear passes | 73 passes after the guard |
+|---|---|---|
+| below -0.3 m | 100% (32 passes) | 100% (19) |
+| -0.3 to -0.1 | 77% (16) | 78% (11) |
+| -0.1 to 0 | 65% (11) | 62% (6) |
+| 0 to +0.1 | 46% (5) | 53% (4) |
+| +0.1 to +0.2 | 42% (14) | 41% (11) |
+| +0.2 to +0.3 | 28% (12) | 34% (5) |
+| +0.3 to +0.45 | 17% (19) | 18% (11) |
+| +0.45 to +0.7 | 13% (7) | 11% (6) |
+
+With the guard, none of the 17 passes at +0.3 m or more shows the strip brighter than half its low-tide value
+(3 of 26 without it, all cloud), and 14 of 17 show it under a quarter. The result of section 31 does not
+depend on the clouded passes.
+
 ## Rerun
 
     pip install -r requirements.txt

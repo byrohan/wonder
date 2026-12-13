@@ -1,0 +1,152 @@
+{
+ "clear_passes": 116,
+ "passes_after_guard": 73,
+ "table": [
+  {
+   "passes": "all",
+   "low_tide_brightness": 1194,
+   "rows": [
+    {
+     "sea": [
+      -0.8,
+      -0.3
+     ],
+     "passes": 32,
+     "share": 1.0
+    },
+    {
+     "sea": [
+      -0.3,
+      -0.1
+     ],
+     "passes": 16,
+     "share": 0.773
+    },
+    {
+     "sea": [
+      -0.1,
+      0.0
+     ],
+     "passes": 11,
+     "share": 0.65
+    },
+    {
+     "sea": [
+      0.0,
+      0.1
+     ],
+     "passes": 5,
+     "share": 0.457
+    },
+    {
+     "sea": [
+      0.1,
+      0.2
+     ],
+     "passes": 14,
+     "share": 0.415
+    },
+    {
+     "sea": [
+      0.2,
+      0.3
+     ],
+     "passes": 12,
+     "share": 0.276
+    },
+    {
+     "sea": [
+      0.3,
+      0.45
+     ],
+     "passes": 19,
+     "share": 0.168
+    },
+    {
+     "sea": [
+      0.45,
+      0.7
+     ],
+     "passes": 7,
+     "share": 0.125
+    }
+   ],
+   "high_passes": 26,
+   "high_passes_over_half": 3,
+   "high_passes_under_quarter": 20
+  },
+  {
+   "passes": "guarded",
+   "low_tide_brightness": 1167,
+   "rows": [
+    {
+     "sea": [
+      -0.8,
+      -0.3
+     ],
+     "passes": 19,
+     "share": 1.0
+    },
+    {
+     "sea": [
+      -0.3,
+      -0.1
+     ],
+     "passes": 11,
+     "share": 0.783
+    },
+    {
+     "sea": [
+      -0.1,
+      0.0
+     ],
+     "passes": 6,
+     "share": 0.615
+    },
+    {
+     "sea": [
+      0.0,
+      0.1
+     ],
+     "passes": 4,
+     "share": 0.532
+    },
+    {
+     "sea": [
+      0.1,
+      0.2
+     ],
+     "passes": 11,
+     "share": 0.414
+    },
+    {
+     "sea": [
+      0.2,
+      0.3
+     ],
+     "passes": 5,
+     "share": 0.335
+    },
+    {
+     "sea": [
+      0.3,
+      0.45
+     ],
+     "passes": 11,
+     "share": 0.181
+    },
+    {
+     "sea": [
+      0.45,
+      0.7
+     ],
+     "passes": 6,
+     "share": 0.105
+    }
+   ],
+   "high_passes": 17,
+   "high_passes_over_half": 0,
+   "high_passes_under_quarter": 14
+  }
+ ]
+}
