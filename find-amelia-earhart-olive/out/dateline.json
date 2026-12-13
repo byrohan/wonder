@@ -1,0 +1,280 @@
+{
+ "place": "Howland Island",
+ "ephemeris": "JPL DE421",
+ "rows": [
+  {
+   "body": "Sun",
+   "gmt": 18.0,
+   "height_deg": 2.6,
+   "bearing_deg": 67.0,
+   "line_moves_nm_with_1_July": 2.6,
+   "line_moves_nm_with_3_July": -2.6
+  },
+  {
+   "body": "Sun",
+   "gmt": 19.2,
+   "height_deg": 19.1,
+   "bearing_deg": 65.8,
+   "line_moves_nm_with_1_July": 2.0,
+   "line_moves_nm_with_3_July": -1.9
+  },
+  {
+   "body": "Sun",
+   "gmt": 20.22,
+   "height_deg": 32.9,
+   "bearing_deg": 62.8,
+   "line_moves_nm_with_1_July": 1.4,
+   "line_moves_nm_with_3_July": -1.3
+  },
+  {
+   "body": "Moon",
+   "gmt": 16.5,
+   "height_deg": 56.6,
+   "bearing_deg": 65.9,
+   "line_moves_nm_with_1_July": 796.1,
+   "line_moves_nm_with_3_July": -813.5
+  },
+  {
+   "body": "Moon",
+   "gmt": 17.5,
+   "height_deg": 69.1,
+   "bearing_deg": 50.5,
+   "line_moves_nm_with_1_July": 705.3,
+   "line_moves_nm_with_3_July": -790.3
+  },
+  {
+   "body": "Moon",
+   "gmt": 18.0,
+   "height_deg": 74.0,
+   "bearing_deg": 33.9,
+   "line_moves_nm_with_1_July": 408.4,
+   "line_moves_nm_with_3_July": -729.7
+  },
+  {
+   "body": "Moon",
+   "gmt": 19.2,
+   "height_deg": 74.1,
+   "bearing_deg": 328.1,
+   "line_moves_nm_with_1_July": -421.1,
+   "line_moves_nm_with_3_July": -135.1
+  },
+  {
+   "body": "Moon",
+   "gmt": 20.22,
+   "height_deg": 63.1,
+   "bearing_deg": 301.4,
+   "line_moves_nm_with_1_July": -611.3,
+   "line_moves_nm_with_3_July": 409.5
+  },
+  {
+   "body": "Venus",
+   "gmt": 16.5,
+   "height_deg": 27.1,
+   "bearing_deg": 72.5,
+   "line_moves_nm_with_1_July": 2.3,
+   "line_moves_nm_with_3_July": -2.8
+  },
+  {
+   "body": "Venus",
+   "gmt": 17.5,
+   "height_deg": 41.3,
+   "bearing_deg": 69.3,
+   "line_moves_nm_with_1_July": 3.8,
+   "line_moves_nm_with_3_July": -4.2
+  },
+  {
+   "body": "Venus",
+   "gmt": 18.0,
+   "height_deg": 48.3,
+   "bearing_deg": 66.6,
+   "line_moves_nm_with_1_July": 4.7,
+   "line_moves_nm_with_3_July": -5.2
+  },
+  {
+   "body": "Venus",
+   "gmt": 19.2,
+   "height_deg": 64.0,
+   "bearing_deg": 53.3,
+   "line_moves_nm_with_1_July": 8.4,
+   "line_moves_nm_with_3_July": -8.8
+  },
+  {
+   "body": "Venus",
+   "gmt": 20.22,
+   "height_deg": 73.6,
+   "bearing_deg": 21.7,
+   "line_moves_nm_with_1_July": 13.5,
+   "line_moves_nm_with_3_July": -13.6
+  },
+  {
+   "body": "Jupiter",
+   "gmt": 16.5,
+   "height_deg": 31.6,
+   "bearing_deg": 243.8,
+   "line_moves_nm_with_1_July": 60.2,
+   "line_moves_nm_with_3_July": -60.4
+  },
+  {
+   "body": "Jupiter",
+   "gmt": 17.5,
+   "height_deg": 17.9,
+   "bearing_deg": 246.9,
+   "line_moves_nm_with_1_July": 61.6,
+   "line_moves_nm_with_3_July": -61.7
+  },
+  {
+   "body": "Jupiter",
+   "gmt": 18.0,
+   "height_deg": 11.0,
+   "bearing_deg": 247.8,
+   "line_moves_nm_with_1_July": 61.9,
+   "line_moves_nm_with_3_July": -62.0
+  },
+  {
+   "body": "Saturn",
+   "gmt": 16.5,
+   "height_deg": 75.8,
+   "bearing_deg": 93.8,
+   "line_moves_nm_with_1_July": -57.5,
+   "line_moves_nm_with_3_July": 57.6
+  },
+  {
+   "body": "Saturn",
+   "gmt": 17.5,
+   "height_deg": 88.7,
+   "bearing_deg": 221.1,
+   "line_moves_nm_with_1_July": 17.7,
+   "line_moves_nm_with_3_July": -45.8
+  },
+  {
+   "body": "Saturn",
+   "gmt": 18.0,
+   "height_deg": 81.6,
+   "bearing_deg": 263.5,
+   "line_moves_nm_with_1_July": 57.2,
+   "line_moves_nm_with_3_July": -57.4
+  },
+  {
+   "body": "Saturn",
+   "gmt": 19.2,
+   "height_deg": 63.6,
+   "bearing_deg": 268.0,
+   "line_moves_nm_with_1_July": 57.6,
+   "line_moves_nm_with_3_July": -57.7
+  },
+  {
+   "body": "Saturn",
+   "gmt": 20.22,
+   "height_deg": 48.3,
+   "bearing_deg": 268.9,
+   "line_moves_nm_with_1_July": 57.6,
+   "line_moves_nm_with_3_July": -57.7
+  },
+  {
+   "body": "Altair",
+   "gmt": 16.5,
+   "height_deg": 35.4,
+   "bearing_deg": 280.1,
+   "line_moves_nm_with_1_July": 58.2,
+   "line_moves_nm_with_3_July": -58.2
+  },
+  {
+   "body": "Altair",
+   "gmt": 17.5,
+   "height_deg": 20.5,
+   "bearing_deg": 279.0,
+   "line_moves_nm_with_1_July": 58.4,
+   "line_moves_nm_with_3_July": -58.4
+  },
+  {
+   "body": "Fomalhaut",
+   "gmt": 16.5,
+   "height_deg": 58.4,
+   "bearing_deg": 192.8,
+   "line_moves_nm_with_1_July": 12.3,
+   "line_moves_nm_with_3_July": -13.9
+  },
+  {
+   "body": "Fomalhaut",
+   "gmt": 17.5,
+   "height_deg": 52.4,
+   "bearing_deg": 213.3,
+   "line_moves_nm_with_1_July": 31.9,
+   "line_moves_nm_with_3_July": -32.9
+  },
+  {
+   "body": "Achernar",
+   "gmt": 16.5,
+   "height_deg": 26.1,
+   "bearing_deg": 161.2,
+   "line_moves_nm_with_1_July": -19.3,
+   "line_moves_nm_with_3_July": 18.8
+  },
+  {
+   "body": "Achernar",
+   "gmt": 17.5,
+   "height_deg": 30.0,
+   "bearing_deg": 169.2,
+   "line_moves_nm_with_1_July": -11.3,
+   "line_moves_nm_with_3_July": 10.8
+  },
+  {
+   "body": "Aldebaran",
+   "gmt": 16.5,
+   "height_deg": 12.9,
+   "bearing_deg": 73.4,
+   "line_moves_nm_with_1_July": -56.7,
+   "line_moves_nm_with_3_July": 56.6
+  },
+  {
+   "body": "Aldebaran",
+   "gmt": 17.5,
+   "height_deg": 27.2,
+   "bearing_deg": 71.9,
+   "line_moves_nm_with_1_July": -56.2,
+   "line_moves_nm_with_3_July": 56.2
+  },
+  {
+   "body": "Capella",
+   "gmt": 17.5,
+   "height_deg": 13.2,
+   "bearing_deg": 42.7,
+   "line_moves_nm_with_1_July": -40.2,
+   "line_moves_nm_with_3_July": 40.1
+  },
+  {
+   "body": "Deneb",
+   "gmt": 16.5,
+   "height_deg": 32.7,
+   "bearing_deg": 326.3,
+   "line_moves_nm_with_1_July": 32.6,
+   "line_moves_nm_with_3_July": -33.0
+  },
+  {
+   "body": "Deneb",
+   "gmt": 17.5,
+   "height_deg": 23.6,
+   "bearing_deg": 320.0,
+   "line_moves_nm_with_1_July": 37.9,
+   "line_moves_nm_with_3_July": -38.1
+  }
+ ],
+ "note": "shift = computed height with the wrong day's almanac less the right one, in minutes of arc = nautical miles the line of position moves; positive means the line (and the navigator's believed position) moves away from the body",
+ "star_fix": {
+  "with_1_July_fix_moves_nm": 59.1,
+  "with_1_July_fix_moves": "east",
+  "with_3_July_fix_moves_nm": 59.1,
+  "with_3_July_fix_moves": "west",
+  "reading": "the aircraft is as far the other way from where the navigator believes it is: with 3 July it is east of his reckoning, with 1 July west of it"
+ },
+ "sun_line": {
+  "largest_move_nm": 2.6,
+  "bearing_of_the_sun_at_sunrise": 67.0
+ },
+ "jump_at_the_first_sun_sight_nm": 54.4,
+ "dates_on_board": {
+  "Greenwich (the almanac's own)": "2 July from take-off at 0000 to the last message at 2013",
+  "Lae local (GMT+10)": "2 July to 1400 GMT, 3 July after",
+  "Howland local (GMT-11.5, as the Itasca kept)": "1 July to 1130 GMT, 2 July after"
+ }
+}

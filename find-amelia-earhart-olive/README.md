@@ -203,6 +203,10 @@ the working is in brackets.
 
 **Other hypotheses**
 
+- The "date line theory" behind the 2023-24 sonar search: an almanac entered one day out moves a star fix
+  59 nm but the Sun line only 2.6 nm, and the line the crew reported flying is the Sun's. With the wrong
+  date that was actually to hand (Lae's 3 July) the error is to the east, not the west. [72]
+
 - On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
   the Marshalls is reached in 7 to 17% of draws, Jaluit in 3 to 9%. [12]
 - Weather logs put one Japanese merchant ship at Jaluit from 3 to 6 July; it came from Ponape and went back
@@ -2916,6 +2920,53 @@ What carries it, by leaving one line out at a time (Gardner's median share is 0.
 **Limits.** The lines are treated as independent. The judged ranges are mine. A ledger can only weigh
 accounts that are on it: capture, a crash on another island, and anything not thought of are not.
 
+## 72. The "date line theory", computed
+
+`dateline.py`, `out/dateline.json`.
+
+The search of 2023 and 2024 that covered about 5,400 sq nm (section 67) was planned on the theory that the
+navigator entered his almanac for the wrong calendar day after crossing the date line, and so aimed at a
+point about 60 nm from Howland. Press reports put the target it found about 100 miles west of the island.
+The effect of a wrong day on each kind of sight can be worked out exactly. A sight gives a line at right
+angles to the body's bearing, and the wrong day moves that line by the change in the body's computed
+height. Computed at Howland for the morning of 2 July 1937 with the JPL DE421 ephemeris:
+
+| sight | the line moves, almanac one day out |
+|---|---|
+| a fix from stars (any stars) | 59.1 nm east or west, bodily |
+| Jupiter, Saturn, Mars | 55 to 62 nm |
+| the Sun, sunrise to the last message | 1.3 to 2.6 nm |
+| Venus (on the Sun's bearing at dawn) | 2 to 5 nm before 1800, 14 by 2013 |
+| the Moon | 135 to 810 nm |
+
+- **The star part of the theory is right in size.** One day out moves every star's sub-point 59.1 minutes
+  of longitude, so a star fix lands 59 nm off.
+- **The Sun is immune.** One day out moves the Sun line by 2.6 nm at sunrise and less later. The line the
+  crew said they were on at 2013 GMT, 157/337, is the Sun's line: it runs at right angles to the Sun's
+  bearing at sunrise there (67.0 degrees). So the line they were flying could not have been 60 nm out for
+  this reason. For the theory to hold, the navigator must have drawn that line through a point reckoned
+  from his star fix without taking a single sight of a Sun that stood ahead of him for two and a half hours.
+- **A first Sun sight would have shown the mistake at once:** with the star fix 59 nm out along the
+  parallel, the Sun line would have fallen 54 nm from where his reckoning put it.
+- **The direction depends on which wrong day, and the day that was to hand gives east.** The almanac runs on
+  Greenwich date, which was 2 July from take-off to the last message. Lae's local date turned to 3 July at
+  1400 GMT, before the dawn star sights. Howland's local date was 2 July. A navigator who "did not turn the
+  calendar back" would use 3 July: his fix lands 59 nm west of the truth, and the aircraft is 59 nm EAST of
+  where he believes it is. Only 1 July, a date no clock or calendar on board showed that morning, puts the
+  aircraft west of Howland.
+- The Moon was up, 63 to 77 degrees high (R12, by the neighbouring folder). With the wrong day its line is hundreds of
+  miles out, which no navigator would accept.
+
+So the theory does not carry an aircraft to a point 60 or 100 miles west of Howland: it needs the Sun
+unobserved, and with the date that was in use it points the other way. That agrees with the map, which
+holds 6.8% of what remains beyond 60 nm west and 0.6% beyond 87 nm (section 67). A navigator's critique on
+the TIGHAR forum reaches the same conclusion about the Sun sight (I know it only from a search summary and
+have not read it in full); what is added here is the calculation in a form that can be rerun, the size of
+the jump, the planets and the direction.
+
+**Limits.** I could not load the theory's own website, so its claims are taken from press and a science
+magazine's summary, which itself gives the error as east. Nothing here says where the aircraft is.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2987,3 +3038,6 @@ and `winds.py` first; then run the eight by hand.
 - Deep Sea Vision's survey and target, from press reports: NPR, 29 January 2024 (https://www.npr.org/2024/01/29/1227574179/amelia-earharts-lost-plane-howland-island) and 25 November 2024 (https://www.npr.org/2024/11/25/nx-s1-5205033/amelia-earhart-plane-rock-formation); PBS NewsHour (https://www.pbs.org/newshour/nation/has-amelia-earharts-vanished-plane-finally-been-found).
 - Waitt Institute for Discovery, press release on the 2009 search (PR Newswire): https://www.prnewswire.com/news-releases/the-waitt-institute-for-discovery-publishes-results-from-largest-ever-private-deepwater-search-82143657.html
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF
+- The date line theory: BBC Science Focus, "Here's what (probably) happened to Amelia Earhart, according to
+  science" (5 January 2025), https://www.sciencefocus.com/science/what-happened-to-amelia-earhart-2 ; the
+  forum critique is at https://tighar.org/smf/index.php/topic,291.msg2592.html (not read in full).
