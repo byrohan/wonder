@@ -5,11 +5,11 @@
   "share_passing_ontario": 0.1158,
   "share_passing_steamer": 0.0047,
   "steamer_draws_meet_line_gmt_h": [
-   18.58,
+   18.59,
    19.5,
    20.7
   ],
-  "steamer_draws_on_line_by_1918": 0.332,
+  "steamer_draws_on_line_by_1918": 0.387,
   "steamer_draws_nm_along_line_plus_NNW": [
    88.8,
    123.58,
@@ -31,7 +31,7 @@
    19.6,
    20.83
   ],
-  "steamer_draws_on_line_by_1918": 0.264,
+  "steamer_draws_on_line_by_1918": 0.311,
   "steamer_draws_nm_along_line_plus_NNW": [
    85.09,
    121.03,
@@ -67,7 +67,7 @@
    19.6,
    20.7
   ],
-  "steamer_draws_on_line_by_1918": 0.293,
+  "steamer_draws_on_line_by_1918": 0.347,
   "steamer_draws_nm_along_line_plus_NNW": [
    86.45,
    121.24,
@@ -89,7 +89,7 @@
    19.3,
    20.4
   ],
-  "steamer_draws_on_line_by_1918": 0.477,
+  "steamer_draws_on_line_by_1918": 0.531,
   "steamer_draws_nm_along_line_plus_NNW": [
    84.59,
    119.58,
@@ -111,7 +111,7 @@
    19.6,
    20.8
   ],
-  "steamer_draws_on_line_by_1918": 0.291,
+  "steamer_draws_on_line_by_1918": 0.348,
   "steamer_draws_nm_along_line_plus_NNW": [
    94.11,
    130.93,
@@ -133,7 +133,7 @@
    19.3,
    20.4
   ],
-  "steamer_draws_on_line_by_1918": 0.469,
+  "steamer_draws_on_line_by_1918": 0.534,
   "steamer_draws_nm_along_line_plus_NNW": [
    34.68,
    61.92,
@@ -155,7 +155,7 @@
    19.4,
    20.5
   ],
-  "steamer_draws_on_line_by_1918": 0.426,
+  "steamer_draws_on_line_by_1918": 0.492,
   "steamer_draws_nm_along_line_plus_NNW": [
    33.05,
    59.39,
@@ -177,7 +177,7 @@
    19.3,
    20.4
   ],
-  "steamer_draws_on_line_by_1918": 0.446,
+  "steamer_draws_on_line_by_1918": 0.511,
   "steamer_draws_nm_along_line_plus_NNW": [
    51.15,
    79.79,
@@ -199,7 +199,7 @@
    19.3,
    20.4
   ],
-  "steamer_draws_on_line_by_1918": 0.44,
+  "steamer_draws_on_line_by_1918": 0.504,
   "steamer_draws_nm_along_line_plus_NNW": [
    33.72,
    61.37,
@@ -221,7 +221,7 @@
    19.1,
    20.2
   ],
-  "steamer_draws_on_line_by_1918": 0.61,
+  "steamer_draws_on_line_by_1918": 0.668,
   "steamer_draws_nm_along_line_plus_NNW": [
    32.94,
    59.93,
@@ -243,7 +243,7 @@
    19.3,
    20.4
   ],
-  "steamer_draws_on_line_by_1918": 0.459,
+  "steamer_draws_on_line_by_1918": 0.527,
   "steamer_draws_nm_along_line_plus_NNW": [
    38.59,
    63.94,
