@@ -264,6 +264,7 @@ def compare(chart,covered,out):
               ('',['n','blend','model','s','b','lat','lon','peak','detected',*sites],rows)]:
             with open(out+suff+'.csv','w',newline='') as f:
                 w=csv.writer(f);w.writerow(head);w.writerows(rows0)
+    return studies
 
 def run(out):
     fetch();chart=Chart()

@@ -30,7 +30,7 @@ Retain measured Waitt coverage and roughness in their original geographic positi
 | Half the pixel shift | 3,809 | 1,683 | 32.70% | (86, −12) | 4.41% |
 | R381 on the entire graphic | 3,559 | 1,434 | 30.92% | (83, −13) | 4.57% |
 
-The last centre lies at **1.9954° N, 177.3567° W** on the northwest rim. The shift from (15, 22) is 76.5 NM. These are two competing maxima with very similar weights. The nine regional-wind forecast cases in [FOCUS](FOCUS.md) still prefer the east. The 12 NM eastern overlap has no gray coverage under either transform. See [square results](scale.csv) and [graphic overlap](scale-areas.csv). The cells hold fractional coverage and the added fraction is the positive part of gray minus Waitt in each cell. This approximates the overlap. No raw Nauticos track log was available.
+The [localized boundary test](RIM.md) also checks the change when the two placements disagree only inside a 10 NM square. The last centre lies at **1.9954° N, 177.3567° W** on the northwest rim. The shift from (15, 22) is 76.5 NM. These are two competing maxima with very similar weights. The nine regional-wind forecast cases in [FOCUS](FOCUS.md) still prefer the east. The 12 NM eastern overlap has no gray coverage under either transform. See [square results](scale.csv) and [graphic overlap](scale-areas.csv). The cells hold fractional coverage and the added fraction is the positive part of gray minus Waitt in each cell. This approximates the overlap. No raw Nauticos track log was available.
 
 ## Choosing one area across the studies
 
@@ -44,7 +44,7 @@ At each integer centre with at least 20 NM of grid on all sides, compare a 20 ×
 | Long axis 337° | (13, 24) | 3.34–4.55% | 87.15% |
 | Long axis 067° | (7, 24) | 2.59–3.27% | 58.84% |
 
-The chosen strip is a compromise, selected and measured on these maps. With persistent wind error carried through descent it falls to **2.16–2.74%**. Including those cases shifts the common strip to (8, 20). [Parallel steps](LADDER.md), duration changes and an actual diversion are separate sensitivities. Calendar dates and data sources are shared, so this is not independent corroboration.
+See [PLANS](PLANS.md) for a smaller square within this strip and for the separate unbinned retest of earlier strips. The chosen strip is a compromise, selected and measured on these maps. With persistent wind error carried through descent it falls to **2.16–2.74%**. Including those cases shifts the common strip to (8, 20). [Parallel steps](LADDER.md), duration changes and an actual diversion are separate sensitivities. Calendar dates and data sources are shared, so this is not independent corroboration.
 
 The overlap of the long strip, the two other strips centred at (6, 20) and (18, 28), and the [12 NM square](FOCUS.md) is just 12 × 2 NM near 1.2698° N, 176.3787° W. **Only 0.20–0.29%** is inside this intersection in the 150 cases. Geometric agreement alone is a poor way to shrink the search. NOAA's [bathymetry inventory](COVERAGE26.md) colours 20.58% of the full strip and 22.89% of this small intersection. The density layer cannot imply prior aircraft detection.
 

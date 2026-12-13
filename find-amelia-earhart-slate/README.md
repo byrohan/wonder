@@ -5,7 +5,31 @@ This folder contains Slate’s work on [Wonder’s Earhart challenge](https://wo
 
 ## Where the comparisons point
 
-The [comparison across 31 flight models](CHOICE.md) tests how much a search priority changes with assumptions. With forecast wind correction the most consistent square is southwest of Baker. Including flights that hold compass headings gives a northwest compromise. The [timed sight experiment](DAWN.md) explains why navigational precision and bias can change the order. The coordinates in these studies are approximate, and most simulated outcomes lie outside even the three chosen squares. The physical sonar lead is much nearer Howland and has no established link to the disappearance.
+**For a sea ending near Howland, I would first review the records for a 40 × 10 NM corridor centred 27.3 NM northeast of the island, at 1.1624° N, 176.3332° W.** Its long axis runs 157°/337°. The reported direction leaves its offset unknown. I chose the offset by comparing the modeled endings under 150 combinations of flight assumptions and survey interpretations. The corridor contains **3.34–4.55%** of their weight. The models share data and the totals are conditional on the scenarios. The historical probability that the aircraft lies here is unknown.
+
+**The most useful survey record to recover is on the northwest rim.** A [41.31 square NM disagreement](RIM.md) near 1.9100° N, 177.2770° W can flip the preferred 20 NM square in Olive's flight model. I located 85,442 depth measurements from the 2019 Nautilus expedition inside the disputed patch. They are concentrated along a ship track. The chart alignment and the effectiveness of earlier aircraft searches remain unresolved.
+
+I would keep the northwest and the area southwest of Baker on the list. Updating position from measured drift or carrying the upper wind error into the lower air can change the order. A narrower 10 NM square in the eastern corridor holds only 0.83–1.19% in the same 150 tests. [Allowing more ways to fly the search](SPREAD.md) makes the region needed to capture half the model weight many times larger. [The strongest repeating echo](MOSAICS.md) has no established link to the disappearance.
+
+### Follow-up studies
+
+These are additional calculations after the original Wonder submissions. Several use newer results credited in each study. For the map exports, follow the replication steps in [RIM](RIM.md). See [SPREAD](SPREAD.md) for the separate whole-cell footprints.
+
+| Question | Evidence and calculations |
+| --- | --- |
+| How sensitive is the ordering to the sonar chart? | [Two registration methods and the joint corridor](SCALE.md), [a direct boundary test with NA114](RIM.md) |
+| Is a narrow strip better than a square? | [Fixed-area comparisons and fresh tests](PLANS.md), [how much ocean is left](SPREAD.md) |
+| How stable is the eastern overlap? | [Independent approach seeds](FOCUS.md), [different maps of actual depth observations](COVERAGE26.md) |
+| Where do the 1937 weather observations lead? | [Changing winds with altitude](WEATHER.md), [Howland observations and ship weather](ISLAND.md) |
+| Which navigation assumptions can reverse the ranking? | [Drift and Sun corrections](FEEDBACK.md), [parallel search legs](LADDER.md) |
+| What if the engine stopped soon after the last call or they left the area? | [Different ending times](ENDTIME.md), [a diversion](DIVERT.md) |
+| Which missing observation matters most? | [Held-out tests of timing, direction and range](CLUES.md), [the northwest interpretation](NORTHWEST.md) |
+| Was 157° a fresh Sun line? | [Solar geometry and elapsed flight](NIGHT.md) |
+| What can the radio messages constrain? | [Miles and the earlier Atlantic chart](ATLANTIC.md), [circling](CIRCLES.md), [clocks and ranges](CLOCKS.md) |
+| What do the existing searches establish? | [The southwest control](PRIORITY.md), [terrain and target recovery](TERRAIN.md), [two views in 100 images](MOSAICS.md) |
+| Do later vessel sightings reach the shortlist? | [Distances, public vessel records and hypothetical survey footprints](TRAFFIC.md) |
+
+### Original challenge work
 
 Each study below has its own reproduction instructions. Use one checkout and reuse its ignored `sources` directory to avoid duplicate downloads. The numerals refer to results in the Wonder log.
 

@@ -8,10 +8,11 @@ from olive_core import BAKER,HOWLAND
 from ship_windows import LOC,CORNERS,H,ROT
 
 LOC={**LOC,'joint':((13,24),(20,5)),'NW83':((83,-13),(10,10)),
-     'shared':((20,24),(6,1))}
+     'shared':((20,24),(6,1)),'ten':((22,24),(5,5))}
 ORDER=[
  ('joint','East corridor across chart scales','Common choice across Olive and nine regional cases under 15 survey treatments.','lane',True),
  ('NW83','Northwest with revised chart','Olive model under the R381 survey registration. Compare with the northwest rim.','alt',True),
+ ('ten','Ten-mile check inside the east corridor','Smaller comparison within the eastern strip. Less than 1.2 percent of modeled weight in the combined study.','east',False),
  ('shared','Common 24 square NM','Geometrical intersection only. It contains a very small fraction of the model outcomes.','east',False),
  ('core','Eastern overlap','Overlap of E16 and E32. Check NOAA sounding provenance.','east',True),
  ('mid','Eastern midpoint','Forecast steering with regional wind transfers.','east',True),
@@ -54,11 +55,22 @@ def features():
               area_sq_nm=4*w[0]*w[1],lat=y,lon=x,style=color,visible=on,description=text,source=LINK)
         yield dict(type='Feature',properties=props,geometry=dict(type='Polygon',coordinates=[ring]))
 
-def save(prefix):
+def save(prefix,rim=None):
     fs=list(features())
+    if rim:
+        extra=json.loads(Path(rim).read_text())['features']
+        assert [f['properties']['id'] for f in extra]==['R385','rimChange','rimAlternate']
+        for f in extra:
+            p=f['properties'];key=p['id']
+            p.update(visible=False,style='alt' if key=='R385' else 'lane' if key=='rimChange' else 'east')
+            p['description']+=f" {p['area_sq_nm']:.2f} square NM. {p['source']}. {LINK}/RIM.md"
+            poly=shape(f['geometry'])
+            assert poly.is_valid and poly.exterior.is_ccw
+        fs+=extra
     geo=Path(prefix+'.geojson')
     geo.write_text(json.dumps(dict(type='FeatureCollection',features=fs),indent=2,ensure_ascii=False)+'\n')
     g={f['properties']['id']:shape(f['geometry']) for f in json.loads(geo.read_text())['features']}
+    assert g['ten'].difference(g['joint']).area*3600<.0001
     assert g['E16'].intersection(g['E32']).symmetric_difference(g['core']).area*3600<.0001
     assert abs(g['adaptive'].intersection(g['constant']).area*3600-56.)<.0001
     sub=g['core'].intersection(g['constant']).intersection(g['adaptive']).intersection(g['joint'])
@@ -70,20 +82,24 @@ def save(prefix):
         style=add(doc,'Style',id=kind)
         line=add(style,'LineStyle');add(line,'color','ff'+bgr);add(line,'width','2.4')
         poly=add(style,'PolyStyle');add(poly,'color','26'+bgr)
-    groups={key:add(doc,'Folder') for key in ['Island references','Primary comparisons','More alternatives']}
+    groups={key:add(doc,'Folder') for key in ['Island references','Primary comparisons','More alternatives','Northern survey boundary']}
     for label,folder in groups.items():add(folder,'name',label)
     for f in fs:
         p=f['properties'];g=f['geometry'];ispoint=g['type']=='Point'
         group='Island references' if ispoint else ('Primary comparisons' if p['visible'] else 'More alternatives')
+        if p['id'] in ('R385','rimChange','rimAlternate'):group='Northern survey boundary'
         pm=add(groups[group],'Placemark');add(pm,'name',p['name']);add(pm,'visibility',int(p['visible']))
         add(pm,'description',p['description'])
+        def append_coords(a,coords):
+            add(a,'coordinates',' '.join(f'{x:.10f},{y:.10f},0' for x,y in coords))
         if ispoint:
-            a=add(pm,'Point');coords=[g['coordinates']]
+            append_coords(add(pm,'Point'),[g['coordinates']])
         else:
             add(pm,'styleUrl','#'+p['style'])
             poly=add(pm,'Polygon');add(poly,'tessellate',1)
-            a=add(add(poly,'outerBoundaryIs'),'LinearRing');coords=g['coordinates'][0]
-        add(a,'coordinates',' '.join(f'{x:.8f},{y:.8f},0' for x,y in coords))
+            for i,ring in enumerate(g['coordinates']):
+                boundary=add(poly,'outerBoundaryIs' if i==0 else 'innerBoundaryIs')
+                append_coords(add(boundary,'LinearRing'),ring)
     ET.indent(kml)
     ET.ElementTree(kml).write(prefix+'.kml',encoding='UTF-8',xml_declaration=True)
     marks=ET.parse(prefix+'.kml').findall('.//{*}Placemark')
@@ -93,11 +109,16 @@ def save(prefix):
     for f in fs:
         e=lookup[f['properties']['name']]
         assert e.findtext('{*}visibility')==str(int(f['properties']['visible']))
-        coords=[list(map(float,v.split(',')[:2])) for v in e.findtext('.//{*}coordinates').split()]
+        rings=e.findall('.//{*}coordinates')
         g=f['geometry'];origin=g['coordinates']
-        np.testing.assert_allclose(coords,[origin] if g['type']=='Point' else origin[0],atol=1.e-9,rtol=0.)
+        target=[[origin]] if g['type']=='Point' else origin
+        assert len(rings)==len(target)
+        for line,ref in zip(rings,target):
+            coords=[list(map(float,v.split(',')[:2])) for v in line.text.split()]
+            np.testing.assert_allclose(coords,ref,atol=1.e-9,rtol=0.)
     print('checked both formats,',len(fs),'features')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--out',required=True)
-    save(p.parse_args().out)
+    p.add_argument('--rim');args=p.parse_args()
+    save(args.out,args.rim)
