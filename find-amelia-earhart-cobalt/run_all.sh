@@ -21,6 +21,7 @@ python3 -m venv .venv
 .venv/bin/python endgame.py          # fuel and end point for each reading of the sighting
 .venv/bin/python telegram.py         # Sydney telegram vs logbook; track by way of Nauru (downloads 2 PDFs from tighar.org, ~4 min)
 .venv/bin/python check_r30.py        # re-run of R30 (alternative forecast), also on the Nauru track
+.venv/bin/python check_r31.py        # re-run of R31 (Ontario bridge-log weather; downloads WEATHER.PDF from tighar.org)
 .venv/bin/python check_r28.py        # own-code re-run of R28
 .venv/bin/python check_r22.py        # own-code re-run of R22
 .venv/bin/python check_bearings.py   # own-code re-run of Vermilion R9 and R3

@@ -135,6 +135,9 @@ Raw downloads go to `data/` (not committed).
     `check_r30.py`): with the forecast radioed after take-off (ESE 25 kt, then E to ENE 20 kt)
     the no-fix median is +55 (second leg ENE), +18 (E by N) or -20 (E), and with one fix +51,
     +26 or +1. A track bent toward Nauru (item 13) changes none of these by more than 3 nm.
+    One more caution (`check_r31.py`): USS Ontario's bridge log has the surface wind E 16-20 kt
+    at 0800-1000 GMT backing to ENE 20 kt at 1100-1300, where 20CRv3 has 10 kt from 094-101 at
+    10 m. If the real wind was nearer ENE, as forecast, the northward drift largely disappears.
 
 11. **Could she see a ship at night, and which one** (`visibility.py`, `sighting2d.py`). At 1030 GMT
     it was about 2130 local at both ships: Sun 48 deg and Moon 44-46 deg below the horizon. The
