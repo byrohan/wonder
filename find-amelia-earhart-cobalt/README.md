@@ -110,6 +110,24 @@ Raw downloads go to `data/` (not committed).
    reanalysis crosswind pushes north at 4-7 kt); airspeed assumed steady; winds as reconstructed.
    In `sighting.py` the fuel outcome hardly depends on the ship (Gardner reach 0.37 either way).
 
+10. **Two dimensions: which side of Howland, and could she see either ship** (`lateral.py`, 20,000 draws
+    per case). The navigator steers for Howland from his believed position, allowing for the wind he
+    believes in; the aircraft moves through the reanalysis wind. Where it meets the 157/337 line
+    (nm from Howland, + = NNW; 5 / 50 / 95 %):
+    * forecast winds, no fix after Nukumanu: -6 / **+78** / +161 (94 % NNW of the island)
+    * forecast winds, one star fix 1100-1400 GMT: +3 / **+48** / +99 (96 % NNW; 15 % within 20 nm)
+    * forecast winds, one star fix 1600-1700 GMT: -10 / **+14** / +42 (64 % within 20 nm)
+    * wind measured at a 1100-1400 fix and used afterwards: -65 / **-15** / +33 (46 % within 20 nm)
+    The reconstructed wind blew from 086-096, the forecast said 067: dead reckoning on the forecast
+    carries the aircraft north. Only a navigator who had measured the wind ends near or slightly
+    south of the island. None of the cases puts more than 20 % of draws beyond 40 nm SSE.
+    Sighting geometry at 1030 GMT in the same runs: with the 0718 position current and 128 kt,
+    Ontario is a median 48 nm away, 22 deg left of the nose (within 35 nm and 45 deg in 16 % of
+    draws). With the position an hour old and 136 kt, the steamer is abeam to the left at 64 nm
+    (within 35 nm and 45 deg in 0.4 %) and Ontario is 111 nm behind. So geometry favours Ontario,
+    timing (item 9) favours the steamer; seeing the steamer "ahead" needs a track 30-60 nm north
+    of the direct one, more than wind drift alone supplies.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial

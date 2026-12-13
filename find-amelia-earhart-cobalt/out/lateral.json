@@ -1,0 +1,272 @@
+[
+ {
+  "scenario": "forecast/no-fix",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.1,
+   18.6,
+   19.0,
+   19.4,
+   20.1
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -5.7,
+   44.0,
+   78.3,
+   112.1,
+   160.9
+  ],
+  "share_NNW_of_howland": 0.938,
+  "share_within_20nm_of_howland": 0.098,
+  "share_beyond_40nm_NNW": 0.773,
+  "share_beyond_40nm_SSE": 0.01,
+  "at_1030_ontario_range_nm": [
+   72.0,
+   95.5,
+   111.2,
+   127.5,
+   150.9
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.7,
+   -173.6,
+   -163.6,
+   172.4,
+   178.7
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   35.1,
+   52.3,
+   64.4,
+   76.6,
+   94.6
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -113.0,
+   -88.2,
+   -72.5,
+   -58.6,
+   -41.2
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.004
+ },
+ {
+  "scenario": "forecast/fix",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.1,
+   18.7,
+   19.1,
+   19.5,
+   20.1
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   2.8,
+   29.2,
+   47.8,
+   67.8,
+   99.0
+  ],
+  "share_NNW_of_howland": 0.96,
+  "share_within_20nm_of_howland": 0.151,
+  "share_beyond_40nm_NNW": 0.608,
+  "share_beyond_40nm_SSE": 0.001,
+  "at_1030_ontario_range_nm": [
+   72.5,
+   95.6,
+   111.7,
+   128.0,
+   151.1
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.8,
+   -173.6,
+   -162.9,
+   172.6,
+   178.7
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   35.2,
+   52.1,
+   64.1,
+   76.4,
+   94.5
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -113.5,
+   -88.7,
+   -72.7,
+   -58.7,
+   -40.5
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0044
+ },
+ {
+  "scenario": "measured/fix",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.2,
+   18.8,
+   19.2,
+   19.6,
+   20.3
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -65.1,
+   -34.5,
+   -14.5,
+   4.8,
+   32.5
+  ],
+  "share_NNW_of_howland": 0.307,
+  "share_within_20nm_of_howland": 0.46,
+  "share_beyond_40nm_NNW": 0.029,
+  "share_beyond_40nm_SSE": 0.195,
+  "at_1030_ontario_range_nm": [
+   72.6,
+   95.5,
+   111.3,
+   127.8,
+   150.9
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.7,
+   -173.5,
+   -162.6,
+   172.7,
+   178.7
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   35.5,
+   52.1,
+   63.8,
+   76.4,
+   94.8
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -113.2,
+   -88.5,
+   -72.5,
+   -58.5,
+   -40.4
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0053
+ },
+ {
+  "scenario": "forecast/late-fix",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.2,
+   18.8,
+   19.2,
+   19.6,
+   20.2
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -10.3,
+   3.8,
+   13.8,
+   24.7,
+   41.6
+  ],
+  "share_NNW_of_howland": 0.825,
+  "share_within_20nm_of_howland": 0.641,
+  "share_beyond_40nm_NNW": 0.059,
+  "share_beyond_40nm_SSE": 0.0,
+  "at_1030_ontario_range_nm": [
+   72.5,
+   95.7,
+   111.4,
+   127.8,
+   150.7
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.7,
+   -173.6,
+   -163.3,
+   172.2,
+   178.7
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   34.8,
+   52.2,
+   64.1,
+   76.6,
+   94.2
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -113.6,
+   -88.6,
+   -72.5,
+   -58.5,
+   -41.0
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0044
+ },
+ {
+  "scenario": "forecast/fix (position current at 0718, 128 kt)",
+  "start_gmt_h": 7.3,
+  "cruise_tas_kt": 128.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   20.0,
+   20.6,
+   21.0,
+   21.5,
+   22.3
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   3.6,
+   39.1,
+   63.6,
+   88.3,
+   126.6
+  ],
+  "share_NNW_of_howland": 0.96,
+  "share_within_20nm_of_howland": 0.103,
+  "share_beyond_40nm_NNW": 0.743,
+  "share_beyond_40nm_SSE": 0.003,
+  "at_1030_ontario_range_nm": [
+   20.8,
+   36.7,
+   48.1,
+   59.8,
+   77.0
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -57.3,
+   -33.7,
+   -22.0,
+   -11.7,
+   4.6
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.1565,
+  "at_1030_steamer_range_nm": [
+   155.9,
+   173.2,
+   185.2,
+   197.2,
+   214.4
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -28.4,
+   -24.6,
+   -22.1,
+   -19.7,
+   -16.3
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0
+ }
+]
