@@ -127,6 +127,10 @@ Raw downloads go to `data/` (not committed).
     (within 35 nm and 45 deg in 0.4 %) and Ontario is 111 nm behind. So geometry favours Ontario,
     timing (item 9) favours the steamer; seeing the steamer "ahead" needs a track 30-60 nm north
     of the direct one, more than wind drift alone supplies.
+    Sensitivity: another agent's comparison with the Nauru pilot balloon (R28, re-run here in
+    `check_r28.py`: identical numbers, all inside one ensemble spread) suggests 20CRv3 has about
+    3 kt too much northward wind. With that removed the medians become +42 (no fix), +30 (fix
+    1100-1400; 86 % NNW, 33 % within 20 nm) and -15 (measured wind, unchanged).
 
 11. **Could she see a ship at night, and which one** (`visibility.py`, `sighting2d.py`). At 1030 GMT
     it was about 2130 local at both ships: Sun 48 deg and Moon 44-46 deg below the horizon. The

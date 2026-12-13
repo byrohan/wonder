@@ -37,9 +37,9 @@ def line_coord(lat, lon):
     a = np.radians(337.0); ux, uy = np.sin(a), np.cos(a)
     return x * uy - y * ux, x * ux + y * uy
 
-def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False):
+def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0):
     lat = np.full(N, P0718_DM[0]); lon = np.full(N, P0718_DM[1]); blat, blon = lat.copy(), lon.copy()
-    tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(0, 4.0, N)
+    tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(v_bias, 4.0, N)
     t_fix = rng.uniform(16, 17, N) if "late" in scen else rng.uniform(11, 14, N)
     has_fix = "no-fix" not in scen
     bu_m = np.zeros(N); bv_m = np.zeros(N); learned = np.zeros(N, bool)
@@ -99,6 +99,9 @@ def main():
     for scen in ("forecast/no-fix", "forecast/fix", "measured/fix", "forecast/late-fix"):
         r, a = run(scen); out.append(r); keep[scen] = a; print(json.dumps(r))
     r, a = run("forecast/fix (position current at 0718, 128 kt)", t0=7.3, tas_mu=128.0); out.append(r); print(json.dumps(r))
+    # sensitivity (R28): the Nauru pilot balloon of 2030 GMT 1 July had about 3 kt less northward wind than 20CRv3
+    for scen in ("forecast/no-fix", "forecast/fix", "measured/fix"):
+        r, a = run(scen, v_bias=-3.0); r["scenario"] = scen + " | wind 3 kt less northward (Nauru balloon, R28)"; out.append(r); print(json.dumps(r))
     json.dump(out, open(os.path.join(O, "lateral.json"), "w"), indent=1)
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(9, 4))

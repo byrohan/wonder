@@ -598,5 +598,365 @@
   "share_passing_within_10nm_of_nauru": 0.0,
   "share_passing_within_20nm_of_nauru": 0.0,
   "share_passing_within_35nm_of_nauru": 0.0
+ },
+ {
+  "scenario": "forecast/no-fix | wind 3 kt less northward (Nauru balloon, R28)",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.2,
+   18.7,
+   19.2,
+   19.6,
+   20.2
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -45.9,
+   7.0,
+   42.4,
+   76.6,
+   124.7
+  ],
+  "share_NNW_of_howland": 0.789,
+  "share_within_20nm_of_howland": 0.217,
+  "share_beyond_40nm_NNW": 0.518,
+  "share_beyond_40nm_SSE": 0.062,
+  "at_1030_ontario_range_nm": [
+   71.6,
+   94.1,
+   110.2,
+   125.8,
+   148.7
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.2,
+   -172.5,
+   -165.8,
+   -154.2,
+   177.9
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   47.0,
+   64.1,
+   76.3,
+   88.7,
+   107.3
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -106.0,
+   -85.6,
+   -72.9,
+   -61.1,
+   -46.5
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0008,
+  "at_1030_nauru_range_nm": [
+   115.4,
+   132.0,
+   143.9,
+   156.0,
+   173.7
+  ],
+  "at_1030_nauru_deg_off_nose": [
+   -100.4,
+   -90.5,
+   -83.8,
+   -77.4,
+   -68.7
+  ],
+  "at_1030_nauru_within_35nm_and_45deg": 0.0,
+  "closest_pass_ontario_nm": [
+   5.5,
+   15.5,
+   24.4,
+   33.5,
+   47.1
+  ],
+  "closest_pass_ontario_gmt_h": [
+   9.3,
+   9.5,
+   9.6,
+   9.7,
+   9.9
+  ],
+  "share_passing_within_10nm_of_ontario": 0.13,
+  "share_passing_within_20nm_of_ontario": 0.3685,
+  "share_passing_within_35nm_of_ontario": 0.7816,
+  "closest_pass_steamer_nm": [
+   38.7,
+   56.0,
+   68.2,
+   80.4,
+   98.6
+  ],
+  "closest_pass_steamer_gmt_h": [
+   10.4,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_steamer": 0.0008,
+  "share_passing_within_20nm_of_steamer": 0.0048,
+  "share_passing_within_35nm_of_steamer": 0.0316,
+  "closest_pass_nauru_nm": [
+   110.3,
+   127.7,
+   139.9,
+   152.1,
+   170.1
+  ],
+  "closest_pass_nauru_gmt_h": [
+   10.4,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_nauru": 0.0,
+  "share_passing_within_20nm_of_nauru": 0.0,
+  "share_passing_within_35nm_of_nauru": 0.0
+ },
+ {
+  "scenario": "forecast/fix | wind 3 kt less northward (Nauru balloon, R28)",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.2,
+   18.8,
+   19.2,
+   19.6,
+   20.3
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -15.3,
+   11.0,
+   30.0,
+   49.1,
+   79.0
+  ],
+  "share_NNW_of_howland": 0.863,
+  "share_within_20nm_of_howland": 0.331,
+  "share_beyond_40nm_NNW": 0.358,
+  "share_beyond_40nm_SSE": 0.005,
+  "at_1030_ontario_range_nm": [
+   71.8,
+   94.0,
+   110.0,
+   125.8,
+   148.5
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.2,
+   -172.4,
+   -165.6,
+   -153.9,
+   177.9
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   47.0,
+   64.2,
+   76.3,
+   88.7,
+   106.9
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -105.4,
+   -85.7,
+   -72.8,
+   -61.1,
+   -46.4
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0008,
+  "at_1030_nauru_range_nm": [
+   115.3,
+   132.2,
+   144.0,
+   155.9,
+   173.1
+  ],
+  "at_1030_nauru_deg_off_nose": [
+   -100.1,
+   -90.5,
+   -83.8,
+   -77.3,
+   -68.8
+  ],
+  "at_1030_nauru_within_35nm_and_45deg": 0.0,
+  "closest_pass_ontario_nm": [
+   5.3,
+   15.6,
+   24.5,
+   33.6,
+   46.7
+  ],
+  "closest_pass_ontario_gmt_h": [
+   9.3,
+   9.5,
+   9.6,
+   9.7,
+   9.9
+  ],
+  "share_passing_within_10nm_of_ontario": 0.1346,
+  "share_passing_within_20nm_of_ontario": 0.3657,
+  "share_passing_within_35nm_of_ontario": 0.7811,
+  "closest_pass_steamer_nm": [
+   38.2,
+   56.0,
+   68.3,
+   80.5,
+   98.0
+  ],
+  "closest_pass_steamer_gmt_h": [
+   10.4,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_steamer": 0.0008,
+  "share_passing_within_20nm_of_steamer": 0.0034,
+  "share_passing_within_35nm_of_steamer": 0.0337,
+  "closest_pass_nauru_nm": [
+   109.9,
+   127.8,
+   140.0,
+   152.2,
+   169.5
+  ],
+  "closest_pass_nauru_gmt_h": [
+   10.4,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_nauru": 0.0,
+  "share_passing_within_20nm_of_nauru": 0.0,
+  "share_passing_within_35nm_of_nauru": 0.0
+ },
+ {
+  "scenario": "measured/fix | wind 3 kt less northward (Nauru balloon, R28)",
+  "start_gmt_h": 6.2,
+  "cruise_tas_kt": 136.0,
+  "share_reaching_line": 1.0,
+  "crosses_line_gmt_h": [
+   18.3,
+   18.8,
+   19.3,
+   19.7,
+   20.4
+  ],
+  "nm_along_line_from_howland_plus_is_NNW": [
+   -64.9,
+   -34.6,
+   -14.7,
+   4.4,
+   32.6
+  ],
+  "share_NNW_of_howland": 0.302,
+  "share_within_20nm_of_howland": 0.456,
+  "share_beyond_40nm_NNW": 0.03,
+  "share_beyond_40nm_SSE": 0.199,
+  "at_1030_ontario_range_nm": [
+   71.4,
+   94.4,
+   110.3,
+   126.2,
+   150.1
+  ],
+  "at_1030_ontario_deg_off_nose": [
+   -178.2,
+   -172.4,
+   -165.8,
+   -154.4,
+   177.8
+  ],
+  "at_1030_ontario_within_35nm_and_45deg": 0.0,
+  "at_1030_steamer_range_nm": [
+   47.2,
+   64.3,
+   76.3,
+   88.6,
+   106.9
+  ],
+  "at_1030_steamer_deg_off_nose": [
+   -106.3,
+   -85.9,
+   -73.1,
+   -61.2,
+   -46.3
+  ],
+  "at_1030_steamer_within_35nm_and_45deg": 0.0004,
+  "at_1030_nauru_range_nm": [
+   115.2,
+   132.1,
+   144.1,
+   155.9,
+   173.1
+  ],
+  "at_1030_nauru_deg_off_nose": [
+   -100.5,
+   -90.6,
+   -84.0,
+   -77.6,
+   -68.6
+  ],
+  "at_1030_nauru_within_35nm_and_45deg": 0.0,
+  "closest_pass_ontario_nm": [
+   5.4,
+   15.5,
+   24.7,
+   33.7,
+   46.7
+  ],
+  "closest_pass_ontario_gmt_h": [
+   9.3,
+   9.5,
+   9.6,
+   9.7,
+   9.9
+  ],
+  "share_passing_within_10nm_of_ontario": 0.1303,
+  "share_passing_within_20nm_of_ontario": 0.3668,
+  "share_passing_within_35nm_of_ontario": 0.7801,
+  "closest_pass_steamer_nm": [
+   38.3,
+   55.9,
+   68.5,
+   80.7,
+   98.0
+  ],
+  "closest_pass_steamer_gmt_h": [
+   10.4,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_steamer": 0.0006,
+  "share_passing_within_20nm_of_steamer": 0.0037,
+  "share_passing_within_35nm_of_steamer": 0.0345,
+  "closest_pass_nauru_nm": [
+   109.9,
+   127.7,
+   140.2,
+   152.3,
+   169.5
+  ],
+  "closest_pass_nauru_gmt_h": [
+   10.3,
+   10.6,
+   10.7,
+   10.9,
+   11.1
+  ],
+  "share_passing_within_10nm_of_nauru": 0.0,
+  "share_passing_within_20nm_of_nauru": 0.0,
+  "share_passing_within_35nm_of_nauru": 0.0
  }
 ]
