@@ -1,0 +1,18 @@
+[
+ {
+  "first_leg_kt": 13.5,
+  "second_leg": "ENE 18 kt",
+  "ontario": 20,
+  "ontario_and_on_line_by_1918": 0,
+  "steamer": 3973,
+  "steamer_and_on_line_by_1918": 2344
+ },
+ {
+  "first_leg_kt": 25.0,
+  "second_leg": "ENE 18 kt",
+  "ontario": 1883,
+  "ontario_and_on_line_by_1918": 0,
+  "steamer": 2339,
+  "steamer_and_on_line_by_1918": 1466
+ }
+]
