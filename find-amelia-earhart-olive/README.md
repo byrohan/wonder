@@ -378,3 +378,17 @@ several figures the largest for a Gardner origin is used.
 Either the computed probabilities are far too low for the long paths, or those receptions did not come from
 Gardner. The ratings do not follow the propagation figures either way: the "uncertain" entries carry much
 higher figures (median 0.73) than the "credible" ones.
+
+## 18. The reef as a tide staff: does the prediction keep time at Gardner?
+
+No tide gauge has ever stood at Gardner, so the timing of the hindcast there rests on the ocean model.
+`tide_from_orbit.py` checks it against the island itself: it refits the reef strip's flooding curve with the
+predicted tide shifted from -180 to +180 minutes and asks which shift the 116 clear satellite passes prefer.
+
+- Ocean version (the one used throughout): the fit is best with the tide 13 minutes later than predicted, and
+  falls off sharply either side (mean R2 0.60 at best, 0.57 at zero shift, 0.47 at -30 min, 0.37 at +60 min,
+  0.09 at -120 min). The prediction keeps time at Gardner to about a quarter of an hour.
+- Lagoon-gauge version (Kanton's own gauge constants): the images want it 50 minutes earlier. That is the
+  56-minute lateness of the Kanton lagoon gauge found in section 1, recovered here from imagery alone.
+
+The 20-minute timing allowance used in sections 13 and 14 covers this.
