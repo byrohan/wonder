@@ -61,7 +61,7 @@ class Line:
          self.pitch,self.roll,self.speed,self.power,self.flags)=np.array(rows).T
         self.a=np.ldexp(np.asarray(data,dtype=float),-self.power.astype(int)[:,None])
         self.xy=np.array(UTM.transform(lon,lat)).T
-        self.ip=int(np.flatnonzero(self.ping==FILES[uid][2])[0])
+        self.ip=(None if FILES[uid][2] is None else int(np.flatnonzero(self.ping==FILES[uid][2])[0]))
         self.isamp=FILES[uid][3]
         assert np.all(np.diff(self.ping)==1) and min(np.diff(self.t))>0 and np.ptp(self.interval)==0
         assert np.isclose(self.interval[0]*1.e9,79679)

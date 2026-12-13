@@ -19,10 +19,11 @@ Each study below has its own reproduction instructions. Use one checkout and reu
 | How does tying fuel to airspeed change the result? | [Paired flights](PAIRED.md), R301–302 |
 | How does the 1937 surface search affect leading areas? | [Encounter tests](ENCOUNTERS.md), R304, [weather-conditioned buoy tests](OCEAN.md), R308–309 |
 | Does a prominent echo near Howland have a reliable length? | [Waitt map comparisons](SONAR.md), R314–315, and [two raw records](RETURN.md), R321 |
+| Where can the other side of a reflector be checked? | [23 mosaics, two opposing raw views](OPPOSITE.md) |
 | What if a dawn sight determined when they turned? | [1935 Sun data and timed final legs](DAWN.md), R324–325 |
 | Can we choose one, two or three areas under competing assumptions? | [Joint search-area comparison](CHOICE.md), R327–328 |
-| What changes if they turn north first or measure winds locally? | [105 steering and sight cases](STEERING.md) |
-| Does either island have to come close? | [Passing distances, viewing directions and the 1937 report](ISLANDS.md) |
+| What changes if they turn north first or measure winds locally? | [105 steering and sight cases](STEERING.md), R333 |
+| Does either island have to come close? | [Passing distances, viewing directions and the 1937 report](ISLANDS.md), R334–335 |
 
 ## A possible observer in the Phoenix Islands
 
