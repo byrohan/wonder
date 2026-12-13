@@ -52,6 +52,7 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=No
     dtas = rng.normal(speedup_mu, speedup_sd, N) if speedup_sd > 0 else np.zeros(N)   # change of airspeed after 1030 GMT
     sped = False
     while t < 24 and not done.all():
+        globals()["NOW"] = t                                            # lets a believed-wind function depend on time
         if not sped and t >= 10.5: tas = tas + dtas; sped = True
         hpa = ft_to_hpa(np.full(N, float(winds.alt_profile(t))))
         u = winds.sample(winds.U, np.full(N, t), lat, lon, hpa) * MS_TO_KT + eu

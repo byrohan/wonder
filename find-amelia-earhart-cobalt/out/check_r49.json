@@ -1,0 +1,22 @@
+[
+ {
+  "believed_from_deg": 90.0,
+  "ontario": 628,
+  "steamer": 3715
+ },
+ {
+  "believed_from_deg": 100.0,
+  "ontario": 2292,
+  "steamer": 2859
+ },
+ {
+  "believed_from_deg": 105.0,
+  "ontario": 3326,
+  "steamer": 2420
+ },
+ {
+  "believed_from_deg": 112.5,
+  "ontario": 4448,
+  "steamer": 1722
+ }
+]
