@@ -1,0 +1,22 @@
+{
+ "gauge_months": 522,
+ "best_lag_months": 0,
+ "sea_level_mm_per_degC_of_nino34": 37.0,
+ "trend_mm_per_yr": 1.72,
+ "residual_sd_mm_with_enso": 53.5,
+ "residual_sd_mm_without_enso": 64.0,
+ "nino34_1937": {
+  "1937-03": 0.25,
+  "1937-04": 0.21,
+  "1937-05": -0.43,
+  "1937-06": -0.3,
+  "1937-07": 0.09,
+  "1937-08": -0.2
+ },
+ "nino34_used_for_july_1937": 0.09,
+ "enso_contribution_july_1937_mm": 3.3,
+ "in_strong_el_nino_months_sea_level_stood_mm_above_trend": 50.0,
+ "strong_el_nino_months": 40,
+ "in_la_nina_months_mm": -70.0,
+ "share_of_all_months_since_1870_with_index_within_half_a_degree": 0.49
+}

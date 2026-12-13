@@ -22,6 +22,7 @@ python3 reef_swir.py
 python3 windows_1937.py
 python3 overflight.py
 python3 daybyday.py
+python3 sealevel_1937.py
 python3 seabed.py
 python3 decoys.py       # about 3 minutes, 301 reduced-resolution reads
 python3 msg281.py

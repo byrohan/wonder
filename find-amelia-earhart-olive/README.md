@@ -589,6 +589,18 @@ could have laid it otherwise in that wind from a ship lying beside the island. T
 alone depend on the flight model (the cobalt folder's forecast-wind draws, which meet the line a median 51 nm
 north-north-west of Howland); the ratio between the three cases depends much less on it.
 
+## 26. El Nino and the sea level of July 1937
+
+Every depth above carries two sea-level cases (no change; the gauge trend run back to 1937). El Nino moves
+sea level here by as much, so `sealevel_1937.py` measures it: 522 monthly means at Kanton fitted with a trend,
+the seasons and the Nino 3.4 index.
+
+- Sea level at Kanton rises 37 mm per degree of Nino 3.4, with no lag. In strong El Nino months (index 1.5 or
+  more, 40 months) it stood 50 mm above the trend; in La Nina months 70 mm below.
+- July 1937 was neutral: index +0.09 (May -0.43, June -0.30). El Nino adds 3 mm. No correction is needed.
+- What no model removes: monthly mean sea level scatters 54 mm (one standard deviation) about the fit. Every
+  depth in this folder carries that, on top of the 0.13 m between the two trend cases.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -615,4 +627,5 @@ and `winds.py` first; then run the six by hand.
 - NOAA-CIRES-DOE Twentieth Century Reanalysis version 3 (winds, through the cobalt folder).
 - TIGHAR document archive: Lambrecht's and Friedell's reports, Itasca radio logs, 2012 expedition notes.
 - Island coordinates from Wikipedia.
+- Nino 3.4 index from HadISST, NOAA Physical Sciences Laboratory.
 - Sentinel-2 tile 1NEA (Howland and Baker), same source as above.
