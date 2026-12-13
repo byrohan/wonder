@@ -140,6 +140,10 @@ extern "C" int feedback(int n,int legs,double straight,double arcStep,
         z[20]=f.howtime;z[21]=f.atB;z[22]=f.h1944;z[23]=f.s2013;z[24]=f.b2013;z[25]=plan[0];
         z[26]=std::abs(f.p1930);z[27]=shots;z[28]=offset;z[29]=drifts;z[30]=windChange;
         z[31]=capped;z[32]=miss;z[33]=estimate.imag();z[34]=expected.imag();z[35]=latest;
+#ifdef SAVE_1930_XY
+        // Optional output for bearings.py. The flag only replaces diagnostics.
+        z[32]=f.p1930.real();z[33]=f.p1930.imag();
+#endif
     }
     return 0;
 }

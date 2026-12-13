@@ -52,10 +52,10 @@ COLS=[*TARGETS,'turn','clock','r1745','r1816','r1912','r1930','r2013','s','b','b
 
 
 @lru_cache(None)
-def library():
+def library(save_xy=False):
     ROOT.mkdir(exist_ok=True,parents=True)
     dest=(ROOT/f'feedback{os.getpid()}.so').resolve()
-    subprocess.run(['c++','-std=c++17','-O3','-shared','-fPIC','feedback.cpp','-o',str(dest)],check=True)
+    subprocess.run(['c++',*(['-DSAVE_1930_XY'] if save_xy else []),'-std=c++17','-O3','-shared','-fPIC','feedback.cpp','-o',str(dest)],check=True)
     lib=ct.CDLL(str(dest));dest.unlink()
     arr=np.ctypeslib.ndpointer(dtype=np.float64,flags='C_CONTIGUOUS')
     lib.feedback.argtypes=[ct.c_int]*2+[ct.c_double]*2+[arr]*12+[ct.c_double]+[arr]*4
@@ -87,7 +87,7 @@ def check_sun():
     assert diff.max()<.2
 
 
-def model(f,layer,rng,rule,fine=False):
+def model(f,layer,rng,rule,fine=False,save_xy=False):
     k,j,x,air,t,s,g,legs,noise=f
     mph,centre,drift,retro,law,gain,repeat,first=RULES[rule]
     z=commands(legs,s,x[:,6],first)
@@ -97,7 +97,7 @@ def model(f,layer,rng,rule,fine=False):
     settings=[centre,drift,gain,repeat,19.47,20.5,retro,5./60]
     args=[np.ascontiguousarray(v,dtype=float) for v in [ctr,pred,x,t,g,z,air,noise,s,*layer[:2]]]
     y=np.empty((len(x),36))
-    rc=library().feedback(len(x),z.shape[1]-1,1/60 if fine else 1/30,
+    rc=library(save_xy).feedback(len(x),z.shape[1]-1,1/60 if fine else 1/30,
              np.deg2rad(3 if fine else 12),weather(),*args,layer[2],sun(),
              np.ascontiguousarray(rng),np.array(settings,dtype=float),y)
     assert rc==0 and np.isfinite(y).all(),rc
