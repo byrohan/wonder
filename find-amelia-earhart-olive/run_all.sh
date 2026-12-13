@@ -43,6 +43,7 @@ python3 refit_guarded.py
 python3 moat.py
 python3 crossing.py
 python3 daylight.py
+python3 shadow.py
 python3 mckean.py
 # python3 reach.py     # same requirement as arrival.py
 # python3 arrival_sensitivity.py

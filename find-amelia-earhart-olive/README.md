@@ -972,6 +972,28 @@ Limits: the tide at McKean is taken as Gardner's. In the ocean tide model the ma
 centimetre or two (`out/mckean_tide.json`). McKean's reef
 is narrow, so surf covers much of it and may hide flat reef beneath; 10 m pixels.
 
+## 37. Was the beach in shadow when the Navy flew over?
+
+Sections 19 and 33 leave the beach form of a Gardner landing resting on one question: could the flyers of
+9 July have missed an aircraft on open sand? One thing can be computed. The beach beside the strip faces west,
+with scrub and trees behind it, and the planes were over the island from 1913 to 2048 GMT, early in the
+morning there. `shadow.py` gives the Sun's position and how far west the vegetation's shadow fell.
+
+| GMT | Sun elevation | Sun azimuth | shadow reach west: 3 m tall | 6 m | 10 m | 15 m |
+|---|---|---|---|---|---|---|
+| 1913 | 18.7 deg | 064.5 | 8 m | 16 m | 27 m | 40 m |
+| 1945 | 25.9 | 062.4 | 5 m | 11 m | 18 m | 27 m |
+| 2015 | 32.4 | 059.7 | 4 m | 8 m | 14 m | 20 m |
+| 2048 | 39.4 | 055.9 | 3 m | 6 m | 10 m | 15 m |
+
+The beach is 20 to 30 m wide. With vegetation 10 m tall behind it, the shadow covered 27 m of sand at the
+start of that window and 10 m at the end; with 3 m scrub, 8 m and 3 m. So an aircraft pulled up against the
+vegetation line stood in shade for part or all of the overflight, seen from planes looking down at a beach
+whose outer part, and the reef beyond, were in full low sunlight. That makes a miss easier to believe than
+"open sand" suggests. It does not show one happened: the height of the vegetation there in 1937 is not
+measured here, the time over the island depends on the ship's time zone (section 19), and a 16.8 m wingspan
+would not fit wholly inside an 8 m shadow.
+
 ## Rerun
 
     pip install -r requirements.txt
