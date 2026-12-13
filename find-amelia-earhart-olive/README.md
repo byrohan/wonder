@@ -832,10 +832,22 @@ strip: flooding level -0.36 m at 150 to 200 m inshore of the wreck's longitude a
 | -0.1 to +0.1 m | 10 | 901 | 448 | 440 | 692 | 822 |
 
 At the lowest waters the whole width is bare. Near mean sea level the band 30 to 80 m off the beach is about
-half as bright as the reef farther out: it floods first. So the way from the strip to the beach was open on
-bare rock only while the sea was below about -0.4 m, which on 2 July was the hour or so round low water at
-1750 GMT, before the last radio message. After that an aircraft crossing to the beach went through water
-deeper than on the strip. (An earlier commit of this paragraph had this the wrong way round.)
+half as bright as the reef farther out: it floods first. So the way from the strip to the beach was on bare
+rock only while the sea was below about -0.4 m. `crossing.py` reads those times off the hindcast:
+
+| GMT day | bare below -0.40 m, no change since 1937 | same, sea 0.128 m lower in 1937 |
+|---|---|---|
+| 2 July | 0354-0609, 1654-1840 | 0303-0659, 1557-1937 |
+| 3 July | 0457-0738, 1746-2028 | 0413-0821, 1705-2110 |
+| 4 July | 0552-0907, 1835-2201 | 0517-0941, 1803-2233 |
+| 5 July | 0643-1024, 1922-2316 | 0614-1052, 1857-2342 |
+
+Twice a day, for two to four and a half hours. On 2 July the morning opening closed at 1840 GMT (1937 in the
+lower case), before the last radio message at 2013. The next came at about 0413 to 0457 GMT on 3 July, which
+was late afternoon of 2 July at Gardner. So an aircraft that came down on the strip that morning could not
+reach the beach dry-shod at once, but the way was open some eight hours later and twice a day after that.
+(Two earlier commits of this paragraph were wrong: the first had the low reef awash at low water, the second
+gave the opening as "an hour or so".)
 
 What it means for the story: an aircraft that stayed dry while the reef was flooded would have been on open
 sand in front of the scrub, where the Navy flyers of 9 July were looking. An aircraft out on the reef would
