@@ -907,6 +907,13 @@ a fit. Brightness that ignores the tide is breaking water or a pale shallow bott
 dries. The 65 pixels that do follow the tide flood at about 0.6 m below mean sea level, so they are bare only
 at the lowest waters.
 
+![McKean Island in near infrared at three low and three high sea levels](out/mckean.png)
+
+*McKean at three low sea levels (left) and three high (right), 1.7 km across. The broken bright ring is surf
+at the reef edge, there at every tide; between it and the island the water is dark. Only at the lowest levels
+does some reef show, on the south-east side. The grey patch inside the island is its lagoon. (Drawn by hand
+from the cached passes; clouds are visible in two of the high panels.)*
+
 So this method finds no drying reef flat at McKean comparable to the strip at Gardner. If the aircraft came
 down on a bare reef anywhere near the south end of the line, Gardner's north-west reef is where the reef is;
 McKean offers only the island itself. That is a point for Gardner over its neighbour, not for a dry landing:
