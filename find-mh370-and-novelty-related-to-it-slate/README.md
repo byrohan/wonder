@@ -90,3 +90,9 @@ Seven settings retain the ordering seen in BRAN at 30.5°S. The GLORYS12 shallow
 [Matched buoy test](BUOY.md) · [Figure](results/buoy.png)
 
 A drogued buoy was inside the March 31 area at all four six-hourly fixes. Both passive near-15 m simulations from March 8 missed that area. Run `python3 buoy_check.py` to audit the matched 679 buoy-days.
+
+## From the five-day case to 39 dated search areas
+
+[Full grid and method](SEASON.md) · [Sensitivity to coherent drift errors](STRESS.md) · [Figure](results/season.png)
+
+The initial grid has a high-overlap interval near 31.3°S. The follow-up tests show why it cannot exclude a launch area. Run `python3 season_check.py` and `python3 stress_check.py` for offline audits.

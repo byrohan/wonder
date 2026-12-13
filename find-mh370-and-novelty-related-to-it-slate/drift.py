@@ -2,7 +2,9 @@
 import ctypes as ct
 from functools import lru_cache
 import os
+from pathlib import Path
 import subprocess
+import tempfile
 import sys
 
 import numpy as np
@@ -41,6 +43,10 @@ def grid(model,depth=0,shift=0.5):
         t=(z['time']-ORIGIN)/np.timedelta64(1,'D')
         if model in ('wind','april_wind'):
             return Grid(t,z['x'],z['y'],raw)
+        if model in ('waves','check_wind'):
+            v=raw.astype(float)
+            v[v==float(z['missing'])]=np.nan
+            return Grid(t,z['x'],z['y'],v*float(z['scale']))
         assert depth in (0,15)
         j=int(np.argmin(abs(z['z']+depth)))
         v=raw[:,j].astype(float)
@@ -51,17 +57,19 @@ def grid(model,depth=0,shift=0.5):
 
 @lru_cache(None)
 def engine():
-    lib=D/('flow.dylib' if sys.platform=='darwin' else 'flow.so')
+    tmp=tempfile.TemporaryDirectory(dir=D)
+    lib=Path(tmp.name)/('flow.dylib' if sys.platform=='darwin' else 'flow.so')
     mode='-dynamiclib' if sys.platform=='darwin' else '-shared'
     subprocess.run([os.environ.get('CXX','c++'),'-std=c++17','-O3','-fPIC',mode,'flow.cpp','-o',str(lib)],check=True)
     run=ct.CDLL(str(lib.resolve())).march
+    run._tempdir=tmp
     run.restype=None
     run.argtypes=[ct.POINTER(Grid),ct.POINTER(Grid),DTYPE,DTYPE,ct.c_int,ct.c_double,
                   ct.c_int,DTYPE,ct.c_int,ct.c_int]
     return run
 
 
-def track(xy,start,stop,model,depth=15,percent=0,left=0,*,shift=.5,hours=3,order=4,noise=None,group=0):
+def track(xy,start,stop,model,depth=15,percent=0,left=0,*,shift=.5,hours=3,order=4,noise=None,group=0,extra=None):
     """percent is added percent of wind. Positive angles are CCW from downwind."""
     xy=np.asarray(xy)
     f=np.asarray(percent)/100
@@ -80,7 +88,8 @@ def track(xy,start,stop,model,depth=15,percent=0,left=0,*,shift=.5,hours=3,order
         p=ptr(noise)
     else:
         p,group,b=None,0,0
-    engine()(ct.byref(grid(model,depth,shift)),ct.byref(grid('april_wind' if model.startswith('april_') else 'wind')),ptr(a),ptr(out),n,hours/24,order,p,group,b)
+    if extra is None:extra='april_wind' if model.startswith('april_') else 'wind'
+    engine()(ct.byref(grid(model,depth,shift)),ct.byref(grid(extra)),ptr(a),ptr(out),n,hours/24,order,p,group,b)
     return out
 
 

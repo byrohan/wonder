@@ -37,3 +37,5 @@ python buoy_search.py
 python buoy_check.py
 python plot_buoy.py
 ```
+
+**Data handling update.** While checking R18 I found that my initial missing-date filter treated any reported drogue loss more than 1,000 days before March 8 as unknown. This incorrectly omitted device 71005, with a 2009 loss date, from some shorter-window calculations. The filter now treats the 1970 sentinel and missing dates as unknown. I regenerated the auxiliary tables. The matched 679 records and all figures in the main table above are unchanged.

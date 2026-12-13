@@ -24,7 +24,7 @@ def fixes():
 
 
 def state(loss,t0,t1):
-    return np.select([loss.isna()|(loss<-1000),loss>t1,loss<=t0],['unknown','on','off'],default='change')
+    return np.select([loss.isna()|(loss==(pd.Timestamp('1970-01-01')-pd.Timestamp('2014-03-08')).days),loss>t1,loss<=t0],['unknown','on','off'],default='change')
 
 
 def inside(x,a):

@@ -15,7 +15,7 @@ ROOT='https://s3.waw3-1.cloudferro.com/mdl-arco-time-'
 WAVE=ROOT+'032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411/timeChunked.zarr'
 WIND=ROOT+'062/arco/WIND_GLO_PHY_L4_MY_012_006/cmems_obs-wind_glo_phy_my_l4_0.125deg_PT1H_202211/timeChunked.zarr'
 DATES=np.arange('2014-03-07','2014-05-01',dtype='datetime64[D]')
-BOX=(-50,-11,66,119)
+BOX=(-44,-12,67,116)
 GDP='https://erddap.aoml.noaa.gov/gdp/erddap/tabledap/drifter_6hour_qc.csv?ID,time,latitude,longitude,drogue_lost_date&time>=2014-03-07T00:00:00Z&time<=2014-04-30T00:00:00Z&latitude>=-50&latitude<=-11&longitude>=77&longitude<=119'
 
 
