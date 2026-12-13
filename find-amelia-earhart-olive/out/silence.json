@@ -1,0 +1,140 @@
+{
+ "calls_logged": [
+  "1744",
+  "1745",
+  "1815",
+  "1816",
+  "1912",
+  "1928",
+  "1930",
+  "2013"
+ ],
+ "slots": [
+  {
+   "slot": "1745",
+   "heard": true,
+   "logged_at": [
+    "1744",
+    "1745"
+   ]
+  },
+  {
+   "slot": "1815",
+   "heard": true,
+   "logged_at": [
+    "1815",
+    "1816"
+   ]
+  },
+  {
+   "slot": "1845",
+   "heard": false,
+   "logged_at": []
+  },
+  {
+   "slot": "1915",
+   "heard": true,
+   "logged_at": [
+    "1912"
+   ]
+  },
+  {
+   "slot": "1945",
+   "heard": false,
+   "logged_at": []
+  },
+  {
+   "slot": "2015",
+   "heard": true,
+   "logged_at": [
+    "2013"
+   ]
+  }
+ ],
+ "chance_of_call_quarter_past": 0.8,
+ "chance_of_call_quarter_to": 0.4,
+ "watch_after_2013": {
+  "total": 32,
+  "naming_6210": [
+   "2055",
+   "2200",
+   "2215",
+   "2242",
+   "2245",
+   "2251",
+   "2312",
+   "2014",
+   "2018",
+   "2038",
+   "2044",
+   "2045",
+   "2106",
+   "2122"
+  ],
+  "naming_3105": [
+   "2038",
+   "2045",
+   "2055",
+   "2106",
+   "2014",
+   "2018",
+   "2038",
+   "2044",
+   "2045",
+   "2106",
+   "2122",
+   "2157"
+  ]
+ },
+ "longest_gap_minutes": 35,
+ "silence": [
+  {
+   "slot": "2045",
+   "chance_a_call_is_logged": 0.36,
+   "chance_of_silence_if_still_flying_in_range": 0.64
+  },
+  {
+   "slot": "2115",
+   "chance_a_call_is_logged": 0.72,
+   "chance_of_silence_if_still_flying_in_range": 0.179
+  },
+  {
+   "slot": "2145",
+   "chance_a_call_is_logged": 0.36,
+   "chance_of_silence_if_still_flying_in_range": 0.115
+  },
+  {
+   "slot": "2215",
+   "chance_a_call_is_logged": 0.72,
+   "chance_of_silence_if_still_flying_in_range": 0.032
+  },
+  {
+   "slot": "2245",
+   "chance_a_call_is_logged": 0.36,
+   "chance_of_silence_if_still_flying_in_range": 0.021
+  },
+  {
+   "slot": "2315",
+   "chance_a_call_is_logged": 0.72,
+   "chance_of_silence_if_still_flying_in_range": 0.006
+  }
+ ],
+ "first_entries_naming_6210": [
+  {
+   "gmt": "2013",
+   "literal": "KHAQQ TO ITASCA WE ARE ON THE LINE 157 337 WL REPT MSG WE WILL REPT THIS ON 6210 KCS WAIT, 3105/A3 S5 (?/KHAQQ XMISION WE ARE RUNNING ON N ES S LINE"
+  },
+  {
+   "gmt": "2014",
+   "literal": "LSNIN 6210 KCS / KHAQQ DE NRUI HRD U OK ON 3105 KCS, 7500"
+  },
+  {
+   "gmt": "2017",
+   "literal": "KHAQQ DE NRUI PLS STAY ON 3105 KCS DO NOT HR U ON 6210 MAINTAIN QSO ON 3105, 7500 / UNANSWD"
+  },
+  {
+   "gmt": "2018",
+   "literal": "NIL ON 3105 OR 6210 FM KHAQQ / KHAQQ DE NRUI ANS 3105 KCS"
+  }
+ ]
+}

@@ -72,3 +72,4 @@ python3 carrier_nights.py
 python3 where.py             # fetches the Nauticos chart (0.8 MB); about 90 seconds
 python3 skywave_trend.py
 python3 seabed_where.py  # fetches 5 MB of ETOPO 2022
+python3 silence.py

@@ -125,6 +125,11 @@ the working is in brackets.
   sonar null on the west side leans east, and 20 nm short and 20 nm over come out equally likely. The side
   decides where to look. The north box and the east strip are flat abyssal plain a little over 5,000 m
   deep, like the area already searched; the south box is 15% steep seamount flank. [55]
+- After the last call at 2013 GMT the Itasca's logs show a watch on both 3105 and 6210 (32 entries to
+  midnight) and nothing heard, though the aircraft had made 3 of 3 quarter-past calls and 1 of 3
+  quarter-to calls in the hours before. Still flying within hearing, that silence has an 18% chance
+  through 2115. In the model 68% of aircraft are down by 2115, against 24% from fuel alone, and the area
+  holding half the remaining probability falls from 7,000 to 4,900 sq nm with no guess about fuel. [56]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2055,6 +2060,68 @@ column reads 2.0, 1.4, 1, 1.1, 1.3 and the second 1.8, 1.2, 1, 1.5, 2.0.)
 tried here. The shift is applied to the mean of a 10 nm spread. ETOPO away from ship tracks is predicted
 from satellite gravity, so slopes are lower bounds and small seamounts are missing.
 
+## 56. The silence after 2013: the Itasca was listening, and the aircraft had been calling on time
+
+Section 54's narrowest map leaned on a guess, that the fuel ended soon after the last call. This section
+replaces the guess with evidence. At 2013 GMT the aircraft said it would repeat its message on 6210 kHz.
+Nothing more was heard on any frequency. `silence.py` reads the Itasca's own radio logs for 2 July
+(both radio positions, 524 records) for the two things that decide how much that silence says.
+
+**The ship was listening, on both frequencies, at once.**
+
+- 2014: position 2 logs listening on 6210. 2017: tells the aircraft it is not heard on 6210 and to stay on
+  3105. 2018: nothing on 3105 or 6210.
+- From 2013 to midnight the two positions made 32 entries that record listening or nothing heard; 14 name
+  6210 and 12 name 3105. The longest gap between such entries is 35 minutes (2122 to 2157, while both
+  positions cleared Navy traffic).
+- Around the next two slots of the aircraft's schedule the watch is dense: 2038, 2044, 2045 and 2055, then
+  2106, 2112, 2119 and 2122.
+
+**The aircraft had been keeping its schedule.** It was to call at a quarter past and a quarter to the hour.
+From 1745, the first call inside ground-wave range:
+
+| slot | 1745 | 1815 | 1845 | 1915 | 1945 | 2015 |
+|---|---|---|---|---|---|---|
+| logged | 1744, 1745 | 1815, 1816 | none | 1912 | none | 2013 |
+
+Quarter past: 3 of 3. Quarter to: 1 of 3. (It also called at 1928 and 1930, off schedule.) By the rule of
+succession the chance of a call in a later slot is 0.8 at a quarter past and 0.4 at a quarter to.
+
+**What the silence then says.** If the aircraft was still flying within hearing, and the ship had a 90%
+chance of logging a call, the chance of the silence is 0.64 through 2045, **0.18 through 2115**, 0.03
+through 2215 and 0.006 through 2315.
+
+`where.py` applies this to every simulated aircraft that is airborne and within 150 nm of Howland at each
+slot, with the fuel left to the endurance model alone (no share forced to end soon):
+
+| | down before 2045 | before 2115 | before 2215 | sonar would have found it | half of the rest fits in |
+|---|---|---|---|---|---|
+| endurance model alone | 12% | 24% | 49% | 23% | 7,000 sq nm |
+| with the silence | 41% | 68% | 86% | 28% | 4,900 |
+| silence, half as likely to call | 24% | 45% | 72% | 25% | 5,800 |
+| silence, audible only to 100 nm | 28% | 50% | 72% | 21% | 5,200 |
+| silence, audible to 200 nm | 47% | 78% | 94% | 32% | 4,100 |
+| silence, and within 87 nm at each strength-5 call (section 54) | 47% | 78% | 94% | 38% | 3,800 |
+
+- **The silence moves the end of the flight forward by about an hour and a half: 68% down by 2115 GMT, an
+  hour after the last call, against 24% from fuel alone.** It takes 30% off the area holding half the
+  remaining probability with no guess about fuel.
+- With the close reading of strength 5 as well, half fits in 3,800 sq nm and the three candidate areas
+  hold 16% (north box), 26% (east strip; 20% with sun glare) and 16% (south box).
+- The silence does not touch an aircraft that left the area. A run one way down the line passes out of
+  hearing before the second slot; in the model its end times barely change. So the silence says "down
+  early, or gone", not which.
+
+**Limits.**
+
+- Three slots of each kind is a small sample; halving the chance of a call is in the table.
+- The silence cannot tell an aircraft in the water from a failed transmitter or a crew that stopped
+  calling.
+- The 150 nm range is a round figure: the Itasca logged strength 3 when the aircraft gave its distance as
+  about 200 miles. 100 and 200 nm are in the table. No separate range was computed for 6210 kHz.
+- The Itasca is held at Howland. She got under way to search during the third hour of the watch.
+- The 2145 slot falls in the 35-minute gap; the 90% is generous there and matters little after 2115.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2109,5 +2176,6 @@ and `winds.py` first; then run the eight by hand.
 - "The 3105 Donut", TIGHAR Tracks 24(4), October 2008: https://tighar.org/Publications/TTracks/2008Vol_24/1008.pdf (read through a 2026 summary: https://gardnerghost.blogspot.com/2026/02/earhart-radio-part-i-3105-donut.html, which also reports the Nauticos/Collins figure)
 - Nauticos, radio test announcement, 2020: https://nauticos.com/team-to-conduct-radio-tests-for-clues-to-the-final-flight-of-amelia-earhart/
 - ETOPO 2022, 15 arc-second global relief, NOAA NCEI, through NOAA's ERDDAP: https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.html
+- Jacobson database, radio logs of 2 July 1937 (RAD0702.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOLOG/RAD0702.PDF
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

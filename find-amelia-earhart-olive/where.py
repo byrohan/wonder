@@ -71,7 +71,8 @@ BASE = dict(
     erode=0, registration="islands",
     s5_window=None,            # (nearest, farthest nm from Howland, which strength-5 calls): an absolute reading of strength 5
     surface=None,
-    glare=None)                # (reach from the east side, reach from the west side): the island is easier to see down-sun              # (chance, along from, along to, half width): the Itasca's surface search of 2-3 July (R33)
+    glare=None,
+    silence=None)              # (chance of a call at :15, at :45, chance the Itasca would log it, audible range nm): no call after 2013                # (reach from the east side, reach from the west side): the island is easier to see down-sun              # (chance, along from, along to, half width): the Itasca's surface search of 2-3 July (R33)
 VARIANTS = {
     "baseline": {},
     "navigation: no fix after Nukumanu": dict(scen_weights=(1, 0, 0, 0)),
@@ -120,6 +121,26 @@ for _g, _gn in (((20.0, 8.0), "sun glare"), (None, "no glare")):
     for _m in (-20.0, -10.0, 0.0, 10.0, 20.0):
         EASTWEST["close reading, %s, line %+d nm" % (_gn, _m)] = dict(CLOSE, glare=_g, across_mean=_m)
 EXTRA.update(EASTWEST)
+# Section 56: the silence.  The Itasca logged a watch on 3105 and 6210 from 2014 GMT on and heard nothing.  Over the
+# last three hours the aircraft was heard at 3 of 3 quarter-past slots and 1 of 3 quarter-to slots (rule of succession:
+# 0.8 and 0.4).  The fuel is left to the endurance model alone (no share forced to end soon).
+SIL = (0.8, 0.4, 0.9, 150.0)
+SILENCE = {
+    "no silence test, endurance model alone": dict(soon_share=0.0),
+    "silence": dict(soon_share=0.0, silence=SIL),
+    "silence, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 150.0)),
+    "silence, audible only to 100 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 100.0)),
+    "silence, audible to 200 nm": dict(soon_share=0.0, silence=(0.8, 0.4, 0.9, 200.0)),
+    "silence, within 87 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all")),
+    "silence, within 87 nm, sun glare": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0)),
+    "silence, within 87 nm, sun glare, line -20 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_mean=-20.0),
+    "silence, within 87 nm, sun glare, line +20 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_mean=20.0),
+    "silence, one way north": dict(soon_share=0.0, silence=SIL, reversals=False, first_north=1.0),
+    "silence, one way south": dict(soon_share=0.0, silence=SIL, reversals=False, first_north=0.0),
+}
+EXTRA.update(SILENCE)
+SLOTS = ((20.75, 1), (21.25, 0), (21.75, 1), (22.25, 0), (22.75, 1), (23.25, 0))     # GMT hours; 1 marks a quarter-to slot
+T_BINS = np.array([20.22, 20.75, 21.25, 21.75, 22.25, 23.25, 27.01])
 AREAS = {   # three candidate areas in line coordinates: along from, along to, across from, across to (nm); grey cells are left out
     "north box (80 to 120 nm up the line, 20 nm either side)": (80.0, 120.0, -20.0, 20.0),
     "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": (-40.0, 80.0, 5.0, 30.0),
@@ -247,6 +268,7 @@ def simulate(along, P, rng, E):
     t = 18.75
     end = np.full((n, 2), np.nan)
     s5 = {}
+    sl = {}
     while t < 27.0:
         fly = (t >= t_arr) & (t < t_end)
         if P["reversals"]:
@@ -265,6 +287,9 @@ def simulate(along, P, rng, E):
                 # before arrival the aircraft is still inbound
                 back = np.clip(t_arr - ts, 0, None)
                 s5[ts] = np.where(back > 0, np.hypot(*(p0 - (back * g_in)[:, None] * U078).T), dh)
+        for ts, _ in SLOTS:
+            if ts not in sl and t >= ts:
+                sl[ts] = (t < t_end, dh.copy())
         done = np.isnan(end[:, 0]) & (t + dt >= t_end)
         end[done] = pos[done]
         t += dt
@@ -281,15 +306,21 @@ def simulate(along, P, rng, E):
             r1 = np.where(side > 0, P["glare"][0], P["glare"][1])
             r0 = r1 / 3.0
         w *= 1.0 - p_ * np.clip((r1 - cpa) / (r1 - r0), 0, 1)
+    if P["silence"] is not None:
+        p15, p45, listen, rng_nm = P["silence"]
+        for ts, quarter_to in SLOTS:
+            up, d_ = sl[ts]
+            w *= np.where(up & (d_ <= rng_nm), 1.0 - (p45 if quarter_to else p15) * listen, 1.0)
     margin = P["strength_margin_db"] or 0.0
     radio = np.all([(E(s5[ts]) - E(d1815)) >= margin for ts in T_S5], axis=0)
-    return end, w, dict(radio_pass=float(radio.mean()))
+    return end, w, dict(radio_pass=float(radio.mean()), t_hist=np.histogram(t_end, bins=T_BINS, weights=w)[0] / n)
 
 
 def run(P, arr, E, seed=1937):
     rng = np.random.default_rng(seed)
     grid = np.zeros((len(Y_EDGES) - 1, len(X_EDGES) - 1))
     diag = {}
+    th = np.zeros(len(T_BINS) - 1)
     for s, wt in zip(SCENARIOS, P["scen_weights"]):
         if wt == 0:
             continue
@@ -297,6 +328,7 @@ def run(P, arr, E, seed=1937):
         h, _, _ = np.histogram2d(end[:, 1], end[:, 0], bins=[Y_EDGES, X_EDGES], weights=w)
         inside = h.sum() / max(w.sum(), 1e-12)
         grid += wt * h / len(end)                       # keeps each case's own likelihood: cases that fit worse count for less
+        th += wt * d["t_hist"]
         diag[s] = dict(share_passing_radio_test=round(d["radio_pass"], 3), mean_weight=round(float(w.mean()), 6), share_inside_map=round(float(inside), 4))
     if P["surface"] is not None:
         p_, a0, a1, hw = P["surface"]
@@ -304,6 +336,7 @@ def run(P, arr, E, seed=1937):
         yc = (Y_EDGES[:-1] + Y_EDGES[1:]) / 2
         al, ac = to_line(*np.meshgrid(xc, yc))
         grid = grid * np.where((al >= a0) & (al <= a1) & (np.abs(ac) <= hw), 1.0 - p_, 1.0)
+    diag["_end_time_shares"] = [round(float(v), 4) for v in th / th.sum()]
     return grid / grid.sum(), diag
 
 
@@ -413,8 +446,12 @@ def main():
             res["chart"] = dict(fit, **ext)
         s["share_in_baseline_top20_blocks"] = round(float(sum(b.get(k, 0.0) for k in base_top)), 3)
         s["top20_blocks_shared_with_baseline"] = len(set(top) & set(base_top))
-        if name in EASTWEST:
-            s["likelihood_not_seen_and_radio"] = float(np.mean([d["mean_weight"] for d in diag.values()]))
+        s["end_time_shares"] = diag.pop("_end_time_shares")
+        if name in SILENCE:
+            s["likelihood"] = float(np.mean([d["mean_weight"] for d in diag.values()]))
+            res.setdefault("section_56", {})[name] = s
+        elif name in EASTWEST:
+            s["likelihood_not_seen_and_radio"] = float(np.mean([d["mean_weight"] for k_, d in diag.items() if not k_.startswith("_")]))
             res.setdefault("section_55", {})[name] = s
         elif name in EXTRA:
             res.setdefault("section_54", {})[name] = s
@@ -461,6 +498,14 @@ def main():
             v["chance_sonar_would_have_found_it"], v["sq_nm_holding_half"], v["after_sonar_along_nm_p10_p50_p90"],
             ", ".join("%s %.2f" % (k.split(",")[0].split("(")[0].strip()[:26], x) for k, x in v["regions_after_sonar"].items() if k != "candidate_areas")))
         print("   " + " | ".join("%s: %.3f in %d sq nm (%.3f per 1000)" % (k.split("(")[0].strip(), a["share"], a["sq_nm"], a["share_per_1000_sq_nm"]) for k, a in v["regions_after_sonar"]["candidate_areas"].items()))
+    print("\nend of flight, shares: before 2045 | 2045-2115 | 2115-2145 | 2145-2215 | 2215-2315 | later")
+    for n, v in res["section_56"].items():
+        ca = v["regions_after_sonar"]["candidate_areas"]
+        rg = v["regions_after_sonar"]
+        print("%-46s %s | sonar %.2f | half in %5d | along %s | N/E/S %s | far NNW %.2f past Baker %.2f" % (
+            n, " ".join("%.2f" % x for x in v["end_time_shares"]), v["chance_sonar_would_have_found_it"], v["sq_nm_holding_half"],
+            v["after_sonar_along_nm_p10_p50_p90"], " ".join("%.2f" % a["share"] for a in ca.values()),
+            rg["beyond that, further north-north-west"], rg["beyond its south end (past Baker)"]))
     print()
     for gn in ("sun glare", "no glare"):
         ref = res["section_55"]["close reading, %s, line +0 nm" % gn]
