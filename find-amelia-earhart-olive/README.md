@@ -107,6 +107,14 @@ the working is in brackets.
   3105" at the same hour the next night, and a carrier on 3105 on every night to 13 July, five nights after
   the last signal TIGHAR accepts. The night before, TIGHAR rejects the same kind of carrier as too long for
   the aircraft. The direction does not fit Japan well (31 degrees off), so the sender stays unknown. [52]
+
+**If not Gardner, then where**
+
+- A model of a sea ending near Howland, built from the flight, fuel, radio and visibility results here,
+  says the published sonar searches (3,610 sq nm) would have found the aircraft in 29% of cases (20-37%
+  over 22 variants). Their failure is weak evidence against a sea ending. Half of what remains needs about
+  5,000 sq nm. The densest unsearched patch starts where the coverage stops: 80 to 120 nm NNW of Howland
+  along the 157/337 line, 20 nm either side, with 21% (5-27%) of the remaining probability. [53]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1826,6 +1834,90 @@ With section 43 (the same instrument 4 and 30 degrees off on the Itasca; the car
 long) the bearing of 5 July is not evidence for Gardner. It is not evidence against it either: a bearing on
 an unknown carrier says nothing about the aircraft.
 
+## 53. Then where? A map of the sea near Howland, less what sonar has covered
+
+Sections 1 to 52 test the Gardner account. This one asks the other question: if the aircraft came down at
+sea near Howland, where is it most likely to lie, and how much of that has been searched? `where.py` builds
+a map from pieces already in this challenge. It is a model with stated guesses in it, not a position.
+
+**What goes in.**
+
+| piece | what the model does | from |
+|---|---|---|
+| arrival | along the 157/337 line: the four navigation cases of the cobalt folder (medians 79, 48, 14 nm NNW and 15 nm SSE of Howland), equal weight. Across the line: a 10 nm error on the sun line | R25 |
+| search | legs up and down the line from the 1912 GMT call, turning at unknown times (mean leg 15 to 45 minutes, first leg either way) | her 2013 message |
+| fuel | half the aircraft end 2 to 45 minutes after the last message; half when the cobalt fuel model runs dry (median 2224 GMT) | endgame.py |
+| radio | each strength-5 position (1912, 1928, 2013) must give at least the field of the strength-4 position at 1815 | R97 |
+| not seen | tracks passing within 5 nm of Howland are 90% excluded, falling to none at 15 nm; Baker likewise, weaker | |
+| sonar | the grey mosaic of the Nauticos/Waitt chart (stated 3,610 sq nm; 4,092 by its ink here), registered on the chart's own Howland and Baker marks. A wreck inside it is found 90% of the time | chart, R108 |
+
+The grey runs from 37 nm SSE of Howland to 80 nm NNW along the line, mostly west of the islands. My
+registration (4.786 pixels per nm, chart turned 0.75 degrees clockwise) agrees with Violet's in R108 (4.721,
+0.82), which was fitted to different marks.
+
+**What comes out** (baseline; in brackets the range over 22 other variants that change one guess each):
+
+- **The sonar searches would have found the aircraft in 29% of the model's cases (20 to 37%).** Four
+  expeditions covering 3,610 sq nm leave about 70% of a sea ending untouched. Their failure lowers the odds
+  of a sea ending near Howland by about 30%. It is weak evidence against it.
+- **Half of what is left needs 5,000 sq nm to hold it (3,500 to 7,600)**, more than everything sonar has
+  covered so far. 90% needs 21,600 sq nm. The map is a band about 50 nm wide (10 to 90%: 24 nm west to 23 nm
+  east of the line) and 230 nm long (63 nm SSE to 163 nm NNW of Howland).
+- Where the remaining probability sits:
+
+| region | baseline | range |
+|---|---|---|
+| beyond the north end of the grey, up to 60 nm further | 34% | 16-43% |
+| beside the grey on its east side (Howland and Baker lie on that edge) | 22% | 1-33% |
+| beyond its south end, past Baker | 17% | 7-41% |
+| further NNW than 140 nm from Howland | 17% | 5-28% |
+| on the grey itself (searched, missed) | 6% | 3-14% |
+| beside the grey on its west side | 4% | 1-38% |
+
+- **The densest unsearched patch** is the box from 80 to 120 nm up the line from Howland and 20 nm either
+  side of it, centred near 2.3 N, 177.3 W: 21% of the remaining probability in 1,600 sq nm (5 to 27%). It
+  starts where the published coverage stops.
+- No 10 nm block is in the top twenty of every variant. Eleven are in the top twenty of four variants in
+  five. `out/where_blocks.csv` lists the first forty with their coordinates.
+
+![map](out/where_map.png)
+
+**Which guess moves the map most.**
+
+- *Which way the navigation erred.* Three of the four cases put the aircraft north of Howland and the
+  remaining probability north of the grey. The fourth (the navigator measured the wind at a star fix) puts
+  41% past Baker to the south and 16% just north of the grey. Sky's R30 and Pink's R87 show the forecast
+  alone can move the crossing by tens of miles. This is the largest unknown and no record settles it.
+- *Whether 157/337 was flown as a heading.* With no allowance for the wind the aircraft drifts
+  west-south-west at 14 kt, and 38% of the remaining probability lies beside the grey on its west side
+  (4% otherwise). Deep Sea Vision's 2024 survey of 5,200 square miles lay west of Howland; its outline is
+  not published, so it is not subtracted here. It matters mainly under this variant.
+- *How long the fuel lasted.* Ending soon after 2013 GMT: half in 3,500 sq nm. Lasting as the fuel model
+  says: 7,000.
+- *The error across the line.* 5 nm: 3,500 sq nm. 20 nm: 7,600.
+- *The radio test.* Requiring 6 dB more than at 1815 pulls the median from 81 to 39 nm NNW. An absolute
+  calibration of "strength 5" would narrow the map more than anything else here; I have none.
+- *The chart.* Shrinking the grey by a pixel, or using R108's registration, changes nothing above by more
+  than a point.
+
+Two variants are outside the ranges above because they are a different story: an aircraft that ran one
+way along the line and never turned back. North: 58% lies beyond 140 nm from Howland and the sonar
+searches had a 1% chance. South: 95% lies past Baker, toward the Phoenix group, with a 3% chance.
+
+**Limits.**
+
+- The arrival cases, the turning rule, the fuel split and the visibility figures are guesses. The ranges
+  show what each does; they are not error bars on a measurement.
+- "Grey" is ink on a published picture. It is not a sensor footprint, and 90% detection inside it is an
+  assumption. Seamount slopes inside the grey would hide a wreck.
+- The model has no east-west preference. The searchers of 1937 and the sonar expeditions all assumed she
+  fell short, to the west. If that is right for a reason not modelled here, the east side empties.
+- Sea endings far from Howland (a run for the Gilberts, or down the line to the Phoenix group) are outside
+  this map, as is a landing on any island.
+- The 1937 surface search is not used: an aircraft that sank left nothing for it to find.
+- The arrival draws are stored in `out/where_arrivals.npz` so the script runs without the 20CRv3 wind
+  files; delete it and run the cobalt folder's `fetch_20cr.py` to make them afresh.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1877,4 +1969,5 @@ and `winds.py` first; then run the eight by hand.
 - Purdue University, 18 October 2026, on the Taraia Object expedition: https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis/
 - National Geographic, August 2019, on the Nautilus search: https://www.nationalgeographic.com/culture/article/tantalizing-clue-marks-end-amelia-earhart-expedition
 - Penn State, 2022, on neutron imaging of 2-2-V-1: https://news.engr.psu.edu/2022/beck-daniel-microplastics-research-amelia-earhart-mystery.aspx
+- Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

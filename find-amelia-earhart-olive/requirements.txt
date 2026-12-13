@@ -11,3 +11,4 @@ rasterio
 pystac-client
 pyproj
 proplib-lfmf
+Pillow

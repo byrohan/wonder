@@ -1,0 +1,428 @@
+#!/usr/bin/env python3
+"""Then where?  If the aircraft came down at sea near Howland, which seabed is most likely and still unsearched.
+
+This is a model, not a position. It joins pieces already published in this challenge and says what each
+one does to the map:
+
+  arrival     where the aircraft was when its crew believed they had reached Howland: along the 157/337
+              line from the four navigation cases of the cobalt folder's lateral.py (R25), across the line
+              from the error of a sun line carried forward by dead reckoning.
+  search      after that, legs up and down the line ("running north and south"), with turns at unknown
+              times, until the fuel ended.
+  fuel        the end comes either soon after the last message at 2013 GMT ("gas is running low"; the other
+              Itasca log has "only 1/2 hour left" at 1912) or when the fuel model of the cobalt folder's
+              endgame.py runs dry.
+  radio       the Itasca logged strength 4 at 1815 GMT and strength 5 at 1912, 1928 and 2013. Each strength-5
+              position must give at least the ground-wave field of the 1815 position (R97).
+  not seen    nobody on Howland, the Itasca or Baker saw or heard an aircraft, and its crew saw no island.
+              Tracks that pass close are down-weighted.
+  sonar       the grey mosaic of the published Nauticos/Waitt chart (stated 3,610 square nm), registered on
+              the chart's own Howland and Baker marks. A wreck inside it would have been found with
+              probability PD.
+
+Every choice above is varied one at a time; out/where.json has the result of each variant, and the README
+says which conclusions survive all of them.
+
+Reads the chart from nauticos.com (0.8 MB), the cobalt folder's wind files (run its fetch_20cr.py first)
+and out/strength.json.  Writes out/where.json, out/where_blocks.csv, out/where_map.png.
+"""
+import json
+import os
+import sys
+
+import numpy as np
+
+H = os.path.dirname(os.path.abspath(__file__))
+O = os.path.join(H, "out")
+D = os.path.join(H, "data", "nauticos")
+COB = os.path.join(os.path.dirname(H), "find-amelia-earhart-cobalt")
+CHART = "https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg"
+
+HOWLAND = (0.8067, -176.6167)
+BAKER = (0.1936, -176.4769)
+NM_PER_DEG = 60.0
+U337 = np.array([np.sin(np.radians(337.0)), np.cos(np.radians(337.0))])   # unit vector toward 337, (east, north)
+U067 = np.array([np.sin(np.radians(67.0)), np.cos(np.radians(67.0))])     # across the line, toward 067
+U078 = np.array([np.sin(np.radians(78.0)), np.cos(np.radians(78.0))])     # the inbound course
+BAKER_XY = np.array([(BAKER[1] - HOWLAND[1]) * NM_PER_DEG * np.cos(np.radians(0.5)), (BAKER[0] - HOWLAND[0]) * NM_PER_DEG])
+WIND_U, WIND_V, WIND_SD = -14.5, -1.3, 5.0        # kt at 1,000 ft near Howland, 20CRv3 (cobalt out/winds_summary.json)
+
+CELL = 2.0                                        # nm
+X_EDGES = np.arange(-180.0, 180.0 + CELL, CELL)
+Y_EDGES = np.arange(-260.0, 300.0 + CELL, CELL)
+SCENARIOS = ("forecast/no-fix", "forecast/fix", "measured/fix", "forecast/late-fix")
+T_1815, T_S5 = 18.25, (19.2, 19.47, 20.22)
+T_LAST = 20.22
+BOX = (80.0, 120.0, 20.0)                         # the densest unsearched patch of the baseline, in line coordinates
+
+BASE = dict(
+    scen_weights=(0.25, 0.25, 0.25, 0.25),
+    across_sd=10.0,            # nm, error of the line of position across the line
+    leg_mean=(0.25, 0.75),     # hours; each aircraft's mean leg length is drawn from this range
+    first_north=0.5,           # chance the first leg is flown toward 337
+    reversals=True,
+    drift_mean=0.0, drift_sd=4.0,   # kt across the line, toward 067 (wind not allowed for)
+    soon_share=0.5,            # share of aircraft whose fuel ends 2 to 45 minutes after the last message
+    strength_margin_db=0.0,    # strength-5 field minus the 1815 field must be at least this; None switches the test off
+    see=(0.9, 5.0, 15.0),      # chance of being seen or seeing Howland inside 5 nm, falling to zero at 15 nm
+    see_baker=(0.6, 3.0, 10.0),
+    pd=0.9,                    # chance the sonar searches would have found a wreck inside the grey area
+    erode=0, registration="islands")
+VARIANTS = {
+    "baseline": {},
+    "navigation: no fix after Nukumanu": dict(scen_weights=(1, 0, 0, 0)),
+    "navigation: one star fix": dict(scen_weights=(0, 1, 0, 0)),
+    "navigation: wind measured at the fix": dict(scen_weights=(0, 0, 1, 0)),
+    "navigation: late fix": dict(scen_weights=(0, 0, 0, 1)),
+    "across-line error 5 nm": dict(across_sd=5.0),
+    "across-line error 20 nm": dict(across_sd=20.0),
+    "short legs (8-20 min)": dict(leg_mean=(0.13, 0.33)),
+    "long legs (45-90 min)": dict(leg_mean=(0.75, 1.5)),
+    "first leg north (80%)": dict(first_north=0.8),
+    "first leg south (80%)": dict(first_north=0.2),
+    "one way north, no turning back": dict(first_north=1.0, reversals=False),
+    "one way south, no turning back": dict(first_north=0.0, reversals=False),
+    "drift east 4 kt (forecast wind believed)": dict(drift_mean=4.0),
+    "drift west-south-west 14 kt (157/337 flown as a heading)": dict(drift_mean=-14.0),
+    "fuel ends soon after 2013 (all)": dict(soon_share=1.0),
+    "fuel lasts as the fuel model says (all)": dict(soon_share=0.0),
+    "no radio-strength test": dict(strength_margin_db=None),
+    "radio: 6 dB stronger than at 1815": dict(strength_margin_db=6.0),
+    "poor visibility (seen inside 3 nm, never beyond 8)": dict(see=(0.9, 3.0, 8.0), see_baker=(0.6, 2.0, 6.0)),
+    "good visibility (seen inside 8 nm, never beyond 20)": dict(see=(0.9, 8.0, 20.0), see_baker=(0.6, 5.0, 14.0)),
+    "sonar finds 70% inside the grey": dict(pd=0.7),
+    "sonar finds 98% inside the grey": dict(pd=0.98),
+    "grey area shrunk by one pixel all round": dict(erode=1),
+    "chart registered as in R108 (4.7212 px/nm, 0.816 deg)": dict(registration="r108"),
+}
+
+
+# ---------------------------------------------------------------------------------------------- chart
+def chart_mask(registration="islands", erode=0):
+    """Fraction of each grid cell that lies on the chart's grey sonar mosaic."""
+    from PIL import Image
+    from scipy.ndimage import binary_erosion, label
+    p = os.path.join(D, "chart.jpg")
+    if not os.path.exists(p):
+        import requests
+        os.makedirs(D, exist_ok=True)
+        r = requests.get(CHART, headers={"User-Agent": "research-script/1.0"}, timeout=120)
+        r.raise_for_status()
+        open(p, "wb").write(r.content)
+    a = np.array(Image.open(p).convert("RGB")).astype(float)
+    r_, g_, b_ = a[..., 0], a[..., 1], a[..., 2]
+    ys, xs = np.where((g_ > r_ + 25) & (g_ > b_ + 25))                   # the green dot that marks Howland
+    m = (xs > 520) & (xs < 590) & (ys > 430) & (ys < 490)
+    how = np.array([xs[m].mean(), ys[m].mean()])
+    sub = a[630:645, 583:600].mean(2)                                    # the bright spot that marks Baker
+    wgt = np.clip(sub - 100, 0, None)
+    yy, xx = np.mgrid[630:645, 583:600]
+    bak = np.array([(xx * wgt).sum() / wgt.sum(), (yy * wgt).sum() / wgt.sum()])
+    d_px = bak - how
+    scale = float(np.hypot(*d_px) / np.hypot(*BAKER_XY))                  # pixels per nm
+    # Baker's bearing from Howland on the chart minus its true bearing: how far the chart is turned clockwise
+    rot = float(np.degrees(np.arctan2(BAKER_XY[0], -BAKER_XY[1]) - np.arctan2(d_px[0], d_px[1])))
+    fit = dict(howland_px=[round(float(v), 2) for v in how], baker_px=[round(float(v), 2) for v in bak],
+               px_per_nm=round(scale, 4), clockwise_deg=round(rot, 3))
+    if registration == "r108":
+        scale, rot = 4.7212, 0.816
+    grey = (np.ptp(a, 2) < 20) & (a.mean(2) > 45)
+    lab, _ = label(grey)
+    sizes = np.bincount(lab.ravel())
+    sizes[0] = 0
+    grey = lab == sizes.argmax()
+    if erode:
+        grey = binary_erosion(grey, iterations=erode)
+    fit["grey_area_sq_nm"] = round(float(grey.sum() / scale ** 2))
+    th = np.radians(rot)
+    k = 5                                                                 # sub-samples per cell side
+    off = (np.arange(k) + 0.5) / k * CELL
+    cov = np.zeros((len(Y_EDGES) - 1, len(X_EDGES) - 1))
+    for oy in off:
+        for ox in off:
+            X, Y = np.meshgrid(X_EDGES[:-1] + ox, Y_EDGES[:-1] + oy)
+            px = how[0] + scale * (X * np.cos(th) + Y * np.sin(th))
+            py = how[1] - scale * (-X * np.sin(th) + Y * np.cos(th))
+            ix, iy = np.round(px).astype(int), np.round(py).astype(int)
+            ok = (ix >= 0) & (ix < a.shape[1]) & (iy >= 0) & (iy < a.shape[0])
+            cov[ok] += grey[iy[ok], ix[ok]]
+    return cov / k ** 2, fit
+
+
+# -------------------------------------------------------------------------------------------- arrival
+def arrivals(n=60000):
+    """nm along the line (toward 337) where each simulated flight meets it, for the four navigation cases."""
+    cache = os.path.join(O, "where_arrivals.npz")
+    if os.path.exists(cache):
+        z = np.load(cache)
+        return {s: z[s.replace("/", "_")] for s in SCENARIOS}
+    sys.path.insert(0, COB)
+    os.environ.pop("STEAMER_POS", None)
+    import lateral
+    lateral.N = n
+    out = {}
+    for s in SCENARIOS:
+        al = lateral.run(s, detail=True)["along"]
+        out[s] = al[~np.isnan(al)].astype("float32")
+        print("arrival", s, len(out[s]), np.round(np.percentile(out[s], [5, 50, 95]), 1))
+    np.savez_compressed(cache, **{s.replace("/", "_"): v for s, v in out.items()})
+    return out
+
+
+def field():
+    t = json.load(open(os.path.join(O, "strength.json")))["ground_wave_3105kHz_sea"]
+    d, e = np.array(t["nm"], float), np.array(t["dB_uV_per_m_10W"], float)
+    return lambda x: np.interp(np.clip(x, d[0], d[-1]), d, e)
+
+
+DRY_Q = ((0.0, 20.25), (0.05, 20.5), (0.25, 21.4), (0.5, 22.4), (0.75, 23.7), (0.95, 25.7), (1.0, 27.0))   # cobalt out/endgame.json
+
+
+def simulate(along, P, rng, E):
+    """Fly every aircraft from its arrival to the end of its fuel.  Returns end points (east, north of Howland, nm) and weights."""
+    n = len(along)
+    t_arr = rng.uniform(18.75, 19.2, n)                    # reaches the believed line between 1845 and the 1912 call
+    across = rng.normal(0, P["across_sd"], n)
+    p0 = along[:, None] * U337 + across[:, None] * U067
+    v = rng.normal(125.0, 8.0, n)
+    wu = WIND_U + rng.normal(0, WIND_SD / 1.414, n)
+    wv = WIND_V + rng.normal(0, WIND_SD / 1.414, n)
+    w_along = wu * U337[0] + wv * U337[1]
+    g_in = rng.normal(130.0, 8.0, n) + wu * U078[0] + wv * U078[1]
+    drift = rng.normal(P["drift_mean"], P["drift_sd"], n)
+    soon = rng.random(n) < P["soon_share"]
+    q = rng.random(n)
+    t_dry = np.interp(q, [a for a, _ in DRY_Q], [b for _, b in DRY_Q])
+    t_end = np.where(soon, T_LAST + rng.uniform(2 / 60, 0.75, n), np.maximum(t_dry, T_LAST + 1 / 60))
+    lo, hi = P["leg_mean"]
+    leg = rng.uniform(lo, hi, n)
+    direction = np.where(rng.random(n) < P["first_north"], 1.0, -1.0)
+    next_turn = t_arr + rng.gamma(4.0, leg / 4.0)
+    pos = p0.copy()
+    cpa_h = np.full(n, 1e9)
+    cpa_b = np.full(n, 1e9)
+    marks = {}
+    dt = 1.0 / 60
+    # inbound, before arrival: straight in on 078
+    for t in np.arange(17.9, 19.2 + 1e-9, 2 * dt):
+        back = np.clip(t_arr - t, 0, None)
+        q_ = p0 - (back * g_in)[:, None] * U078
+        on = back > 0
+        cpa_h = np.where(on, np.minimum(cpa_h, np.hypot(q_[:, 0], q_[:, 1])), cpa_h)
+        cpa_b = np.where(on, np.minimum(cpa_b, np.hypot(q_[:, 0] - BAKER_XY[0], q_[:, 1] - BAKER_XY[1])), cpa_b)
+    d1815 = np.hypot(*(p0 - (np.clip(t_arr - T_1815, 0, None) * g_in)[:, None] * U078).T)
+    t = 18.75
+    end = np.full((n, 2), np.nan)
+    s5 = {}
+    while t < 27.0:
+        fly = (t >= t_arr) & (t < t_end)
+        if P["reversals"]:
+            turn = fly & (t >= next_turn)
+            direction = np.where(turn, -direction, direction)
+            next_turn = np.where(turn, t + rng.gamma(4.0, leg / 4.0), next_turn)
+        step = np.where(fly, dt, 0.0)
+        pos = pos + (step * (direction * v + w_along))[:, None] * U337 + (step * drift)[:, None] * U067
+        dh = np.hypot(pos[:, 0], pos[:, 1])
+        db = np.hypot(pos[:, 0] - BAKER_XY[0], pos[:, 1] - BAKER_XY[1])
+        cpa_h = np.where(fly, np.minimum(cpa_h, dh), cpa_h)
+        cpa_b = np.where(fly, np.minimum(cpa_b, db), cpa_b)
+        for ts in T_S5:
+            if ts not in s5 and t >= ts:
+                # before arrival the aircraft is still inbound
+                back = np.clip(t_arr - ts, 0, None)
+                s5[ts] = np.where(back > 0, np.hypot(*(p0 - (back * g_in)[:, None] * U078).T), dh)
+        done = np.isnan(end[:, 0]) & (t + dt >= t_end)
+        end[done] = pos[done]
+        t += dt
+    w = np.ones(n)
+    if P["strength_margin_db"] is not None:
+        for ts in T_S5:
+            w *= (E(s5[ts]) - E(d1815)) >= P["strength_margin_db"]
+    for cpa, (p_, r0, r1) in ((cpa_h, P["see"]), (cpa_b, P["see_baker"])):
+        w *= 1.0 - p_ * np.clip((r1 - cpa) / (r1 - r0), 0, 1)
+    margin = P["strength_margin_db"] or 0.0
+    radio = np.all([(E(s5[ts]) - E(d1815)) >= margin for ts in T_S5], axis=0)
+    return end, w, dict(radio_pass=float(radio.mean()))
+
+
+def run(P, arr, E, seed=1937):
+    rng = np.random.default_rng(seed)
+    grid = np.zeros((len(Y_EDGES) - 1, len(X_EDGES) - 1))
+    diag = {}
+    for s, wt in zip(SCENARIOS, P["scen_weights"]):
+        if wt == 0:
+            continue
+        end, w, d = simulate(arr[s].astype(float), P, rng, E)
+        h, _, _ = np.histogram2d(end[:, 1], end[:, 0], bins=[Y_EDGES, X_EDGES], weights=w)
+        inside = h.sum() / max(w.sum(), 1e-12)
+        grid += wt * h / len(end)                       # keeps each case's own likelihood: cases that fit worse count for less
+        diag[s] = dict(share_passing_radio_test=round(d["radio_pass"], 3), mean_weight=round(float(w.mean()), 4), share_inside_map=round(float(inside), 4))
+    return grid / grid.sum(), diag
+
+
+# ------------------------------------------------------------------------------------------- summary
+def to_line(x, y):
+    return x * U337[0] + y * U337[1], x * U067[0] + y * U067[1]       # along (toward 337), across (toward 067)
+
+
+def blocks(post, size=10.0):
+    """Sum a map into blocks of `size` nm in line coordinates."""
+    xc = (X_EDGES[:-1] + X_EDGES[1:]) / 2
+    yc = (Y_EDGES[:-1] + Y_EDGES[1:]) / 2
+    X, Y = np.meshgrid(xc, yc)
+    al, ac = to_line(X, Y)
+    ia, ic = np.floor(al / size).astype(int), np.floor(ac / size).astype(int)
+    out = {}
+    for a_, c_, p_ in zip(ia.ravel(), ic.ravel(), post.ravel()):
+        if p_ > 0:
+            out[(a_, c_)] = out.get((a_, c_), 0.0) + p_
+    return out
+
+
+def summarise(prior, cov, pd):
+    found = prior * cov * pd
+    post = prior * (1 - cov * pd)
+    p_found = float(found.sum())
+    post = post / post.sum()
+    xc = (X_EDGES[:-1] + X_EDGES[1:]) / 2
+    yc = (Y_EDGES[:-1] + Y_EDGES[1:]) / 2
+    X, Y = np.meshgrid(xc, yc)
+    al, ac = to_line(X, Y)
+    order = np.sort(post.ravel())[::-1]
+    area = lambda share: float((np.searchsorted(np.cumsum(order), share) + 1) * CELL ** 2)
+    return post, dict(
+        prior_share_on_grey=round(float((prior * cov).sum()), 3),
+        chance_sonar_would_have_found_it=round(p_found, 3),
+        after_sonar_share_still_on_grey=round(float((post * cov).sum()), 3),
+        after_sonar_along_nm_p10_p50_p90=[round(float(v)) for v in wq(al, post, (0.1, 0.5, 0.9))],
+        after_sonar_across_nm_p10_p50_p90=[round(float(v)) for v in wq(ac, post, (0.1, 0.5, 0.9))],
+        after_sonar_share_NNW_of_howland=round(float(post[al > 0].sum()), 3),
+        after_sonar_share_east_of_line=round(float(post[ac > 0].sum()), 3),
+        after_sonar_share_within_40nm_of_howland=round(float(post[np.hypot(X, Y) < 40].sum()), 3),
+        sq_nm_holding_half=round(area(0.5)), sq_nm_holding_90pct=round(area(0.9)))
+
+
+def regions(post, cov):
+    """Share of a map in six plain regions defined by the grey area, in line coordinates."""
+    xc = (X_EDGES[:-1] + X_EDGES[1:]) / 2
+    yc = (Y_EDGES[:-1] + Y_EDGES[1:]) / 2
+    X, Y = np.meshgrid(xc, yc)
+    al, ac = to_line(X, Y)
+    grey = cov > 0.5
+    a_lo, a_hi = float(al[grey].min()), float(al[grey].max())
+    band = np.floor(al / 10.0)
+    centre = np.zeros_like(al)
+    for b in np.unique(band[grey]):
+        centre[band == b] = ac[grey & (band == b)].mean()
+    beside = (~grey) & (al >= a_lo) & (al <= a_hi)
+    r = {
+        "on the grey (searched)": grey,
+        "beside the grey, east side": beside & (ac > centre),
+        "beside the grey, west side": beside & (ac <= centre),
+        "beyond its north end, up to 60 nm further": (~grey) & (al > a_hi) & (al <= a_hi + 60),
+        "beyond that, further north-north-west": (al > a_hi + 60),
+        "beyond its south end (past Baker)": (~grey) & (al < a_lo),
+    }
+    out = {k: round(float(post[m].sum()), 3) for k, m in r.items()}
+    box = (al >= BOX[0]) & (al < BOX[1]) & (np.abs(ac) < BOX[2])
+    out["the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)"] = round(float(post[box].sum()), 3)
+    return out, dict(grey_along_from_nm=round(a_lo), grey_along_to_nm=round(a_hi))
+
+
+def wq(v, w, qs):
+    i = np.argsort(v.ravel())
+    c = np.cumsum(w.ravel()[i])
+    return [v.ravel()[i][np.searchsorted(c, q * c[-1])] for q in qs]
+
+
+def main():
+    os.makedirs(O, exist_ok=True)
+    arr = arrivals()
+    E = field()
+    masks = {}
+    res = dict(grid_cell_nm=CELL, variants={})
+    base_post = base_blocks = None
+    rows = []
+    for name, ch in VARIANTS.items():
+        P = dict(BASE, **ch)
+        key = (P["registration"], P["erode"])
+        if key not in masks:
+            masks[key] = chart_mask(*key)
+        cov, fit = masks[key]
+        prior, diag = run(P, arr, E)
+        post, s = summarise(prior, cov, P["pd"])
+        s["navigation_cases"] = diag
+        s["regions_after_sonar"], ext = regions(post, cov)
+        b = blocks(post)
+        top = sorted(b, key=b.get, reverse=True)[:20]
+        if name == "baseline":
+            base_post, base_prior, base_blocks, base_top, base_cov = post, prior, b, top, cov
+            res["chart"] = dict(fit, **ext)
+        s["share_in_baseline_top20_blocks"] = round(float(sum(b.get(k, 0.0) for k in base_top)), 3)
+        s["top20_blocks_shared_with_baseline"] = len(set(top) & set(base_top))
+        res["variants"][name] = s
+        rows.append((name, set(top)))
+        print("%-58s found-by-sonar %.2f | after: along %s across %s | NNW %.2f east %.2f | half in %d sq nm | top20 shared %d" % (
+            name[:58], s["chance_sonar_would_have_found_it"], s["after_sonar_along_nm_p10_p50_p90"], s["after_sonar_across_nm_p10_p50_p90"],
+            s["after_sonar_share_NNW_of_howland"], s["after_sonar_share_east_of_line"], s["sq_nm_holding_half"], s["top20_blocks_shared_with_baseline"]))
+    # blocks of the baseline, and in how many variants each is in the top 20
+    cb = blocks(base_cov * (base_post > -1))      # grey fraction summed per block (cells), turned into a share below
+    nb = blocks(np.ones_like(base_post))
+    out_rows = []
+    for k in sorted(base_blocks, key=base_blocks.get, reverse=True)[:40]:
+        a0, c0 = k[0] * 10.0, k[1] * 10.0
+        cx, cy = (a0 + 5) * U337 + (c0 + 5) * U067
+        out_rows.append(dict(along_from=a0, along_to=a0 + 10, across_from=c0, across_to=c0 + 10,
+                             lat=round(HOWLAND[0] + cy / NM_PER_DEG, 3), lon=round(HOWLAND[1] + cx / (NM_PER_DEG * np.cos(np.radians(HOWLAND[0]))), 3),
+                             share=round(base_blocks[k], 4), grey_fraction=round(cb.get(k, 0.0) / nb[k], 2),
+                             in_top20_of_variants=sum(k in t for _, t in rows)))
+    import csv
+    with open(os.path.join(O, "where_blocks.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(out_rows[0]))
+        w.writeheader()
+        w.writerows(out_rows)
+    turning = [n for n in res["variants"] if not n.startswith("one way")]
+    res["regions_after_sonar_baseline_min_max"] = {
+        k: [res["variants"]["baseline"]["regions_after_sonar"][k]] + [f([res["variants"][n]["regions_after_sonar"][k] for n in turning]) for f in (min, max)]
+        for k in res["variants"]["baseline"]["regions_after_sonar"]}
+    res["chance_sonar_would_have_found_it_min_max"] = [f([res["variants"][n]["chance_sonar_would_have_found_it"] for n in turning]) for f in (min, max)]
+    res["sq_nm_holding_half_min_max"] = [f([res["variants"][n]["sq_nm_holding_half"] for n in turning]) for f in (min, max)]
+    for k, v in res["regions_after_sonar_baseline_min_max"].items():
+        print("%-45s baseline %.3f  range %.3f-%.3f" % (k, *v))
+    print("found by sonar, range over variants with turning:", res["chance_sonar_would_have_found_it_min_max"], "| half-area:", res["sq_nm_holding_half_min_max"])
+    res["variants_run"] = len(rows)
+    res["baseline_top_blocks"] = out_rows[:15]
+    res["blocks_in_top20_of_every_variant"] = [r for r in out_rows if r["in_top20_of_variants"] == len(rows)]
+    res["blocks_in_top20_of_at_least_80pct"] = sum(r["in_top20_of_variants"] >= 0.8 * len(rows) for r in out_rows)
+    json.dump(res, open(os.path.join(O, "where.json"), "w"), indent=1)
+    figure(base_prior, base_post, base_cov, out_rows)
+
+
+def figure(prior, post, cov, rows):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(12, 8), sharey=True)
+    ext = [X_EDGES[0], X_EDGES[-1], Y_EDGES[0], Y_EDGES[-1]]
+    for ax, m, title in ((axes[0], prior, "before the sonar searches"), (axes[1], post, "after them (baseline)")):
+        ax.imshow(np.ma.masked_less(m, m.max() * 0.01), origin="lower", extent=ext, cmap="viridis", interpolation="nearest")
+        ax.contour((X_EDGES[:-1] + X_EDGES[1:]) / 2, (Y_EDGES[:-1] + Y_EDGES[1:]) / 2, cov, levels=[0.5], colors="0.35", linewidths=0.8)
+        ax.plot([-250 * U337[0], 290 * U337[0]], [-250 * U337[1], 290 * U337[1]], color="k", lw=0.5, ls=":")
+        ax.plot(0, 0, "r^", ms=6)
+        ax.annotate("Howland", (0, 0), xytext=(6, -2), textcoords="offset points", fontsize=8)
+        ax.plot(*BAKER_XY, "r^", ms=5)
+        ax.annotate("Baker", BAKER_XY, xytext=(6, -2), textcoords="offset points", fontsize=8)
+        ax.set_xlim(-120, 120)
+        ax.set_ylim(-200, 240)
+        ax.set_aspect("equal")
+        ax.set_title(title, fontsize=10)
+        ax.set_xlabel("nm east of Howland")
+    axes[0].set_ylabel("nm north of Howland")
+    fig.suptitle("Where the model puts the aircraft if it came down at sea near Howland\n"
+                 "grey outline: sonar mosaic of the published Nauticos/Waitt chart; dotted: the 157/337 line", fontsize=10)
+    plt.tight_layout()
+    plt.savefig(os.path.join(O, "where_map.png"), dpi=110)
+
+
+if __name__ == "__main__":
+    main()

@@ -69,3 +69,4 @@ python3 press_reef.py        # reads 59 newspaper pages from loc.gov, a few seco
 python3 who_heard_words.py
 python3 template281.py
 python3 carrier_nights.py
+python3 where.py             # fetches the Nauticos chart (0.8 MB); about 90 seconds

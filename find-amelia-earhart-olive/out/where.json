@@ -1,0 +1,1500 @@
+{
+ "grid_cell_nm": 2.0,
+ "variants": {
+  "baseline": {
+   "prior_share_on_grey": 0.326,
+   "chance_sonar_would_have_found_it": 0.294,
+   "after_sonar_share_still_on_grey": 0.062,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -63,
+    81,
+    163
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.725,
+   "after_sonar_share_east_of_line": 0.523,
+   "after_sonar_share_within_40nm_of_howland": 0.179,
+   "sq_nm_holding_half": 5016,
+   "sq_nm_holding_90pct": 21564,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.062,
+    "beside the grey, east side": 0.216,
+    "beside the grey, west side": 0.04,
+    "beyond its north end, up to 60 nm further": 0.341,
+    "beyond that, further north-north-west": 0.17,
+    "beyond its south end (past Baker)": 0.171,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.208
+   },
+   "share_in_baseline_top20_blocks": 0.258,
+   "top20_blocks_shared_with_baseline": 20
+  },
+  "navigation: no fix after Nukumanu": {
+   "prior_share_on_grey": 0.275,
+   "chance_sonar_would_have_found_it": 0.247,
+   "after_sonar_share_still_on_grey": 0.049,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -12,
+    106,
+    187
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -22,
+    1,
+    22
+   ],
+   "after_sonar_share_NNW_of_howland": 0.88,
+   "after_sonar_share_east_of_line": 0.514,
+   "after_sonar_share_within_40nm_of_howland": 0.101,
+   "sq_nm_holding_half": 3484,
+   "sq_nm_holding_90pct": 16424,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.049,
+    "beside the grey, east side": 0.142,
+    "beside the grey, west side": 0.031,
+    "beyond its north end, up to 60 nm further": 0.429,
+    "beyond that, further north-north-west": 0.281,
+    "beyond its south end (past Baker)": 0.067,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.256
+   },
+   "share_in_baseline_top20_blocks": 0.303,
+   "top20_blocks_shared_with_baseline": 15
+  },
+  "navigation: one star fix": {
+   "prior_share_on_grey": 0.349,
+   "chance_sonar_would_have_found_it": 0.314,
+   "after_sonar_share_still_on_grey": 0.068,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -42,
+    86,
+    158
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    2,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.799,
+   "after_sonar_share_east_of_line": 0.532,
+   "after_sonar_share_within_40nm_of_howland": 0.169,
+   "sq_nm_holding_half": 3724,
+   "sq_nm_holding_90pct": 16552,
+   "navigation_cases": {
+    "forecast/fix": {
+     "share_passing_radio_test": 0.706,
+     "mean_weight": 0.4013,
+     "share_inside_map": 0.9985
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.069,
+    "beside the grey, east side": 0.219,
+    "beside the grey, west side": 0.045,
+    "beyond its north end, up to 60 nm further": 0.398,
+    "beyond that, further north-north-west": 0.159,
+    "beyond its south end (past Baker)": 0.111,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.249
+   },
+   "share_in_baseline_top20_blocks": 0.303,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "navigation: wind measured at the fix": {
+   "prior_share_on_grey": 0.31,
+   "chance_sonar_would_have_found_it": 0.279,
+   "after_sonar_share_still_on_grey": 0.058,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -100,
+    -20,
+    111
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -26,
+    1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.405,
+   "after_sonar_share_east_of_line": 0.523,
+   "after_sonar_share_within_40nm_of_howland": 0.262,
+   "sq_nm_holding_half": 4344,
+   "sq_nm_holding_90pct": 15328,
+   "navigation_cases": {
+    "measured/fix": {
+     "share_passing_radio_test": 0.705,
+     "mean_weight": 0.2509,
+     "share_inside_map": 0.9987
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.058,
+    "beside the grey, east side": 0.277,
+    "beside the grey, west side": 0.043,
+    "beyond its north end, up to 60 nm further": 0.158,
+    "beyond that, further north-north-west": 0.049,
+    "beyond its south end (past Baker)": 0.414,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.092
+   },
+   "share_in_baseline_top20_blocks": 0.139,
+   "top20_blocks_shared_with_baseline": 4
+  },
+  "navigation: late fix": {
+   "prior_share_on_grey": 0.387,
+   "chance_sonar_would_have_found_it": 0.348,
+   "after_sonar_share_still_on_grey": 0.08,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -72,
+    33,
+    134
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -26,
+    1,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.624,
+   "after_sonar_share_east_of_line": 0.518,
+   "after_sonar_share_within_40nm_of_howland": 0.256,
+   "sq_nm_holding_half": 4392,
+   "sq_nm_holding_90pct": 16140,
+   "navigation_cases": {
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.745,
+     "mean_weight": 0.2874,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.08,
+    "beside the grey, east side": 0.284,
+    "beside the grey, west side": 0.054,
+    "beyond its north end, up to 60 nm further": 0.269,
+    "beyond that, further north-north-west": 0.088,
+    "beyond its south end (past Baker)": 0.225,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.168
+   },
+   "share_in_baseline_top20_blocks": 0.223,
+   "top20_blocks_shared_with_baseline": 15
+  },
+  "across-line error 5 nm": {
+   "prior_share_on_grey": 0.329,
+   "chance_sonar_would_have_found_it": 0.296,
+   "after_sonar_share_still_on_grey": 0.062,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -52,
+    92,
+    172
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -16,
+    1,
+    19
+   ],
+   "after_sonar_share_NNW_of_howland": 0.78,
+   "after_sonar_share_east_of_line": 0.544,
+   "after_sonar_share_within_40nm_of_howland": 0.154,
+   "sq_nm_holding_half": 3464,
+   "sq_nm_holding_90pct": 17516,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.661,
+     "mean_weight": 0.3995,
+     "share_inside_map": 0.9964
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.709,
+     "mean_weight": 0.3244,
+     "share_inside_map": 0.9979
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.711,
+     "mean_weight": 0.1599,
+     "share_inside_map": 0.9991
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.754,
+     "mean_weight": 0.1876,
+     "share_inside_map": 0.9986
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.063,
+    "beside the grey, east side": 0.176,
+    "beside the grey, west side": 0.021,
+    "beyond its north end, up to 60 nm further": 0.401,
+    "beyond that, further north-north-west": 0.207,
+    "beyond its south end (past Baker)": 0.133,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.27
+   },
+   "share_in_baseline_top20_blocks": 0.332,
+   "top20_blocks_shared_with_baseline": 15
+  },
+  "across-line error 20 nm": {
+   "prior_share_on_grey": 0.278,
+   "chance_sonar_would_have_found_it": 0.25,
+   "after_sonar_share_still_on_grey": 0.05,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -69,
+    59,
+    154
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -41,
+    -6,
+    30
+   ],
+   "after_sonar_share_NNW_of_howland": 0.688,
+   "after_sonar_share_east_of_line": 0.449,
+   "after_sonar_share_within_40nm_of_howland": 0.159,
+   "sq_nm_holding_half": 7636,
+   "sq_nm_holding_90pct": 28796,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.646,
+     "mean_weight": 0.5133,
+     "share_inside_map": 0.9968
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.686,
+     "mean_weight": 0.4927,
+     "share_inside_map": 0.9985
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.671,
+     "mean_weight": 0.3679,
+     "share_inside_map": 0.999
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.717,
+     "mean_weight": 0.4106,
+     "share_inside_map": 0.9989
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.05,
+    "beside the grey, east side": 0.222,
+    "beside the grey, west side": 0.118,
+    "beyond its north end, up to 60 nm further": 0.275,
+    "beyond that, further north-north-west": 0.136,
+    "beyond its south end (past Baker)": 0.198,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.122
+   },
+   "share_in_baseline_top20_blocks": 0.154,
+   "top20_blocks_shared_with_baseline": 14
+  },
+  "short legs (8-20 min)": {
+   "prior_share_on_grey": 0.369,
+   "chance_sonar_would_have_found_it": 0.332,
+   "after_sonar_share_still_on_grey": 0.073,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -43,
+    83,
+    154
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -23,
+    2,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.786,
+   "after_sonar_share_east_of_line": 0.541,
+   "after_sonar_share_within_40nm_of_howland": 0.179,
+   "sq_nm_holding_half": 4216,
+   "sq_nm_holding_90pct": 18536,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.817,
+     "mean_weight": 0.6619,
+     "share_inside_map": 0.9991
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.864,
+     "mean_weight": 0.616,
+     "share_inside_map": 0.9999
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.885,
+     "mean_weight": 0.3556,
+     "share_inside_map": 0.9999
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.921,
+     "mean_weight": 0.4019,
+     "share_inside_map": 0.9998
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.074,
+    "beside the grey, east side": 0.23,
+    "beside the grey, west side": 0.044,
+    "beyond its north end, up to 60 nm further": 0.391,
+    "beyond that, further north-north-west": 0.144,
+    "beyond its south end (past Baker)": 0.116,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.245
+   },
+   "share_in_baseline_top20_blocks": 0.298,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "long legs (45-90 min)": {
+   "prior_share_on_grey": 0.265,
+   "chance_sonar_would_have_found_it": 0.238,
+   "after_sonar_share_still_on_grey": 0.047,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -110,
+    40,
+    175
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -26,
+    1,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.584,
+   "after_sonar_share_east_of_line": 0.515,
+   "after_sonar_share_within_40nm_of_howland": 0.17,
+   "sq_nm_holding_half": 6716,
+   "sq_nm_holding_90pct": 25252,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.478,
+     "mean_weight": 0.2412,
+     "share_inside_map": 0.984
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.46,
+     "mean_weight": 0.194,
+     "share_inside_map": 0.9895
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.365,
+     "mean_weight": 0.1181,
+     "share_inside_map": 0.9905
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.388,
+     "mean_weight": 0.1345,
+     "share_inside_map": 0.9905
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.047,
+    "beside the grey, east side": 0.194,
+    "beside the grey, west side": 0.035,
+    "beyond its north end, up to 60 nm further": 0.235,
+    "beyond that, further north-north-west": 0.18,
+    "beyond its south end (past Baker)": 0.309,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.132
+   },
+   "share_in_baseline_top20_blocks": 0.172,
+   "top20_blocks_shared_with_baseline": 16
+  },
+  "first leg north (80%)": {
+   "prior_share_on_grey": 0.338,
+   "chance_sonar_would_have_found_it": 0.304,
+   "after_sonar_share_still_on_grey": 0.065,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -51,
+    87,
+    167
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    0,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.778,
+   "after_sonar_share_east_of_line": 0.505,
+   "after_sonar_share_within_40nm_of_howland": 0.164,
+   "sq_nm_holding_half": 4488,
+   "sq_nm_holding_90pct": 20768,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.534,
+     "mean_weight": 0.3873,
+     "share_inside_map": 0.9962
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.598,
+     "mean_weight": 0.3861,
+     "share_inside_map": 0.9978
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.741,
+     "mean_weight": 0.2639,
+     "share_inside_map": 0.9988
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.696,
+     "mean_weight": 0.3106,
+     "share_inside_map": 0.9988
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.065,
+    "beside the grey, east side": 0.199,
+    "beside the grey, west side": 0.043,
+    "beyond its north end, up to 60 nm further": 0.377,
+    "beyond that, further north-north-west": 0.183,
+    "beyond its south end (past Baker)": 0.132,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.235
+   },
+   "share_in_baseline_top20_blocks": 0.284,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "first leg south (80%)": {
+   "prior_share_on_grey": 0.312,
+   "chance_sonar_would_have_found_it": 0.281,
+   "after_sonar_share_still_on_grey": 0.058,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -71,
+    72,
+    161
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    2,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.679,
+   "after_sonar_share_east_of_line": 0.539,
+   "after_sonar_share_within_40nm_of_howland": 0.191,
+   "sq_nm_holding_half": 5368,
+   "sq_nm_holding_90pct": 22188,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.781,
+     "mean_weight": 0.5157,
+     "share_inside_map": 0.9971
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.811,
+     "mean_weight": 0.4157,
+     "share_inside_map": 0.9984
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.664,
+     "mean_weight": 0.234,
+     "share_inside_map": 0.9988
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.797,
+     "mean_weight": 0.2653,
+     "share_inside_map": 0.9988
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.059,
+    "beside the grey, east side": 0.229,
+    "beside the grey, west side": 0.037,
+    "beyond its north end, up to 60 nm further": 0.311,
+    "beyond that, further north-north-west": 0.158,
+    "beyond its south end (past Baker)": 0.206,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.187
+   },
+   "share_in_baseline_top20_blocks": 0.236,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "one way north, no turning back": {
+   "prior_share_on_grey": 0.016,
+   "chance_sonar_would_have_found_it": 0.015,
+   "after_sonar_share_still_on_grey": 0.002,
+   "after_sonar_along_nm_p10_p50_p90": [
+    100,
+    149,
+    256
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -25,
+    -11,
+    16
+   ],
+   "after_sonar_share_NNW_of_howland": 1.0,
+   "after_sonar_share_east_of_line": 0.325,
+   "after_sonar_share_within_40nm_of_howland": 0.0,
+   "sq_nm_holding_half": 1648,
+   "sq_nm_holding_90pct": 4676,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.005,
+     "mean_weight": 0.0019,
+     "share_inside_map": 0.6819
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.001,
+     "mean_weight": 0.0005,
+     "share_inside_map": 0.7795
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.094,
+     "mean_weight": 0.0325,
+     "share_inside_map": 0.7119
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.003,
+     "mean_weight": 0.0017,
+     "share_inside_map": 0.6846
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.002,
+    "beside the grey, east side": 0.012,
+    "beside the grey, west side": 0.001,
+    "beyond its north end, up to 60 nm further": 0.403,
+    "beyond that, further north-north-west": 0.582,
+    "beyond its south end (past Baker)": 0.0,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.18
+   },
+   "share_in_baseline_top20_blocks": 0.169,
+   "top20_blocks_shared_with_baseline": 3
+  },
+  "one way south, no turning back": {
+   "prior_share_on_grey": 0.036,
+   "chance_sonar_would_have_found_it": 0.032,
+   "after_sonar_share_still_on_grey": 0.005,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -215,
+    -123,
+    -58
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -23,
+    2,
+    21
+   ],
+   "after_sonar_share_NNW_of_howland": 0.012,
+   "after_sonar_share_east_of_line": 0.522,
+   "after_sonar_share_within_40nm_of_howland": 0.047,
+   "sq_nm_holding_half": 3336,
+   "sq_nm_holding_90pct": 11768,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.717,
+     "mean_weight": 0.2702,
+     "share_inside_map": 0.7299
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.511,
+     "mean_weight": 0.175,
+     "share_inside_map": 0.6947
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.044,
+     "mean_weight": 0.0148,
+     "share_inside_map": 0.6489
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.114,
+     "mean_weight": 0.0387,
+     "share_inside_map": 0.6523
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.005,
+    "beside the grey, east side": 0.043,
+    "beside the grey, west side": 0.0,
+    "beyond its north end, up to 60 nm further": 0.001,
+    "beyond that, further north-north-west": 0.0,
+    "beyond its south end (past Baker)": 0.951,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.001
+   },
+   "share_in_baseline_top20_blocks": 0.006,
+   "top20_blocks_shared_with_baseline": 0
+  },
+  "drift east 4 kt (forecast wind believed)": {
+   "prior_share_on_grey": 0.244,
+   "chance_sonar_would_have_found_it": 0.219,
+   "after_sonar_share_still_on_grey": 0.043,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -58,
+    71,
+    159
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -10,
+    14,
+    36
+   ],
+   "after_sonar_share_NNW_of_howland": 0.726,
+   "after_sonar_share_east_of_line": 0.77,
+   "after_sonar_share_within_40nm_of_howland": 0.202,
+   "sq_nm_holding_half": 4744,
+   "sq_nm_holding_90pct": 21132,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.657,
+     "mean_weight": 0.4561,
+     "share_inside_map": 0.996
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.703,
+     "mean_weight": 0.4052,
+     "share_inside_map": 0.9977
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.701,
+     "mean_weight": 0.2468,
+     "share_inside_map": 0.9991
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.745,
+     "mean_weight": 0.2792,
+     "share_inside_map": 0.9989
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.044,
+    "beside the grey, east side": 0.33,
+    "beside the grey, west side": 0.009,
+    "beyond its north end, up to 60 nm further": 0.309,
+    "beyond that, further north-north-west": 0.153,
+    "beyond its south end (past Baker)": 0.155,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.176
+   },
+   "share_in_baseline_top20_blocks": 0.226,
+   "top20_blocks_shared_with_baseline": 13
+  },
+  "drift west-south-west 14 kt (157/337 flown as a heading)": {
+   "prior_share_on_grey": 0.227,
+   "chance_sonar_would_have_found_it": 0.205,
+   "after_sonar_share_still_on_grey": 0.04,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -60,
+    63,
+    150
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -84,
+    -40,
+    -17
+   ],
+   "after_sonar_share_NNW_of_howland": 0.74,
+   "after_sonar_share_east_of_line": 0.014,
+   "after_sonar_share_within_40nm_of_howland": 0.041,
+   "sq_nm_holding_half": 5944,
+   "sq_nm_holding_90pct": 28100,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.652,
+     "mean_weight": 0.5012,
+     "share_inside_map": 0.985
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.699,
+     "mean_weight": 0.4606,
+     "share_inside_map": 0.9889
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.695,
+     "mean_weight": 0.2795,
+     "share_inside_map": 0.9927
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.74,
+     "mean_weight": 0.3316,
+     "share_inside_map": 0.9924
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.039,
+    "beside the grey, east side": 0.01,
+    "beside the grey, west side": 0.38,
+    "beyond its north end, up to 60 nm further": 0.28,
+    "beyond that, further north-north-west": 0.126,
+    "beyond its south end (past Baker)": 0.165,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.052
+   },
+   "share_in_baseline_top20_blocks": 0.05,
+   "top20_blocks_shared_with_baseline": 2
+  },
+  "fuel ends soon after 2013 (all)": {
+   "prior_share_on_grey": 0.393,
+   "chance_sonar_would_have_found_it": 0.354,
+   "after_sonar_share_still_on_grey": 0.081,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -58,
+    76,
+    141
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -19,
+    1,
+    19
+   ],
+   "after_sonar_share_NNW_of_howland": 0.71,
+   "after_sonar_share_east_of_line": 0.529,
+   "after_sonar_share_within_40nm_of_howland": 0.224,
+   "sq_nm_holding_half": 3472,
+   "sq_nm_holding_90pct": 12992,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.471,
+     "share_inside_map": 0.9999
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.4222,
+     "share_inside_map": 1.0
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.264,
+     "share_inside_map": 1.0
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.3022,
+     "share_inside_map": 1.0
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.082,
+    "beside the grey, east side": 0.246,
+    "beside the grey, west side": 0.025,
+    "beyond its north end, up to 60 nm further": 0.376,
+    "beyond that, further north-north-west": 0.104,
+    "beyond its south end (past Baker)": 0.167,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.261
+   },
+   "share_in_baseline_top20_blocks": 0.327,
+   "top20_blocks_shared_with_baseline": 19
+  },
+  "fuel lasts as the fuel model says (all)": {
+   "prior_share_on_grey": 0.253,
+   "chance_sonar_would_have_found_it": 0.228,
+   "after_sonar_share_still_on_grey": 0.044,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -70,
+    86,
+    184
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -30,
+    1,
+    28
+   ],
+   "after_sonar_share_NNW_of_howland": 0.737,
+   "after_sonar_share_east_of_line": 0.518,
+   "after_sonar_share_within_40nm_of_howland": 0.135,
+   "sq_nm_holding_half": 7044,
+   "sq_nm_holding_90pct": 28744,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4316,
+     "share_inside_map": 0.9923
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.3806,
+     "share_inside_map": 0.9959
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2358,
+     "share_inside_map": 0.9976
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2718,
+     "share_inside_map": 0.9975
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.044,
+    "beside the grey, east side": 0.188,
+    "beside the grey, west side": 0.053,
+    "beyond its north end, up to 60 nm further": 0.309,
+    "beyond that, further north-north-west": 0.23,
+    "beyond its south end (past Baker)": 0.176,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.158
+   },
+   "share_in_baseline_top20_blocks": 0.193,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "no radio-strength test": {
+   "prior_share_on_grey": 0.241,
+   "chance_sonar_would_have_found_it": 0.217,
+   "after_sonar_share_still_on_grey": 0.041,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -71,
+    98,
+    199
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -22,
+    2,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.764,
+   "after_sonar_share_east_of_line": 0.543,
+   "after_sonar_share_within_40nm_of_howland": 0.118,
+   "sq_nm_holding_half": 5712,
+   "sq_nm_holding_90pct": 24828,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.7642,
+     "share_inside_map": 0.9858
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.6561,
+     "share_inside_map": 0.9948
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.4154,
+     "share_inside_map": 0.9963
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.4367,
+     "share_inside_map": 0.9968
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.042,
+    "beside the grey, east side": 0.155,
+    "beside the grey, west side": 0.027,
+    "beyond its north end, up to 60 nm further": 0.326,
+    "beyond that, further north-north-west": 0.284,
+    "beyond its south end (past Baker)": 0.166,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.189
+   },
+   "share_in_baseline_top20_blocks": 0.229,
+   "top20_blocks_shared_with_baseline": 17
+  },
+  "radio: 6 dB stronger than at 1815": {
+   "prior_share_on_grey": 0.411,
+   "chance_sonar_would_have_found_it": 0.37,
+   "after_sonar_share_still_on_grey": 0.086,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -64,
+    39,
+    138
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -27,
+    1,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.642,
+   "after_sonar_share_east_of_line": 0.509,
+   "after_sonar_share_within_40nm_of_howland": 0.269,
+   "sq_nm_holding_half": 4700,
+   "sq_nm_holding_90pct": 19128,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.344,
+     "mean_weight": 0.1961,
+     "share_inside_map": 0.9985
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.399,
+     "mean_weight": 0.1817,
+     "share_inside_map": 0.9993
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.393,
+     "mean_weight": 0.1198,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.442,
+     "mean_weight": 0.1459,
+     "share_inside_map": 0.9992
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.087,
+    "beside the grey, east side": 0.289,
+    "beside the grey, west side": 0.057,
+    "beyond its north end, up to 60 nm further": 0.271,
+    "beyond that, further north-north-west": 0.096,
+    "beyond its south end (past Baker)": 0.199,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.163
+   },
+   "share_in_baseline_top20_blocks": 0.222,
+   "top20_blocks_shared_with_baseline": 14
+  },
+  "poor visibility (seen inside 3 nm, never beyond 8)": {
+   "prior_share_on_grey": 0.335,
+   "chance_sonar_would_have_found_it": 0.302,
+   "after_sonar_share_still_on_grey": 0.065,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -69,
+    64,
+    156
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -23,
+    2,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.662,
+   "after_sonar_share_east_of_line": 0.537,
+   "after_sonar_share_within_40nm_of_howland": 0.226,
+   "sq_nm_holding_half": 4964,
+   "sq_nm_holding_90pct": 21176,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.5196,
+     "share_inside_map": 0.9969
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.5001,
+     "share_inside_map": 0.9983
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.376,
+     "share_inside_map": 0.999
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.4188,
+     "share_inside_map": 0.9991
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.065,
+    "beside the grey, east side": 0.254,
+    "beside the grey, west side": 0.035,
+    "beyond its north end, up to 60 nm further": 0.299,
+    "beyond that, further north-north-west": 0.144,
+    "beyond its south end (past Baker)": 0.203,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.184
+   },
+   "share_in_baseline_top20_blocks": 0.237,
+   "top20_blocks_shared_with_baseline": 17
+  },
+  "good visibility (seen inside 8 nm, never beyond 20)": {
+   "prior_share_on_grey": 0.311,
+   "chance_sonar_would_have_found_it": 0.28,
+   "after_sonar_share_still_on_grey": 0.057,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -54,
+    89,
+    170
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -25,
+    0,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.778,
+   "after_sonar_share_east_of_line": 0.511,
+   "after_sonar_share_within_40nm_of_howland": 0.144,
+   "sq_nm_holding_half": 4724,
+   "sq_nm_holding_90pct": 21340,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4011,
+     "share_inside_map": 0.9963
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.3311,
+     "share_inside_map": 0.9979
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.1697,
+     "share_inside_map": 0.9988
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2015,
+     "share_inside_map": 0.9989
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.058,
+    "beside the grey, east side": 0.186,
+    "beside the grey, west side": 0.042,
+    "beyond its north end, up to 60 nm further": 0.378,
+    "beyond that, further north-north-west": 0.196,
+    "beyond its south end (past Baker)": 0.14,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.229
+   },
+   "share_in_baseline_top20_blocks": 0.274,
+   "top20_blocks_shared_with_baseline": 17
+  },
+  "sonar finds 70% inside the grey": {
+   "prior_share_on_grey": 0.326,
+   "chance_sonar_would_have_found_it": 0.228,
+   "after_sonar_share_still_on_grey": 0.138,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -59,
+    73,
+    160
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    0,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.738,
+   "after_sonar_share_east_of_line": 0.505,
+   "after_sonar_share_within_40nm_of_howland": 0.202,
+   "sq_nm_holding_half": 5716,
+   "sq_nm_holding_90pct": 21160,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.14,
+    "beside the grey, east side": 0.198,
+    "beside the grey, west side": 0.037,
+    "beyond its north end, up to 60 nm further": 0.312,
+    "beyond that, further north-north-west": 0.156,
+    "beyond its south end (past Baker)": 0.157,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.19
+   },
+   "share_in_baseline_top20_blocks": 0.236,
+   "top20_blocks_shared_with_baseline": 18
+  },
+  "sonar finds 98% inside the grey": {
+   "prior_share_on_grey": 0.326,
+   "chance_sonar_would_have_found_it": 0.32,
+   "after_sonar_share_still_on_grey": 0.027,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -64,
+    84,
+    165
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    2,
+    24
+   ],
+   "after_sonar_share_NNW_of_howland": 0.719,
+   "after_sonar_share_east_of_line": 0.531,
+   "after_sonar_share_within_40nm_of_howland": 0.168,
+   "sq_nm_holding_half": 4704,
+   "sq_nm_holding_90pct": 20028,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.027,
+    "beside the grey, east side": 0.223,
+    "beside the grey, west side": 0.041,
+    "beyond its north end, up to 60 nm further": 0.354,
+    "beyond that, further north-north-west": 0.176,
+    "beyond its south end (past Baker)": 0.178,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.216
+   },
+   "share_in_baseline_top20_blocks": 0.267,
+   "top20_blocks_shared_with_baseline": 20
+  },
+  "grey area shrunk by one pixel all round": {
+   "prior_share_on_grey": 0.313,
+   "chance_sonar_would_have_found_it": 0.282,
+   "after_sonar_share_still_on_grey": 0.064,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -62,
+    80,
+    163
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.727,
+   "after_sonar_share_east_of_line": 0.522,
+   "after_sonar_share_within_40nm_of_howland": 0.184,
+   "sq_nm_holding_half": 5056,
+   "sq_nm_holding_90pct": 21444,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.065,
+    "beside the grey, east side": 0.222,
+    "beside the grey, west side": 0.042,
+    "beyond its north end, up to 60 nm further": 0.335,
+    "beyond that, further north-north-west": 0.167,
+    "beyond its south end (past Baker)": 0.169,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.205
+   },
+   "share_in_baseline_top20_blocks": 0.254,
+   "top20_blocks_shared_with_baseline": 20
+  },
+  "chart registered as in R108 (4.7212 px/nm, 0.816 deg)": {
+   "prior_share_on_grey": 0.333,
+   "chance_sonar_would_have_found_it": 0.3,
+   "after_sonar_share_still_on_grey": 0.063,
+   "after_sonar_along_nm_p10_p50_p90": [
+    -63,
+    82,
+    164
+   ],
+   "after_sonar_across_nm_p10_p50_p90": [
+    -24,
+    1,
+    23
+   ],
+   "after_sonar_share_NNW_of_howland": 0.723,
+   "after_sonar_share_east_of_line": 0.524,
+   "after_sonar_share_within_40nm_of_howland": 0.18,
+   "sq_nm_holding_half": 5032,
+   "sq_nm_holding_90pct": 21608,
+   "navigation_cases": {
+    "forecast/no-fix": {
+     "share_passing_radio_test": 0.658,
+     "mean_weight": 0.4511,
+     "share_inside_map": 0.9966
+    },
+    "forecast/fix": {
+     "share_passing_radio_test": 0.704,
+     "mean_weight": 0.401,
+     "share_inside_map": 0.9981
+    },
+    "measured/fix": {
+     "share_passing_radio_test": 0.702,
+     "mean_weight": 0.2495,
+     "share_inside_map": 0.9989
+    },
+    "forecast/late-fix": {
+     "share_passing_radio_test": 0.747,
+     "mean_weight": 0.2865,
+     "share_inside_map": 0.999
+    }
+   },
+   "regions_after_sonar": {
+    "on the grey (searched)": 0.064,
+    "beside the grey, east side": 0.216,
+    "beside the grey, west side": 0.038,
+    "beyond its north end, up to 60 nm further": 0.341,
+    "beyond that, further north-north-west": 0.168,
+    "beyond its south end (past Baker)": 0.172,
+    "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.209
+   },
+   "share_in_baseline_top20_blocks": 0.258,
+   "top20_blocks_shared_with_baseline": 20
+  }
+ },
+ "chart": {
+  "howland_px": [
+   553.04,
+   460.12
+  ],
+  "baker_px": [
+   590.86,
+   636.68
+  ],
+  "px_per_nm": 4.7858,
+  "clockwise_deg": 0.753,
+  "grey_area_sq_nm": 4092,
+  "grey_along_from_nm": -37,
+  "grey_along_to_nm": 80
+ },
+ "regions_after_sonar_baseline_min_max": {
+  "on the grey (searched)": [
+   0.062,
+   0.027,
+   0.14
+  ],
+  "beside the grey, east side": [
+   0.216,
+   0.01,
+   0.33
+  ],
+  "beside the grey, west side": [
+   0.04,
+   0.009,
+   0.38
+  ],
+  "beyond its north end, up to 60 nm further": [
+   0.341,
+   0.158,
+   0.429
+  ],
+  "beyond that, further north-north-west": [
+   0.17,
+   0.049,
+   0.284
+  ],
+  "beyond its south end (past Baker)": [
+   0.171,
+   0.067,
+   0.414
+  ],
+  "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": [
+   0.208,
+   0.052,
+   0.27
+  ]
+ },
+ "chance_sonar_would_have_found_it_min_max": [
+  0.205,
+  0.37
+ ],
+ "sq_nm_holding_half_min_max": [
+  3464,
+  7636
+ ],
+ "variants_run": 25,
+ "baseline_top_blocks": [
+  {
+   "along_from": 80.0,
+   "along_to": 90.0,
+   "across_from": -10.0,
+   "across_to": 0.0,
+   "lat": 2.078,
+   "lon": -177.247,
+   "share": 0.0189,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 22
+  },
+  {
+   "along_from": 80.0,
+   "along_to": 90.0,
+   "across_from": 0.0,
+   "across_to": 10.0,
+   "lat": 2.143,
+   "lon": -177.094,
+   "share": 0.0175,
+   "grey_fraction": 0.01,
+   "in_top20_of_variants": 21
+  },
+  {
+   "along_from": 90.0,
+   "along_to": 100.0,
+   "across_from": -10.0,
+   "across_to": 0.0,
+   "lat": 2.232,
+   "lon": -177.312,
+   "share": 0.0174,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 21
+  },
+  {
+   "along_from": 100.0,
+   "along_to": 110.0,
+   "across_from": -10.0,
+   "across_to": 0.0,
+   "lat": 2.385,
+   "lon": -177.377,
+   "share": 0.0162,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 21
+  },
+  {
+   "along_from": 90.0,
+   "along_to": 100.0,
+   "across_from": 0.0,
+   "across_to": 10.0,
+   "lat": 2.297,
+   "lon": -177.159,
+   "share": 0.015,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 21
+  },
+  {
+   "along_from": 110.0,
+   "along_to": 120.0,
+   "across_from": -10.0,
+   "across_to": 0.0,
+   "lat": 2.538,
+   "lon": -177.442,
+   "share": 0.0145,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 20
+  },
+  {
+   "along_from": 100.0,
+   "along_to": 110.0,
+   "across_from": 0.0,
+   "across_to": 10.0,
+   "lat": 2.45,
+   "lon": -177.224,
+   "share": 0.0137,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 20
+  },
+  {
+   "along_from": 110.0,
+   "along_to": 120.0,
+   "across_from": 0.0,
+   "across_to": 10.0,
+   "lat": 2.604,
+   "lon": -177.289,
+   "share": 0.0132,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 18
+  },
+  {
+   "along_from": 80.0,
+   "along_to": 90.0,
+   "across_from": -20.0,
+   "across_to": -10.0,
+   "lat": 2.013,
+   "lon": -177.4,
+   "share": 0.0131,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 22
+  },
+  {
+   "along_from": 90.0,
+   "along_to": 100.0,
+   "across_from": -20.0,
+   "across_to": -10.0,
+   "lat": 2.166,
+   "lon": -177.466,
+   "share": 0.0126,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 21
+  },
+  {
+   "along_from": 120.0,
+   "along_to": 130.0,
+   "across_from": -10.0,
+   "across_to": 0.0,
+   "lat": 2.692,
+   "lon": -177.508,
+   "share": 0.0116,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 17
+  },
+  {
+   "along_from": 100.0,
+   "along_to": 110.0,
+   "across_from": -20.0,
+   "across_to": -10.0,
+   "lat": 2.32,
+   "lon": -177.531,
+   "share": 0.0112,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 20
+  },
+  {
+   "along_from": 80.0,
+   "along_to": 90.0,
+   "across_from": 10.0,
+   "across_to": 20.0,
+   "lat": 2.208,
+   "lon": -176.94,
+   "share": 0.0111,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 20
+  },
+  {
+   "along_from": 70.0,
+   "along_to": 80.0,
+   "across_from": 10.0,
+   "across_to": 20.0,
+   "lat": 2.055,
+   "lon": -176.875,
+   "share": 0.0108,
+   "grey_fraction": 0.02,
+   "in_top20_of_variants": 19
+  },
+  {
+   "along_from": 0.0,
+   "along_to": 10.0,
+   "across_from": 10.0,
+   "across_to": 20.0,
+   "lat": 0.981,
+   "lon": -176.419,
+   "share": 0.0108,
+   "grey_fraction": 0.0,
+   "in_top20_of_variants": 18
+  }
+ ],
+ "blocks_in_top20_of_every_variant": [],
+ "blocks_in_top20_of_at_least_80pct": 11
+}
