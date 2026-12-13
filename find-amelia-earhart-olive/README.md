@@ -189,6 +189,10 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- A search order that holds however the radio is read: its first 2,000 sq nm keeps at least 78% of what
+  the best 2,000 sq nm for any one reading would hold (15% to 51% of what remains), where a plan drawn
+  from one reading can keep as little as a fifth. Three quarters of it lies inside 50 nm of Howland, mostly
+  east and south; the rest is the north-west rim. [79]
 - The searchers' own chart has a frame drawn on it, 112 by 48 nm. 1,914 sq nm of it is bare sea, mostly
   its east side past Howland. That bare sea holds 14% of what remains (11% to 43% as the radio is read
   loosely or tightly); the same area chosen from the map holds 22%, and 76% of what remains is outside the
@@ -3382,6 +3386,77 @@ Two small yellow squares, 2.7 nm on a side, are drawn inside the mosaic at 1.482
 
 **Limits.** Read from a 943-pixel JPEG. If the frame belongs to the chart's base map and not to the mosaic
 layer (section 75) it is 119.5 by 51.7 nm. The map inherits every assumption of sections 54 to 76.
+
+## 79. A search order that holds however the radio is read
+
+`plan.py`, `out/plan.json`, `out/plan.csv`, `out/plan.png`, `out/where_radio_maps.npz`.
+
+Section 76 left the map hanging on one unpublished number. This section stops waiting for it. The map is
+built for seven readings of "strength 5" (inside 20, 30, 40, 60, 87 and 150 nm of Howland at the three
+calls, and no limit), each is cut into 10 nm blocks along the 157/337 line, and for a given amount of
+searching I look for the set of blocks whose worst case over the seven readings is best, measured against
+what the best blocks for each reading alone would have held. The sets are nested, so they make one order.
+
+Share of what remains that the first blocks of that order hold, by reading:
+
+| sq nm searched | 20 nm | 30 nm | 40 nm | 60 nm | 87 nm | 150 nm | no limit | worst case, as a share of the best possible |
+|---|---|---|---|---|---|---|---|---|
+| 500 | 14% | 13% | 11% | 8% | 6% | 4% | 4% | 64% |
+| 1,000 | 33% | 26% | 20% | 14% | 10% | 7% | 7% | 62% |
+| 2,000 | 51% | 39% | 30% | 22% | 19% | 16% | 15% | 78% |
+| 4,000 | 69% | 59% | 48% | 38% | 34% | 30% | 29% | 85% |
+
+For comparison, the same amount of searching laid out for one reading and then judged under the reading
+that suits it least (share of the best possible):
+
+| a plan made for | 20 nm | 30 nm | 40 nm | 60 nm | 87 nm | 150 nm | no limit |
+|---|---|---|---|---|---|---|---|
+| worst case at 2,000 sq nm | 55% | 60% | 66% | 57% | 38% | 20% | 20% |
+| worst case at 4,000 sq nm | 57% | 63% | 68% | 73% | 57% | 34% | 34% |
+
+So a plan drawn from the present map (87 nm) keeps 38% of what was possible at 2,000 sq nm if the aircraft
+was in fact close in, and a plan drawn for a close-in reading keeps 55% to 66% if it was not. The order
+below keeps 78% or more whichever is true.
+
+**The first 2,000 sq nm.**
+
+| order | centre of the 10 nm block | from Howland | sonar took already | share if inside 20 nm | 40 nm | 87 nm | no limit |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.135N 176.484W | 21 nm at 22 | 4% | 3.3% | 2.3% | 1.2% | 0.9% |
+| 2 | 0.828N 176.354W | 16 nm at 85 | 0% | 3.1% | 2.4% | 1.0% | 0.7% |
+| 3 | 0.981N 176.419W | 16 nm at 49 | 0% | 3.3% | 2.2% | 1.1% | 0.7% |
+| 4 | 0.172N 176.619W | 38 nm at 180 | 15% | 2.6% | 2.1% | 1.2% | 0.8% |
+| 5 | 0.019N 176.554W | 47 nm at 175 | 0% | 2.1% | 1.7% | 1.1% | 0.8% |
+| 6 | 0.544N 176.596W | 16 nm at 175 | 6% | 5.7% | 1.7% | 0.8% | 0.5% |
+| 7 | 0.674N 176.289W | 21 nm at 112 | 0% | 3.0% | 2.3% | 1.0% | 0.7% |
+| 8 | 0.391N 176.531W | 26 nm at 168 | 1% | 5.0% | 1.6% | 0.7% | 0.5% |
+| 9 | 0.325N 176.684W | 29 nm at 188 | 38% | 2.9% | 1.9% | 0.9% | 0.6% |
+| 10 | 0.521N 176.224W | 29 nm at 126 | 0% | 1.9% | 1.8% | 0.9% | 0.6% |
+| 11 | 0.851N 176.726W | 7 nm at 292 | 2% | 4.1% | 1.3% | 0.7% | 0.5% |
+| 12 | 0.479N 176.749W | 21 nm at 202 | 59% | 2.7% | 1.6% | 0.8% | 0.5% |
+| 13 | 0.697N 176.661W | 7 nm at 202 | 1% | 4.0% | 1.2% | 0.5% | 0.4% |
+| 14 | 0.632N 176.814W | 16 nm at 229 | 67% | 3.1% | 1.4% | 0.7% | 0.5% |
+| 15 | 1.288N 176.549W | 29 nm at 8 | 27% | 1.3% | 1.6% | 0.9% | 0.7% |
+| 16 | 1.860N 177.335W | 76 nm at 326 | 19% | 0.5% | 0.8% | 1.1% | 1.2% |
+| 17 | 2.078N 177.247W | 85 nm at 334 | 0% | 0.9% | 0.5% | 1.1% | 1.3% |
+| 18 | 2.013N 177.400W | 86 nm at 327 | 0% | 0.5% | 0.7% | 1.1% | 1.3% |
+| 19 | 1.641N 177.424W | 70 nm at 316 | 2% | 0.1% | 0.7% | 1.1% | 1.0% |
+| 20 | 2.232N 177.312W | 95 nm at 334 | 0% | 0.3% | 0.3% | 0.9% | 1.2% |
+
+15 of the 20 lie within 50 nm of Howland: a ring on its east side from north-north-east round to
+south-east at 16 to 29 nm, the water south past Baker, and the unsearched gaps close in on the west. The
+other 5 are on the north-west rim, 70 to 95 nm out, and are there as cover against the loose readings. The
+next 2,000 sq nm (`out/plan.csv`) widens both.
+
+**Reading.** This does not say where the aircraft is. It says that the choice between "near Howland" and
+"north-west rim" does not have to be made first: three quarters of the first 2,000 sq nm lies inside 50 nm
+of Howland under any reading, most of it on the east and south sides. The frame on the searchers' chart
+(section 78) takes in the south and west of that ring and stops 13 nm east of Howland, short of most of
+its east side.
+
+**Limits.** Eight runs per reading, so a block's share is good to about a tenth of itself. Blocks are
+counted as 100 sq nm whether or not part is already searched. Only the radio reading is varied; the other
+assumptions of sections 54 to 75 stand.
 
 ## Rerun
 
