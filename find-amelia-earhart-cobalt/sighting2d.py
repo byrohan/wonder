@@ -13,10 +13,10 @@ import lateral
 
 O = lateral.O; T0 = np.arange(5.5, 7.31, 0.1)
 
-def draws():
+def draws(via=None):
     rows = {k: [] for k in ("tas", "t0", "t_cross", "along", "cpa_o", "cpa_s", "tc_o", "tc_s")}
     for t0 in T0:
-        d = lateral.run("forecast/fix", t0=float(t0), tas_mu=133.0, tas_sd=7.0, detail=True)
+        d = lateral.run("forecast/fix", t0=float(t0), tas_mu=133.0, tas_sd=7.0, detail=True, via=via)
         rows["tas"].append(d["tas"]); rows["t0"].append(np.full(lateral.N, t0)); rows["t_cross"].append(d["t_cross"]); rows["along"].append(d["along"])
         rows["cpa_o"].append(d["cpa"]["ontario"]); rows["cpa_s"].append(d["cpa"]["steamer"]); rows["tc_o"].append(d["t_cpa"]["ontario"]); rows["tc_s"].append(d["t_cpa"]["steamer"])
     return {k: np.concatenate(v) for k, v in rows.items()}

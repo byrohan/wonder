@@ -157,6 +157,32 @@ Raw downloads go to `data/` (not committed).
     (352 nm). Ontario's hourly positions (Jacobson database, `ONTARIO.PDF` on tighar.org) show her
     holding station within 5 nm of 2 59 S 165 22 E from 0100 to 1515 GMT, then leaving ESE.
 
+13. **The Sydney telegram, and a track bent toward Nauru** (`telegram.py`). A State Department
+    telegram from Sydney of 3 July 1937 (Jacobson database, `RADIOMES/MSG8.PDF`, records 2358
+    and 689) relays Nauru: the message "A SHIP IN SIGHT AHEAD" was received at 8.30 pm Sydney
+    time (1030 GMT) "when at least 60 miles south of Nauru", the ship "since identified as
+    steamer Myrtlebank which arrived Nauru daybreak today". The logbook ship 379140, run on at
+    its logged 10.45 kt, is 62 nm south of Nauru at 1030 GMT (65 nm away, bearing 162) and
+    reaches the island at 1641 GMT, two hours before sunrise there (1853 GMT). Both facts fit:
+    379140 is the Myrtlebank, and this is the first place the name is tied to a primary source
+    in this repository. On 30 June Nauru had sent Earhart, through Rabaul and Lae
+    (`MSG7.PDF`, record 2138), the position of its new 5,000 candlepower light and a promise of
+    "bright lighting all night on island from phosphate field workings". If she steered from
+    the Nukumanu position for a point south of Nauru and then for Howland (380,000 draws each):
+
+    | aim point | extra distance | passes Ontario within 12 nm, 1015-1115 | passes steamer | steamer draws on the line by 1918 |
+    |---|---|---|---|---|
+    | direct to Howland | 0 | 11.6 % | 0.5 % | 33 % |
+    | 120 nm south of Nauru | 0.6 nm | 16.2 % | 4.0 % | 41 % |
+    | 90 nm south of Nauru | 3.7 nm | 3.5 % | 20.6 % | 47 % |
+    | 60 nm south of Nauru | 9.2 nm | 0.1 % | 15.3 % | 44 % |
+    | 30 nm south of Nauru | 17.1 nm | 0 | 1.6 % | 31 % |
+
+    A bend of 4-9 nm toward the lights she had been told about removes the conflict in items
+    9-11: the steamer is then ahead at 1030, and those flights meet the 157/337 line at a median
+    1918 GMT (5-95 %: 1818-2024), six minutes after "we must be on you". They need a steady
+    134 kt and the Nukumanu position to be about an hour old when it was radioed at 0718.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial

@@ -1,0 +1,228 @@
+{
+ "telegram_sydney_3_july": "GOVT STATE SECSTATE WASHINGTON: AMALGAMATED WIRELESS STATE INFORMATION RECEIVED THAT REPORT FROM NAURU WAS SENT TO BOLINAS RADIO QUOTE AT 6.31 6.43 AND 6.54 PM SYDNEY TIME TODAY ON 48.31 METERS FAIRLY STRONG SIGNALS SPEECH NOT INTELLIGIBLE NO HUM OF PLANE IN BACKGROUND BUT VOICE SIMILAR THAT EMITTED FROM PLANE IN FLIGHT LAST NIGHT BETWEEN 4.30 AND 9.30 PM UNQUOTE MESSAGE FROM PLANE WHEN AT LEAST 60 MILES SOUTH OF NAURU RECEIVED 8.30 SYDNEY TIME JULY SECOND SAYING QUOTE A SHIP IN SIGHT AHEAD UNQUOTE SINCE IDENTIFIED AS STEAMER MYRTLEBANK WHICH ARRIVED NAURU DAYBREAK TODAY PERIOD REPORTED NO CONTACT BETWEEN ITASCA AND NARURRADIO PERIOD CONTINUOUS WATCH BEING MAINTAINED BY NAURURADIO AND SUVARADIO: DOYLE SYDNEY",
+ "nauru_light_message_30_june": "THE FOLLOWING FROM NARAU STOP NEW NARAU FIXED LIGHT LAT 0.32 S LONG 16.55 EAST FIVE THOUSAND CANDLEPOWER 5600 FEET ABOVE SEA LEVEL VISIBLE FROM SHIPS TO NAKED EYE AT 34 MILES STOP ALSO THERE WILL BE BRIGHT LIGHTING ALL NIGHT ON ISLAND FROM PHOSPHATE FIELD WORKINGS STOP WEATHER 8 AM BARO.29.908 THERM 84 WIND SE 3 FINE BUT CLOUDY SEA SMOOTH TO MODERATE STOP PLEASE ADVISE TIME DEPARTURE AND ANY INFORMATION RE RADIO TRANSMISSION WITH TIMES",
+ "logbook_vs_telegram": {
+  "ship_speed_kt": 10.45,
+  "dr_position_1030_gmt": [
+   -1.56,
+   167.244
+  ],
+  "nm_from_nauru": 64.7,
+  "bearing_from_nauru": 162.3,
+  "nm_south_of_nauru": 61.6,
+  "statute_miles_south": 70.9,
+  "nm_to_nauru_at_00_gmt": 174.4,
+  "eta_nauru_gmt_h_2_july": 16.69,
+  "nauru_twilight_phase_begins_gmt_h_2_july": {
+   "Astronomical twilight": 17.63,
+   "Nautical twilight": 18.07,
+   "Civil twilight": 18.5,
+   "Day": 18.88
+  },
+  "note": "twilight keys: the phase that begins at that GMT hour on 2 July (3 July local); 'Day' = sunrise"
+ },
+ "track_by_way_of_nauru": [
+  {
+   "aim_point": "direct to Howland",
+   "extra_track_nm": 0.0,
+   "share_passing_ontario": 0.1158,
+   "share_passing_steamer": 0.0047,
+   "share_on_line_by_1918": 0.3652,
+   "ontario_draws_meet_line_gmt_h": [
+    19.4,
+    20.5,
+    21.9
+   ],
+   "ontario_draws_on_line_by_1918": 0.0271,
+   "ontario_draws_tas_kt": [
+    119.63,
+    130.48,
+    141.1
+   ],
+   "ontario_draws_at_nukumanu_position_gmt_h": [
+    6.6,
+    7.1,
+    7.3
+   ],
+   "steamer_draws_meet_line_gmt_h": [
+    18.58,
+    19.5,
+    20.7
+   ],
+   "steamer_draws_on_line_by_1918": 0.3324,
+   "steamer_draws_tas_kt": [
+    120.54,
+    130.48,
+    141.64
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.59,
+    6.0,
+    6.7
+   ]
+  },
+  {
+   "aim_point": "120 nm south of Nauru",
+   "extra_track_nm": 0.6,
+   "share_passing_ontario": 0.1615,
+   "share_passing_steamer": 0.04,
+   "share_on_line_by_1918": 0.3679,
+   "ontario_draws_meet_line_gmt_h": [
+    19.4,
+    20.5,
+    21.9
+   ],
+   "ontario_draws_on_line_by_1918": 0.0238,
+   "ontario_draws_tas_kt": [
+    119.93,
+    130.66,
+    141.3
+   ],
+   "ontario_draws_at_nukumanu_position_gmt_h": [
+    6.6,
+    7.1,
+    7.3
+   ],
+   "steamer_draws_meet_line_gmt_h": [
+    18.4,
+    19.4,
+    20.5
+   ],
+   "steamer_draws_on_line_by_1918": 0.4132,
+   "steamer_draws_tas_kt": [
+    121.91,
+    132.41,
+    143.24
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.6,
+    6.1,
+    6.8
+   ]
+  },
+  {
+   "aim_point": "90 nm south of Nauru",
+   "extra_track_nm": 3.7,
+   "share_passing_ontario": 0.0353,
+   "share_passing_steamer": 0.2064,
+   "share_on_line_by_1918": 0.3678,
+   "ontario_draws_meet_line_gmt_h": [
+    19.5,
+    20.6,
+    22.0
+   ],
+   "ontario_draws_on_line_by_1918": 0.0187,
+   "ontario_draws_tas_kt": [
+    119.23,
+    129.8,
+    140.48
+   ],
+   "ontario_draws_at_nukumanu_position_gmt_h": [
+    6.6,
+    7.1,
+    7.3
+   ],
+   "steamer_draws_meet_line_gmt_h": [
+    18.3,
+    19.3,
+    20.4
+   ],
+   "steamer_draws_on_line_by_1918": 0.4685,
+   "steamer_draws_tas_kt": [
+    123.16,
+    133.65,
+    144.89
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.6,
+    6.2,
+    6.9
+   ]
+  },
+  {
+   "aim_point": "60 nm south of Nauru",
+   "extra_track_nm": 9.2,
+   "share_passing_ontario": 0.0008,
+   "share_passing_steamer": 0.1531,
+   "share_on_line_by_1918": 0.3609,
+   "ontario_draws_meet_line_gmt_h": [
+    19.6,
+    20.9,
+    22.4
+   ],
+   "ontario_draws_on_line_by_1918": 0.0134,
+   "ontario_draws_tas_kt": [
+    117.31,
+    127.4,
+    139.3
+   ],
+   "ontario_draws_at_nukumanu_position_gmt_h": [
+    6.5,
+    7.0,
+    7.3
+   ],
+   "steamer_draws_meet_line_gmt_h": [
+    18.4,
+    19.3,
+    20.5
+   ],
+   "steamer_draws_on_line_by_1918": 0.435,
+   "steamer_draws_tas_kt": [
+    123.26,
+    133.71,
+    144.84
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.6,
+    6.2,
+    6.8
+   ]
+  },
+  {
+   "aim_point": "30 nm south of Nauru",
+   "extra_track_nm": 17.1,
+   "share_passing_ontario": 0.0,
+   "share_passing_steamer": 0.0155,
+   "share_on_line_by_1918": 0.3496,
+   "steamer_draws_meet_line_gmt_h": [
+    18.5,
+    19.6,
+    20.7
+   ],
+   "steamer_draws_on_line_by_1918": 0.3074,
+   "steamer_draws_tas_kt": [
+    122.47,
+    132.61,
+    143.69
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.5,
+    6.1,
+    6.7
+   ]
+  },
+  {
+   "aim_point": "0 nm south of Nauru",
+   "extra_track_nm": 27.4,
+   "share_passing_ontario": 0.0,
+   "share_passing_steamer": 0.0002,
+   "share_on_line_by_1918": 0.3295,
+   "steamer_draws_meet_line_gmt_h": [
+    18.96,
+    19.95,
+    20.7
+   ],
+   "steamer_draws_on_line_by_1918": 0.1522,
+   "steamer_draws_tas_kt": [
+    123.12,
+    130.74,
+    140.79
+   ],
+   "steamer_draws_at_nukumanu_position_gmt_h": [
+    5.5,
+    6.0,
+    6.59
+   ]
+  }
+ ]
+}

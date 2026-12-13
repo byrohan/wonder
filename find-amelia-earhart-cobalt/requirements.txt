@@ -8,3 +8,4 @@ skyfield
 matplotlib
 ppigrf
 pyproj
+pymupdf

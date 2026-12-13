@@ -37,7 +37,7 @@ def line_coord(lat, lon):
     a = np.radians(337.0); ux, uy = np.sin(a), np.cos(a)
     return x * uy - y * ux, x * ux + y * uy
 
-def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0):
+def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0, via=None):
     lat = np.full(N, P0718_DM[0]); lon = np.full(N, P0718_DM[1]); blat, blon = lat.copy(), lon.copy()
     tas = rng.normal(tas_mu, tas_sd, N); eu = rng.normal(0, 4.0, N); ev = rng.normal(v_bias, 4.0, N)
     t_fix = rng.uniform(16, 17, N) if "late" in scen else rng.uniform(11, 14, N)
@@ -55,7 +55,11 @@ def run(scen, t0=6.2, tas_mu=136.0, tas_sd=4.0, detail=False, v_bias=0.0):
         sum_u += u; sum_v += v; n_acc += 1
         fu, fv = fc_wind(blon)
         bu = np.where(learned, bu_m, fu); bv = np.where(learned, bv_m, fv)
-        crs = np.radians(gc_bearing(blat, blon, HOW[0], HOW[1]))
+        if via is None: tgt_lat, tgt_lon = HOW[0], HOW[1]
+        else:                                                             # steer for a waypoint first, then for Howland
+            before = blon < via[1] - 0.15
+            tgt_lat = np.where(before, via[0], HOW[0]); tgt_lon = np.where(before, via[1], HOW[1])
+        crs = np.radians(gc_bearing(blat, blon, tgt_lat, tgt_lon))
         cross_b = bu * np.cos(crs) - bv * np.sin(crs)                     # believed wind pushing right of course
         hdg_new = crs - np.arcsin(np.clip(cross_b / tas, -1, 1))          # crab into the believed wind
         near = line_coord(blat, blon)[0] > -60.0                          # believed position close to the line: hold heading,
