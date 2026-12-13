@@ -7,6 +7,10 @@ The idea here: use measurements that were never made for the Earhart case but st
 
 ## What this found, in brief
 
+![The tide over the Gardner reef strip, 2-9 July 1937, with the credible receptions, the radio bearings, the 281 message and the Navy overflight](out/week.png)
+
+*Sea level at Gardner against the measured reef strip. Open red circles: receptions TIGHAR rates credible that fail one of two physical tests (could arrive, could be sent). Green: pass both. `figure.py` draws it.*
+
 Nothing here locates the aircraft. Each item is a measurement that narrows or tests a claim; the section with
 the working is in brackets.
 
@@ -699,6 +703,14 @@ quarter to two thirds of a metre of water over the strip in every combination, a
 chance of being heard at all by TIGHAR's figures. Only the Howland bearing passes all three questions, and it
 is a 22-degree compass sector that also holds Baker, Apia and Tutuila. Mokapu's 215 passes two (bare reef,
 0.8 degrees) with a one-in-five reception chance.
+
+This does not hang on my tide. TIGHAR's own 2006 table gives 48 and 47 inches at 1512 and 1526 GMT on 4 July,
+which is 0.55 m above the mean level of that table (26 inches); my hindcast gives 0.48 m above mean sea level.
+The two tide models agree that the sea stood about half a metre above its mean. The table has the aircraft
+dry then only because it places the aircraft on reef 52 inches up on its datum, 0.65 m above mean sea level.
+The satellite measurement puts the highest reef strip at +0.02 m, and finds no 300 m stretch anywhere on the
+atoll bare once the sea is 0.16 m above its mean (sections 5 and 7). The disagreement is the height of the
+reef, and that is the thing measured here.
 
 So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
 have sent and those stations could hardly have heard.
