@@ -1,0 +1,69 @@
+{
+ "messages_parsed": 483,
+ "messages_2_july_to_reception": 241,
+ "messages_after": 229,
+ "messages_before_containing": {
+  "281": 0,
+  "NORTH": 27,
+  "HOWLAND": 79,
+  "CALL": 26,
+  "KHAQQ": 17,
+  "BEYOND": 2,
+  "HOLD": 0,
+  "WITH US": 0,
+  "MUCH LONGER": 0,
+  "LONGER": 0,
+  "ABOVE WATER": 0,
+  "WATER": 4,
+  "SHUT OFF": 0,
+  "SHUT": 0
+ },
+ "distinct_words": [
+  "281",
+  "BEYOND",
+  "HOLD",
+  "WITH US",
+  "MUCH LONGER",
+  "ABOVE WATER",
+  "SHUT OFF"
+ ],
+ "most_distinct_words_in_one_earlier_message": 1,
+ "closest_earlier_messages": [
+  {
+   "gmt": "193707042000",
+   "from": "ITASCA",
+   "distinct_words": [
+    "BEYOND"
+   ],
+   "text": "ITASCA WILL REACH MINIMUM RESERVE FUEL LIMITS SAFE RETURN HONOLULU AT NOON FIVE JULY PERIOD IF HIGH SPEED SCOUTING CONTINUED BEYOND THAT TIME ITASCA WILL REQUIRE FUEL TO MAKE HONOLULU PERIOD AM INFORMED COLORADO WILL FURNISH FUEL UPON REQUE"
+  },
+  {
+   "gmt": "193707042005",
+   "from": "COMAIRBATFOR",
+   "distinct_words": [
+    "BEYOND"
+   ],
+   "text": "ITASCA WILL REACH MINIMUM RESEARCH FUEL LIMIT SAFE RETURN HONOLULU AT NOON FIVE JULY PERIOD IF HIGH SPEED SCOUTING CONTINUED BEYOND THAT TIME ITASCA WILL REQUIRE FUEL TO MAKE HONOLULU PERIOD AM INFORMED COLORADO WILL FURNISH FUEL UPON REQUE"
+  },
+  {
+   "gmt": "193707020000",
+   "from": "SWAN",
+   "distinct_words": [],
+   "text": "BARO 29.898 THEMO 83 WIND EASTERLY 3 CLOUDY BUT FINE CLOUDS DI DI STR CU CUMI MOVING FROM EASTERLY DIRECTION SEA SMOOTH NARU 8 AM UPPER AIR OBSERVATION 2000 FEET NINETY DEGREES 14 MPH 4000 FEET NINETY DEGREES 12 MPH 7500 FEET NINETY DEGREES"
+  },
+  {
+   "gmt": "193707020100",
+   "from": "ITASCA",
+   "distinct_words": [],
+   "text": "ITASCA 61008 76700 05201 10986 62254 20010 HOWLAND ISLAND 2981 87 78 2/10 CU SUR ENE14 1ENE18 2ENE19 3ENE24 4ENE26 5ENE25 6ENE30 7ENE30 9ENE31 9200"
+  },
+  {
+   "gmt": "193707020540",
+   "from": "COMFRANDIV",
+   "distinct_words": [],
+   "text": "URGENT BLACK ITASCA TUTUILA RADIO: AMELIA EARHART LEFT LAE TEN AM LOCAL TIME JULY 2ND DUE HOWLAND ISLAND 18 HOURS TIME BT VACUUM. ________________________ Dztzf 1937070201XXLAE Source: THOMPSON Copyno: 0 Record No: 291 Tofreceptl: 370701195"
+  }
+ ],
+ "first_281_in_traffic": "193707051312",
+ "messages_with_281_after": 24
+}

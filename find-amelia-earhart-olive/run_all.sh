@@ -60,3 +60,5 @@ python3 mckean.py
 # python3 noseover.py   # after strength.py
 # python3 smoke.py
 # python3 arrival.py   # needs the neighbouring find-amelia-earhart-cobalt folder and its data
+python3 bones.py             # fetches two public skeleton files (1.3 MB) from the Internet Archive
+python3 echo281.py           # fetches two 1937 message files (0.8 MB) from tighar.org

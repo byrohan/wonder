@@ -69,6 +69,19 @@ the working is in brackets.
 - An error of mine, corrected: "Midway 175, 4 July" was never a Midway bearing. Midway could take none; it
   relayed that Honolulu's "might be 175". [29, 43]
 
+**About the bones and the objects (added 13 December 2026)**
+
+- The 2018 study that matched the 1940 bones to Earhart reproduces on a public skeleton file: her estimated
+  bone lengths are closer to the bones than all but 4 of 1,415 skeletons. But its likelihood ratio of 84 to
+  154 treats her estimated lengths as exact. With the paper's own error on the tibia and 3 to 15 mm on the two
+  arm bones, the ratio is about 1 to 20, and 1 to 12 against a European man. The bones are those of an average
+  European man (0.1 to 0.2 standard deviations from the mean) and about 2 standard deviations long for a
+  woman. [44]
+- A null, in Gardner's favour: the "281 north" message was not an echo of the searchers' own messages. None
+  of 241 earlier official messages holds its number or its distinctive words. [45]
+- From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
+  lagoon object examined in October 2026 was found to be trees. [46]
+
 **About the radio evidence itself**
 
 - Half of the 57 receptions TIGHAR rates credible had, by TIGHAR's own figures, under a 1% chance of being
@@ -1310,6 +1323,109 @@ and section 30's one "pass" should be read with that in mind. What the station w
 (Midway 175, Howland SSE) cross about 600 nm south-south-east of Howland (Vermilion's R3), in the direction
 of Samoa, and no record seen here names a sender.
 
+## 44. The 1940 bones: what three bone lengths can and cannot say
+
+Part of a skeleton was found at the south-east end of Gardner in 1940. Dr D. W. Hoodless measured three long
+bones in Fiji in 1941 (left humerus 32.4 cm, right radius 24.5 cm, right tibia 37.2 cm), judged the skeleton
+male, and the bones were later lost. Jantz (2018) estimated Earhart's own bone lengths, found her closer to the
+1940 bones than 99% of 2,776 reference skeletons, and turned that into a likelihood ratio of 84 to 154 that
+the bones were hers. This is the strongest physical argument for Gardner. `bones.py` reruns it on a public
+dataset (Goldman: 1,415 skeletons with all three bones, 910 men and 505 women).
+
+![Left: distance of every reference skeleton from the 1940 bones, with Earhart's estimate marked. Right: how close her estimate should fall to her own bones for four sizes of estimation error](out/bones.png)
+
+**The paper's test reproduces.** Her estimated lengths (321.1, 243.7, 372 mm) are closer to the bones than
+all but 4 of 1,415 skeletons (0.28%), or 7 (0.49%) with the humerus as the paper has it (325 mm; Hoodless
+wrote 32.4 cm). No woman in the file is closer. That part stands.
+
+**The likelihood ratio does not.** The paper's ratio is 1 divided by the share of skeletons that are closer.
+The 1 assumes that if the bones were hers, her estimate was certain to land this close. But her lengths are
+estimates. The tibia comes from two regressions whose standard errors the paper gives as 8.53 mm (from a
+trouser inseam) and 12.50 mm (from height). The humerus and radius were read off one photograph, through a
+shirt sleeve, scaled from an oil can; the paper says the points cannot be located exactly and gives no error.
+With those errors left in, the chance that her estimate lands as close as it did, if the bones are hers:
+
+| error on each arm bone | chance of a match this close if the bones are hers | ratio against everyone (the paper's comparison) | against a European man | against a European woman |
+|---|---|---|---|---|
+| 3 mm | 6.0% | 21 | 12 | 98 |
+| 5 mm | 3.1% | 11 | 7 | 54 |
+| 10 mm | 0.9% | 3 | 2 | 17 |
+| 15 mm | 0.4% | 1.5 | 1 | 8 |
+
+(Tibia error 8.53 mm; with 12.50 mm every ratio is about 30% lower. The first ratio is the paper's rank
+form; the two by sex are ratios of probability density, which is steadier with few skeletons.)
+
+So the same test with its error left in gives a ratio of about 1 to 20, not 84 to 154, and against a European
+man it is 1 to 12. The match is closer than her own estimate could be expected to come.
+
+**Why the ratio against a man is small.** The three bones are those of an average European man: they sit
+0.16, 0.09 and 0.19 standard deviations above the mean of the 373 European men in the file. For a woman they
+are about 2 standard deviations long, and 0.7% of the European women have all three as long. From the lengths
+alone, with nothing known of the person, a man is 7 to 9 times as likely as a woman. Earhart was tall, which
+is why she fits; so does any man of middling height. Hoodless, who had the pelvis in his hands, wrote that
+the skeleton was male.
+
+**The men already lost there.** Eleven men died when the SS Norwich City was wrecked on Gardner in 1929;
+three were buried and eight were never found (three Europeans and five Arab firemen by the TIGHAR research
+paper on the wreck; the 2018 paper counts seven). If each of those eight is given the same prior chance as
+Earhart of being the person found, the bone lengths leave the odds between her and them at 2.4 to 1 for her
+(arm error 3 mm), 1.3 to 1 (5 mm), 0.4 to 1 (10 mm) and 0.2 to 1 (15 mm). That prior is the weak point of
+this line: no record says any of the eight reached the shore alive. On the paper's own form of the test the
+crew does badly: the chance that at least one of eight men is as close as her point estimate is 3%.
+
+**The skull says nothing.** Hoodless's four skull measurements, set against 56 samples in Howells' data,
+come nearest to South Japanese men (posterior 6.5%) and Norse women (6.2%); no group gets more than 7% and
+none is excluded. Men as a whole get 63%.
+
+What this does and does not do. It does not show the bones were not Earhart's; her estimate fits, and a
+ratio above 1 still leans her way if the error on the arm bones was small. It shows that the figure of 84 to
+154 rests on treating estimates as measurements, and that the bones are unremarkable for a man. Limits: the
+Goldman file is a worldwide sample of the last few thousand years, not seamen of 1929; its 145 European-born
+men from the Cleveland collection, born in the nineteenth century, give the same ratios (12, 7, 2, 1); Egypt
+and Sudan stand in for Yemen, loosely; how Hoodless measured is unknown, and 2 mm is allowed for it; the
+error on the arm bones is a range, not a measurement.
+
+## 45. An attempt on the "281 north" message that failed
+
+The 281 message is the best single item for Gardner (section 15). Section 21 found that receptions rated
+credible tend to follow the searchers' own transmissions, so `echo281.py` asks whether this one could be
+scraps of official traffic copied as if from the aircraft. It reads the Jacobson database of 1937 messages
+(483 distinct messages, 1 to 8 July) and looks in the 241 sent between 2 July and 1130 GMT on 5 July for
+each word of the message.
+
+- NORTH, HOWLAND, CALL and KHAQQ are common in the earlier traffic (27, 79, 26 and 17 messages), as they
+  would be in any search.
+- The words that carry the message are not there at all: 281, HOLD, WITH US, MUCH LONGER, ABOVE WATER and
+  SHUT OFF appear in no earlier message. BEYOND appears in two, about the Itasca's fuel. No earlier message
+  holds more than one of the seven.
+- The number first appears in the traffic at 1312 GMT, after the reception, and then in 24 messages as the
+  Navy passed it on.
+
+So the 281 message was not an echo of logged official traffic. This attempt to explain it away fails, and
+it stays where section 15 left it: a real reception of somebody's Morse, with a 2 to 8% chance match to
+Gardner's latitude, sent with the word "north", and with a 0.6% chance by TIGHAR's own figure of reaching
+Hawaii from Gardner. The database holds service messages, not commercial broadcasts or amateur traffic, so a
+hoax or a broadcast is not tested here.
+
+## 46. Where the objects stand (from the published record, not measured here)
+
+Nothing in this section is my measurement. It is the present state of each physical item offered for
+Gardner, with the source, so that a reader can weigh the account as a whole.
+
+| item | claim | where it stands |
+|---|---|---|
+| Bones (1940) | Earhart's skeleton | Lost. Judged male by the doctor who held them. The 2018 match is examined in section 44. |
+| Sextant box (1940), numbered 3500 and 1542 | Noonan's | A US Navy memo of 15 November 1938 lists "Sextant, Brandis N.O. 1542" among instruments of USS Bushnell sent for overhaul and returned in January 1939; the Bushnell surveyed Gardner in 1939, months before the box was found (researcher's blog, 2018, citing the National Archives). The survey notebooks do not record serial numbers. |
+| Skull fragments in the Tarawa museum (2019) | the lost 1940 skull | Reported not Earhart's after DNA testing (press reports; no paper seen). |
+| Aluminium sheet 2-2-V-1 (1991) | a patch from the Electra | Neutron imaging in 2021-22 found stamped characters; no published identification with the Electra. |
+| Object in the 1937 Bevington photograph | landing gear on the reef | Led to the 2019 search below. |
+| Deep search, August 2019 (Ballard, E/V Nautilus) | wreckage below the reef | Sonar round the island several times and remote vehicles; no aircraft found. |
+| Taraia Object in the lagoon | the Electra | Examined in October 2026 by the Purdue and Archaeological Legacy Institute expedition: found to be most likely a pile of large trees; no conclusive evidence of the aircraft. |
+
+Every search of the island, reef, lagoon and slope so far has ended without an identified part of the
+aircraft. That is absence of a find in a hard place to search (section 11: public sonar maps 6% of the first
+250 m below the reef), not proof of absence.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1351,3 +1467,12 @@ and `winds.py` first; then run the eight by hand.
 - Randall Jacobson's database on tighar.org, used for sections 29 and 43: the Itasca's track (https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/NAVIG/ITASCA.PDF), the radio logs and Pan American memoranda (.../RADIOLOG/RADREST.PDF) and the message file (.../RADIOMES/MSG9.PDF).
 - Jacobson, "The 1937 Search: The Itasca Search": https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/Itascasearch.html
 - Pan American Airways memoranda of July 1937 (Midway, Honolulu, Wake): https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmMidway.html
+- Jantz, "Amelia Earhart and the Nikumaroro Bones: A 1941 Analysis versus Modern Quantitative Techniques", Forensic Anthropology 1(2), 2018: https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/BonesForensicAnalysis/03JantzPaper.pdf
+- Hoodless's report of 4 April 1941 and the 1940-41 file: https://tighar.org/Projects/Earhart/Archives/Documents/Bones_Chronology5.html
+- Auerbach and Ruff, Goldman Osteometric Data Set, and Howells' craniometric data (University of Tennessee; read from the Internet Archive copy).
+- Powell, "The Wreck of the Norwich City": https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/WreckNorwichCity.html
+- Jacobson database message files MSG8 and MSG9: https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOMES/
+- "The Origin of the Nikumaroro Sextant Box", 26 October 2018: https://gardnerghost.blogspot.com/2018/10/the-origin-of-nikumaroro-sextant-box.html
+- Purdue University, 18 October 2026, on the Taraia Object expedition: https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis/
+- National Geographic, August 2019, on the Nautilus search: https://www.nationalgeographic.com/culture/article/tantalizing-clue-marks-end-amelia-earhart-expedition
+- Penn State, 2022, on neutron imaging of 2-2-V-1: https://news.engr.psu.edu/2022/beck-daniel-microplastics-research-amelia-earhart-mystery.aspx

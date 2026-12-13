@@ -1,0 +1,877 @@
+{
+ "n_reference": 1415,
+ "n_male": 910,
+ "n_female": 505,
+ "bones_mm": [
+  324.0,
+  245.0,
+  372.0
+ ],
+ "earhart_estimate_mm": [
+  321.1,
+  243.7,
+  372.0
+ ],
+ "within_group_sd_mm": [
+  16.0,
+  12.7,
+  20.5
+ ],
+ "within_group_corr": [
+  [
+   1.0,
+   0.805,
+   0.785
+  ],
+  [
+   0.805,
+   1.0,
+   0.831
+  ],
+  [
+   0.785,
+   0.831,
+   1.0
+  ]
+ ],
+ "rank_test": {
+  "Hoodless 324": {
+   "earhart_distance": 0.3,
+   "closer_than_her_all": 4,
+   "share_closer_all_pct": 0.28,
+   "everyone (the paper's comparison)": {
+    "n": 1415,
+    "closer": 4,
+    "share_pct": 0.28
+   },
+   "all men": {
+    "n": 910,
+    "closer": 4,
+    "share_pct": 0.44
+   },
+   "all women": {
+    "n": 505,
+    "closer": 0,
+    "share_pct": 0.0
+   },
+   "European men": {
+    "n": 373,
+    "closer": 4,
+    "share_pct": 1.07
+   },
+   "European women": {
+    "n": 144,
+    "closer": 0,
+    "share_pct": 0.0
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "n": 145,
+    "closer": 1,
+    "share_pct": 0.69
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "n": 75,
+    "closer": 0,
+    "share_pct": 0.0
+   }
+  },
+  "Jantz 325": {
+   "earhart_distance": 0.395,
+   "closer_than_her_all": 7,
+   "share_closer_all_pct": 0.49,
+   "everyone (the paper's comparison)": {
+    "n": 1415,
+    "closer": 7,
+    "share_pct": 0.49
+   },
+   "all men": {
+    "n": 910,
+    "closer": 7,
+    "share_pct": 0.77
+   },
+   "all women": {
+    "n": 505,
+    "closer": 0,
+    "share_pct": 0.0
+   },
+   "European men": {
+    "n": 373,
+    "closer": 7,
+    "share_pct": 1.88
+   },
+   "European women": {
+    "n": 144,
+    "closer": 0,
+    "share_pct": 0.0
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "n": 145,
+    "closer": 3,
+    "share_pct": 2.07
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "n": 75,
+    "closer": 0,
+    "share_pct": 0.0
+   }
+  }
+ },
+ "likelihood_ratio": [
+  {
+   "tibia_se_mm": 8.53,
+   "tibia_method": "inseam regression",
+   "arm_se_mm": 3.0,
+   "p_this_close_if_hers_pct": 5.99,
+   "odds_earhart_vs_eight_lost_men": 2.38,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 21.2,
+    "lr_density": 26.1
+   },
+   "all men": {
+    "lr_rank": 13.6,
+    "lr_density": 18.9
+   },
+   "all women": {
+    "lr_rank": 60.5,
+    "lr_density": 118.8
+   },
+   "European men": {
+    "lr_rank": 5.6,
+    "lr_density": 12.0
+   },
+   "European women": {
+    "lr_rank": 17.3,
+    "lr_density": 97.5
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 8.7,
+    "lr_density": 11.9
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 9.0,
+    "lr_density": 29.3
+   }
+  },
+  {
+   "tibia_se_mm": 8.53,
+   "tibia_method": "inseam regression",
+   "arm_se_mm": 5.0,
+   "p_this_close_if_hers_pct": 3.06,
+   "odds_earhart_vs_eight_lost_men": 1.32,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 10.8,
+    "lr_density": 14.5
+   },
+   "all men": {
+    "lr_rank": 7.0,
+    "lr_density": 10.5
+   },
+   "all women": {
+    "lr_rank": 30.9,
+    "lr_density": 66.0
+   },
+   "European men": {
+    "lr_rank": 2.8,
+    "lr_density": 6.7
+   },
+   "European women": {
+    "lr_rank": 8.8,
+    "lr_density": 54.2
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 4.4,
+    "lr_density": 6.6
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 4.6,
+    "lr_density": 16.3
+   }
+  },
+  {
+   "tibia_se_mm": 8.53,
+   "tibia_method": "inseam regression",
+   "arm_se_mm": 10.0,
+   "p_this_close_if_hers_pct": 0.92,
+   "odds_earhart_vs_eight_lost_men": 0.42,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 3.2,
+    "lr_density": 4.6
+   },
+   "all men": {
+    "lr_rank": 2.1,
+    "lr_density": 3.3
+   },
+   "all women": {
+    "lr_rank": 9.3,
+    "lr_density": 20.9
+   },
+   "European men": {
+    "lr_rank": 0.9,
+    "lr_density": 2.1
+   },
+   "European women": {
+    "lr_rank": 2.6,
+    "lr_density": 17.1
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 1.3,
+    "lr_density": 2.1
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 1.4,
+    "lr_density": 5.1
+   }
+  },
+  {
+   "tibia_se_mm": 8.53,
+   "tibia_method": "inseam regression",
+   "arm_se_mm": 15.0,
+   "p_this_close_if_hers_pct": 0.42,
+   "odds_earhart_vs_eight_lost_men": 0.19,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 1.5,
+    "lr_density": 2.1
+   },
+   "all men": {
+    "lr_rank": 1.0,
+    "lr_density": 1.5
+   },
+   "all women": {
+    "lr_rank": 4.2,
+    "lr_density": 9.7
+   },
+   "European men": {
+    "lr_rank": 0.4,
+    "lr_density": 1.0
+   },
+   "European women": {
+    "lr_rank": 1.2,
+    "lr_density": 8.0
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 0.6,
+    "lr_density": 1.0
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 0.6,
+    "lr_density": 2.4
+   }
+  },
+  {
+   "tibia_se_mm": 12.5,
+   "tibia_method": "stature regression",
+   "arm_se_mm": 3.0,
+   "p_this_close_if_hers_pct": 4.28,
+   "odds_earhart_vs_eight_lost_men": 1.65,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 15.1,
+    "lr_density": 18.1
+   },
+   "all men": {
+    "lr_rank": 9.7,
+    "lr_density": 13.1
+   },
+   "all women": {
+    "lr_rank": 43.2,
+    "lr_density": 82.2
+   },
+   "European men": {
+    "lr_rank": 4.0,
+    "lr_density": 8.3
+   },
+   "European women": {
+    "lr_rank": 12.3,
+    "lr_density": 67.5
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 6.2,
+    "lr_density": 8.3
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 6.4,
+    "lr_density": 20.3
+   }
+  },
+  {
+   "tibia_se_mm": 12.5,
+   "tibia_method": "stature regression",
+   "arm_se_mm": 5.0,
+   "p_this_close_if_hers_pct": 2.16,
+   "odds_earhart_vs_eight_lost_men": 0.92,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 7.6,
+    "lr_density": 10.0
+   },
+   "all men": {
+    "lr_rank": 4.9,
+    "lr_density": 7.2
+   },
+   "all women": {
+    "lr_rank": 21.8,
+    "lr_density": 45.7
+   },
+   "European men": {
+    "lr_rank": 2.0,
+    "lr_density": 4.6
+   },
+   "European women": {
+    "lr_rank": 6.2,
+    "lr_density": 37.5
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 3.1,
+    "lr_density": 4.6
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 3.2,
+    "lr_density": 11.3
+   }
+  },
+  {
+   "tibia_se_mm": 12.5,
+   "tibia_method": "stature regression",
+   "arm_se_mm": 10.0,
+   "p_this_close_if_hers_pct": 0.66,
+   "odds_earhart_vs_eight_lost_men": 0.29,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 2.4,
+    "lr_density": 3.2
+   },
+   "all men": {
+    "lr_rank": 1.5,
+    "lr_density": 2.3
+   },
+   "all women": {
+    "lr_rank": 6.7,
+    "lr_density": 14.4
+   },
+   "European men": {
+    "lr_rank": 0.6,
+    "lr_density": 1.5
+   },
+   "European women": {
+    "lr_rank": 1.9,
+    "lr_density": 11.9
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 1.0,
+    "lr_density": 1.5
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 1.0,
+    "lr_density": 3.6
+   }
+  },
+  {
+   "tibia_se_mm": 12.5,
+   "tibia_method": "stature regression",
+   "arm_se_mm": 15.0,
+   "p_this_close_if_hers_pct": 0.31,
+   "odds_earhart_vs_eight_lost_men": 0.13,
+   "everyone (the paper's comparison)": {
+    "lr_rank": 1.1,
+    "lr_density": 1.5
+   },
+   "all men": {
+    "lr_rank": 0.7,
+    "lr_density": 1.1
+   },
+   "all women": {
+    "lr_rank": 3.1,
+    "lr_density": 6.7
+   },
+   "European men": {
+    "lr_rank": 0.3,
+    "lr_density": 0.7
+   },
+   "European women": {
+    "lr_rank": 0.9,
+    "lr_density": 5.5
+   },
+   "European-born men, Cleveland (19th c.)": {
+    "lr_rank": 0.4,
+    "lr_density": 0.7
+   },
+   "Nile valley men (Egypt, Sudan)": {
+    "lr_rank": 0.5,
+    "lr_density": 1.7
+   }
+  }
+ ],
+ "lr_paper": {
+  "numerator_assumed": 1.0,
+  "lr_low": 84,
+  "lr_high": 154
+ },
+ "sex_from_lengths": {
+  "all samples": {
+   "male_mean_mm": [
+    313.1,
+    242.7,
+    363.7
+   ],
+   "female_mean_mm": [
+    287.2,
+    219.7,
+    333.7
+   ],
+   "density_ratio_male_to_female": 9.5,
+   "p_male_equal_priors_pct": 90.4,
+   "women_with_all_three_at_least_as_long_pct": 0.59,
+   "men_with_all_three_at_least_as_long_pct": 23.96,
+   "bones_z_in_men": [
+    0.52,
+    0.14,
+    0.32
+   ],
+   "bones_z_in_women": [
+    2.17,
+    1.8,
+    1.69
+   ]
+  },
+  "Europeans": {
+   "male_mean_mm": [
+    320.9,
+    243.6,
+    367.4
+   ],
+   "female_mean_mm": [
+    293.2,
+    220.9,
+    338.2
+   ],
+   "density_ratio_male_to_female": 7.4,
+   "p_male_equal_priors_pct": 88.2,
+   "women_with_all_three_at_least_as_long_pct": 0.69,
+   "men_with_all_three_at_least_as_long_pct": 31.64,
+   "bones_z_in_men": [
+    0.16,
+    0.09,
+    0.19
+   ],
+   "bones_z_in_women": [
+    1.97,
+    2.05,
+    1.74
+   ]
+  }
+ },
+ "norwich_city": {
+  "unrecovered_men": {
+   "Powell (TIGHAR paper)": "11 dead, 3 buried, 8 never found (3 European, 5 Arab firemen)",
+   "Jantz 2018": "2 British and 5 Yemeni unaccounted for"
+  },
+  "p_one_man_as_close_as_her_estimate_pct": {
+   "European": 1.07,
+   "Nile valley": 0.0,
+   "any man": 0.44
+  },
+  "p_at_least_one_of_8_pct": 3.2,
+  "p_at_least_one_of_7_pct": 2.1
+ },
+ "skull": {
+  "measurements_mm": [
+   182.0,
+   137.0,
+   33.5,
+   38.5
+  ],
+  "n_groups": 56,
+  "groups": [
+   {
+    "group": "S JAPAN",
+    "sex": "M",
+    "n": 50,
+    "d2": 0.44,
+    "posterior_pct": 6.5
+   },
+   {
+    "group": "NORSE",
+    "sex": "F",
+    "n": 55,
+    "d2": 0.55,
+    "posterior_pct": 6.2
+   },
+   {
+    "group": "ANYANG",
+    "sex": "M",
+    "n": 42,
+    "d2": 0.69,
+    "posterior_pct": 5.8
+   },
+   {
+    "group": "ATAYAL",
+    "sex": "M",
+    "n": 29,
+    "d2": 0.8,
+    "posterior_pct": 5.5
+   },
+   {
+    "group": "PERU",
+    "sex": "M",
+    "n": 55,
+    "d2": 0.95,
+    "posterior_pct": 5.1
+   },
+   {
+    "group": "EGYPT",
+    "sex": "M",
+    "n": 58,
+    "d2": 1.07,
+    "posterior_pct": 4.8
+   },
+   {
+    "group": "EGYPT",
+    "sex": "F",
+    "n": 53,
+    "d2": 1.36,
+    "posterior_pct": 4.1
+   },
+   {
+    "group": "N JAPAN",
+    "sex": "M",
+    "n": 55,
+    "d2": 1.48,
+    "posterior_pct": 3.9
+   },
+   {
+    "group": "HAINAN",
+    "sex": "M",
+    "n": 45,
+    "d2": 1.51,
+    "posterior_pct": 3.8
+   },
+   {
+    "group": "DOGON",
+    "sex": "M",
+    "n": 47,
+    "d2": 1.52,
+    "posterior_pct": 3.8
+   },
+   {
+    "group": "AINU",
+    "sex": "F",
+    "n": 38,
+    "d2": 1.68,
+    "posterior_pct": 3.5
+   },
+   {
+    "group": "ZALAVAR",
+    "sex": "F",
+    "n": 45,
+    "d2": 1.89,
+    "posterior_pct": 3.2
+   },
+   {
+    "group": "PHILLIPI",
+    "sex": "M",
+    "n": 50,
+    "d2": 2.01,
+    "posterior_pct": 3.0
+   },
+   {
+    "group": "ZULU",
+    "sex": "F",
+    "n": 46,
+    "d2": 2.02,
+    "posterior_pct": 3.0
+   },
+   {
+    "group": "ZALAVAR",
+    "sex": "M",
+    "n": 53,
+    "d2": 2.31,
+    "posterior_pct": 2.6
+   },
+   {
+    "group": "ZULU",
+    "sex": "M",
+    "n": 55,
+    "d2": 2.52,
+    "posterior_pct": 2.3
+   },
+   {
+    "group": "SANTA CR",
+    "sex": "M",
+    "n": 51,
+    "d2": 2.6,
+    "posterior_pct": 2.2
+   },
+   {
+    "group": "MOKAPU",
+    "sex": "F",
+    "n": 49,
+    "d2": 2.76,
+    "posterior_pct": 2.1
+   },
+   {
+    "group": "NORSE",
+    "sex": "M",
+    "n": 55,
+    "d2": 2.78,
+    "posterior_pct": 2.0
+   },
+   {
+    "group": "N MAORI",
+    "sex": "M",
+    "n": 10,
+    "d2": 2.9,
+    "posterior_pct": 1.9
+   },
+   {
+    "group": "GUAM",
+    "sex": "F",
+    "n": 27,
+    "d2": 3.12,
+    "posterior_pct": 1.7
+   },
+   {
+    "group": "S JAPAN",
+    "sex": "F",
+    "n": 41,
+    "d2": 3.19,
+    "posterior_pct": 1.7
+   },
+   {
+    "group": "MORIORI",
+    "sex": "F",
+    "n": 51,
+    "d2": 3.43,
+    "posterior_pct": 1.5
+   },
+   {
+    "group": "EASTER I",
+    "sex": "F",
+    "n": 37,
+    "d2": 3.51,
+    "posterior_pct": 1.4
+   },
+   {
+    "group": "SANTA CR",
+    "sex": "F",
+    "n": 51,
+    "d2": 3.52,
+    "posterior_pct": 1.4
+   },
+   {
+    "group": "MOKAPU",
+    "sex": "M",
+    "n": 51,
+    "d2": 3.65,
+    "posterior_pct": 1.3
+   },
+   {
+    "group": "ARIKARA",
+    "sex": "M",
+    "n": 42,
+    "d2": 3.66,
+    "posterior_pct": 1.3
+   },
+   {
+    "group": "TEITA",
+    "sex": "M",
+    "n": 33,
+    "d2": 3.72,
+    "posterior_pct": 1.3
+   },
+   {
+    "group": "BUSHMAN",
+    "sex": "M",
+    "n": 41,
+    "d2": 4.03,
+    "posterior_pct": 1.1
+   },
+   {
+    "group": "HAINAN",
+    "sex": "F",
+    "n": 38,
+    "d2": 4.14,
+    "posterior_pct": 1.0
+   },
+   {
+    "group": "GUAM",
+    "sex": "M",
+    "n": 30,
+    "d2": 4.15,
+    "posterior_pct": 1.0
+   },
+   {
+    "group": "ESKIMO",
+    "sex": "F",
+    "n": 55,
+    "d2": 4.43,
+    "posterior_pct": 0.9
+   },
+   {
+    "group": "N JAPAN",
+    "sex": "F",
+    "n": 32,
+    "d2": 4.46,
+    "posterior_pct": 0.9
+   },
+   {
+    "group": "EASTER I",
+    "sex": "M",
+    "n": 49,
+    "d2": 4.5,
+    "posterior_pct": 0.9
+   },
+   {
+    "group": "DOGON",
+    "sex": "F",
+    "n": 52,
+    "d2": 5.11,
+    "posterior_pct": 0.6
+   },
+   {
+    "group": "TASMANIA",
+    "sex": "F",
+    "n": 42,
+    "d2": 5.14,
+    "posterior_pct": 0.6
+   },
+   {
+    "group": "ARIKARA",
+    "sex": "F",
+    "n": 27,
+    "d2": 5.31,
+    "posterior_pct": 0.6
+   },
+   {
+    "group": "S MAORI",
+    "sex": "M",
+    "n": 10,
+    "d2": 5.37,
+    "posterior_pct": 0.6
+   },
+   {
+    "group": "TOLAI",
+    "sex": "F",
+    "n": 54,
+    "d2": 5.62,
+    "posterior_pct": 0.5
+   },
+   {
+    "group": "ANDAMAN",
+    "sex": "M",
+    "n": 35,
+    "d2": 5.68,
+    "posterior_pct": 0.5
+   },
+   {
+    "group": "TEITA",
+    "sex": "F",
+    "n": 50,
+    "d2": 5.73,
+    "posterior_pct": 0.5
+   },
+   {
+    "group": "AINU",
+    "sex": "M",
+    "n": 48,
+    "d2": 5.96,
+    "posterior_pct": 0.4
+   },
+   {
+    "group": "AUSTRALI",
+    "sex": "F",
+    "n": 49,
+    "d2": 5.97,
+    "posterior_pct": 0.4
+   },
+   {
+    "group": "TASMANIA",
+    "sex": "M",
+    "n": 45,
+    "d2": 6.11,
+    "posterior_pct": 0.4
+   },
+   {
+    "group": "PERU",
+    "sex": "F",
+    "n": 55,
+    "d2": 6.32,
+    "posterior_pct": 0.3
+   },
+   {
+    "group": "ATAYAL",
+    "sex": "F",
+    "n": 18,
+    "d2": 6.36,
+    "posterior_pct": 0.3
+   },
+   {
+    "group": "BERG",
+    "sex": "F",
+    "n": 53,
+    "d2": 6.36,
+    "posterior_pct": 0.3
+   },
+   {
+    "group": "BUSHMAN",
+    "sex": "F",
+    "n": 49,
+    "d2": 6.43,
+    "posterior_pct": 0.3
+   },
+   {
+    "group": "MORIORI",
+    "sex": "M",
+    "n": 57,
+    "d2": 6.87,
+    "posterior_pct": 0.3
+   },
+   {
+    "group": "BERG",
+    "sex": "M",
+    "n": 56,
+    "d2": 7.26,
+    "posterior_pct": 0.2
+   },
+   {
+    "group": "TOLAI",
+    "sex": "M",
+    "n": 56,
+    "d2": 7.29,
+    "posterior_pct": 0.2
+   },
+   {
+    "group": "ESKIMO",
+    "sex": "M",
+    "n": 53,
+    "d2": 7.67,
+    "posterior_pct": 0.2
+   },
+   {
+    "group": "AUSTRALI",
+    "sex": "M",
+    "n": 52,
+    "d2": 9.1,
+    "posterior_pct": 0.1
+   },
+   {
+    "group": "BURIAT",
+    "sex": "F",
+    "n": 54,
+    "d2": 14.12,
+    "posterior_pct": 0.0
+   },
+   {
+    "group": "ANDAMAN",
+    "sex": "F",
+    "n": 35,
+    "d2": 15.32,
+    "posterior_pct": 0.0
+   },
+   {
+    "group": "BURIAT",
+    "sex": "M",
+    "n": 55,
+    "d2": 19.36,
+    "posterior_pct": 0.0
+   }
+  ],
+  "posterior_male_pct_equal_priors": 63.0
+ }
+}
