@@ -1,0 +1,25 @@
+{
+ "metres_per_pixel": 1.19,
+ "rows_measured": 129,
+ "from_wreck_m": [
+  104,
+  713
+ ],
+ "sand_width_m_p10_50_90": [
+  7.7,
+  22.4,
+  35.6
+ ],
+ "share_of_rows_with_sand_under_15_m": 0.34,
+ "back_of_sand_to_closed_canopy_m_p10_50_90": [
+  49.5,
+  104.8,
+  160.0
+ ],
+ "beach_faces_deg": 294.6,
+ "sand_edge_from_wreck_east_m_p10_50_90": [
+  130.0,
+  177.6,
+  316.7
+ ]
+}

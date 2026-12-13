@@ -1,0 +1,120 @@
+{
+ "points_traced": 33,
+ "by_height": [
+  {
+   "height_m": 80,
+   "height_ft": 262,
+   "mean_miss_rows": 3.89,
+   "lat": -4.6843,
+   "lon": -174.4901,
+   "heading": 298,
+   "tilt_down": 1.3,
+   "focal_px": 2225
+  },
+  {
+   "height_m": 150,
+   "height_ft": 492,
+   "mean_miss_rows": 3.5,
+   "lat": -4.6978,
+   "lon": -174.4846,
+   "heading": 302,
+   "tilt_down": 2.7,
+   "focal_px": 928
+  },
+  {
+   "height_m": 250,
+   "height_ft": 820,
+   "mean_miss_rows": 2.73,
+   "lat": -4.6906,
+   "lon": -174.4823,
+   "heading": 291,
+   "tilt_down": 3.6,
+   "focal_px": 895
+  },
+  {
+   "height_m": 400,
+   "height_ft": 1312,
+   "mean_miss_rows": 2.73,
+   "lat": -4.6853,
+   "lon": -174.4811,
+   "heading": 283,
+   "tilt_down": 5.0,
+   "focal_px": 834
+  },
+  {
+   "height_m": 600,
+   "height_ft": 1969,
+   "mean_miss_rows": 3.05,
+   "lat": -4.6999,
+   "lon": -174.4687,
+   "heading": 295,
+   "tilt_down": 5.1,
+   "focal_px": 1077
+  },
+  {
+   "height_m": 900,
+   "height_ft": 2953,
+   "mean_miss_rows": 3.08,
+   "lat": -4.7046,
+   "lon": -174.4524,
+   "heading": 293,
+   "tilt_down": 6.0,
+   "focal_px": 1481
+  },
+  {
+   "height_m": 1300,
+   "height_ft": 4265,
+   "mean_miss_rows": 3.71,
+   "lat": -4.6704,
+   "lon": -174.4724,
+   "heading": 266,
+   "tilt_down": 12.1,
+   "focal_px": 920
+  },
+  {
+   "height_m": 1800,
+   "height_ft": 5906,
+   "mean_miss_rows": 3.62,
+   "lat": -4.6581,
+   "lon": -174.4758,
+   "heading": 253,
+   "tilt_down": 16.1,
+   "focal_px": 891
+  },
+  {
+   "height_m": 2400,
+   "height_ft": 7874,
+   "mean_miss_rows": 3.84,
+   "lat": -4.6529,
+   "lon": -174.4669,
+   "heading": 251,
+   "tilt_down": 18.0,
+   "focal_px": 1056
+  }
+ ],
+ "best": {
+  "height_m": 250,
+  "height_ft": 820,
+  "mean_miss_rows": 2.73,
+  "lat": -4.6906,
+  "lon": -174.4823,
+  "heading": 291,
+  "tilt_down": 3.6,
+  "focal_px": 895
+ },
+ "heights_within_half_a_row_of_best_ft": [
+  820,
+  1312,
+  1969,
+  2953
+ ],
+ "heights_within_one_row_of_best_ft": [
+  492,
+  820,
+  1312,
+  1969,
+  2953,
+  4265,
+  5906
+ ]
+}

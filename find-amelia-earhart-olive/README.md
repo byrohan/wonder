@@ -1120,6 +1120,70 @@ puts the Sun high, so late morning or midday, and TIGHAR reads the same photogra
 water standing on the reef flat. That agrees with the hindcast, loosely: the time of the photograph was not
 recorded.
 
+## 40. The high waters of the week
+
+New moon was on 8 July 1937, so the tides grew from the day of the disappearance to the day of the flyover.
+`high_waters.py` lists every high water. Water on the reef strip at each (no change in sea level since 1937,
+and the 0.128 m lower case):
+
+| high water, GMT | local solar time | water on the strip |
+|---|---|---|
+| 3 July 0000 | 2 July 1221 | 0.39 m (0.26) |
+| 3 July 1245 | 3 July 0106 | 0.49 m (0.36) |
+| 4 July 1355 | 4 July 0216 | 0.58 m (0.45) |
+| 5 July 1455 | 5 July 0316 | 0.66 m (0.54) |
+| 6 July 1550 | 6 July 0411 | 0.73 m (0.60) |
+| 7 July 1640 | 7 July 0501 | 0.76 m (0.63) |
+| 8 July 1730 | 8 July 0551 | 0.75 m (0.62) |
+| 9 July 1810 | 9 July 0631 | 0.71 m (0.58) |
+
+The afternoon high waters were lower each day (0.39 to 0.60 m). The strip was under water for about 11 hours
+of each day at the start of the week and 12 at the end. So the deepest water an aircraft on the strip met
+roughly doubled in five days, and the highest of all came 26 hours before the Navy planes arrived; the
+morning high water of 9 July was an hour before them. This is still water. It stays below the wing of an
+aircraft standing on its wheels, so by itself it does not float one off; what surf added is not measured here.
+
+## 41. The beach on sharper imagery
+
+Section 33 measured the dry sand beside the strip on 10 m pixels. `beach_hires.py` repeats it on Esri World
+Imagery at 1.19 m per pixel (the sharpest level served there; the date and tide of the image are not given).
+Over the shore from 104 to 713 m north of the wreck, 129 lines across the beach:
+
+| | 10th percentile | median | 90th percentile |
+|---|---|---|---|
+| width of the sand band, square to the shore | 7.7 m | 22.4 m | 35.6 m |
+| back of the sand to closed green canopy, today | 50 m | 105 m | 160 m |
+
+The median agrees with section 33 (20 m). What the coarser pixels hid is that a third of the lines have under
+15 m of sand, less than the aircraft's span of 16.8 m. The beach over this whole stretch faces 295 degrees
+(281 for the straighter southern 360 m used in section 39), which makes the morning shadow across it shorter
+still.
+
+## 42. The one photograph of 9 July 1937 (a null)
+
+One photograph taken from a Navy aircraft that morning is known (TIGHAR Research Document 2). It shows a narrow
+wooded rim with heavy surf in front, the lagoon behind and spits on the far side; by its shape this is the
+north-east, windward shore seen from out to sea, not the north-west reef. `photo_1937.py` tries to recover
+the camera's height by projecting today's shoreline into the picture and matching 33 points traced by eye.
+
+| camera height | mean miss, picture rows |
+|---|---|
+| 262 ft | 3.9 |
+| 492 ft | 3.5 |
+| 820 ft | 2.7 |
+| 1,312 ft | 2.7 |
+| 1,969 ft | 3.1 |
+| 2,953 ft | 3.1 |
+| 4,265 ft | 3.7 |
+| 5,906 ft | 3.6 |
+| 7,874 ft | 3.8 |
+
+The best fits are at 800 to 1,300 ft, but every height from 500 to 5,900 ft fits within one row of the best,
+and the overlays (`out/photo_1937.png`) are loose at all of them. A distant camera with a long lens and a near
+one with a short lens give almost the same picture of a flat island. So the photograph does not fix how high
+the aircraft was, at least not from a 404-pixel copy and hand-traced points. It also says nothing about the
+north-west reef, which is at the far end of the lagoon in the haze.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1156,3 +1220,5 @@ and `winds.py` first; then run the eight by hand.
 - "A View to the Sea", TIGHAR Tracks 11(4), 1995, for the time of the 9 July 1937 photograph: https://tighar.org/Publications/TTracks/11_4/ViewSea.html
 - "The Long Farewell of the Norwich City", TIGHAR Research Bulletin 80 (dated photographs of the wreck): https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/80_LongFarewell/80_LongFarewellNC.html
 - "Lost & Found", TIGHAR Research Bulletin 68 (the 1 December 1938 aerial photographs): https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/68_LostandFound/68_LostandFound.html
+- The 9 July 1937 Navy photograph, TIGHAR Research Document 2: https://tighar.org/Projects/Earhart/Archives/Documents/Lambrecht_Photo.html
+- Esri World Imagery tile service (zoom 17), used for section 41: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer

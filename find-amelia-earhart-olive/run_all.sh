@@ -47,6 +47,9 @@ python3 shadow.py
 python3 behind_beach.py
 python3 survey_1938.py
 python3 photos_1938.py
+python3 high_waters.py
+python3 beach_hires.py
+python3 photo_1937.py   # needs data/s2_atoll.npz from atoll_fetch.py; about 8 minutes
 python3 mckean.py
 # python3 reach.py     # same requirement as arrival.py
 # python3 arrival_sensitivity.py

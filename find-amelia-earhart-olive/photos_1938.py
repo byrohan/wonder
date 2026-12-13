@@ -11,7 +11,8 @@
 It also prints the sea level hindcast for 1 December 1938 and the shadow across this beach on 9 July 1937,
 measured square to the beach rather than due west. Photographs are fetched into data/photos1938/ (not in git).
 Writes out/photos_1938.json"""
-import os, json, urllib.request
+import os, json
+import requests
 from math import sin, cos, tan, asin, atan2, radians as R, degrees as Dg
 import numpy as np, pandas as pd
 from PIL import Image
@@ -26,7 +27,7 @@ BEACH_FACES = 281.0            # bearing the beach faces beside the strip, from 
 def get(base, name):
     p = os.path.join(D, name)
     if not os.path.exists(p):
-        os.makedirs(D, exist_ok=True); open(p, "wb").write(urllib.request.urlopen(urllib.request.Request(base + name, headers={"User-Agent": "research-script/1.0"}), timeout=60).read())
+        os.makedirs(D, exist_ok=True); open(p, "wb").write(requests.get(base + name, headers={"User-Agent": "research-script/1.0"}, timeout=60).content)
     return np.asarray(Image.open(p).convert("L")).astype(float)
 
 def tree_line():

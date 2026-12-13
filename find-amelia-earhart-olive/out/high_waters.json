@@ -1,0 +1,155 @@
+{
+ "high_waters": [
+  {
+   "gmt": "01 2240",
+   "local_solar": "01 1101",
+   "sea_m": 0.41,
+   "water_on_strip_m": 0.39,
+   "water_on_strip_lower_case_m": 0.26
+  },
+  {
+   "gmt": "02 1125",
+   "local_solar": "01 2346",
+   "sea_m": 0.44,
+   "water_on_strip_m": 0.42,
+   "water_on_strip_lower_case_m": 0.29
+  },
+  {
+   "gmt": "03 0000",
+   "local_solar": "02 1221",
+   "sea_m": 0.41,
+   "water_on_strip_m": 0.39,
+   "water_on_strip_lower_case_m": 0.26
+  },
+  {
+   "gmt": "03 1245",
+   "local_solar": "03 0106",
+   "sea_m": 0.51,
+   "water_on_strip_m": 0.49,
+   "water_on_strip_lower_case_m": 0.36
+  },
+  {
+   "gmt": "04 0120",
+   "local_solar": "03 1341",
+   "sea_m": 0.45,
+   "water_on_strip_m": 0.43,
+   "water_on_strip_lower_case_m": 0.3
+  },
+  {
+   "gmt": "04 1355",
+   "local_solar": "04 0216",
+   "sea_m": 0.6,
+   "water_on_strip_m": 0.58,
+   "water_on_strip_lower_case_m": 0.45
+  },
+  {
+   "gmt": "05 0225",
+   "local_solar": "04 1446",
+   "sea_m": 0.5,
+   "water_on_strip_m": 0.48,
+   "water_on_strip_lower_case_m": 0.36
+  },
+  {
+   "gmt": "05 1455",
+   "local_solar": "05 0316",
+   "sea_m": 0.68,
+   "water_on_strip_m": 0.66,
+   "water_on_strip_lower_case_m": 0.54
+  },
+  {
+   "gmt": "06 0325",
+   "local_solar": "05 1546",
+   "sea_m": 0.56,
+   "water_on_strip_m": 0.54,
+   "water_on_strip_lower_case_m": 0.41
+  },
+  {
+   "gmt": "06 1550",
+   "local_solar": "06 0411",
+   "sea_m": 0.75,
+   "water_on_strip_m": 0.73,
+   "water_on_strip_lower_case_m": 0.6
+  },
+  {
+   "gmt": "07 0420",
+   "local_solar": "06 1641",
+   "sea_m": 0.6,
+   "water_on_strip_m": 0.58,
+   "water_on_strip_lower_case_m": 0.46
+  },
+  {
+   "gmt": "07 1640",
+   "local_solar": "07 0501",
+   "sea_m": 0.78,
+   "water_on_strip_m": 0.76,
+   "water_on_strip_lower_case_m": 0.63
+  },
+  {
+   "gmt": "08 0505",
+   "local_solar": "07 1726",
+   "sea_m": 0.62,
+   "water_on_strip_m": 0.6,
+   "water_on_strip_lower_case_m": 0.47
+  },
+  {
+   "gmt": "08 1730",
+   "local_solar": "08 0551",
+   "sea_m": 0.77,
+   "water_on_strip_m": 0.75,
+   "water_on_strip_lower_case_m": 0.62
+  },
+  {
+   "gmt": "09 0550",
+   "local_solar": "08 1811",
+   "sea_m": 0.61,
+   "water_on_strip_m": 0.59,
+   "water_on_strip_lower_case_m": 0.46
+  },
+  {
+   "gmt": "09 1810",
+   "local_solar": "09 0631",
+   "sea_m": 0.73,
+   "water_on_strip_m": 0.71,
+   "water_on_strip_lower_case_m": 0.58
+  },
+  {
+   "gmt": "10 0630",
+   "local_solar": "09 1851",
+   "sea_m": 0.58,
+   "water_on_strip_m": 0.56,
+   "water_on_strip_lower_case_m": 0.43
+  },
+  {
+   "gmt": "10 1850",
+   "local_solar": "10 0711",
+   "sea_m": 0.67,
+   "water_on_strip_m": 0.65,
+   "water_on_strip_lower_case_m": 0.52
+  }
+ ],
+ "highest": {
+  "gmt": "07 1640",
+  "local_solar": "07 0501",
+  "sea_m": 0.78,
+  "water_on_strip_m": 0.76,
+  "water_on_strip_lower_case_m": 0.63
+ },
+ "first_after_last_message": {
+  "gmt": "03 0000",
+  "local_solar": "02 1221",
+  "sea_m": 0.41,
+  "water_on_strip_m": 0.39,
+  "water_on_strip_lower_case_m": 0.26
+ },
+ "rise_of_high_water_m": 0.37,
+ "hours_under_water_per_day": {
+  "2": 10.8,
+  "3": 10.7,
+  "4": 10.8,
+  "5": 11.5,
+  "6": 11.8,
+  "7": 11.7,
+  "8": 11.8,
+  "9": 11.7
+ }
+}
