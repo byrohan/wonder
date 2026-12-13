@@ -100,7 +100,8 @@ the working is in brackets.
 - The opening of the 281 message had a model on the search's own radio net. At 1840 GMT on 3 July the Coast
   Guard sent the Itasca and Hawaii an Oakland amateur's claim of an SOS from "point 225 NNW of Howland
   Island". The Coast Guard found his next report false. 41 hours after the first, Hawaii copied
-  "281 north Howland". [51]
+  "281 north Howland". And from about 0800 GMT that night Honolulu's broadcast station was telling the
+  aircraft it believed her north of Howland and asking for four dashes if north, six if south. [51]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1663,13 +1664,16 @@ reception on harmonics does happen. It shows where the content comes from.
 
 Section 48 found the Itasca keying HOWLAND, NORTH and KHAQQ in the hour the 281 message was copied.
 `template281.py` asks about the opening itself, a number followed by NORTH HOWLAND. It reads the 238 official
-messages sent between 1900 GMT on 2 July and the reception, and the radio logs.
+messages sent between 1900 GMT on 2 July and the reception, the radio logs, and the newspapers of 5 July for
+what Honolulu was broadcasting.
 
 | GMT | from, to | text |
 |---|---|---|
 | 3 July 1840 | Coast Guard San Francisco, to the Itasca and the Coast Guard's Hawaiian Section | an Oakland amateur reports by telephone: heard SOS calls on about 86 metres, "POINT TWO TWENTY FIVE NNW WEST OF HOWLAND ISLAND ASK PUTNAM TO FLY KITE" |
 | 4 July 0104 | Hawaiian Section | the Navy flying boat turned back "ABOUT 420 MILES NORTH HOWLAND" |
 | 4 July 0215 | Itasca (press message) | searching "HUNDRED FIFTY MILES NORTHWEST HOWLAND" |
+| 5 July, about 0800 | KGMB, Honolulu's broadcast station, by voice to the aircraft (Associated Press, printed 5 July) | "We believe your signal indicates your position as north of Howland ... If you are north of Howland turn on and off four times ... If south, six times" |
+| 5 July 1213 | Itasca, in Morse on 7500 kHz, then 3105 (section 48) | "INDICATE RECEPTION BY FOUR LONG DASHES AND THEN GIVE BEARING HOWLAND NORTH OR SOUTH" |
 | **5 July 1130-1230** | **copied at Navy Radio Wailupe, Hawaii** | **"281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER ABOVE WATER SHUT OFF"** |
 | 6 July 0530 | Navy, Great Lakes | a Wilmette, Illinois listener: "WE CANNOT LAST MORE THAN THREE HOURS LONGER POSITION 42 MILES NORTH HOWLAND ISLAND" |
 | 6 July 1040 | Coast Guard San Francisco | "considerable belief" in a report of 3 July: KHAQQ, then on the key "225 GARBLED OFF HOWLAND BATTERY VERY WEAK CANT LAST LONG" |
@@ -1684,20 +1688,29 @@ messages sent between 1900 GMT on 2 July and the reception, and the radio logs.
    Howland" back with additions; six hours later the Coast Guard wired that the report was "definitely
    determined" false and his reputation "extremely dubious". TIGHAR's catalog calls him a hoaxer and notes
    that his licence had lapsed.
-3. *The form was the net's own idiom.* Distances "north Howland", with no "of", are how the search itself
+3. *The question it answers was being broadcast from Honolulu.* The Associated Press story printed on
+   5 July has KGMB, about an hour after its 11:05 p.m. Pacific-time broadcast (so about 0800 GMT), telling
+   the aircraft that Honolulu believed her north of Howland and asking for four dashes if north, six if
+   south. United Press has the same question with the counts reversed. The official record confirms the
+   first broadcast (0630 GMT, repeated half-hourly) and that Midway, Howland and the Itasca's wardroom set
+   could hear KGMB. So for some three and a half hours before Wailupe, on the same island, began copying
+   "north Howland", anyone in the Pacific with a household radio knew both the question and the answer
+   Honolulu expected.
+4. *The form was the net's own idiom.* Distances "north Howland", with no "of", are how the search itself
    wrote (the 420-mile message). The Itasca read the 281 message as 281 miles north at once and steamed there.
-4. *The remaining words are still unexplained.* DONT HOLD WITH US, MUCH LONGER, ABOVE WATER, SHUT OFF and
+5. *The remaining words are still unexplained.* DONT HOLD WITH US, MUCH LONGER, ABOVE WATER, SHUT OFF and
    BEYOND are in no earlier message and no logged transmission. "Battery very weak can't last long", joined
    to the 225 report, is first written on 6 July, after the 281 message was public, so it cannot be shown to
    come first. A United Press story of 5 July has a Washington State listener hearing "can't last much
    longer" at an hour before Hawaii's copy; which of the two was reported first is not established.
 
 Put with section 48, each part of the opening "281 NORTH HOWLAND CALL KHAQQ" now has a source in the search's
-own traffic: the form from the 3 July report, the words from the Itasca's call of that hour, and a bearing of
-281 degrees for the Itasca herself. For an aircraft on Gardner, 350 nm south-south-east of Howland, "north
+own traffic: the form from the 3 July report, the question (north or south of Howland?) from Honolulu's
+broadcasts and the Itasca's call of that hour, and a bearing of 281 degrees for the Itasca herself. For an aircraft on Gardner, 350 nm south-south-east of Howland, "north
 Howland" has no meaning at all.
 
-**What this does not show.** Nobody is shown to have sent the 281 message. The number 225 is not 281. A
+**What this does not show.** Nobody is shown to have sent the 281 message. The hour and wording of the KGMB
+broadcast come from two wire stories that disagree on the dash counts, not from the station's own log. The number 225 is not 281. A
 hoaxer on the mainland, somebody on the net, and the aircraft herself (north of Howland) all remain open;
 Wailupe gave no frequency and no bearing was taken on it. What the record removes is the idea that the
 message's form could only have come from the aircraft: it had been supplied to the search two days before,

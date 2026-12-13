@@ -18,6 +18,10 @@ the radio logs (RADREST), and lists
      logged transmission,
   3. the messages after the reception that repeat its form.
 
+  4. what Honolulu's broadcast station KGMB was telling the aircraft that
+     night about "north of Howland", from the newspapers of 5 July
+     (Library of Congress pages read by press_reef.py).
+
 Writes out/template281.json.
 """
 import json
@@ -44,6 +48,30 @@ def messages():
         if (r["gmt"], r["text"][:50]) not in seen:
             seen.add((r["gmt"], r["text"][:50]))
             out.append(r)
+    return out
+
+
+BROADCAST = {
+    "believes her north of Howland": r"position as north ?of ?How ?land",
+    "north: four dashes; south: six": r"north of How ?land turn on and off four times|six (breaks|times|dashes) if",
+    "an hour after the 11:05 p.m. Pacific time broadcast": r"An hour later KGMB",
+    "north or south, by number of breaks": r"asked for (six|four) breaks if it was (north|south)",
+}
+
+
+def broadcast():
+    """What the 5 July papers say KGMB told the aircraft about north or south of Howland."""
+    from press_reef import pages, text
+    out = []
+    for p in sorted(pages(), key=lambda p: (p["title"], int(p["page"]))):
+        if p["date"] != "1937-07-05":
+            continue
+        t = re.sub(r"\s+", " ", text(p))
+        for what, rx in BROADCAST.items():
+            m = re.search(rx, t, re.I)
+            if m:
+                out.append({"paper": p["title"], "page": p["page"], "url": p["url"], "what": what,
+                            "words": t[max(0, m.start() - 110):m.end() + 130]})
     return out
 
 
@@ -88,6 +116,7 @@ def main():
         "runs_with_a_precedent": [k for k, v in found.items() if v],
         "runs_with_none": [k for k, v in found.items() if not v],
         "position_form_after": post,
+        "kgmb_broadcast_in_5_july_papers": broadcast(),
     }
     json.dump(res, open(os.path.join(OUT, "template281.json"), "w"), indent=1)
     print("messages before the reception:", len(before))
@@ -95,6 +124,8 @@ def main():
         print("BEFORE", r["gmt"], r["from"], "|", r["form"], "| aircraft:", r["about_the_aircraft"], "|", r["context"][:230])
     for k, v in found.items():
         print("RUN", k, "|", v)
+    for r in res["kgmb_broadcast_in_5_july_papers"]:
+        print("KGMB", r["paper"][:34], "p." + r["page"], "|", r["what"], "|", r["words"])
     for r in post:
         print("AFTER", r["gmt"], r["from"], "|", r["form"], "|", r["context"][:200])
 
