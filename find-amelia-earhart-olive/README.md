@@ -1453,10 +1453,11 @@ from. 2,275 entries carry weather.
 - The swell came from between east-north-east and south-south-east in all 242 entries within 450 nm for the
   whole week. None came from the half of the compass the strip faces (it faces 284 degrees, west-north-west).
 - Rougher water was logged, farther off: the Ontario, 390 to 450 nm south of Gardner on 8 July, had
-  south-east winds of 24 to 30 knots and sea code 5. That is the trade wind belt that sent the south-east
-  swell, and it too blows toward the far side of the island from the strip.
-- Before 8 July the nearest ships were 325 to 450 nm away, near Howland: sea code 2 or 3, swell from the
-  east and south-east.
+  east to south-east winds of 24 to 30 knots and sea code 5 (and the same 450 to 580 nm to the west-south-west
+  on 6 July). That is the trade wind belt that sent the south-east swell, and it too blows toward the far
+  side of the island from the strip.
+- Before 8 July no ship was within 300 nm. The Itasca and the Swan, 340 to 430 nm away near Howland, logged
+  codes 1 to 3 with the swell from the east and south-east.
 
 The file gives the codes without a key. On the scale printed in US deck logs of the time, as I read it, 1 is
 smooth and 2 is slight; within each ship the median wind rises with the code (Colorado: 13 knots at code 1,
