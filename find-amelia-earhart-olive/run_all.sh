@@ -109,3 +109,4 @@ python3 plan_all.py
 python3 evidence.py && python3 flank.py
 python3 overview.py
 python3 voi.py && python3 oneway.py
+python3 top7.py
