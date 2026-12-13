@@ -310,3 +310,25 @@ Things that would loosen this: the operator's gain setting, the aircraft's anten
 changed, and a strength scale judged by ear. Things that tighten it: any sky wave left at 1815, half an hour
 after sunrise, and any extra height at 1815 both made the 1815 signal stronger than the ground wave alone.
 The model's limit for antenna height is 50 m, used here for an aircraft at 1,000 ft.
+
+## 15. The "281 north" message
+
+`msg281.py` looks at the best-known post-loss message: Morse fragments copied by three operators at Navy Radio
+Wailupe at 1130-1230 GMT on 5 July, "281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER
+ABOVE WATER SHUT OFF" (TIGHAR catalog entry 51130WE). The Gardner account reads 281 as the island's distance
+from the equator in nautical miles.
+
+- Gardner lies 280.5 nm south of the equator. Among 46 islands within 1,000 nm of Howland and five ways of
+  reading a number (nm from the equator, nm or statute miles from Howland, bearing to or from Howland), 281
+  matches two things within 3 units: Gardner's latitude, and the bearing from Howland to Butaritari (283).
+- How special is that? A number between 100 and 400 matches Gardner's latitude 2% of the time, and matches
+  Gardner under any of the five readings 8% of the time. It matches *some* island within 700 nm under *some*
+  reading 73% of the time (latitude reading alone: 32%). So the match is worth something only because Gardner
+  was proposed on other grounds first.
+- The message says north; Gardner is south. Washington Island (Teraina) is exactly 281 nm north of the
+  equator, but 1,000 nm from Howland and out of reach.
+- New here: the hindcast tide on the measured reef level puts the start of flooding of the reef strip inside
+  the hour the message was copied. Water over the strip: none at 1130 GMT, 0.07 m at 1200, 0.23 m at 1230,
+  0.37 m at 1300 (with the lower 1937 sea level: none at 1200, 0.10 m at 1230, 0.25 m at 1300). A given hour
+  holds the start of a flood about 8% of the time. A message about being unable to stay "above water" could
+  also have been called a match at high water, so the two figures should not simply be multiplied.

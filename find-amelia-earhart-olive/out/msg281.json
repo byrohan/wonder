@@ -1,0 +1,64 @@
+{
+ "islands": 46,
+ "tolerance": 3,
+ "matches_to_281": [
+  {
+   "island": "Butaritari",
+   "reading": "bearing from Howland",
+   "value": 282.8,
+   "nm_from_howland": 648.7
+  },
+  {
+   "island": "Nikumaroro",
+   "reading": "nm from equator (S)",
+   "value": 280.5,
+   "nm_from_howland": 352.2
+  }
+ ],
+ "share_of_numbers_100_to_400_matching": {
+  "Gardner, distance from the equator only": 0.02,
+  "Gardner, any of five readings": 0.08,
+  "any island within 700 nm, distance from the equator only": 0.319,
+  "any island within 700 nm, any of five readings": 0.728,
+  "any island within 1,000 nm, distance from the equator only": 0.362,
+  "any island within 1,000 nm, any of five readings": 0.791
+ },
+ "gardner": {
+  "island": "Nikumaroro",
+  "lat": -4.67555556,
+  "lon": -174.51777778,
+  "nm_from_howland": 352.2,
+  "readings": {
+   "nm from equator (S)": 280.5333336,
+   "nm from Howland": 352.19900556322443,
+   "statute miles from Howland": 405.3035716220474,
+   "bearing from Howland": 159.09049848063583,
+   "bearing to Howland": 339.0195735176478
+  }
+ },
+ "note_teraina": {
+  "lat": 4.68333333,
+  "nm_north_of_equator": 281.0,
+  "nm_from_howland": 1000
+ },
+ "water_over_reef_strip_5_july": {
+  "no_sea_level_change": {
+   "10:00": 0.0,
+   "11:00": 0.0,
+   "11:30": 0.0,
+   "12:00": 0.07,
+   "12:30": 0.23,
+   "13:00": 0.37,
+   "15:00": 0.66
+  },
+  "kanton_trend_back_to_1937": {
+   "10:00": 0.0,
+   "11:00": 0.0,
+   "11:30": 0.0,
+   "12:00": 0.0,
+   "12:30": 0.1,
+   "13:00": 0.25,
+   "15:00": 0.54
+  }
+ }
+}
