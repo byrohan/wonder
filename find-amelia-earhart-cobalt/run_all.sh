@@ -41,6 +41,8 @@ STEAMER_POS=r54 .venv/bin/python speedup.py && STEAMER_POS=r54 .venv/bin/python 
 .venv/bin/python steamer_aims.py     # which track south of Nauru fits the corrected steamer position (about 2 min)
 STEAMER_POS=r54 .venv/bin/python sighting2d.py   # item 11 with the corrected steamer position
 .venv/bin/python check_r59.py        # own re-run of R59
+.venv/bin/python flip60.py           # believed wind and wind correction on the 60 nm track (about 3 min)
+.venv/bin/python check_r64.py        # re-run of R64
 .venv/bin/python check_r52.py        # own-code re-run of R52
 .venv/bin/python sighting_map.py     # map of the tracks, ships and Nauru
 .venv/bin/python check_r37.py        # own-code re-run of R37

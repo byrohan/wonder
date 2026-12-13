@@ -2,6 +2,7 @@
  {
   "first_leg_kt": 13.5,
   "second_leg": "ENE 18 kt",
+  "wind_correction_kt": 0.0,
   "ontario": 20,
   "ontario_and_on_line_by_1918": 0,
   "steamer": 3973,
@@ -10,9 +11,28 @@
  {
   "first_leg_kt": 25.0,
   "second_leg": "ENE 18 kt",
+  "wind_correction_kt": 0.0,
   "ontario": 1883,
   "ontario_and_on_line_by_1918": 0,
   "steamer": 2339,
   "steamer_and_on_line_by_1918": 1466
+ },
+ {
+  "first_leg_kt": 13.5,
+  "second_leg": "ENE 18 kt",
+  "wind_correction_kt": -3.3,
+  "ontario": 154,
+  "ontario_and_on_line_by_1918": 0,
+  "steamer": 3524,
+  "steamer_and_on_line_by_1918": 1969
+ },
+ {
+  "first_leg_kt": 25.0,
+  "second_leg": "ENE 18 kt",
+  "wind_correction_kt": -3.3,
+  "ontario": 3930,
+  "ontario_and_on_line_by_1918": 0,
+  "steamer": 707,
+  "steamer_and_on_line_by_1918": 412
  }
 ]

@@ -297,7 +297,12 @@ Raw downloads go to `data/` (not committed).
     forecast belief of item 10): steamer share 13.4 % aimed 90 nm south of Nauru, 22.3 % at 75,
     22.2 % at 60, 13.2 % at 45, 4.7 % at 30. The best fit is now a track 60-75 nm south of
     Nauru, which is where the telegram puts the aircraft; those flights meet the line at a
-    median 1924 GMT, about 60 nm NNW of Howland. Item 12 still uses the old position.
+    median 1924 GMT, about 60 nm NNW of Howland. On that 60 nm track (`flip60.py`, state at
+    1030 GMT exactly, within 12 nm and 45 deg of the heading, Ontario / steamer counts): believed
+    first leg 13.5 kt 20 / 3,973; believed 25 kt 1,883 / 2,339; with the true wind 3.3 kt less
+    northward 154 / 3,524 and 3,930 / 707. The steamer leads in three of the four cases, Ontario
+    in the one with both the stronger believed wind and the corrected wind. Item 12 re-run:
+    `out/endgame_r54.json`.
 
 ## Limits
 
