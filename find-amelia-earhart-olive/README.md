@@ -33,7 +33,8 @@ the working is in brackets.
 - With no fitting at all, the same images show the strip at 11 to 18% of its low-tide brightness when the sea
   is 0.3 m or more above its mean, and the result holds with clouded passes removed. [31, 35] There is no
   high ground on the reef to stand on. [32] The only ground that stays dry is the beach: an unbroken band of
-  sand about 20 to 30 m wide, in open view from the air. [33]
+  sand about 20 to 30 m wide, in open view from the air. The way to it from the strip was on bare rock only
+  for a few hours round each low water; on 2 July that closed before the last radio message. [33]
 - On an ordinary high water the breaking surf is a line about 10 m wide at the reef edge, 50 m short of the
   strip. An aircraft on the strip stood in still water, neither dry nor pounded. [34]
 
@@ -47,6 +48,8 @@ the working is in brackets.
   messages that speak of water show no such timing. [16]
 - High waters grew through the week as the credible receptions died away. [20]
 
+- McKean, the neighbouring island, has no reef flat that dries; Gardner's north-west reef is the only such
+  surface near the south end of the line. [36]
 - Of 17 places where a radio set stood in 1937, none fits the six direction-finding bearings as well as
   Gardner (4 degrees RMS without Midway's 201; next is Baker at 7). [29] But the two bearings that point most
   exactly at Gardner were taken with 0.2 to 0.65 m of water over the reef strip, and had under a 1% chance
