@@ -27,13 +27,13 @@
    "extra_track_nm": 0.0,
    "share_passing_ontario": 0.1158,
    "share_passing_steamer": 0.0047,
-   "share_on_line_by_1918": 0.3652,
+   "share_on_line_by_1918": 0.4024,
    "ontario_draws_meet_line_gmt_h": [
     19.4,
     20.5,
     21.9
    ],
-   "ontario_draws_on_line_by_1918": 0.0271,
+   "ontario_draws_on_line_by_1918": 0.0392,
    "ontario_draws_tas_kt": [
     119.63,
     130.48,
@@ -45,11 +45,11 @@
     7.3
    ],
    "steamer_draws_meet_line_gmt_h": [
-    18.58,
+    18.59,
     19.5,
     20.7
    ],
-   "steamer_draws_on_line_by_1918": 0.3324,
+   "steamer_draws_on_line_by_1918": 0.387,
    "steamer_draws_tas_kt": [
     120.54,
     130.48,
@@ -66,13 +66,13 @@
    "extra_track_nm": 0.6,
    "share_passing_ontario": 0.1615,
    "share_passing_steamer": 0.04,
-   "share_on_line_by_1918": 0.3679,
+   "share_on_line_by_1918": 0.4055,
    "ontario_draws_meet_line_gmt_h": [
     19.4,
     20.5,
     21.9
    ],
-   "ontario_draws_on_line_by_1918": 0.0238,
+   "ontario_draws_on_line_by_1918": 0.0376,
    "ontario_draws_tas_kt": [
     119.93,
     130.66,
@@ -88,7 +88,7 @@
     19.4,
     20.5
    ],
-   "steamer_draws_on_line_by_1918": 0.4132,
+   "steamer_draws_on_line_by_1918": 0.4756,
    "steamer_draws_tas_kt": [
     121.91,
     132.41,
@@ -105,13 +105,13 @@
    "extra_track_nm": 3.7,
    "share_passing_ontario": 0.0353,
    "share_passing_steamer": 0.2064,
-   "share_on_line_by_1918": 0.3678,
+   "share_on_line_by_1918": 0.4056,
    "ontario_draws_meet_line_gmt_h": [
     19.5,
     20.6,
     22.0
    ],
-   "ontario_draws_on_line_by_1918": 0.0187,
+   "ontario_draws_on_line_by_1918": 0.0269,
    "ontario_draws_tas_kt": [
     119.23,
     129.8,
@@ -127,7 +127,7 @@
     19.3,
     20.4
    ],
-   "steamer_draws_on_line_by_1918": 0.4685,
+   "steamer_draws_on_line_by_1918": 0.5358,
    "steamer_draws_tas_kt": [
     123.16,
     133.65,
@@ -144,7 +144,7 @@
    "extra_track_nm": 9.2,
    "share_passing_ontario": 0.0008,
    "share_passing_steamer": 0.1531,
-   "share_on_line_by_1918": 0.3609,
+   "share_on_line_by_1918": 0.3984,
    "ontario_draws_meet_line_gmt_h": [
     19.6,
     20.9,
@@ -166,7 +166,7 @@
     19.3,
     20.5
    ],
-   "steamer_draws_on_line_by_1918": 0.435,
+   "steamer_draws_on_line_by_1918": 0.5003,
    "steamer_draws_tas_kt": [
     123.26,
     133.71,
@@ -183,13 +183,13 @@
    "extra_track_nm": 17.1,
    "share_passing_ontario": 0.0,
    "share_passing_steamer": 0.0155,
-   "share_on_line_by_1918": 0.3496,
+   "share_on_line_by_1918": 0.3862,
    "steamer_draws_meet_line_gmt_h": [
     18.5,
     19.6,
     20.7
    ],
-   "steamer_draws_on_line_by_1918": 0.3074,
+   "steamer_draws_on_line_by_1918": 0.3643,
    "steamer_draws_tas_kt": [
     122.47,
     132.61,
@@ -206,13 +206,13 @@
    "extra_track_nm": 27.4,
    "share_passing_ontario": 0.0,
    "share_passing_steamer": 0.0002,
-   "share_on_line_by_1918": 0.3295,
+   "share_on_line_by_1918": 0.366,
    "steamer_draws_meet_line_gmt_h": [
-    18.96,
+    18.95,
     19.95,
     20.7
    ],
-   "steamer_draws_on_line_by_1918": 0.1522,
+   "steamer_draws_on_line_by_1918": 0.1848,
    "steamer_draws_tas_kt": [
     123.12,
     130.74,

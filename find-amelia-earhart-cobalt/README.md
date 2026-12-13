@@ -13,13 +13,38 @@ allow and forbid:
 
 plus a JPL DE421 ephemeris for the sun line and the Moon.
 
+## Where it stands (read this first)
+
+Nothing here locates the aircraft. What the work does establish, with the caveats in each item below:
+
+* **The ship.** A British steamer's logbook in ICOADS puts it 62-72 nm south of Nauru at 1030 GMT
+  2 July, when Nauru heard Earhart say "a ship in sight ahead". A State Department telegram of 3 July
+  relays Nauru naming the ship as the Myrtlebank, "at least 60 miles south of Nauru", arrived at
+  daybreak; the logbook ship arrives two hours before sunrise (items 1, 8, 13).
+* **Timing against geometry.** At steady airspeed a 1030 pass of USS Ontario leaves the aircraft
+  about 215 nm short of Howland at 1912 GMT, when she said "we must be on you"; a pass of the steamer
+  fits that call (item 9). But the steamer lay 66 nm off the direct track and ordinary ship's lights
+  carry about 12 nm at night, so on a direct track Ontario is 25 times the likelier sighting
+  (items 10, 11). A track bent 4-9 nm toward Nauru removes the conflict, but only if the navigator
+  believed the lighter of the two wind forecasts; Earhart's own "wind 23 knots" suggests he did not
+  (item 13 and its stress tests). The question is open.
+* **Winds.** The reanalysis has the flight-level wind from 086-096 at 20-22 kt, matching her report
+  of 23 kt. Three independent observations (Nauru balloon, Ontario's and Itasca's bridge logs) say
+  it has 3-4 kt too much northward wind on that day (items 2, 10).
+* **Which side of Howland.** Depends on the forecast the navigator trusted and on whether he got a
+  star fix: medians run from 78 nm NNW to 20 nm SSE of the island (item 10).
+* **Fuel.** Tanks dry at a median 2224-2400 GMT; fuel to reach Gardner (Nikumaroro) in 28-45 % of
+  draws whichever ship she saw (items 3, 12).
+
+Map: `out/sighting_map.png`.
+
 ## Run
 
 ```
 ./run_all.sh          # venv, downloads (~60 MB), all analyses; 15-25 min, mostly the reanalysis server
 ```
 or step by step: `fetch_icoads.py`, `fetch_20cr.py`, `fetch_20cr_v2.py`, then `winds.py`, `ships.py`,
-`ships_wide.py`, `celestial.py`, `flight.py`, `winds_crosscheck.py`, `check_bearings.py`. Each prints its headline numbers and writes `out/*.json`, `out/*.csv`, `out/*.png`.
+`ships_wide.py`, `celestial.py`, `flight.py`, `winds_crosscheck.py`, and the rest in the order of `run_all.sh`. Each prints its headline numbers and writes `out/*.json`, `out/*.csv`, `out/*.png`.
 Raw downloads go to `data/` (not committed).
 
 ## What came out (all numbers are reproduced by the scripts)
@@ -189,11 +214,11 @@ Raw downloads go to `data/` (not committed).
 
     | aim point | extra distance | passes Ontario within 12 nm, 1015-1115 | passes steamer | steamer draws on the line by 1918 |
     |---|---|---|---|---|
-    | direct to Howland | 0 | 11.6 % | 0.5 % | 33 % |
-    | 120 nm south of Nauru | 0.6 nm | 16.2 % | 4.0 % | 41 % |
-    | 90 nm south of Nauru | 3.7 nm | 3.5 % | 20.6 % | 47 % |
-    | 60 nm south of Nauru | 9.2 nm | 0.1 % | 15.3 % | 44 % |
-    | 30 nm south of Nauru | 17.1 nm | 0 | 1.6 % | 31 % |
+    | direct to Howland | 0 | 11.6 % | 0.5 % | 39 % |
+    | 120 nm south of Nauru | 0.6 nm | 16.2 % | 4.0 % | 48 % |
+    | 90 nm south of Nauru | 3.7 nm | 3.5 % | 20.6 % | 54 % |
+    | 60 nm south of Nauru | 9.2 nm | 0.1 % | 15.3 % | 50 % |
+    | 30 nm south of Nauru | 17.1 nm | 0 | 1.6 % | 36 % |
 
     A bend of 4-9 nm toward the lights she had been told about removes the conflict in items
     9-11: the steamer is then ahead at 1030, and those flights meet the 157/337 line at a median
@@ -215,7 +240,12 @@ Raw downloads go to `data/` (not committed).
   shows the mean field can be wrong by a factor of two locally.
 * The fuel model is a simple power law around Kelly Johnson's schedule; priors are listed in
   `flight.py` and `out/flight_summary.json`. It restricts, it does not decide.
-* USS Ontario's station (2 59 S 165 23 E) is quoted from secondary sources, not her deck log.
+* USS Ontario's positions and weather, and Itasca's, come from the Jacobson database's transcription
+  of the bridge logs on tighar.org, not from the logs themselves.
+* That ICOADS ship 379140 is the Myrtlebank is an inference from matching place, date and arrival
+  time; neither source names the other.
+* All 2-D results assume a steady airspeed and a simple steering rule; other agents showed they are
+  sensitive to the wind forecast assumed (their R30, R41, R46).
 * Ship positions in the Dutch deck are 1-degree squares; the British deck gives arc-minutes.
 * Nothing here locates the aircraft.
 
