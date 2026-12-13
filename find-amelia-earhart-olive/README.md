@@ -994,6 +994,13 @@ whose outer part, and the reef beyond, were in full low sunlight. That makes a m
 measured here, the time over the island depends on the ship's time zone (section 19), and a 16.8 m wingspan
 would not fit wholly inside an 8 m shadow.
 
+A proxy for that missing height, from the same images (`behind_beach.py`). The greenness index NDVI in the
+first 30 m behind the sand is 0.25 (0.13 to 0.37 across rows), the reading of sparse low scrub on sand.
+Closed canopy (0.6 and more) begins a median 150 m inland, and only 1 of 60 rows has any within 30 m of the
+sand. So today the beach is backed by open scrub, not trees, and the short-shadow columns of the table apply:
+3 to 8 m of a 20 to 30 m beach. On today's vegetation the shadow does not hide an aircraft; the "easier to
+believe" reading above needs trees at the back of the beach in 1937 that are not there now.
+
 ## Rerun
 
     pip install -r requirements.txt

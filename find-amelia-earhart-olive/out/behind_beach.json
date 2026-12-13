@@ -1,0 +1,14 @@
+{
+ "rows": 60,
+ "ndvi_first_30m_behind_sand_p10_p50_p90": [
+  0.13,
+  0.25,
+  0.37
+ ],
+ "metres_inland_to_first_ndvi_0p6_p10_p50_p90": [
+  90,
+  150,
+  600
+ ],
+ "rows_with_canopy_within_30m": 1
+}
