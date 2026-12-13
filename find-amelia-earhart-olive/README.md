@@ -88,6 +88,11 @@ the working is in brackets.
   NORTH in it, and her own bearing from Howland as the hour began was 281 degrees true. The call asked
   whether the aircraft was north or south of Howland; the message says north twice, and Gardner is south.
   The distinctive words (HOLD WITH US MUCH LONGER, ABOVE WATER, SHUT OFF) still have no source. [48]
+- The one credible reception that names a reef was heard a day after "reef" was in print. On Saturday 3 July
+  an Associated Press story, found in papers from Washington to San Antonio, said the fliers "may have
+  reached a mid-Pacific coral reef" with their radio on land; 7 of the 12 papers read for that day reported
+  distress signals heard. The Wyoming reception ("ship is on a reef") came at 8 a.m. on Sunday 4 July.
+  TIGHAR rules out a hoax there on the ground that printed news of the signals had not reached the town. [49]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1556,6 +1561,59 @@ north of Howland, away from Gardner. A hoaxer who heard the Itasca's call would 
 Earhart answering from somewhere north. Earhart sending those words from Gardner, unprompted, is the reading
 that needs the coincidence.
 
+## 49. "On a reef": was it in print before it was heard?
+
+One reception rated credible names the kind of place Gardner is. At about 1500 GMT on 4 July (8 a.m. on a
+Sunday in Rock Springs, Wyoming) sixteen-year-old Dana Randolph reported a woman's voice near 16,000 kHz
+saying, in the version printed later, "This is Amelia Earhart. Ship is on a reef south of the equator."
+TIGHAR's catalog rates it credible and says a hoax "can be ruled out", partly because the town's paper came
+out every other day, so that printed news of the signals had not reached Rock Springs.
+
+`press_reef.py` checks what was in circulation, from two dated records: the official messages (MSG8.PDF) and
+the newspapers of 2 to 5 July 1937 in the Library of Congress "Chronicling America" collection (59 pages
+that mention Earhart, full machine-read text).
+
+| Day | Papers read | What the Earhart stories said |
+|---|---|---|
+| Fri 2 July | 9 | missing; no talk of reefs or signals |
+| **Sat 3 July** | **12** | **signals heard from the plane: 7 papers (Washington, North Carolina, Juneau, Nome). Coral reef, coral atolls or "radio on land": Evening Star, San Antonio Light, Washington Times. "180 miles south of Howland" and Baker Island: 4 papers** |
+| Sun 4 July | 4 | Putnam's "coral island" hunch; Mantz's "coral atoll"; "coral atolls that dot the Pacific south of Howland" |
+| Mon 5 July | 8 | "plane on land" in 5 papers; Gardner and McKean Islands named in 4; the Wyoming and a Cincinnati "reef" report |
+
+**What this shows**
+
+1. *The words were on the wire a day earlier.* The Associated Press story of Saturday 3 July, printed that
+   afternoon in the Washington Evening Star and the San Antonio Light, says Coast Guardsmen suggested the
+   fliers "may have reached a mid-Pacific coral reef or sandspit and set up their emergency radio on land".
+   The Washington Times of the same day has the plane perhaps moored to one of the "tiny unnamed coral
+   atolls" south of Howland. That is 18 to 24 hours before the Wyoming reception.
+2. *News of the signals had travelled.* On 3 July the amateurs' reports of an SOS from the plane were in 7 of
+   the 12 papers read, including the dailies of Juneau and Nome in Alaska. This does not show which paper or
+   broadcast reached Rock Springs. It does show that the ground given for excluding a hoax or a suggestion,
+   that such news was not yet in print, does not hold for the country at large by Saturday afternoon.
+3. *The official record already put the plane south of the equator, on land.* At 2015 GMT on 3 July the Navy
+   passed on Putnam's report that amateurs had her at 1 degree 36 minutes south latitude and that he thought
+   the plane was on land.
+4. *The same-day record gives a different place.* The first written record of the Wyoming reception, a Coast
+   Guard message of 2310 GMT on 4 July, has the position as "on a reef southeast of Howland Island". The
+   wording "south of the equator" appears in the press the next day. Both fit Gardner; both also fit the
+   speculation already in print (reef, south of Howland).
+5. *Others then heard a reef too.* By 5 July a Cincinnati amateur was reported hearing that the plane "had
+   hit a reef"; later reports put it on a reef 200 miles south of Howland (9 July) and on a coral reef
+   south-west of an unknown island (7 July). The catalog rates those not credible.
+
+A smaller point on another credible item: the Kentucky reception of 1900 GMT on 3 July has the voice say
+"very dark". At Gardner the sun had risen at 1746 GMT (`daylight.py`); it was 16 degrees up. The Itasca,
+350 nm away, logged blue sky with detached cloud. The catalog suggests a squall.
+
+**What this does not show.** It does not show that Randolph read or heard any of it, or that he invented
+anything; a Commerce Department operator checked his set and his account at the time. The newspaper
+collection is thin for 1937 (a dozen papers a day), has no Wyoming or Utah daily for these dates, and three
+regional archives refused automated reading, so what reached Rock Springs is not established. Radio news is
+not searchable at all. What the test removes is the claim that the content could only have come from the
+aircraft: "on a reef", "radio on land" and "south of Howland" were the published guess of the Coast Guard
+and of Earhart's own advisers before anyone reported hearing them.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1582,6 +1640,7 @@ and `winds.py` first; then run the eight by hand.
 - GFZ Potsdam Kp index; SILSO sunspot number (Royal Observatory of Belgium).
 - NOAA-CIRES-DOE Twentieth Century Reanalysis version 3 (winds, through the cobalt folder).
 - TIGHAR document archive: Lambrecht's and Friedell's reports, Itasca radio logs, 2012 expedition notes.
+- Library of Congress, Chronicling America: US newspaper pages of 2 to 5 July 1937 (full text through loc.gov).
 - Island coordinates from Wikipedia.
 - Nino 3.4 index from HadISST, NOAA Physical Sciences Laboratory.
 - Sentinel-2 tile 1NEA (Howland and Baker), same source as above.

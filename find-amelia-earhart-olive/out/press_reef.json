@@ -1,0 +1,907 @@
+{
+ "reception_gmt": "193707041500",
+ "pages_read": 59,
+ "by_day": {
+  "1937-07-02": {
+   "pages_with_earhart": 11,
+   "papers": 9,
+   "terms_found": [
+    "equator"
+   ]
+  },
+  "1937-07-03": {
+   "pages_with_earhart": 21,
+   "papers": 12,
+   "terms_found": [
+    "Phoenix",
+    "atoll",
+    "coral",
+    "equator",
+    "on land",
+    "reef",
+    "sand spit",
+    "signals heard",
+    "south latitude",
+    "south of Howland"
+   ]
+  },
+  "1937-07-04": {
+   "pages_with_earhart": 9,
+   "papers": 4,
+   "terms_found": [
+    "atoll",
+    "coral",
+    "equator",
+    "reef",
+    "sand spit",
+    "signals heard",
+    "south of Howland"
+   ]
+  },
+  "1937-07-05": {
+   "pages_with_earhart": 18,
+   "papers": 8,
+   "terms_found": [
+    "Phoenix",
+    "atoll",
+    "coral",
+    "equator",
+    "on land",
+    "reef",
+    "sand spit",
+    "signals heard",
+    "south of Howland"
+   ]
+  }
+ },
+ "press_hits": [
+  {
+   "date": "1937-07-02",
+   "paper": "Evening star (Washington, D.C.), July 2, 1937",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-02/ed-1/?sp=2",
+   "term": "equator",
+   "words": "to Lae from Port Darwin on the Northern coast of Australia. Miss Earhart has kept her flight as close to the Equator as pos sible. At Howland, however, she will turn northward to Hawaii. MESSAGE UNDECIPHERABLE. Miss Ear"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Atlanta daily world (Atlanta, Georgia), July 3, 1937, (Church Edition)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn82015425/1937-07-03/ed-1/?sp=1",
+   "term": "coral",
+   "words": "d was in sight. The coast guard cutter Itasca prepared to search for the huge plane thought to be near a tiny coral is land. Miss Earhart was attempting an equatorial flight around the world from Oakland. Cal, starting f"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "reef",
+   "words": "70-mile hop from Lae. New Guinea, i Coast Guardsmen suggested the flyers may have reached a mid-Pacific coral reef or sandspit and set up their emergency radio on land. Weather conditions were reported fairly favorable f"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "coral",
+   "words": "a 2.570-mile hop from Lae. New Guinea, i Coast Guardsmen suggested the flyers may have reached a mid-Pacific coral reef or sandspit and set up their emergency radio on land. Weather conditions were reported fairly favor"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "sand spit",
+   "words": "hop from Lae. New Guinea, i Coast Guardsmen suggested the flyers may have reached a mid-Pacific coral reef or sandspit and set up their emergency radio on land. Weather conditions were reported fairly favorable for safet"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "equator",
+   "words": "s operators\u2014 Walter McMenamy and Carl Pierson\u2014 interpreted radio signals as placing the plane adrift near the Equator be tween Gilbert Islands and Howland Island, the latter Miss Earhart's desti nation when her fuel was"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "Phoenix",
+   "words": "Mill I j alMaki* Ll, \u00bbMarak\u00abl Abaian* I _ .Tarawa GILBERT Abtmima ISLANDS \"\"^Nonouti 4- TO .y1 Btro _ I ,,\u00abA PHOENIX ISLANDS KINGSMILL*4r0r\u00bb* .End.rbu,\u201e GROUP a Airni* a Otfdntra Hu\" \u00ab\u00bbydnav NanuiMI |'t Niulao I a ^.Nui"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "on land",
+   "words": "n suggested the flyers may have reached a mid-Pacific coral reef or sandspit and set up their emergency radio on land. Weather conditions were reported fairly favorable for safety of the pair, whether they were on a remo"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "atoll",
+   "words": "land. Weather conditions were reported fairly favorable for safety of the pair, whether they were on a remote atoll or adrift. A heavy smoke belched from the funnels of the gleaming white, 250 foot cutter Itasca, visible"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": ".No. post office, Washington, D. c. 3 937-THIRTY PAGES. OP) Main* Associated Prs\u201e. TWO CENTS. MISS EARHART\u2019S VOICE HEARD IN S 0 S SPURS SEARCHERS FOR PLANE t Amateurs Pick Up Signals at 10 A.M. SHIPS, FLYERS RUSH TO SCE"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=3",
+   "term": "sand spit",
+   "words": "the glare of a rising sun, officers of the Itasca said. Miss Earhart ap parently overshot the island, a mere sand spit a mile and a half long and but 2 feet above the water, and was forced down a short time later. Exact"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Evening star (Washington, D.C.), July 3, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-03/ed-1/?sp=3",
+   "term": "south of Howland",
+   "words": ", Comdr. Clarence S. Williams, expressed belief today that she may have landed at Baker Island, some 40 miles south of How land Island, the dot of land she missed. Williams said Muss Earhart and her navigator, Fred Noona"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "Henderson daily dispatch (Henderson, N.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn91068401/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "ear Coast of Australia; Plane\u2019s Call Letters Heard Follow ing \u201cSOS\u201d Honolulu, July 3. \u2014(AP) \u2014Reports that the voice of tousle-haired Amelia Earhart had teen picked up calling \u201cSOS\u201d from the mystery spot where she is lost"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "nder Clarence Strong Williams, expressed belief today that she may have landed at Baker island, some 45 miles south of How land island, the southern Pacific stopping place she missed. Commander Williams said Miss Earhart"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=2",
+   "term": "reef",
+   "words": "AY. 3IGNALS ol JEARGH FOR AMELIA S (Continued From Page One) the fliers may have reached a mid- Pacific coral reef or sand split and set up their emergency radio on land. Weather conditions were fairly favorable for the"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=2",
+   "term": "coral",
+   "words": "SATURDAY. 3IGNALS ol JEARGH FOR AMELIA S (Continued From Page One) the fliers may have reached a mid- Pacific coral reef or sand split and set up their emergency radio on land. Weather conditions were fairly favorable fo"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=2",
+   "term": "sand spit",
+   "words": "ALS ol JEARGH FOR AMELIA S (Continued From Page One) the fliers may have reached a mid- Pacific coral reef or sand split and set up their emergency radio on land. Weather conditions were fairly favorable for the safety o"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=2",
+   "term": "equator",
+   "words": "not functioning properly was expressed in a mes sage from the Itasca shortly before darkness closed over the equator with no results in the vessel's search. From Honolulu a broadcast sta tion (KGU) attempted to r\u00a2lay in"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "San Antonio light (San Antonio, Tex.), July 3, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-03/ed-1/?sp=2",
+   "term": "on land",
+   "words": "age One) the fliers may have reached a mid- Pacific coral reef or sand split and set up their emergency radio on land. Weather conditions were fairly favorable for the safety of the pair. SMOOTH SEA. Weather men said the"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Nome daily nugget (Nome, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn87062014/1937-07-03/ed-1/?sp=1",
+   "term": "equator",
+   "words": "de ductions would place Amelia and her companion Noon an. between 100 and 200 miles of Howland Is., near the equator, on her flight from Lea. New Guinea. The plane was last heard from in the air at 11:12 A. M. PST yeste"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Nome daily nugget (Nome, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn87062014/1937-07-03/ed-1/?sp=1",
+   "term": "south latitude",
+   "words": "he longitude and the latter, latitude, but no one was able to say whether West or East longitude or North and South latitude. The position of the plane, according to the best de ductions would place Amelia and her compan"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Nome daily nugget (Nome, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn87062014/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "NES TO^ ASSIST IN SEARCH AMELIA EARHART (Bv The Associated Press) LOS ANGELES. July 3, Repeated radio calls\u2014 \u2018SOS KHAQQ\u201d, the call letters of Amelia Earhart\u2019s olane, were heard for several minutes shortly after 1:30 A. M"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington daily news (Washington, D.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "oor. TORTOISE shell glasses, open end case. corner Nex York Ave., 6th St N W. Mason, NAt 3000. Mr. Aviatrix\u2019s Voice Heard 8:30 A. M Then Signals End Ships and Planes Comb Pacific Area Where Globe-Girdling Flier Was Force"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington daily news (Washington, D.C.), July 3, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-03/ed-1/?sp=3",
+   "term": "atoll",
+   "words": "ill Anderson, a sea cap tain who has cruised the South Seas for many years and is familiar with the currents, atolls.) winds and the tiny Pacific By CAPT. BILL ANDERSON Copyright. 1937. By United Press HONOLULU, T. H I b"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington daily news (Washington, D.C.), July 3, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-03/ed-1/?sp=3",
+   "term": "signals heard",
+   "words": "hark infested ocean or some lonely island. The plane was due at Howland at noon Pacific time, yesterday. WEAK SIGNALS Signals believed to to be from the lost plane were picked up along a far flung front. The Coast Guard"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=1",
+   "term": "coral",
+   "words": "earchers believed that the aviatrix may have succeeded in mooring the plane safely to one of the tiny unnamed coral atolls (Continued on Page 2, Col. 3)"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=1",
+   "term": "equator",
+   "words": "dots and dashes if you get us,\u201d the mes sage added. The British man-of-war Achilles, 1600 miles south of the Equator 'near Solomon Islands, flashed the message to the mainland, via Honolulu The Achilles reported It pick"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=1",
+   "term": "atoll",
+   "words": "rs believed that the aviatrix may have succeeded in mooring the plane safely to one of the tiny unnamed coral atolls (Continued on Page 2, Col. 3)"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "oonan. Forced down by exhaustion of fuel on their hop to lonely Howland Island, the two have been sending out SOS calls picked up by ships and stations ashore. This picture of Mrs. Putnam was made at Caripito, Vene zuela"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=2",
+   "term": "atoll",
+   "words": "sted waters, Miss Earhart radioed the cutter Itasca, which was stationed at Howland, to guide her to the tiny atoll by a radio beam. This message, at 11:42 a. m. (P.S.T.), yesterday read: \u201cCan\u2019t make landfall. Have only"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The Washington times (Washington [D.C.]), July 3, 1937",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-03/ed-1/?sp=2",
+   "term": "south of Howland",
+   "words": "udy. House I Not In geasion. Earhart Plane Adrift In Mid-Pacific (Continued from Page 1) that dot the Pacific south of How land Island. Air Tender in Search The Navy aircraft tender Shaw, near Johnston Island, was ordere"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The daily Alaska empire (Juneau, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045499/1937-07-03/ed-1/?sp=1",
+   "term": "equator",
+   "words": "Believed Down The position would place the plane down between 100 and 200 miles from Howland Island, near the equator. The last heard from the plane while in the air \u00abw- J&U2 aah. PST yesterday,. when the fliers re porte"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The daily Alaska empire (Juneau, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045499/1937-07-03/ed-1/?sp=1",
+   "term": "south latitude",
+   "words": "e and the latter the latitude but the receivers are un able to say whether west or east longitude or north or south lati tude. Where Believed Down The position would place the plane down between 100 and 200 miles from Ho"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The daily Alaska empire (Juneau, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045499/1937-07-03/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "pped the Earhart flight, said he held out hopes that the two fliers may have landed on Baker Island, 45 miles south of Howland. He said the two may have over-corrected their course for trade winds at one extreme of the c"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The daily Alaska empire (Juneau, Alaska), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045499/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "s steaming full speed towards the south. RADIO CALLS HEARD IX)S ANGELES, Cal.. July 3.\u2014 Repeated radio calls \"SOS\" and \"KHAQQ.\" the latter the call let ters of the Earhart plane, were heard for several minutes shortly af"
+  },
+  {
+   "date": "1937-07-03",
+   "paper": "The times-news (Hendersonville, N.C.), July 3, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-03/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "land at noon yesterday. An amateur radio operator at Los Angeles re ported he distintcly heard Miss Eurhart's voice calling SOS, SOS, at 5:30 a. m., Pacific time. Signals from the plane were picked up along the far flung"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Atlanta daily world (Atlanta, Georgia), July 4, 1937, (City Edition)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn82015425/1937-07-04/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "8 Williams, wtio mapped the flight, that the expen sive plane may have landed at Baker Island, some 40 miles south of Howland Island, the small island she missed. Some assurance also came from faint SO'S calls received"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=1",
+   "term": "coral",
+   "words": "d her again and again. \"Everything is going to be all right.\u201d \u201cI have a hunch they are sitting somewhere on a coral island and send ing out their signals,\" said Putnam. \u201cFred\u2019s probably out sitting on a rock now catching"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "ean without having sighted the plane and with no w\u2019ord whatever from the missing flyers. Recurring reports of S O S calls being heard from the helpless Earhart plane buoyed hopes of relatives and friends but some of the"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "5",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=5",
+   "term": "coral",
+   "words": "land was in sight. Despite this report, Mantz said at Burbenk, Calif., he felt confident she had reached some coral atoll and even if she had not. the two-man rubber raft cotild float \"indefinitely.\" Frankly concerned, P"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "5",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=5",
+   "term": "sand spit",
+   "words": "art's ultimate rescue. Ship Unm 100 Miles Weat. Sailing-ships ply about 300 miles west of Howland, a treeless sandspit on a direct air line from Honolulu to Australia. The island, 1.500 miles from Honolulu, is only a mil"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "5",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=5",
+   "term": "equator",
+   "words": "encountering the snow and sleet at high altitude. Snow is un known at Howland Island, only 50 miles from the Equator. Great Hasard in Sun. Rescue workers said the sun there would be a great hazard to survival of any one"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "5",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=5",
+   "term": "atoll",
+   "words": "perators had really picked up a message from the plane and that Mis* Earhart and her navigator had reached an atoll in the South Pacific. Searcher* said they had reason to believe the last message from the plane came at"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "Evening star (Washington, D.C.), July 4, 1937",
+   "page": "5",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-04/ed-1/?sp=5",
+   "term": "south of Howland",
+   "words": "elf testing on an 86-meter wave length. Coest Guard officers concentrated their search in a hundred-mile area southwest of Howland. saying it was beyond belief\" that the woman flyer overshot the island. Cloudy Weather Fo"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=1",
+   "term": "reef",
+   "words": "f. Hope that remained was pinned on the possibility that the fliers had landed on one of the many smatl coral reefs and sandspots in the Howland island vicinity. The ship was forced down in the shark-infested waters yest"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=1",
+   "term": "coral",
+   "words": "itself. Hope that remained was pinned on the possibility that the fliers had landed on one of the many smatl coral reefs and sandspots in the Howland island vicinity. The ship was forced down in the shark-infested water"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "reef",
+   "words": "ternative possibility is that before their fuel gave out the pair might have managed to land near some lonely reef or sandbar. Many islets shunt their shoulders above \u2019Lhe equatorial seas far from regular shipping lanes."
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "coral",
+   "words": "archers believe that the avia trix may have succeeded in moor ing the plane safely to one of the tiny unnamed coral atolls that dot the Pacific south of Howland island. Woman With $50,000 to Finish WPA Job PORT ARTHUR, J"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "sand spit",
+   "words": "e possibility is that before their fuel gave out the pair might have managed to land near some lonely reef or sandbar. Many islets shunt their shoulders above \u2019Lhe equatorial seas far from regular shipping lanes. SOUTH O"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "equator",
+   "words": "or in Los Angeles, Walter Mc ]Meanamy. reported hearing Miss THE SAN ANTONIO LIGHT. land island, right on the equator. Navigators believe she either went wide of her mark or overshot the island and her fuel supply was ex"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "atoll",
+   "words": "s believe that the avia trix may have succeeded in moor ing the plane safely to one of the tiny unnamed coral atolls that dot the Pacific south of Howland island. Woman With $50,000 to Finish WPA Job PORT ARTHUR, July 3."
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "south of Howland",
+   "words": "eef or sandbar. Many islets shunt their shoulders above \u2019Lhe equatorial seas far from regular shipping lanes. SOUTH OF HOWLAND. Trying to interpret fragments of earlier messages from the plane ap parently trying to give"
+  },
+  {
+   "date": "1937-07-04",
+   "paper": "San Antonio light (San Antonio, Tex.), July 4, 1937, (LATE MORNING)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-04/ed-1/?sp=4",
+   "term": "signals heard",
+   "words": "ir ears, heard the faint call: \u201cSOS\u2014KHAQQ\u2014SOS\u2014KHAQQ.\" Then at 6:42 a. m. Howland time (2:42 p. m. E. D. T the signal sud denly died and has not been heard again. The search for the air queen's $80,000 \u201cflying laboratory\u201d"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=1",
+   "term": "Phoenix",
+   "words": "oast Guardsmen in Honolulu last night placed the sender in the vicinity of Gardner and Mc Kean Islands in the Phoenix Group approximately 150 miles south of How land. This bearing may be inaccurate because of the weaknes"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=1",
+   "term": "on land",
+   "words": "^gund out. when rain began to leak,.\u2122iugh the structure which has been visited by literally Billions of PLANE ON LAND, EARHART RADIO MESSAGE HINTS Three Dashes Come in on Lost Aviatrix\u2019s Wavelength in Reply to Instructio"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "placed the sender in the vicinity of Gardner and Mc Kean Islands in the Phoenix Group approximately 150 miles south of How land. This bearing may be inaccurate because of the weakness of the signals The British steamer M"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "roup approximately 150 miles south of How land. This bearing may be inaccurate because of the weakness of the signals The British steamer Moorbv, 240 miles north of Howland, reported it heard a strong, continuous carrier"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=2",
+   "term": "atoll",
+   "words": "ound at the spot where It landed, unless by some chance the flyers were able to find some island or Iso lated atoll. The current charts In dicate currents ranging from 10 to 40 miles a day, running in a west erly directi"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=2",
+   "term": "south of Howland",
+   "words": "ourse about S degrees to the right to have overcome the effect of this wind, and was probably head ing to the south of Howland Island. Now let us suppose that when the sun set the trade winds diminished in strength. Perh"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "reef",
+   "words": "eir position, she and Noonan came down at some spot presumably near Howland, but whether they reached a coral reef or landed in shark-infested waters, no one knows. The Lexington, carrying its brood of 57 planes, accompa"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "coral",
+   "words": "of their position, she and Noonan came down at some spot presumably near Howland, but whether they reached a coral reef or landed in shark-infested waters, no one knows. The Lexington, carrying its brood of 57 planes, a"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "sand spit",
+   "words": "hin 57 miles of Howland Is land. Plane Missed Tiny Island. Miss Earhart missed this tiny mile and-a-half-long sandspit, hardly vis ible in the vast equatorial Pacific, as she and Noonan blazed a new air trail eastward fr"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "Phoenix",
+   "words": "said if the message was authentic the plane was roughly in the vicinity of Gard ner and McKean Islands in the Phoenix group, approximately 150 miles south of Howland. If the signals were a hoax they were being broadcast"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "on land",
+   "words": "indicated the plane was floating in the water. The station had instructed: \u201cIf on water send eight dashes. If on land keep silent.\u201d Colonists on Baker Island, 40 miles south of Howland, radioed the Coast Guard that they"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "atoll",
+   "words": "htened hope^ that the daring woman flyer and j Noonan will be rescued trom their plane, down either on a tiny atoll or in the ocean itself. It came while radio listeners all around the Pacific and far inland sought anew"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "south of Howland",
+   "words": "had instructed: \u201cIf on water send eight dashes. If on land keep silent.\u201d Colonists on Baker Island, 40 miles south of Howland, radioed the Coast Guard that they heard a voice broad casting: \"KHAQQ (Earhart plane call le"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=3",
+   "term": "signals heard",
+   "words": "e report of the Cincinnati radio amateur, Ray Mahoney, came several hours alter the last previous myster ious voice had been heard by radio listeners. \"The signals were weak.\u201d said Mah oney, \"about all I could make out w"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Evening star (Washington, D.C.), July 5, 1937",
+   "page": "8",
+   "url": "https://www.loc.gov/resource/sn83045462/1937-07-05/ed-1/?sp=8",
+   "term": "reef",
+   "words": "broad Pacific In a plane kept above the surface by empty gas tanks? Is her plane stranded somewhere on a tiny reef, hanging there at the mercy of tides and winds? Or, is all this great search in vain? The Navy is putting"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Henderson daily dispatch (Henderson, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn91068401/1937-07-05/ed-1/?sp=1",
+   "term": "Phoenix",
+   "words": "y an American and coast guardsmen here placed the sender in the vicinity of Gardner and McKean islands in the Phoenix group, approximately 150 miles south of Howland. Officials said the later bearing\u00ae may be inaccurate b"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Henderson daily dispatch (Henderson, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn91068401/1937-07-05/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "placed the sender in the vicinity of Gardner and McKean islands in the Phoenix group, approximately 150 miles south of Howland. Officials said the later bearing\u00ae may be inaccurate because of the weakness of the signals."
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "Henderson daily dispatch (Henderson, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn91068401/1937-07-05/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "50 miles south of Howland. Officials said the later bearing\u00ae may be inaccurate because of the weakness of the signals. The British steamer Moorby, 240 miles north of Howland, reported it heard a strong continuous carrier"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=1",
+   "term": "reef",
+   "words": "Earhart plane. One series of messages, inter preted variously as meaning the plane was sinking, located on a reef or running out of gasoline with which to operate the radio trans mitter, were among dozens picked up by s"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "2",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=2",
+   "term": "equator",
+   "words": "Y AMELIA MISSES TINY HOWLAND ISLE This tiny speck in the Pacific ocean, How nd island, only 50 miles from the equator, AMELIA HUNT JONE CHARTED LOS ANGELES, July 5\u2014\u2122\u2014 Lieut. Commander Clarence S. Wil liams said today the"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=4",
+   "term": "sand spit",
+   "words": "than heard at Baker, indicating, they said, the message originated south of Baker. This mile-and-a-half long sand spit, hardly visible in the vast equatorial Pacific, was missed by the aviatrix and Navigator Fred erick"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=4",
+   "term": "Phoenix",
+   "words": "an and coast guardsmen here last night placed the sender in the vicinity of Gardner and McKean islands in the Phoenix group, ap proximately 150 miles south of How land. Officials said the later bearing may be inaccurate"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=4",
+   "term": "on land",
+   "words": "ndicated the plane was floating in the water. The station had instructed: \u201cIf on water send eight dashes.\u2018 If on land keep silent.\u201d The coast guard portable station on Howland island reported it had\u2018 heard the broadcast"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=4",
+   "term": "south of Howland",
+   "words": "laced the sender in the vicinity of Gardner and McKean islands in the Phoenix group, ap proximately 150 miles south of How land. Officials said the later bearing may be inaccurate because of the weakness of the signals."
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "San Antonio light (San Antonio, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn85060004/1937-07-05/ed-1/?sp=4",
+   "term": "signals heard",
+   "words": "50 miles south of How land. Officials said the later bearing may be inaccurate because of the weakness of the signals. The British steamer, Moorby, 240 miles north of Howland, reported it heard a strong continuous carrie"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Laredo times (Laredo, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86089568/1937-07-05/ed-1/?sp=1",
+   "term": "Phoenix",
+   "words": ". It expressed belief if signals were unauthentic they were probzbly being broadcast from coast or one of the Phoenix group islands. Meanwhile the navy rushed its fastest warships, and the aircraft car rier Lexington sou"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Laredo times (Laredo, Tex.), July 5, 1937, (HOME EDITION)",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86089568/1937-07-05/ed-1/?sp=1",
+   "term": "on land",
+   "words": "ock this morning lPaci\ufb01c Time on the Earhart wave length was the most hopeful sign yet she is stiil alive and on land. He said he heard the dashes imme diately after the Pan-American iHawaiian station sent instructions o"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=1",
+   "term": "reef",
+   "words": "cond Class Matter by D. C. Post Otfice HOME EDITION 2( \u2018ALIVE, BETTER HURRY,\u2019 RADIOS AMELIA FROM TINY UNKNOWN REEF \u2018Can\u2019t Last Much Longer\u2019 Rockets at Ellipse Tonight to Be Seen Thruout the Capital t High Pieces\u2019 to Pred"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=3",
+   "term": "reef",
+   "words": "ashed into a fence at Potomac The driver said an auto Yards. forced him from the road. Earhart is Believed on Reef in Pacific (Continued From Page 1) signals from the plane, seven U. S. warships raced over the ocean in o"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=3",
+   "term": "coral",
+   "words": "oute from Coronado Roads at full draft. At Howland it would loose its aircraft on a criss-cross search of the coral atolls surrounding the pinpoint near which Miss Earhart is thought to have landed. Four destroyers\u2014the C"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=3",
+   "term": "on land",
+   "words": "as requested. I The station then started broadcast- i ing asking that the fliers break their signals twice if on land, three times I if on water. No responses to that request were heard. MAY BE ON LAND The signals which"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=3",
+   "term": "atoll",
+   "words": "rom Coronado Roads at full draft. At Howland it would loose its aircraft on a criss-cross search of the coral atolls surrounding the pinpoint near which Miss Earhart is thought to have landed. Four destroyers\u2014the Cushing"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington daily news (Washington, D.C.), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn82016181/1937-07-05/ed-1/?sp=3",
+   "term": "signals heard",
+   "words": "alls. RETURN SIGNALS Radio station KGMB in Honolulu sent a general broadcast every half hour asking Amelia to signal if she heard it. Shortly after the 8 p. m. (12:30 p. m. EST) general broadcast, stations reported the s"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington times (Washington [D.C.]), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-05/ed-1/?sp=3",
+   "term": "reef",
+   "words": "he crash of the plane and are floating on the wreckage or have found haven on one of the unnumbered atolls or reefs spotting the region. Hopes soared through the day yesterday with the receipt of re peated signals that w"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington times (Washington [D.C.]), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-05/ed-1/?sp=3",
+   "term": "on land",
+   "words": "seemed certain the plane had been forced down on some tiny island in the South Pacific. If the plane were not on land. Miss Earhart and her com panion would not be able to use the radio which would be partly under water."
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington times (Washington [D.C.]), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-05/ed-1/?sp=3",
+   "term": "atoll",
+   "words": "survived the crash of the plane and are floating on the wreckage or have found haven on one of the unnumbered atolls or reefs spotting the region. Hopes soared through the day yesterday with the receipt of re peated sign"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington times (Washington [D.C.]), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-05/ed-1/?sp=3",
+   "term": "south of Howland",
+   "words": "by Amelia Earhart Putnam and Capt. Fred J. Noonan in their flying laboratory. The pair is now believed to be south of Howland on an islet, per haps not even charted. THE WASHINGTON TIMES, MONDAY, JULY 5, 1937 HOFFMAN SA"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The Washington times (Washington [D.C.]), July 5, 1937",
+   "page": "3",
+   "url": "https://www.loc.gov/resource/sn84026749/1937-07-05/ed-1/?sp=3",
+   "term": "signals heard",
+   "words": "water or fuel would hold out until the arrival of either the Lexington or Colorado with addi tional supplies. Signals Peculiar The signals heard throughout yesterday were termed peculiar by radio men and might have been"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=1",
+   "term": "reef",
+   "words": "ain proof that Amelia Ear hart and her flying companion, Capt. Fred Noonan, were alive, either adrift or on a reef south of Howland island. The signals, first contact made with the $80,000 \"flying labora tory\" since it w"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=1",
+   "term": "equator",
+   "words": "ne, changed its course after receiving reports of the signals picked up by Pan American, and heeded .cwee th. equator toward a point about zuu miles below Howland. HUGE AIR JVmcHT POISED FOR FLIGHT A huge naval patrol pl"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=1",
+   "term": "south of Howland",
+   "words": "roof that Amelia Ear hart and her flying companion, Capt. Fred Noonan, were alive, either adrift or on a reef south of Howland island. The signals, first contact made with the $80,000 \"flying labora tory\" since it was fo"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "1",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=1",
+   "term": "signals heard",
+   "words": "r message said, \"Waterlogged\u2014can't last much longer.\" These messages were relayed to Honolulu after four weak signals were picked up by three powerful radio stations were believed to have formed the first two way contact"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=4",
+   "term": "south of Howland",
+   "words": "knell said KGMB's signals for an unexplained reason were better heard at Howland and Ba ker islands, 35 miles south of Howland, than the other Honolu lu station. Pan-America's apparent con tact with the Earhart plane wag"
+  },
+  {
+   "date": "1937-07-05",
+   "paper": "The times-news (Hendersonville, N.C.), July 5, 1937",
+   "page": "4",
+   "url": "https://www.loc.gov/resource/sn86063811/1937-07-05/ed-1/?sp=4",
+   "term": "signals heard",
+   "words": "station will stand by in an effort to pick up the return signals with its beam finder. liicknell said KGMB's signals for an unexplained reason were better heard at Howland and Ba ker islands, 35 miles south of Howland,"
+  }
+ ],
+ "official_messages_before_reception": [
+  {
+   "gmt": "193707031020",
+   "from": "COMFRANDIV",
+   "terms": [
+    "signals heard"
+   ],
+   "text": "NMC DE KPH FOLLOWING FROM VKT VOICE HEARD FAIRLY STRONG SIGS STRENGTH TO S3 0843 0854 GMT 48.31 METERS SPEECH NOT INTERPRETED OWING BAD MODULATION OR SPEAKER SHOUTING INTO MICROPHONE BUT 3S CE SIMILAR TO THAT EMITTED FROM PLANE IN FLIGHT LAST NIGHT WITH EXCEPTION NO HUM ON PLANE IN BACK GROUND VKT HAS NOT YET CONTACTED WITH NRUI"
+  },
+  {
+   "gmt": "193707031330",
+   "from": "CAREY",
+   "terms": [
+    "signals heard"
+   ],
+   "text": "PASSING OVER SWAN ALTITUDE 1000 FEET Comment1 TIME LISTED AS 0140; 0240 IS CORRECT, AS PER NAVIGATION CHECK ON PBY, SWAN Commemo2: N14 SAYS 10,000 FEET; PROBABLY 10,000 CONSIDERING INCORRECT TIME AS WELL. _____________________________________________________________________________________________________________________________"
+  },
+  {
+   "gmt": "193707031330",
+   "from": "ITASCA",
+   "terms": [
+    "coral",
+    "signals heard"
+   ],
+   "text": "RDO ISCG ITASCA CK 239 PRESS COLLECT 0300 HST 3 (JULY); PRESS COLLECT ASSOCIATED SANFRANCISCO VIA MACKAY; SINCE EIGHT FIFTY FIVE AM THIS MORNING WHEN EARHART BELIEVED GIVEN SUN LINE POSITION QUOTE ONE FIVE SEVEN DASH THREE THREE SEVEN UNQUOTE WITH NO REFERENCE POINT COMMA UNHEARD UNSEEN STOP ITASCA RADIO OPERATORS SINCE OPEN ALL"
+  },
+  {
+   "gmt": "193707032015",
+   "from": "COM12",
+   "terms": [
+    "south latitude",
+    "on land"
+   ],
+   "text": "PUTNAM REPORTS AMATEUR OPERATORS VICINITY LOSANGELES HAVE INTERCEPTED POSITON REPORTS EARHART PLANE ONE DEGREE 36 MINUTES SOUTH LAT 179 DEGREES EAST LONGITUDE PERIOD HE BELIEVE POSSIBILITY PLANE ON LAND AND SENDING INTERMITTENT SIGNALS "
+  },
+  {
+   "gmt": "193707040140",
+   "from": "COMDT",
+   "terms": [
+    "signals heard"
+   ],
+   "text": "DUE TO CONFLICTING REPORTS OF RECEIPT OF EARHART BROADCAST REQUEST ITASCA NOT REPEAT NOT USE 3105 OR 6210 KILOCYCLES NEXT TWO NIGHTS TO PERMIT ABSOLUTE CHECK ON AUTHENTICITY OF CALLS AND TO PERMIT MONITORING OF ABOVE FREQUENCIES BY USE OF DIRECTIONAL ANTENNAE ______________________________________________________________________"
+  },
+  {
+   "gmt": "193707040208",
+   "from": "COM14",
+   "terms": [
+    "signals heard"
+   ],
+   "text": "SECRETARY TREASURY MORGENTHAU DESIRES THAT YOU FURNISH THE LATEST INFORMATION AVAILABLE ON EARHART PLANE AT TIME OF PREPARATION OF A DISPATCH WHICH WILL REACH HEADQUARTERS NOT LATER THAN 0630 PLUS FIVE TIME 4 JULY 1937 PERIOD ADVISE IF SIGNALS HAVE BEEN HEARD AT ANY TIME AND IF SO WHEN THEY STARTED AND WHEN THEY CEASED Source: T"
+  },
+  {
+   "gmt": "193707040700",
+   "from": "CAREY",
+   "terms": [
+    "signals heard"
+   ],
+   "text": "RDO USCG ITASCA NR/CK 2030 HST 3RD; PRESS COLLECT ASSOCIATED SANFRANCISCO VIA MACKAY; USCG ITASCA NORTH PACIFIC; AN AREA 8240 SQUARE MILES COMBED SINCE START HUNT FRIDAY TEN THIRTY SEVEN AM TO SATURDAY EIGHT PM MISSING EARHART NOONAN NORTH AND NORTHEAST HOWLAND STOP TOMORROW AM SEARCH BE WORKED NORTHWEST STOP FOLLOWING LATER ARE"
+  }
+ ],
+ "first_official_record_of_the_reception": [
+  {
+   "gmt": "193707042310",
+   "from": "COMFRANDIV",
+   "text": "UNCONFIRMED REPORTS FROM ROCKSPRINGS WYOMING STATE EARHART PLANE HEARD 16000 KCS REPORTED POSITION ON A REEF SOUTHEAST OF HOWLAND ISLAND THIS INFORMATION MAY BE AUTHENTIC AS SIGNALS FROM MID PACIFIC AND ORIENT OFTEN HEARD INLAND WHEN NOT AUDIBLE ON COAST VERIF"
+  },
+  {
+   "gmt": "193707042332",
+   "from": "LEXINGTON",
+   "text": "UNCONFIRMED REPORTS FROM ROCKSPRINGS WYOMING STATEEARHART [SIC] PLANE HEARD 16000 KCS PERIOD POSITION ON A REEF SOUTHEAST OF HOWLAND ISLAND THIS INFORMATION MAY BE AUTHENTIC AS SIGNALS FROM MID PACIFIC AND ORIENT OFTEN HEARD INLAND WHEN NOT AUDIBLE ON COAST VE"
+  }
+ ]
+}
