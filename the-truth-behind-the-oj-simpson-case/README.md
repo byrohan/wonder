@@ -139,3 +139,19 @@ The modeled attempts come from [Nov 22](https://walraven.org/simpson/nov22-96.ht
 The middle afternoon attempts are included too. The output collapses duplicate pair labels in the table of relaxations. No pair on the same line passes all four requirements even without any proximity restriction. For the 22:03 pair, the first possible start is at least **67 minutes 1 second** after the last possible start of the later forwarded event, on the same carrier minute convention. A uniform clock correction cannot reverse the order. It is also at least **25 minutes 1 second** after the latest callback start if the two systems agree. Both differences use whole seconds and the most favorable endpoints.
 
 Simpson raised confusion between days and the earlier golf trip in the deposition at 2202–2215 and 2784–2807. He also described an outgoing greeting on her own machine (Nov 25 at 326–361). Those are alternatives to examine. Passing this relaxed screen does not show that the afternoon is what he remembered. Neither the bill nor the repetition locates the 22:03 phone. A missing call, a different answering system or a recollection combining separate events is outside this four-condition model.
+
+## Checking the disputed message against a public recording
+
+A [public index](https://oj--simpson.blogspot.com/) links a [32-minute interview copy](https://drive.google.com/file/d/0B-bEyazi8WAuaVhSNkgzZmwwakU/view). Listen near **11:20–11:26** before looking at the two texts in `episodes.py`. This is a compressed derivative with no verified chain of custody. The digest in `audio-sources.json` fixes the copy, not its authenticity. The software only reports pattern counts and flags per window. No recordings or transcripts are redistributed.
+
+This optional experiment needs about 5.1 GB of downloads plus a local Python environment, FFmpeg from imageio-ffmpeg, curl and time for CPU inference. I used CPython 3.13 on Apple silicon. The other scripts do not require any speech models.
+
+```sh
+python3 -m venv .cache/audio-env
+.cache/audio-env/bin/python -m pip install --only-binary=:all: -r audio-requirements.txt
+.cache/audio-env/bin/python listen.py
+```
+
+Use `LISTEN_CACHE` to point to an existing asset directory, `--offline` to require cached assets, `--trace` to inspect decoded hypotheses locally and `--models ctc` for the smaller exploratory baseline only. The source downloads are verified before use. Model output can vary across CPU backends. See [Wav2Vec2](https://huggingface.co/Xenova/wav2vec2-base-960h), [Whisper medium.en](https://huggingface.co/Systran/faster-whisper-medium.en) and [large-v3](https://huggingface.co/Systran/faster-whisper-large-v3).
+
+The CTC pilot uses greedy decoding. The two Whisper models each see the same twelve windows with different start and end points, without transcript prompts. In two more runs per window, only one short segment is silenced, at 680.36–681.68 s or 682.68–683.92 s. The masks are approximate. A mute can affect adjacent syllables and alter decoding elsewhere. Other phrases are controls, including the call and checking for messages. The broader optional “me” match was added after seeing a first large-model output. These are dependent sensitivity checks, never independent votes or probabilities. Read the literal patterns in `mark()` before interpreting a missing match.
