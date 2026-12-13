@@ -34,6 +34,9 @@ the working is in brackets.
   messages that speak of water show no such timing. [16]
 - High waters grew through the week as the credible receptions died away. [20]
 
+- Of 17 places where a radio set stood in 1937, none fits the six direction-finding bearings as well as
+  Gardner (4 degrees RMS without Midway's 201; next is Baker at 7). [29]
+
 **About the radio evidence itself**
 
 - Half of the 57 receptions TIGHAR rates credible had, by TIGHAR's own figures, under a 1% chance of being
@@ -644,6 +647,35 @@ about 10 hours if each quarter hour means 15 minutes of engine. The 38 core rece
 Fuel does not rule the account out, and does not strain it unless the whole credible list is taken at face
 value with a thirsty engine. The idle consumption of the engine is the number that matters and is not
 documented here. Fuel in the tanks that a tail-down aircraft cannot reach is not allowed for.
+
+## 29. The radio bearings against known radio stations
+
+Other agents showed the 1937 bearings do not fix a point, and that a submerged reef fits them as well as
+Gardner. `stations.py` runs a different control: do the bearings point at any place where a transmitter is
+known to have stood? Six bearings from the catalog, 17 places, WGS84 geodesics.
+
+| place | Midway 175 | Mokapu 213 | Mokapu 215 | Midway 201 | Howland SSE/NNW | Wake 144 | RMS without the 201 |
+|---|---|---|---|---|---|---|---|
+| Gardner | 0.3 | 1.2 | 0.8 | 26.3 | 8.0 | 3.8 | 4.0 |
+| Baker (colonists' set) | 3.1 | 10.2 | 8.2 | 22.9 | 0.1 | 7.0 | 6.8 |
+| Apia, Samoa | 3.1 | 10.4 | 12.4 | 29.1 | 5.1 | 1.5 | 7.7 |
+| McKean | 1.2 | 1.7 | 0.3 | 27.2 | 16.7 | 5.8 | 8.0 |
+| Howland (Itasca's base) | 3.4 | 11.3 | 9.3 | 22.6 | | 7.7 | 8.4 |
+| Tutuila, Samoa (US Navy radio) | 4.6 | 12.2 | 14.2 | 30.6 | 8.2 | 0.6 | 9.4 |
+| Suva, Fiji | 10.5 | 0.6 | 2.6 | 15.5 | 27.2 | 18.0 | 15.4 |
+
+(Degrees between the measured bearing and the place. The Howland bearing is a compass sector of plus or minus
+11.25 degrees. Nauru, Ocean Island, Tarawa, Jaluit, Jarvis, Fanning, Tahiti and Rarotonga are all worse than
+19 degrees RMS.)
+
+- No known station fits the set as well as Gardner. This control goes Gardner's way.
+- Taken one at a time the bearings are weak. Wake's 144 passes 0.6 degrees from the Navy station at Tutuila
+  and 1.5 from Apia, closer than it passes Gardner (3.8). Howland's sector holds Baker, Gardner, Apia and
+  Tutuila. Midway's 175 passes within 5 degrees of six of the places. Only the two Mokapu bearings separate
+  the Phoenix Islands from the stations to the north-west and south.
+- Midway's 201 fits nothing in the Phoenix Islands (26 degrees off Gardner); it passes Tarawa at 0.2 degrees.
+
+Whether any of these stations was sending on or near 3105 kHz at those minutes is not established here.
 
 ## Rerun
 
