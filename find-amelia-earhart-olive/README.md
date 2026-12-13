@@ -41,6 +41,11 @@ the working is in brackets.
 - The credible receptions follow the searchers' own transmissions (28% within 15 minutes, 5 to 16% by
   chance). [21] They sit no lower on the tide than their night-time timing alone would give. [3]
 
+**Why Howland was hard to see**
+
+- On an ordinary June-to-August morning about 4 cloud shadows the size of Howland lie within 10 nm of any
+  point there, and about 15 within 20 nm; 87% of satellite passes show at least one within 10 nm. [24]
+
 **Other hypotheses**
 
 - On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
@@ -528,6 +533,35 @@ So the part of the radio evidence that passes a physical test says "a weak voice
 frequency, heard within 400 nm of the Phoenix Islands, for three nights". It does not say where. The full
 table is in `out/core_set.csv`.
 
+## 24. Decoys: island-sized cloud shadows around Howland
+
+Howland is under 2 square km of sand a few metres high. A small cumulus cloud throws a dark patch of the same
+size on the sea. `decoys.py` counts them. Sentinel-2 has photographed the 110 km square holding Howland and
+Baker 301 times since 2015, always at 2215 GMT (1045 by Howland's clock). Each pass is read at 80 m; a cloud
+is a connected patch more than 0.15 brighter in near infrared than the sea; each cloud is taken to throw one
+shadow of about its own size. "Island-sized" is 0.9 to 3.6 square km, half to twice Howland.
+
+Check of the detector: in clear passes it finds Howland as one patch of 1.9 to 2.3 square km and Baker as one
+of 1.8 to 2.0. The two islands are left out of the counts.
+
+| | passes | island-sized clouds per 1,000 sq km (10%, median, 90%) | expected within 10 nm | within 20 nm |
+|---|---|---|---|---|
+| all months | 301 | 0.1, 3.0, 7.7 | 0.1, 3.3, 8.3 | 0.4, 13, 33 |
+| June to August | 83 | 0.6, 3.4, 7.3 | 0.6, 3.7, 7.9 | 2.4, 15, 32 |
+| cloud cover 5-15% | 78 | 2.7, 5.5, 10.8 | 2.9, 5.9, 11.6 | 12, 24, 47 |
+| cloud cover 15-35% | 33 | 1.8, 4.1, 7.3 | 1.9, 4.4, 7.8 | 7.6, 18, 31 |
+
+On a June-to-August morning the median pass has about 4 island-sized clouds within 10 nm of any point and about
+15 within 20 nm; 87% of passes have at least one within 10 nm, and 86% have five or more within 20 nm. Only 6%
+of passes have none anywhere in the square. Smaller clouds (0.1 to 0.9 square km) run at about 30 per 1,000
+square km. An aircraft 10 to 20 nm from Howland was looking for one dark patch among roughly 4 to 15 of the
+same size.
+
+Limits. The satellite passes three hours later in the morning than her 1912-2013 GMT; at her hour the Sun was
+about 20 degrees up, in the east, so shadows lay stretched and displaced west of their clouds and the sea
+toward the Sun was in glare. Clouds are counted, not shadows. The years are 2015-2026, not 1937. The 0.15
+threshold misses thin cloud.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -554,3 +588,4 @@ and `winds.py` first; then run the four by hand.
 - NOAA-CIRES-DOE Twentieth Century Reanalysis version 3 (winds, through the cobalt folder).
 - TIGHAR document archive: Lambrecht's and Friedell's reports, Itasca radio logs, 2012 expedition notes.
 - Island coordinates from Wikipedia.
+- Sentinel-2 tile 1NEA (Howland and Baker), same source as above.
