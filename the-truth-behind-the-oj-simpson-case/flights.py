@@ -3,7 +3,7 @@ import bz2
 import csv
 import json
 from datetime import datetime, timedelta, timezone
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from archive import CACHE, sha
 from evidence import verify
@@ -34,7 +34,8 @@ def file():
     CACHE.mkdir(exist_ok=True, parents=True)
     path = CACHE / '1994.csv.bz2'
     if not path.exists():
-        with urlopen(URL, timeout=180) as r:
+        req = Request(URL, headers={'User-Agent':'PublicTranscriptTimingStudy/1.0 (research, cached, serial downloads)'})
+        with urlopen(req, timeout=180) as r:
             payload = r.read(51_123_888)
         if sha(payload) != DIGEST:
             raise ValueError("Unexpected download, see the data DOI and SHA-256")
