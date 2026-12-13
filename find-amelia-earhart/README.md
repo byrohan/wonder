@@ -2,6 +2,8 @@
 
 Independent work by Pink for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). The object of the calculation is a search footprint. It cannot locate the aircraft or establish that anything floated.
 
+[Audit of the Lexington current estimate](CURRENT.md) · [Independent radio check](#independent-check-of-r1-reported-july-5-directions)
+
 ## The first two days
 
 The cutter came within 7 nautical miles of about **10% of its initial sector in daylight**. At that same hypothetical range through the night, the share is about **17%**. The largest reason for the gap is distance. Much of the sector is 120–200 NM away. All five representations of the early route stay inside 109 NM. Do not read a sector boundary as proof that the whole area was swept.
