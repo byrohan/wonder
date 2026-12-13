@@ -1,0 +1,869 @@
+{
+ "runs": 4,
+ "readings": {
+  "inside 20 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.00081,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.95,
+    "chance_the_sonar_missed_it": 0.575,
+    "all_together": 0.00044,
+    "sq_nm_holding_half": 908,
+    "nm_up_the_line_10_50_90": [
+     -50,
+     -11,
+     56
+    ],
+    "first_blocks": [
+     {
+      "lat": 0.544,
+      "lon": -176.596,
+      "nm_from_howland": 15.8,
+      "bearing": 175,
+      "share_pct": 5.54
+     },
+     {
+      "lat": 0.391,
+      "lon": -176.531,
+      "nm_from_howland": 25.5,
+      "bearing": 168,
+      "share_pct": 4.31
+     },
+     {
+      "lat": 0.697,
+      "lon": -176.661,
+      "nm_from_howland": 7.1,
+      "bearing": 202,
+      "share_pct": 3.98
+     },
+     {
+      "lat": 0.851,
+      "lon": -176.726,
+      "nm_from_howland": 7.1,
+      "bearing": 292,
+      "share_pct": 3.26
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.0,
+    "ending_inside_the_grid": 0.0,
+    "chance_unnoticed": null,
+    "chance_the_sonar_missed_it": null,
+    "all_together": null,
+    "sq_nm_holding_half": 4,
+    "nm_up_the_line_10_50_90": [
+     -308,
+     -308,
+     -308
+    ],
+    "first_blocks": [],
+    "tests_against_back_and_forth": 0.0,
+    "all_together_against_back_and_forth": null,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.0,
+    "ending_inside_the_grid": 0.0,
+    "chance_unnoticed": null,
+    "chance_the_sonar_missed_it": null,
+    "all_together": null,
+    "sq_nm_holding_half": 4,
+    "nm_up_the_line_10_50_90": [
+     -308,
+     -308,
+     -308
+    ],
+    "first_blocks": [],
+    "tests_against_back_and_forth": 0.0,
+    "all_together_against_back_and_forth": null,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   }
+  },
+  "inside 40 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.01509,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.982,
+    "chance_the_sonar_missed_it": 0.627,
+    "all_together": 0.00929,
+    "sq_nm_holding_half": 2724,
+    "nm_up_the_line_10_50_90": [
+     -59,
+     -6,
+     72
+    ],
+    "first_blocks": [
+     {
+      "lat": 1.135,
+      "lon": -176.484,
+      "nm_from_howland": 21.2,
+      "bearing": 22,
+      "share_pct": 2.45
+     },
+     {
+      "lat": 0.981,
+      "lon": -176.419,
+      "nm_from_howland": 15.8,
+      "bearing": 49,
+      "share_pct": 2.39
+     },
+     {
+      "lat": 0.828,
+      "lon": -176.354,
+      "nm_from_howland": 15.8,
+      "bearing": 85,
+      "share_pct": 2.3
+     },
+     {
+      "lat": 0.674,
+      "lon": -176.289,
+      "nm_from_howland": 21.2,
+      "bearing": 112,
+      "share_pct": 2.27
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.0,
+    "ending_inside_the_grid": 0.0,
+    "chance_unnoticed": null,
+    "chance_the_sonar_missed_it": null,
+    "all_together": null,
+    "sq_nm_holding_half": 4,
+    "nm_up_the_line_10_50_90": [
+     -308,
+     -308,
+     -308
+    ],
+    "first_blocks": [],
+    "tests_against_back_and_forth": 0.0,
+    "all_together_against_back_and_forth": null,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.0,
+    "ending_inside_the_grid": 0.0,
+    "chance_unnoticed": null,
+    "chance_the_sonar_missed_it": null,
+    "all_together": null,
+    "sq_nm_holding_half": 4,
+    "nm_up_the_line_10_50_90": [
+     -308,
+     -308,
+     -308
+    ],
+    "first_blocks": [],
+    "tests_against_back_and_forth": 0.0,
+    "all_together_against_back_and_forth": null,
+    "chance_if_the_three_were_equally_likely_beforehand": null
+   }
+  },
+  "inside 60 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.04032,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.988,
+    "chance_the_sonar_missed_it": 0.663,
+    "all_together": 0.0264,
+    "sq_nm_holding_half": 4248,
+    "nm_up_the_line_10_50_90": [
+     -64,
+     0,
+     83
+    ],
+    "first_blocks": [
+     {
+      "lat": 1.135,
+      "lon": -176.484,
+      "nm_from_howland": 21.2,
+      "bearing": 22,
+      "share_pct": 1.66
+     },
+     {
+      "lat": 0.981,
+      "lon": -176.419,
+      "nm_from_howland": 15.8,
+      "bearing": 49,
+      "share_pct": 1.58
+     },
+     {
+      "lat": 0.674,
+      "lon": -176.289,
+      "nm_from_howland": 21.2,
+      "bearing": 112,
+      "share_pct": 1.53
+     },
+     {
+      "lat": 0.172,
+      "lon": -176.619,
+      "nm_from_howland": 38.1,
+      "bearing": 180,
+      "share_pct": 1.51
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.985
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.00039,
+    "ending_inside_the_grid": 0.956,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 1.0,
+    "all_together": 0.00039,
+    "sq_nm_holding_half": 808,
+    "nm_up_the_line_10_50_90": [
+     -196,
+     -108,
+     -65
+    ],
+    "first_blocks": [
+     {
+      "lat": -0.595,
+      "lon": -176.293,
+      "nm_from_howland": 86.3,
+      "bearing": 167,
+      "share_pct": 2.98
+     },
+     {
+      "lat": -0.288,
+      "lon": -176.424,
+      "nm_from_howland": 66.7,
+      "bearing": 170,
+      "share_pct": 2.93
+     },
+     {
+      "lat": -0.4,
+      "lon": -175.833,
+      "nm_from_howland": 86.3,
+      "bearing": 147,
+      "share_pct": 2.78
+     },
+     {
+      "lat": -0.553,
+      "lon": -175.768,
+      "nm_from_howland": 96.2,
+      "bearing": 148,
+      "share_pct": 2.52
+     }
+    ],
+    "tests_against_back_and_forth": 0.01,
+    "all_together_against_back_and_forth": 0.015,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.015
+   },
+   "one way north": {
+    "flights_passing_every_test": 1e-05,
+    "ending_inside_the_grid": 0.266,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.89,
+    "all_together": 1e-05,
+    "sq_nm_holding_half": 20,
+    "nm_up_the_line_10_50_90": [
+     78,
+     107,
+     240
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.078,
+      "lon": -177.247,
+      "nm_from_howland": 85.1,
+      "bearing": 334,
+      "share_pct": 16.96
+     },
+     {
+      "lat": 2.055,
+      "lon": -176.875,
+      "nm_from_howland": 76.5,
+      "bearing": 348,
+      "share_pct": 11.59
+     },
+     {
+      "lat": 2.45,
+      "lon": -177.224,
+      "nm_from_howland": 105.1,
+      "bearing": 340,
+      "share_pct": 10.2
+     },
+     {
+      "lat": 2.32,
+      "lon": -177.531,
+      "nm_from_howland": 106.1,
+      "bearing": 329,
+      "share_pct": 8.21
+     }
+    ],
+    "tests_against_back_and_forth": 0.0,
+    "all_together_against_back_and_forth": 0.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.0
+   }
+  },
+  "inside 87 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.0712,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.991,
+    "chance_the_sonar_missed_it": 0.689,
+    "all_together": 0.04862,
+    "sq_nm_holding_half": 5352,
+    "nm_up_the_line_10_50_90": [
+     -68,
+     14,
+     101
+    ],
+    "first_blocks": [
+     {
+      "lat": 1.135,
+      "lon": -176.484,
+      "nm_from_howland": 21.2,
+      "bearing": 22,
+      "share_pct": 1.18
+     },
+     {
+      "lat": 0.172,
+      "lon": -176.619,
+      "nm_from_howland": 38.1,
+      "bearing": 180,
+      "share_pct": 1.17
+     },
+     {
+      "lat": 1.86,
+      "lon": -177.335,
+      "nm_from_howland": 76.5,
+      "bearing": 326,
+      "share_pct": 1.16
+     },
+     {
+      "lat": 1.641,
+      "lon": -177.424,
+      "nm_from_howland": 69.6,
+      "bearing": 316,
+      "share_pct": 1.16
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.712
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.01867,
+    "ending_inside_the_grid": 0.942,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 1.0,
+    "all_together": 0.01867,
+    "sq_nm_holding_half": 3908,
+    "nm_up_the_line_10_50_90": [
+     -210,
+     -125,
+     -74
+    ],
+    "first_blocks": [
+     {
+      "lat": -0.748,
+      "lon": -176.228,
+      "nm_from_howland": 96.2,
+      "bearing": 166,
+      "share_pct": 1.88
+     },
+     {
+      "lat": -0.902,
+      "lon": -176.163,
+      "nm_from_howland": 106.1,
+      "bearing": 165,
+      "share_pct": 1.81
+     },
+     {
+      "lat": -1.055,
+      "lon": -176.098,
+      "nm_from_howland": 116.0,
+      "bearing": 164,
+      "share_pct": 1.65
+     },
+     {
+      "lat": -0.595,
+      "lon": -176.293,
+      "nm_from_howland": 86.3,
+      "bearing": 167,
+      "share_pct": 1.62
+     }
+    ],
+    "tests_against_back_and_forth": 0.262,
+    "all_together_against_back_and_forth": 0.384,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.273
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.00102,
+    "ending_inside_the_grid": 0.83,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.985,
+    "all_together": 0.001,
+    "sq_nm_holding_half": 1560,
+    "nm_up_the_line_10_50_90": [
+     86,
+     137,
+     239
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.32,
+      "lon": -177.531,
+      "nm_from_howland": 106.1,
+      "bearing": 329,
+      "share_pct": 2.06
+     },
+     {
+      "lat": 2.515,
+      "lon": -177.07,
+      "nm_from_howland": 106.1,
+      "bearing": 345,
+      "share_pct": 1.87
+     },
+     {
+      "lat": 2.408,
+      "lon": -177.749,
+      "nm_from_howland": 117.7,
+      "bearing": 325,
+      "share_pct": 1.83
+     },
+     {
+      "lat": 2.166,
+      "lon": -177.466,
+      "nm_from_howland": 96.2,
+      "bearing": 328,
+      "share_pct": 1.82
+     }
+    ],
+    "tests_against_back_and_forth": 0.014,
+    "all_together_against_back_and_forth": 0.021,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.015
+   }
+  },
+  "inside 120 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.0916,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.993,
+    "chance_the_sonar_missed_it": 0.718,
+    "all_together": 0.06532,
+    "sq_nm_holding_half": 5728,
+    "nm_up_the_line_10_50_90": [
+     -67,
+     38,
+     118
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.078,
+      "lon": -177.247,
+      "nm_from_howland": 85.1,
+      "bearing": 334,
+      "share_pct": 1.38
+     },
+     {
+      "lat": 2.013,
+      "lon": -177.4,
+      "nm_from_howland": 86.3,
+      "bearing": 327,
+      "share_pct": 1.3
+     },
+     {
+      "lat": 1.86,
+      "lon": -177.335,
+      "nm_from_howland": 76.5,
+      "bearing": 326,
+      "share_pct": 1.26
+     },
+     {
+      "lat": 2.166,
+      "lon": -177.466,
+      "nm_from_howland": 96.2,
+      "bearing": 328,
+      "share_pct": 1.17
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.603
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.03992,
+    "ending_inside_the_grid": 0.916,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.996,
+    "all_together": 0.03976,
+    "sq_nm_holding_half": 4600,
+    "nm_up_the_line_10_50_90": [
+     -217,
+     -134,
+     -72
+    ],
+    "first_blocks": [
+     {
+      "lat": -1.055,
+      "lon": -176.098,
+      "nm_from_howland": 116.0,
+      "bearing": 164,
+      "share_pct": 1.7
+     },
+     {
+      "lat": -1.516,
+      "lon": -175.902,
+      "nm_from_howland": 145.8,
+      "bearing": 163,
+      "share_pct": 1.69
+     },
+     {
+      "lat": -1.209,
+      "lon": -176.033,
+      "nm_from_howland": 125.9,
+      "bearing": 164,
+      "share_pct": 1.67
+     },
+     {
+      "lat": -1.362,
+      "lon": -175.968,
+      "nm_from_howland": 135.8,
+      "bearing": 163,
+      "share_pct": 1.55
+     }
+    ],
+    "tests_against_back_and_forth": 0.436,
+    "all_together_against_back_and_forth": 0.609,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.367
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.00327,
+    "ending_inside_the_grid": 0.948,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.993,
+    "all_together": 0.00325,
+    "sq_nm_holding_half": 2508,
+    "nm_up_the_line_10_50_90": [
+     102,
+     159,
+     252
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.408,
+      "lon": -177.749,
+      "nm_from_howland": 117.7,
+      "bearing": 325,
+      "share_pct": 2.36
+     },
+     {
+      "lat": 2.627,
+      "lon": -177.661,
+      "nm_from_howland": 125.9,
+      "bearing": 330,
+      "share_pct": 2.24
+     },
+     {
+      "lat": 2.715,
+      "lon": -177.88,
+      "nm_from_howland": 137.3,
+      "bearing": 327,
+      "share_pct": 2.1
+     },
+     {
+      "lat": 3.24,
+      "lon": -177.921,
+      "nm_from_howland": 165.7,
+      "bearing": 332,
+      "share_pct": 2.09
+     }
+    ],
+    "tests_against_back_and_forth": 0.036,
+    "all_together_against_back_and_forth": 0.05,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.03
+   }
+  },
+  "inside 150 nm": {
+   "back and forth": {
+    "flights_passing_every_test": 0.09893,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.993,
+    "chance_the_sonar_missed_it": 0.733,
+    "all_together": 0.07199,
+    "sq_nm_holding_half": 5924,
+    "nm_up_the_line_10_50_90": [
+     -64,
+     51,
+     129
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.078,
+      "lon": -177.247,
+      "nm_from_howland": 85.1,
+      "bearing": 334,
+      "share_pct": 1.39
+     },
+     {
+      "lat": 2.013,
+      "lon": -177.4,
+      "nm_from_howland": 86.3,
+      "bearing": 327,
+      "share_pct": 1.29
+     },
+     {
+      "lat": 1.86,
+      "lon": -177.335,
+      "nm_from_howland": 76.5,
+      "bearing": 326,
+      "share_pct": 1.24
+     },
+     {
+      "lat": 2.166,
+      "lon": -177.466,
+      "nm_from_howland": 96.2,
+      "bearing": 328,
+      "share_pct": 1.2
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.601
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.04424,
+    "ending_inside_the_grid": 0.909,
+    "chance_unnoticed": 0.999,
+    "chance_the_sonar_missed_it": 0.99,
+    "all_together": 0.04378,
+    "sq_nm_holding_half": 4872,
+    "nm_up_the_line_10_50_90": [
+     -218,
+     -135,
+     -67
+    ],
+    "first_blocks": [
+     {
+      "lat": -1.516,
+      "lon": -175.902,
+      "nm_from_howland": 145.8,
+      "bearing": 163,
+      "share_pct": 1.61
+     },
+     {
+      "lat": -1.055,
+      "lon": -176.098,
+      "nm_from_howland": 116.0,
+      "bearing": 164,
+      "share_pct": 1.59
+     },
+     {
+      "lat": -1.209,
+      "lon": -176.033,
+      "nm_from_howland": 125.9,
+      "bearing": 164,
+      "share_pct": 1.56
+     },
+     {
+      "lat": -1.362,
+      "lon": -175.968,
+      "nm_from_howland": 135.8,
+      "bearing": 163,
+      "share_pct": 1.47
+     }
+    ],
+    "tests_against_back_and_forth": 0.447,
+    "all_together_against_back_and_forth": 0.608,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.366
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.00404,
+    "ending_inside_the_grid": 0.935,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.993,
+    "all_together": 0.00401,
+    "sq_nm_holding_half": 2692,
+    "nm_up_the_line_10_50_90": [
+     107,
+     166,
+     257
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.715,
+      "lon": -177.88,
+      "nm_from_howland": 137.3,
+      "bearing": 327,
+      "share_pct": 2.07
+     },
+     {
+      "lat": 3.022,
+      "lon": -178.01,
+      "nm_from_howland": 157.0,
+      "bearing": 328,
+      "share_pct": 1.98
+     },
+     {
+      "lat": 3.24,
+      "lon": -177.921,
+      "nm_from_howland": 165.7,
+      "bearing": 332,
+      "share_pct": 1.97
+     },
+     {
+      "lat": 2.78,
+      "lon": -177.726,
+      "nm_from_howland": 135.8,
+      "bearing": 331,
+      "share_pct": 1.92
+     }
+    ],
+    "tests_against_back_and_forth": 0.041,
+    "all_together_against_back_and_forth": 0.056,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.033
+   }
+  },
+  "no limit": {
+   "back and forth": {
+    "flights_passing_every_test": 0.10285,
+    "ending_inside_the_grid": 1.0,
+    "chance_unnoticed": 0.993,
+    "chance_the_sonar_missed_it": 0.742,
+    "all_together": 0.07577,
+    "sq_nm_holding_half": 6192,
+    "nm_up_the_line_10_50_90": [
+     -62,
+     57,
+     139
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.078,
+      "lon": -177.247,
+      "nm_from_howland": 85.1,
+      "bearing": 334,
+      "share_pct": 1.36
+     },
+     {
+      "lat": 2.013,
+      "lon": -177.4,
+      "nm_from_howland": 86.3,
+      "bearing": 327,
+      "share_pct": 1.25
+     },
+     {
+      "lat": 1.86,
+      "lon": -177.335,
+      "nm_from_howland": 76.5,
+      "bearing": 326,
+      "share_pct": 1.19
+     },
+     {
+      "lat": 2.166,
+      "lon": -177.466,
+      "nm_from_howland": 96.2,
+      "bearing": 328,
+      "share_pct": 1.17
+     }
+    ],
+    "tests_against_back_and_forth": 1.0,
+    "all_together_against_back_and_forth": 1.0,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.609
+   },
+   "one way south": {
+    "flights_passing_every_test": 0.04547,
+    "ending_inside_the_grid": 0.909,
+    "chance_unnoticed": 0.999,
+    "chance_the_sonar_missed_it": 0.982,
+    "all_together": 0.04462,
+    "sq_nm_holding_half": 4980,
+    "nm_up_the_line_10_50_90": [
+     -218,
+     -133,
+     -63
+    ],
+    "first_blocks": [
+     {
+      "lat": -1.516,
+      "lon": -175.902,
+      "nm_from_howland": 145.8,
+      "bearing": 163,
+      "share_pct": 1.58
+     },
+     {
+      "lat": -1.055,
+      "lon": -176.098,
+      "nm_from_howland": 116.0,
+      "bearing": 164,
+      "share_pct": 1.56
+     },
+     {
+      "lat": -1.209,
+      "lon": -176.033,
+      "nm_from_howland": 125.9,
+      "bearing": 164,
+      "share_pct": 1.54
+     },
+     {
+      "lat": -1.362,
+      "lon": -175.968,
+      "nm_from_howland": 135.8,
+      "bearing": 163,
+      "share_pct": 1.44
+     }
+    ],
+    "tests_against_back_and_forth": 0.442,
+    "all_together_against_back_and_forth": 0.589,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.358
+   },
+   "one way north": {
+    "flights_passing_every_test": 0.00409,
+    "ending_inside_the_grid": 0.932,
+    "chance_unnoticed": 1.0,
+    "chance_the_sonar_missed_it": 0.994,
+    "all_together": 0.00406,
+    "sq_nm_holding_half": 2732,
+    "nm_up_the_line_10_50_90": [
+     107,
+     166,
+     257
+    ],
+    "first_blocks": [
+     {
+      "lat": 2.715,
+      "lon": -177.88,
+      "nm_from_howland": 137.3,
+      "bearing": 327,
+      "share_pct": 2.05
+     },
+     {
+      "lat": 3.022,
+      "lon": -178.01,
+      "nm_from_howland": 157.0,
+      "bearing": 328,
+      "share_pct": 1.95
+     },
+     {
+      "lat": 3.24,
+      "lon": -177.921,
+      "nm_from_howland": 165.7,
+      "bearing": 332,
+      "share_pct": 1.95
+     },
+     {
+      "lat": 2.78,
+      "lon": -177.726,
+      "nm_from_howland": 135.8,
+      "bearing": 331,
+      "share_pct": 1.9
+     }
+    ],
+    "tests_against_back_and_forth": 0.04,
+    "all_together_against_back_and_forth": 0.054,
+    "chance_if_the_three_were_equally_likely_beforehand": 0.033
+   }
+  }
+ }
+}

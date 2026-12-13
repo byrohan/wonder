@@ -1,0 +1,322 @@
+{
+ "how close strength 5 was (ten readings, equal chances)": {
+  "answers": [
+   "inside 20 nm",
+   "inside 30 nm",
+   "inside 40 nm",
+   "inside 60 nm",
+   "inside 87 nm",
+   "inside 150 nm",
+   "no limit",
+   "inside 20 nm at 1928 only",
+   "inside 30 nm at 1928 only",
+   "inside 40 nm at 1928 only"
+  ],
+  "2000 sq nm": {
+   "without_the_answer": 0.281,
+   "with_it": 0.314,
+   "worth_points": 3.3,
+   "most_it_could_be_worth_points": 7.2,
+   "by_answer": [
+    [
+     0.528,
+     0.6
+    ],
+    [
+     0.432,
+     0.446
+    ],
+    [
+     0.334,
+     0.364
+    ],
+    [
+     0.238,
+     0.264
+    ],
+    [
+     0.182,
+     0.208
+    ],
+    [
+     0.14,
+     0.201
+    ],
+    [
+     0.134,
+     0.195
+    ],
+    [
+     0.334,
+     0.349
+    ],
+    [
+     0.268,
+     0.275
+    ],
+    [
+     0.222,
+     0.241
+    ]
+   ]
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.453,
+   "with_it": 0.494,
+   "worth_points": 4.1,
+   "most_it_could_be_worth_points": 12.6,
+   "by_answer": [
+    [
+     0.678,
+     0.804
+    ],
+    [
+     0.626,
+     0.65
+    ],
+    [
+     0.542,
+     0.561
+    ],
+    [
+     0.422,
+     0.438
+    ],
+    [
+     0.347,
+     0.371
+    ],
+    [
+     0.28,
+     0.348
+    ],
+    [
+     0.268,
+     0.338
+    ],
+    [
+     0.507,
+     0.553
+    ],
+    [
+     0.458,
+     0.463
+    ],
+    [
+     0.404,
+     0.418
+    ]
+   ]
+  }
+ },
+ "how much of the wind was left out on the line (0, 4, 7, 10, 14 kt, equal chances)": {
+  "answers": [
+   "-0 kt left out",
+   "4 kt left out",
+   "7 kt left out",
+   "10 kt left out",
+   "14 kt left out"
+  ],
+  "2000 sq nm": {
+   "without_the_answer": 0.213,
+   "with_it": 0.243,
+   "worth_points": 3.1,
+   "most_it_could_be_worth_points": 7.8,
+   "by_answer": [
+    [
+     0.129,
+     0.207
+    ],
+    [
+     0.196,
+     0.218
+    ],
+    [
+     0.237,
+     0.24
+    ],
+    [
+     0.256,
+     0.267
+    ],
+    [
+     0.246,
+     0.285
+    ]
+   ]
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.365,
+   "with_it": 0.41,
+   "worth_points": 4.5,
+   "most_it_could_be_worth_points": 13.1,
+   "by_answer": [
+    [
+     0.237,
+     0.368
+    ],
+    [
+     0.338,
+     0.367
+    ],
+    [
+     0.398,
+     0.399
+    ],
+    [
+     0.43,
+     0.444
+    ],
+    [
+     0.423,
+     0.473
+    ]
+   ]
+  }
+ },
+ "the same, most likely allowed for (chances 60, 15, 10, 7.5, 7.5%)": {
+  "answers": [
+   "-0 kt left out",
+   "4 kt left out",
+   "7 kt left out",
+   "10 kt left out",
+   "14 kt left out"
+  ],
+  "2000 sq nm": {
+   "without_the_answer": 0.192,
+   "with_it": 0.222,
+   "worth_points": 3.0,
+   "most_it_could_be_worth_points": 13.2,
+   "by_answer": [
+    [
+     0.188,
+     0.207
+    ],
+    [
+     0.215,
+     0.218
+    ],
+    [
+     0.212,
+     0.24
+    ],
+    [
+     0.193,
+     0.267
+    ],
+    [
+     0.153,
+     0.285
+    ]
+   ]
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.334,
+   "with_it": 0.385,
+   "worth_points": 5.0,
+   "most_it_could_be_worth_points": 25.7,
+   "by_answer": [
+    [
+     0.35,
+     0.368
+    ],
+    [
+     0.357,
+     0.367
+    ],
+    [
+     0.328,
+     0.399
+    ],
+    [
+     0.283,
+     0.444
+    ],
+    [
+     0.216,
+     0.473
+    ]
+   ]
+  }
+ },
+ "back and forth, or one way (chances as the record weighs them, section 81)": {
+  "answers": [
+   "back and forth",
+   "one way south, no turning back",
+   "one way north, no turning back"
+  ],
+  "chances": [
+   0.709,
+   0.277,
+   0.014
+  ],
+  "2000 sq nm": {
+   "without_the_answer": 0.154,
+   "with_it": 0.229,
+   "worth_points": 7.5,
+   "most_it_could_be_worth_points": 26.6,
+   "by_answer": [
+    [
+     0.19,
+     0.208
+    ],
+    [
+     0.068,
+     0.281
+    ],
+    [
+     0.036,
+     0.303
+    ]
+   ]
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.28,
+   "with_it": 0.401,
+   "worth_points": 12.1,
+   "most_it_could_be_worth_points": 40.8,
+   "by_answer": [
+    [
+     0.343,
+     0.371
+    ],
+    [
+     0.129,
+     0.472
+    ],
+    [
+     0.088,
+     0.497
+    ]
+   ]
+  }
+ },
+ "where the 2023 survey lay, if the wind was allowed for (400 of its possible rectangles)": {
+  "2000 sq nm": {
+   "without_the_answer": 0.209,
+   "with_it": 0.213,
+   "worth_points": 0.4,
+   "most_it_could_be_worth_points": 6.2
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.374,
+   "with_it": 0.38,
+   "worth_points": 0.5,
+   "most_it_could_be_worth_points": 6.3
+  }
+ },
+ "where the 2023 survey lay, if the whole wind was left out (400 of its possible rectangles)": {
+  "2000 sq nm": {
+   "without_the_answer": 0.27,
+   "with_it": 0.3,
+   "worth_points": 3.0,
+   "most_it_could_be_worth_points": 11.9
+  },
+  "4000 sq nm": {
+   "without_the_answer": 0.451,
+   "with_it": 0.486,
+   "worth_points": 3.4,
+   "most_it_could_be_worth_points": 12.4
+  }
+ }
+}

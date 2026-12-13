@@ -189,6 +189,12 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- The unknown worth most to a searcher is not the radio range or the wind but whether the aircraft turned
+  back and forth on the line or ran one way down it: knowing that is worth 8 to 12 points of the chance of
+  holding the aircraft, against 3 to 5 for each of the others. The two are tied together. If strength 5
+  reached no further than 60 nm a one-way run is ruled out (1 flight in 100 passes); if it reached 87 nm
+  the record counts 3 to 1 against a run south; beyond 120 nm less than 2 to 1. A run south would end 75
+  to 210 nm south-south-east of Howland, on ground no sonar has seen. [83, 84]
 - Of the three things that would take the aircraft off the map, the record itself rejects one (a one-way
   run north: 1 flight in 100 passes the tests), counts 3 or 4 to 1 against another (one way south) and
   leaves the third open: the wind not allowed for on the line. With the whole wind left out, half of what
@@ -3645,6 +3651,81 @@ section 80), where half of what remains would lie if the wind was not allowed fo
 section 81), the vessels seen from orbit in the 2023 and 2024 seasons (green triangles, section 73), the
 2023 sonar target that proved to be rock (green ring) and the one aircraft-sized contact in the 2009
 records (star, section 70).
+
+## 83. Which unknown is worth most to settle
+
+`voi.py`, `out/voi.json`.
+
+Four things that nobody outside the search firms knows move this map. For each, compare two searchers
+with the same ground to spend: one who must plan without the answer (the best blocks for the mixture of
+the possible answers) and one who is told it first. The difference in the chance of holding the aircraft
+is what the answer is worth.
+
+| unknown | chance without the answer, 2,000 / 4,000 sq nm | with it | worth, points | most it could be worth |
+|---|---|---|---|---|
+| how close strength 5 was (ten readings, equal chances) | 28% / 45% | 31% / 49% | 3.3 / 4.1 | 7 / 13 |
+| how much of the wind was left out on the line (0 to 14 kt, equal chances) | 21% / 37% | 24% / 41% | 3.1 / 4.5 | 8 / 13 |
+| the same, wind most likely allowed for (60% none left out) | 19% / 33% | 22% / 39% | 3.0 / 5.0 | 13 / 26 |
+| back and forth, or one way (chances 71 / 28 / 1% as section 81 weighs them) | 15% / 28% | 23% / 40% | 7.5 / 12.1 | 27 / 41 |
+| where the 2023 survey lay, wind allowed for | 21% / 37% | 21% / 38% | 0.4 / 0.5 | 6 / 6 |
+| where the 2023 survey lay, whole wind left out | 27% / 45% | 30% / 49% | 3.0 / 3.4 | 12 / 12 |
+
+**What it shows.**
+- The radio range, which the earlier sections treated as the one number that mattered, is worth 3 to 4
+  points once the search order of section 79 is used: that order already hedges across the readings.
+- The outline of the 2023 survey is worth almost nothing unless the wind was left out.
+- The largest is whether the aircraft ran one way. If it ran south, a searcher planning without the answer
+  holds it with a chance of 7% (2,000 sq nm) to 13% (4,000) where 28% to 47% was to be had.
+
+**Limits.** The chances given to each answer beforehand are mine. The one-way chances are those of section
+81 at the 87 nm reading; section 84 shows how far they move with the reading.
+
+## 84. One way down the line: the second sea ending
+
+`oneway.py`, `out/oneway.json`, `out/oneway.png`.
+
+A one-way run covers about 130 nm in the hour between the first and last strength-5 calls, so whether the
+record allows it depends on how far strength 5 reached. For each reading, flights passing every test
+(radio, not seen from Howland or Baker, silence after 2013), then times the chance nobody noticed and the
+chance the sonar missed, each against back and forth. Four runs each.
+
+| strength 5 reached | one way south: tests / all together | one way north: tests / all together |
+|---|---|---|
+| 20 nm | none pass | none pass |
+| 40 nm | none pass | none pass |
+| 60 nm | x0.01 / x0.015 | none pass |
+| 87 nm | x0.26 / x0.38 | x0.014 / x0.021 |
+| 120 nm | x0.44 / x0.61 | x0.036 / x0.050 |
+| 150 nm | x0.45 / x0.61 | x0.041 / x0.056 |
+| no limit | x0.44 / x0.59 | x0.040 / x0.054 |
+
+![what remains if the aircraft turned back and forth, and if it ran one way south](out/oneway.png)
+
+**What it shows.**
+- A run north is out at every reading (at best 1 in 18).
+- A run south is out if strength 5 reached 60 nm or less. At 87 nm the record counts between 3 and 4 to
+  1 against it; from 120 nm on, less than 2 to 1. If the three ways were equally likely beforehand, a run
+  south has a chance of 27% at 87 nm and 36% to 37% beyond.
+- Where it would end: 75 to 210 nm down the line from Howland (10th to 90th percentile), most likely 125
+  to 135 nm, at a bearing of 163 to 167 degrees. Leading blocks at the 87 nm reading: 0.60S 176.29W, 0.75S
+  176.23W, 0.90S 176.16W, 1.06S 176.10W. Half of it lies inside 3,900 to 5,000 sq nm. No sonar has covered
+  any of it, and nobody was placed to see it.
+- The two unknowns are one question. Settle the radio range below 60 nm and the one-way case goes with
+  it, leaving the single sea ending round Howland. Leave it above 87 nm and a second sea ending, south of
+  the equator, holds a quarter to a third.
+
+**For and against, outside the tests.**
+- Against: the 1928 call is logged as circling (a disputed word), which is not a one-way run at that
+  moment; the strength
+  log behaves as a ground wave (section 54), which favours the close readings; and
+  Nauticos's statement that the aircraft was just out of visual range at 0800 would, if it means under 60
+  nm at every strength-5 call, end the matter.
+- For: the 2013 call gives the line and says the aircraft is running on it; the Itasca's log does not say
+  it was turning. A crew short of fuel with islands only to the south-east had a reason to keep going.
+- Fuel decides how far: the endurance model of the first-task folder ends half the flights by 2224 GMT.
+
+**Limits.** The one-way run starts when the aircraft reaches the line, not after the 1928 call. Chances
+beforehand are not measured. Four runs per case; the multipliers are stable to about a tenth.
 
 ## Rerun
 
