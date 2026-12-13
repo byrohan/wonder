@@ -1,0 +1,37 @@
+scenario,rank,lat,lon,share_pct,nm_east_of_howland,nm_north_of_howland
+as published (section 69),1,1.135,-176.484,1.2,7.9,19.7
+as published (section 69),2,0.172,-176.619,1.15,-0.1,-38.1
+as published (section 69),3,1.86,-177.335,1.14,-43.1,63.2
+as published (section 69),4,2.013,-177.4,1.14,-47.0,72.4
+as published (section 69),5,2.078,-177.247,1.12,-37.8,76.3
+as published (section 69),6,0.019,-176.554,1.1,3.8,-47.3
+as published (section 69),7,1.641,-177.424,1.09,-48.4,50.1
+as published (section 69),8,0.981,-176.419,1.08,11.9,10.5
+as published (section 69),9,1.353,-176.396,1.04,13.2,32.8
+as published (section 69),10,0.674,-176.289,1.02,19.7,-7.9
+as published (section 69),11,0.828,-176.354,1.01,15.8,1.3
+as published (section 69),12,1.2,-176.331,1.01,17.2,23.6
+less the 2023 survey as the satellite leaves it,1,1.135,-176.484,1.22,7.9,19.7
+less the 2023 survey as the satellite leaves it,2,0.172,-176.619,1.18,-0.1,-38.1
+less the 2023 survey as the satellite leaves it,3,2.078,-177.247,1.13,-37.8,76.3
+less the 2023 survey as the satellite leaves it,4,0.019,-176.554,1.13,3.8,-47.3
+less the 2023 survey as the satellite leaves it,5,2.013,-177.4,1.13,-47.0,72.4
+less the 2023 survey as the satellite leaves it,6,0.981,-176.419,1.1,11.9,10.5
+less the 2023 survey as the satellite leaves it,7,1.86,-177.335,1.1,-43.1,63.2
+less the 2023 survey as the satellite leaves it,8,1.353,-176.396,1.05,13.2,32.8
+less the 2023 survey as the satellite leaves it,9,0.674,-176.289,1.05,19.7,-7.9
+less the 2023 survey as the satellite leaves it,10,0.828,-176.354,1.04,15.8,1.3
+less the 2023 survey as the satellite leaves it,11,1.2,-176.331,1.03,17.2,23.6
+less the 2023 survey as the satellite leaves it,12,-0.046,-176.707,1.02,-5.4,-51.2
+less that and 9 nm round the November 2023 vessel,1,1.135,-176.484,1.24,7.9,19.7
+less that and 9 nm round the November 2023 vessel,2,0.172,-176.619,1.2,-0.1,-38.1
+less that and 9 nm round the November 2023 vessel,3,2.078,-177.247,1.16,-37.8,76.3
+less that and 9 nm round the November 2023 vessel,4,0.019,-176.554,1.16,3.8,-47.3
+less that and 9 nm round the November 2023 vessel,5,2.013,-177.4,1.15,-47.0,72.4
+less that and 9 nm round the November 2023 vessel,6,0.981,-176.419,1.13,11.9,10.5
+less that and 9 nm round the November 2023 vessel,7,1.86,-177.335,1.13,-43.1,63.2
+less that and 9 nm round the November 2023 vessel,8,1.353,-176.396,1.08,13.2,32.8
+less that and 9 nm round the November 2023 vessel,9,0.828,-176.354,1.06,15.8,1.3
+less that and 9 nm round the November 2023 vessel,10,1.2,-176.331,1.05,17.2,23.6
+less that and 9 nm round the November 2023 vessel,11,-0.046,-176.707,1.04,-5.4,-51.2
+less that and 9 nm round the November 2023 vessel,12,1.046,-176.266,1.03,21.1,14.4

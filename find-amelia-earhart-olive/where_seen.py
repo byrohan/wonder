@@ -13,6 +13,7 @@ spread evenly over it, and from that the chance of the none that were seen.  Rec
 by that chance.
 
     python3 where_seen.py      # out/where_seen.json, out/where_seen.csv, out/where_seen.png
+    python3 where_seen.py outline     # the same on the map of section 75 (where_final_outline.npz)
 
 Needs out/where_final.npz (where_final.py), out/ships_expected.npz and out/ships.json (ships.py).
 """
@@ -67,11 +68,11 @@ def top(post, n=12):
     return rows
 
 
-def main():
+def main(tag=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    z = np.load(os.path.join(O, "where_final.npz"))
+    z = np.load(os.path.join(O, "where_final" + tag + ".npz"))
     after = z["after"].astype(float)
     after /= after.sum()
     xe, ye = z["x_edges_nm"], z["y_edges_nm"]
@@ -154,11 +155,11 @@ def main():
         res["scenarios"][name] = dict(taken_from_the_map=round(float(taken), 4), east_of_howland=round(float(p[XX > 0].sum()), 3),
                                       beyond_45_nm_west=round(float(p[XX < -45].sum()), 3), north_of_1_2N=round(float(p[lat > 1.2].sum()), 3), top_blocks=t[:8])
         rows += [dict(scenario=name, **r) for r in t]
-    with open(os.path.join(O, "where_seen.csv"), "w", newline="") as fh:
+    with open(os.path.join(O, "where_seen" + tag + ".csv"), "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=list(rows[0]))
         wr.writeheader()
         wr.writerows(rows)
-    json.dump(res, open(os.path.join(O, "where_seen.json"), "w"), indent=1)
+    json.dump(res, open(os.path.join(O, "where_seen" + tag + ".json"), "w"), indent=1)
     print(json.dumps({k: v for k, v in res.items() if k != "scenarios"}, indent=1))
     for k, v in res["scenarios"].items():
         print(k, {a: b for a, b in v.items() if a != "top_blocks"})
@@ -183,8 +184,9 @@ def main():
         a.set_xlabel("nm east of Howland")
     ax[0].set_ylabel("nm north of Howland")
     plt.tight_layout()
-    plt.savefig(os.path.join(O, "where_seen.png"), dpi=80)
+    plt.savefig(os.path.join(O, "where_seen" + tag + ".png"), dpi=80)
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main("_" + sys.argv[1] if len(sys.argv) > 1 else "")      # "outline": on the map with the chart placed by chart_fit.py (section 75)

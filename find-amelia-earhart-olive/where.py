@@ -194,6 +194,11 @@ def chart_mask(registration="islands", erode=0):
                px_per_nm=round(scale, 4), clockwise_deg=round(rot, 3))
     if registration == "r108":
         scale, rot = 4.7212, 0.816
+    if registration == "outline":                                         # chart_fit.py: the mosaic placed by the outline of the 2009 ground
+        f = json.load(open(os.path.join(O, "chart_fit.json")))["outline_fit"]
+        scale, rot = f["px_per_nm"], f["clockwise_deg"]
+        how = how + np.array(f["shift_px"])
+        fit.update(px_per_nm=scale, clockwise_deg=rot, howland_px=[round(float(v), 2) for v in how])
     grey = (np.ptp(a, 2) < 20) & (a.mean(2) > 45)
     lab, _ = label(grey)
     sizes = np.bincount(lab.ravel())

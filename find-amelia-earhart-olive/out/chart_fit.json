@@ -1,0 +1,77 @@
+{
+ "islands": {
+  "px_per_nm": 4.7858,
+  "clockwise_deg": 0.753,
+  "waitt_ground_on_grey": 0.9656,
+  "southern_grey_with_waitt_under_it": 0.8746
+ },
+ "outline_fit": {
+  "px_per_nm": 5.124,
+  "clockwise_deg": -0.02,
+  "shift_px": [
+   6.3,
+   -2.1
+  ],
+  "waitt_ground_on_grey": 0.968,
+  "southern_grey_with_waitt_under_it": 0.9992
+ },
+ "score_by_scale": {
+  "4.50": 1.8431,
+  "4.55": 1.8552,
+  "4.60": 1.8682,
+  "4.65": 1.8805,
+  "4.70": 1.8917,
+  "4.75": 1.9033,
+  "4.80": 1.9124,
+  "4.85": 1.921,
+  "4.90": 1.9318,
+  "4.95": 1.9418,
+  "5.00": 1.9504,
+  "5.05": 1.9585,
+  "5.10": 1.9651,
+  "5.15": 1.9653,
+  "5.20": 1.962,
+  "5.25": 1.957,
+  "5.30": 1.9506,
+  "5.35": 1.9468,
+  "5.40": 1.9419,
+  "5.45": 1.9369,
+  "5.50": 1.9314
+ },
+ "r381": {
+  "px_per_nm_east": 5.134,
+  "px_per_nm_north": 5.148,
+  "howland_px": [
+   559.102,
+   458.382
+  ],
+  "waitt_ground_on_grey": 0.9649
+ },
+ "protected_area": {
+  "west_edge_px": 318,
+  "north_edge_px": 224,
+  "howland_px": [
+   553.04,
+   460.12
+  ],
+  "px_per_nm_if_west_edge_is_50_nm_west_of_howland": 4.654,
+  "px_per_nm_if_north_edge_is_50_nm_north_of_howland": 4.639,
+  "note": "the island is about 0.5 nm wide and 1.8 nm long; the boundary is drawn about 50 nm from its shore"
+ },
+ "area": {
+  "grey_pixels": 93728,
+  "printed_on_chart_sq_nm": 3610,
+  "px_per_nm_that_gives_it": 5.095,
+  "sq_nm_at_island_scale": 4092,
+  "sq_nm_at_fitted_scale": 3569
+ },
+ "books": {
+  "waitt_ground_in_the_raw_records_sq_nm": 2229,
+  "nauticos_stated_sq_nm": 1860,
+  "combined_stated_sq_nm": 3610,
+  "so_grey_with_no_2009_ground_under_it_should_be_sq_nm": 1381,
+  "it_is_at_the_fitted_scale_sq_nm": 1420,
+  "it_would_be_at_the_island_scale_sq_nm": 1628,
+  "note": "the raster of 2009 ground is closed by 0.1 nm, which adds a little at the edges"
+ }
+}

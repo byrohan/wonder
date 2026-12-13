@@ -139,7 +139,8 @@ the working is in brackets.
   are down by 2115 GMT, and the largest piece (33%) lies east of Howland and Baker where nothing published
   has been searched. The far north-north-west falls from 17% to 3%. [58]
 - The Waitt half of the sonar coverage is now measured from the expedition's own public data, not read off
-  a chart: 2,172 sq nm hold side-scan data, and the chart registration used here holds to within 2 nm. From
+  a chart: 2,172 sq nm hold side-scan data. (The chart placing was checked here only by sliding it; its
+  scale was wrong by 7%, see [75].) From
   the vehicles' tracks, 89% of that seabed was held by a pass at a good range, 5% was seen only straight
   below the vehicle or at the edge, and 6% has no track in the archive listing. [59]
 - Pooled over 64 runs, the order of the best blocks in [58] turns out to be mostly chance (as Slate's
@@ -178,6 +179,11 @@ the working is in brackets.
 - One search has no public footprint: Deep Sea Vision's 5,400 sq nm of 2023-24, with a target 100 miles
   west of Howland that proved to be rock. Laid anywhere that holds that point, it most likely took 3% of
   what remains on this map and at most 27%, the high figures only if it ran along the north-west rim. [67]
+- The published chart's sonar layer is drawn 7% larger than its own islands (found by Pink 2, R381;
+  confirmed here from the outline of the 2009 ground, the area printed on the chart and Nauticos's own
+  totals). Placed correctly, 592 sq nm counted as searched are not: the sonar's chance falls from 35% to
+  31%, the north-west rim comes 5 nm nearer Howland (four of the first seven blocks, 1.64N to 2.08N), and
+  the block 8 nm west of Baker rises from 14th to 2nd. The map is still a flat rim. [75]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2322,7 +2328,8 @@ outline add up to 29.5 sq nm (1.3%), 34 of them larger than 0.1 sq nm, the large
 
 Against the chart as registered in `where.py`: 97.4% of the Waitt data lies inside the chart's grey, and
 no shift of the grey by whole 2 nm cells does better than no shift. So the registration used since section
-53 holds to within a cell. The grey measures 4,094 sq nm; 1,978 of it has no Waitt data and is the Nauticos
+53 holds to within a cell. (A change of scale was not tried here. Section 75 tries it: the grey is drawn 7%
+too large, and the figures that follow are on the uncorrected placing.) The grey measures 4,094 sq nm; 1,978 of it has no Waitt data and is the Nauticos
 part, for which nothing is public. The nearest Waitt data to Howland is 10.4 nm away.
 
 **How well each part was seen** (`waitt_lines.py`). A side-scan sonar sees poorly straight below itself and
@@ -3132,6 +3139,91 @@ with nearly half of it north of 1.2N where neither the published surveys nor the
 
 **Limits.** A rectangle is a stand-in for an unknown shape. The 10 m stage of the vessel test is a factor
 here, not a simulation. The vessels are not identified.
+
+## 75. The chart's sonar layer is drawn 7% too large: the searched ground placed again
+
+`chart_fit.py`, `out/chart_fit.json`, `out/chart_fit.png`; `where_final.py outline` writes
+`out/where_final_outline.json`, `.csv`, `.npz`, `.png`; `where_seen.py outline` writes `out/where_seen_outline.json`.
+
+Since section 53 the grey mosaic of the published chart has been placed by the chart's own marks for
+Howland and Baker, at 4.786 pixels per nm. Section 59 checked that placing against the 2009 ground by
+sliding it in 2 nm steps and found nothing better. It did not try a change of scale. Pink 2 did (R381,
+R382): matching the seabed texture of the 2009 images to the chart gives 5.14 pixels per nm for that
+layer, and R383 to R386 work out what that would change and ask for an independent test. This section is
+that test, by three routes with no texture in them, and then the map with the correction made.
+
+**1. The outline.** The raw records give the ground the 2009 survey covered, every 128 m. Place it on the
+chart and ask two things: how much of it lands on grey, and how much of the grey south of Howland (where
+only the 2009 survey worked) has 2009 ground under it.
+
+| placing | pixels per nm | 2009 ground on grey | southern grey with 2009 ground under it |
+|---|---|---|---|
+| by the island marks (sections 53 to 74) | 4.786 | 96.6% | 87.5% |
+| best fit of scale, turn and shift | 5.124 | 96.8% | 99.9% |
+
+The fit turns the chart -0.77 degrees and moves it 6.6 pixels (1.3 nm). The score peaks between 5.10 and
+5.15 pixels per nm and falls away on both sides (4.80: 1.912; 5.15: 1.965; 5.50: 1.931, out of 2). R381's own
+placing has 5.13 by 5.15. The two methods agree to a third of one percent.
+
+**2. The area printed on the chart.** The chart's title gives 3,610 sq nm. Its grey is 93,728 pixels: 4,092 sq nm
+at the island scale, 3,569 at the fitted scale. The scale that gives 3,610 exactly is 5.095.
+
+**3. The books.** Nauticos gives 1,860 sq nm for its own three expeditions and 3,610 with the 2009 survey,
+so 2009 added 1,750. The raw records hold 2,229 sq nm of 2009 ground, so about 479 of it was ground Nauticos
+had already covered, and the grey with no 2009 ground under it should come to about 1,381 sq nm. It is 1,420
+at the fitted scale and 1,628 at the island scale. This is the only one of the three that bears on the
+Nauticos layers, for which nothing is public: it says they are drawn at the same scale as the 2009 layer.
+
+The chart's base map is at the smaller scale: the west and north edges of its shaded protected area, which
+is drawn about 50 nm from the islands, give 4.65 and 4.64 pixels per nm, and the island marks 4.79. So the
+mosaic was laid on a base map 7 to 10% smaller, pinned near Howland. Every piece of grey was therefore
+placed too far from Howland in sections 53 to 74, by 7% of its distance: 5 nm at the north-west rim.
+
+**What it changes.**
+
+| | island placing (section 69) | corrected |
+|---|---|---|
+| ground counted as searched | 4,288 sq nm | 3,720 sq nm |
+| chance the sonar searches would have found the aircraft | 34.7% | 31.0% |
+| area holding half of what remains | 5,604 sq nm | 5,524 sq nm |
+| share in the first four blocks / first sixteen | 4.7% / 17.1% | 4.6% / 17.0% |
+
+592 sq nm counted as searched are not, and they held 4.5% of the map before the searches. Nine of the
+twelve leading blocks stay in the first twelve.
+
+| rank | ten-mile block, centre | share of what remains | rank before |
+|---|---|---|---|
+| 1 | 1.135N 176.484W | 1.2% | 5 |
+| 2 | 0.172N 176.619W | 1.15% | 14 |
+| 3 | 1.860N 177.335W | 1.14% | not in the first 40 |
+| 4 | 2.013N 177.400W | 1.14% | 1 |
+| 5 | 2.078N 177.247W | 1.12% | 2 |
+| 6 | 0.019N 176.554W | 1.1% | 3 |
+| 7 | 1.641N 177.424W | 1.09% | 15 |
+| 8 | 0.981N 176.419W | 1.08% | 4 |
+| 9 | 1.353N 176.396W | 1.04% | 6 |
+| 10 | 0.674N 176.289W | 1.02% | 7 |
+| 11 | 0.828N 176.354W | 1.01% | 8 |
+| 12 | 1.200N 176.331W | 1.01% | 9 |
+
+**Reading.**
+
+- The correction is Pink 2's. Two routes that share nothing with the texture match give the same scale,
+  and the third extends it to the Nauticos layers.
+- The map keeps its shape: a flat rim at 1.0 to 1.2% per block. The sonar's chance falls from 35% to 31%.
+- The north-west rim comes 5 nm nearer Howland and widens: four of the first seven blocks are now there
+  (1.64N to 2.08N, 177.25W to 177.42W), 4.5% between them. R385 found the same strip by another route.
+- The block 8 nm west of Baker (0.172N 176.619W) goes from 14th to 2nd. The misplaced grey had covered
+  ground beside the 2009 survey there that no survey reached. The contact of section 70, 0.2411N 176.6678W,
+  lies inside this block. That raises the worth of the block, not of the contact: section 70's reading of it
+  as rock showing through thin sediment stands.
+- The vessel positions of section 73 sit on the corrected map as on the old one (2.9% of the map within
+  10 nm of the November 2023 pair; the vessel of 29 October 2024 still over charted ground).
+
+**Limits.** At the northern edge R386 could not choose between the two scales from the terrain. The books
+do choose, but they rest on two totals published by Nauticos and on this folder's measure of the 2009
+ground. Sections 53 to 74 are left as published, on the island placing; their figures move by the amounts
+in the table above.
 
 ## Rerun
 

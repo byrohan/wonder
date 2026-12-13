@@ -56,7 +56,7 @@ def layer(z, grey, tiles, r, rel):
     return np.clip(good * pd_good + poor * PD_POOR + none * PD_UNKNOWN + rest * PD_CHART, 0, 1), pd_good
 
 
-def main():
+def main(reg=None, tag=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -67,7 +67,7 @@ def main():
     old = zp["found_share"].astype(float)
     z = np.load(os.path.join(O, "waitt_lines.npz"))
     P = dict(where.BASE, **where.CONS["consolidated"])
-    grey, _ = where.chart_mask(P["registration"], P["erode"])
+    grey, _ = where.chart_mask(reg or P["registration"], P["erode"])
     hz = np.load(os.path.join(O, "waitt_hide.npz"))
     lon, lat = Transformer.from_crs("EPSG:32601", "EPSG:4326", always_xy=True).transform(hz["east_m"], hz["north_m"])
     lon = np.where(lon > 0, lon - 360.0, lon)
@@ -125,7 +125,7 @@ def main():
 
     cen = case(*CENTRAL)
     rows = rows_of(cen)
-    with open(os.path.join(O, "where_final.csv"), "w", newline="") as fh:
+    with open(os.path.join(O, "where_final" + tag + ".csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
@@ -150,8 +150,8 @@ def main():
             first_block=dict(lat=rows_of(c, 1)[0]["lat"], lon=rows_of(c, 1)[0]["lon"], share_pct=rows_of(c, 1)[0]["share_pct"]),
             of_the_central_top_ten_still_in_the_top_ten=len(top & set(c["keys"][:10])), **rock(c))
         print(v, json.dumps(res["cases"]["%s aircraft, %g times the sediment floor, %g false alarms per sq km" % v]))
-    json.dump(res, open(os.path.join(O, "where_final.json"), "w"), indent=1)
-    np.savez_compressed(os.path.join(O, "where_final.npz"), prior=prior.astype(np.float32), after=cen["post"].astype(np.float32),
+    json.dump(res, open(os.path.join(O, "where_final" + tag + ".json"), "w"), indent=1)
+    np.savez_compressed(os.path.join(O, "where_final" + tag + ".npz"), prior=prior.astype(np.float32), after=cen["post"].astype(np.float32),
                         x_edges_nm=where.X_EDGES, y_edges_nm=where.Y_EDGES, found_share=cen["fs"].astype(np.float32))
 
     fig, ax = plt.subplots(1, 3, figsize=(20, 7.5))
@@ -178,8 +178,10 @@ def main():
         a.set_ylabel("nm north of Howland")
     fig.suptitle("Where a sea ending near Howland leaves the aircraft, with the 2009 sonar's chance measured by kind of seabed. Sonar data: Waitt, Rissolo and Dessner, MGDS, CC BY-NC-SA 3.0 US", fontsize=9)
     plt.tight_layout()
-    plt.savefig(os.path.join(O, "where_final.png"), dpi=100)
+    plt.savefig(os.path.join(O, "where_final" + tag + ".png"), dpi=100)
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    # "outline": the chart placed by chart_fit.py (section 75) instead of by its island marks; writes where_final_outline.*
+    main(*((sys.argv[1], "_" + sys.argv[1]) if len(sys.argv) > 1 else ()))
