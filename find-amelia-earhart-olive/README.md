@@ -30,6 +30,14 @@ the working is in brackets.
   0.19 m). The arrivals above meet 0.12 to 0.5 m. [22]
 - On 9 July the Navy planes flew over with at most 0.6 m of water on the reef. The tide did not hide an intact
   aircraft. [19]
+- With no fitting at all, the same images show the strip at 11 to 18% of its low-tide brightness when the sea
+  is 0.3 m or more above its mean, and the result holds with clouded passes removed. [31, 35] There is no
+  high ground on the reef to stand on. [32] The only ground that stays dry is the beach: an unbroken band of
+  sand about 20 to 30 m wide, in open view from the air. [33]
+- On an ordinary high water the breaking surf is a line about 10 m wide at the reef edge, 50 m short of the
+  strip. An aircraft on the strip stood in still water, neither dry nor pounded. [34]
+
+![The reef north of the wreck at the sea level of eight moments of July 1937](out/moments.png)
 
 **For it**
 
