@@ -138,6 +138,22 @@ SILENCE = {
     "silence, one way north": dict(soon_share=0.0, silence=SIL, reversals=False, first_north=1.0),
     "silence, one way south": dict(soon_share=0.0, silence=SIL, reversals=False, first_north=0.0),
 }
+# Section 58: everything tested so far in one map.  Section 57: by day 6210 kHz came back down at every distance,
+# so the silence is applied at any range.  The side is unknown (section 55): the spread across the line is widened
+# from 10 nm to 18 (10 of measurement and 15 of unknown offset).
+ANY = (0.8, 0.4, 0.9, 2000.0)
+CONS = {
+    "consolidated": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, side spread 10 nm": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0)),
+    "consolidated, within 100 nm": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 100.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, no radio range": dict(soon_share=0.0, silence=ANY, glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, half as likely to call": dict(soon_share=0.0, silence=(0.4, 0.2, 0.9, 2000.0), s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+    "consolidated, no glare": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), across_sd=18.0),
+    "consolidated, one way north": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=1.0),
+    "consolidated, one way south": dict(soon_share=0.0, silence=ANY, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0, reversals=False, first_north=0.0),
+    "consolidated, silence heard only to 150 nm": dict(soon_share=0.0, silence=SIL, s5_window=(0.0, 87.0, "all"), glare=(20.0, 8.0), across_sd=18.0),
+}
+SILENCE.update(CONS)
 EXTRA.update(SILENCE)
 SLOTS = ((20.75, 1), (21.25, 0), (21.75, 1), (22.25, 0), (22.75, 1), (23.25, 0))     # GMT hours; 1 marks a quarter-to slot
 T_BINS = np.array([20.22, 20.75, 21.25, 21.75, 22.25, 23.25, 27.01])
@@ -429,6 +445,7 @@ def main():
     res = dict(grid_cell_nm=CELL, variants={})
     base_post = base_blocks = None
     rows = []
+    cons_blocks, cons_top = {}, {}
     for name, ch in list(VARIANTS.items()) + list(EXTRA.items()):
         P = dict(BASE, **ch)
         key = (P["registration"], P["erode"])
@@ -447,6 +464,11 @@ def main():
         s["share_in_baseline_top20_blocks"] = round(float(sum(b.get(k, 0.0) for k in base_top)), 3)
         s["top20_blocks_shared_with_baseline"] = len(set(top) & set(base_top))
         s["end_time_shares"] = diag.pop("_end_time_shares")
+        if name == "consolidated":
+            cons_maps = (prior, post)
+        if name in CONS:
+            cons_blocks[name] = b
+            cons_top[name] = set(sorted(b, key=b.get, reverse=True)[:20])
         if name in SILENCE:
             s["likelihood"] = float(np.mean([d["mean_weight"] for d in diag.values()]))
             res.setdefault("section_56", {})[name] = s
@@ -477,6 +499,24 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(out_rows[0]))
         w.writeheader()
         w.writerows(out_rows)
+    cbk = cons_blocks["consolidated"]
+    turn_c = [n for n in CONS if "one way" not in n]
+    crow, cum = [], 0.0
+    for k in sorted(cbk, key=cbk.get, reverse=True)[:40]:
+        a0, c0 = k[0] * 10.0, k[1] * 10.0
+        cx, cy = (a0 + 5) * U337 + (c0 + 5) * U067
+        cum += cbk[k]
+        crow.append(dict(along_from=a0, along_to=a0 + 10, across_from=c0, across_to=c0 + 10,
+                         lat=round(HOWLAND[0] + cy / NM_PER_DEG, 3), lon=round(HOWLAND[1] + cx / (NM_PER_DEG * np.cos(np.radians(HOWLAND[0]))), 3),
+                         share=round(cbk[k], 4), cumulative=round(cum, 3), grey_fraction=round(cb.get(k, 0.0) / nb[k], 2),
+                         in_top20_of_turning_variants=sum(k in cons_top[n] for n in turn_c), of=len(turn_c)))
+    with open(os.path.join(O, "where_consolidated.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(crow[0]))
+        w.writeheader()
+        w.writerows(crow)
+    print("\nconsolidated map, top blocks (10 nm squares): along, across, lat, lon, share, cumulative, grey, in top 20 of %d turning variants" % len(turn_c))
+    for r in crow[:16]:
+        print("  %5d %5d  %6.3f %8.3f  %.4f %.3f  %.2f  %d" % (r["along_from"], r["across_from"], r["lat"], r["lon"], r["share"], r["cumulative"], r["grey_fraction"], r["in_top20_of_turning_variants"]))
     turning = [n for n in res["variants"] if not n.startswith("one way")]
     res["regions_after_sonar_baseline_min_max"] = {
         k: [res["variants"]["baseline"]["regions_after_sonar"][k]] + [f([res["variants"][n]["regions_after_sonar"][k] for n in turning]) for f in (min, max)]
@@ -521,15 +561,17 @@ def main():
                 v["sq_nm_holding_half"], " ".join("%.2f" % a["share"] for a in ca.values()), v["regions_after_sonar"]["beside the grey, west side"]))
     json.dump(res, open(os.path.join(O, "where.json"), "w"), indent=1)
     figure(base_prior, base_post, base_cov, out_rows)
+    figure(cons_maps[0], cons_maps[1], base_cov, out_rows, name="where_consolidated.png",
+           titles=("consolidated, before the sonar searches", "consolidated, after them"), boxes=True)
 
 
-def figure(prior, post, cov, rows):
+def figure(prior, post, cov, rows, name="where_map.png", titles=("before the sonar searches", "after them (baseline)"), boxes=False):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig, axes = plt.subplots(1, 2, figsize=(12, 8), sharey=True)
     ext = [X_EDGES[0], X_EDGES[-1], Y_EDGES[0], Y_EDGES[-1]]
-    for ax, m, title in ((axes[0], prior, "before the sonar searches"), (axes[1], post, "after them (baseline)")):
+    for ax, m, title in ((axes[0], prior, titles[0]), (axes[1], post, titles[1])):
         ax.imshow(np.ma.masked_less(m, m.max() * 0.01), origin="lower", extent=ext, cmap="viridis", interpolation="nearest")
         ax.contour((X_EDGES[:-1] + X_EDGES[1:]) / 2, (Y_EDGES[:-1] + Y_EDGES[1:]) / 2, cov, levels=[0.5], colors="0.35", linewidths=0.8)
         ax.plot([-250 * U337[0], 290 * U337[0]], [-250 * U337[1], 290 * U337[1]], color="k", lw=0.5, ls=":")
@@ -537,6 +579,11 @@ def figure(prior, post, cov, rows):
         ax.annotate("Howland", (0, 0), xytext=(6, -2), textcoords="offset points", fontsize=8)
         ax.plot(*BAKER_XY, "r^", ms=5)
         ax.annotate("Baker", BAKER_XY, xytext=(6, -2), textcoords="offset points", fontsize=8)
+        if boxes:
+            for (a0, a1, c0, c1), lab in zip(AREAS.values(), ("north box", "east strip", "south box")):
+                pts = np.array([a * U337 + c * U067 for a, c in ((a0, c0), (a1, c0), (a1, c1), (a0, c1), (a0, c0))])
+                ax.plot(pts[:, 0], pts[:, 1], color="tab:red", lw=0.9)
+                ax.annotate(lab, pts[1], xytext=(3, 3), textcoords="offset points", fontsize=7, color="tab:red")
         ax.set_xlim(-120, 120)
         ax.set_ylim(-200, 240)
         ax.set_aspect("equal")
@@ -546,7 +593,8 @@ def figure(prior, post, cov, rows):
     fig.suptitle("Where the model puts the aircraft if it came down at sea near Howland\n"
                  "grey outline: sonar mosaic of the published Nauticos/Waitt chart; dotted: the 157/337 line", fontsize=10)
     plt.tight_layout()
-    plt.savefig(os.path.join(O, "where_map.png"), dpi=110)
+    plt.savefig(os.path.join(O, name), dpi=110)
+    plt.close(fig)
 
 
 if __name__ == "__main__":

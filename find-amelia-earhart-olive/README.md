@@ -134,6 +134,10 @@ the working is in brackets.
   about 11 MHz against 6.21), and a Gardner-bound aircraft calling on 6210 would have put a signal at the
   Itasca within 8 dB of the best Lae had the day before. Calling as it had been, it goes unheard through
   2315 GMT with a chance of 0.7%. The Gardner flight needs three hours without a call on 6210. [57]
+- Put together (close radio reading, silence at any range, glare, side unknown), the sea-ending map is a
+  rim around the searched area: sonar had a 36% chance (31-42%), half the rest fits in 4,700 sq nm, 81%
+  are down by 2115 GMT, and the largest piece (33%) lies east of Howland and Baker where nothing published
+  has been searched. The far north-north-west falls from 17% to 3%. [58]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2183,8 +2187,66 @@ aircraft flying to Gardner and calling on 6210 as it had said goes unheard throu
   down to local interference. A fault that showed only at short range would also fit it.
 - The aircraft's distances from Lae assume a steady ground speed to its 0718 position report.
 - Chater's report also says the 6210 carrier was "very rough" on the test flight of 1 July.
+- The Itasca's set did receive near 6210: on 5 July her log names five stations heard in the 48 metre band
+  while listening there.
 - Flat-earth geometry, one hop, no deviative absorption; ground speeds of 115 and 130 kt and three start
   points were run. `out/gardner_6210.json` has every case.
+
+## 58. One map from everything tested so far
+
+Sections 54 to 57 each changed one thing. This puts them together (`where.py`, variant "consolidated"):
+
+- the close reading of strength 5 (within 87 nm of Howland at each of the three calls; section 54);
+- the silence, applied at any distance, since 6210 came back down everywhere that morning (sections 56, 57);
+- fuel from the endurance model alone, with no share forced to end soon;
+- sun glare (Howland seen from 20 nm on its east side, 8 nm on its west);
+- the side unknown: the spread across the line widened from 10 nm to 18 (section 55).
+
+![consolidated map](out/where_consolidated.png)
+
+| | consolidated | range over six variants |
+|---|---|---|
+| down by 2115 GMT | 81% | 50 to 81% |
+| published sonar would have found it | 36% | 31 to 42% |
+| half the remaining probability fits in | 4,700 sq nm | 3,500 to 6,500 |
+| 90% of it fits in | 16,500 sq nm | |
+| along the line, middle 80% | 70 nm SSE to 103 nm NNW of Howland | |
+| beside the sonar area, east side | 33% | 24 to 35% |
+| beyond its south end (past Baker) | 26% | 20 to 26% |
+| beyond its north end, up to 60 nm further | 19% | 18 to 30% |
+| beside it, west side | 12% | 4 to 12% |
+| still on it (missed) | 9% | 7 to 11% |
+| more than 140 nm NNW | 3% | 3 to 10% |
+
+(Variants: side spread 10 nm; within 100 nm; no radio range; half as likely to call; no glare; silence
+heard only to 150 nm.)
+
+**What the map looks like.** It is a rim around the area already searched, not a spot. No 10 nm square
+holds more than 1.3%; the best 16 hold 17% and the best 40 hold 38% (`out/where_consolidated.csv`, with
+coordinates). Three places stand out, in this order:
+
+1. **East of the islands.** A band 5 to 30 nm east of the line from Baker to about 40 nm north of Howland.
+   Nothing published has been searched there. Top squares near 1.05 N 176.27 W, 1.20 N 176.33 W and
+   0.89 N 176.20 W.
+2. **The north-west rim**, 60 to 90 nm up the line and 10 to 30 nm west of it, just beyond the mosaic's
+   edge: near 2.01 N 177.40 W and 1.80 N 177.49 W. Seven of seven variants keep the first of these in
+   their top 20.
+3. **South-west of Baker**, 40 to 50 nm down the line and 20 to 30 nm west of it: near 0.02 N 176.55 W.
+   This is seamount-flank ground (section 55).
+
+There is also a narrow unsearched lane between the mosaic's eastern edge and the islands themselves.
+
+**What changed from section 53.** The far north-north-west, which held 17% of the first map, holds 3%: an
+aircraft that kept flying up the line and calling on 6210 would have been heard. The box 80 to 120 nm up
+the line falls from 21% to 10%. The east side rises from 22% to 33%.
+
+**If the aircraft did not turn back along the line**, the same evidence puts a one-way run north about
+140 nm up the line (middle 80%: 87 to 239 nm) and a one-way run south about 125 nm down it (75 to 210 nm),
+because the silence ends either one early. Neither is in the map above.
+
+**Limits.** Every limit of sections 53 to 57 applies. The map is a model with stated guesses, and its
+biggest levers are still the navigation case, the side, and how regular the calls would have stayed. It
+locates nothing.
 
 ## Rerun
 
