@@ -57,3 +57,24 @@ for first in 172 176 180 184; do python3 strips.py --first "$first" --count 4; d
 python3 strips.py --out sources/strips
 python3 nested.py --out sources/nested
 ```
+
+## What if the eastern strip is already selected?
+
+The second area depends on which flight assumptions we want to cover. For a **simple continuation** of the [cross-study corridor](SCALE.md), extending it another 40 NM on 337° gives an 80 × 10 NM rectangle holding **6.20–7.78%** of the modeled endings across the 150 scenarios. Even doubling the area leaves over 92% of the modeled weight outside. Its two halves are centred at (13, 24) and (53, 24). The extended rectangle runs from −7 to 73 NM on s and from 19 to 29 NM on b.
+
+Hold the original 40 × 10 fixed. For each map find the largest **additional** share in any disjoint 20 × 20, 40 × 10 or 10 × 40 rectangle. Normalize each pair's total by the sum of that map's first and best additional shares. Then select the second area with the strongest minimum ratio. This compares all second choices with the first held fixed. Another experiment above selects two squares simultaneously.
+
+| Second area | Weight in both | Minimum fraction of the best total with the first area fixed |
+| --- | ---: | ---: |
+| Optimized strip at (55, 23) | 6.12–7.73% | 85.74% |
+| Straight continuation toward 337° at (53, 24) | 6.20–7.78% | 85.64% |
+| Straight continuation toward 157° at (−27, 24) | 6.10–7.89% | 81.90% |
+| Northwest square at (83, −13) | 5.47–8.93% | 65.08% |
+
+Optimizing only the additional share relative to each case's best increment selects (54, 23). Optimizing its minimum absolute value selects (53, 25). The three choices are close to extending the strip north. **This agreement disappears when the assumed flying changes.** The same combined criterion applied to Olive alone adds a northwest square at (85, −13). On the 45 steering cases with the original survey treatment it adds a southern strip at (−27, 19). With the 21 persistent-error variants included it adds a northwest square at (89, −18). These are reasons to look for records of the final flight direction before expanding the area.
+
+[All second-region tests](second.csv). Use the [SCALE](SCALE.md) inputs. The script checks the rectangle sums against direct cell counts, verifies disjointness and verifies each straight pair against one 80 NM rectangle. Centres use a 1 NM grid with at least 20 NM of room in each direction. All results are scenario comparisons on existing grids.
+
+```sh
+python3 second_region.py --out sources/second
+```

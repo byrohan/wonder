@@ -8,9 +8,12 @@ from olive_core import BAKER,HOWLAND
 from ship_windows import LOC,CORNERS,H,ROT
 
 LOC={**LOC,'joint':((13,24),(20,5)),'NW83':((83,-13),(10,10)),
-     'shared':((20,24),(6,1)),'ten':((22,24),(5,5))}
+     'shared':((20,24),(6,1)),'ten':((22,24),(5,5)),
+     'extension':((53,24),(20,5)),'second':((55,23),(20,5))}
 ORDER=[
  ('joint','East corridor across chart scales','Common choice across Olive and nine regional cases under 15 survey treatments.','lane',True),
+ ('extension','Straight northern extension','Extend the main strip another 40 NM towards 337 degrees. Compare with the nearby second strip.','lane',False),
+ ('second','Second strip across models','Optimized separately after fixing the main corridor. Overlaps the straight extension. Use just one of them.','east',False),
  ('NW83','Northwest with revised chart','Olive model under the R381 survey registration. Compare with the northwest rim.','alt',True),
  ('ten','Ten-mile check inside the east corridor','Smaller comparison within the eastern strip. Less than 1.2 percent of modeled weight in the combined study.','east',False),
  ('shared','Common 24 square NM','Geometrical intersection only. It contains a very small fraction of the model outcomes.','east',False),
@@ -70,6 +73,9 @@ def save(prefix,rim=None):
     geo=Path(prefix+'.geojson')
     geo.write_text(json.dumps(dict(type='FeatureCollection',features=fs),indent=2,ensure_ascii=False)+'\n')
     g={f['properties']['id']:shape(f['geometry']) for f in json.loads(geo.read_text())['features']}
+    for name in ['second','extension']:
+        assert g['joint'].intersection(g[name]).area*3600<.0001
+    assert abs(g['extension'].union(g['joint']).area*3600-800.)<.0001
     assert g['ten'].difference(g['joint']).area*3600<.0001
     assert g['E16'].intersection(g['E32']).symmetric_difference(g['core']).area*3600<.0001
     assert abs(g['adaptive'].intersection(g['constant']).area*3600-56.)<.0001
