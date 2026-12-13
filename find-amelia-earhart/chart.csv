@@ -1,0 +1,19 @@
+day,ship,u,v,interpretation
+2,1040,474,820,departure
+2,1200,434,702,open circle 2
+2,1355,365,482,turn eastward
+2,1852,828,412,turn northward
+2,1915,823,363,turn eastward
+2,2000,880,346,turn northwest
+2,2215,770,170,aggregate light investigation
+2,2235,815,161,turn southwest
+3,0217,677,374,turn south
+3,0315,696,437,turn southwest
+3,0500,524,628,aggregate return leg
+3,0806,474,820,arrival approximated at turn
+3,0930,474,820,departure from chart junction
+3,1200,506,639,open circle 3
+3,1605,593,133,western turn / no chart vertex for 1400
+3,1800,389,171,westward leg end
+3,1820,398,136,unlogged jog / timing estimated
+3,1910,337,245,turn west-southwest

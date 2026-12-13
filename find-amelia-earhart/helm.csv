@@ -1,0 +1,26 @@
+day,ship,course,deck_page,note
+2,1040,337,7,depart
+2,1108,338,7,
+2,1355,80,9,
+2,1852,345,9,
+2,1915,80,9,
+2,2000,338,9,
+2,2045,318,9,unclear middle digit
+2,2100,312,9,partly obscured time / also hourly reading
+2,2140,338,9,
+2,2215,70,9,uncertain 70 or 90
+2,2235,213,9,uncertain minute
+2,2247,212,9,uncertain minute / 212 in next watch
+3,0217,165,11,
+3,0315,221,11,
+3,0500,190,11,
+3,0624,182,11,
+3,0720,270,11,appears 0700 or 0720 after 0710 sighting
+3,0730,175,11,
+3,0806,,11,stop
+3,0930,2,11,resume
+3,0935,2,11,north end abeam 0.5 mile
+3,1400,30,11,
+3,1605,262,11,
+3,1800,211,11,
+3,1910,242,11,analysis cutoff / reported true course
