@@ -563,7 +563,8 @@ same size.
 Limits. The satellite passes three hours later in the morning than her 1912-2013 GMT; at her hour the Sun was
 about 20 degrees up, in the east, so shadows lay stretched and displaced west of their clouds and the sea
 toward the Sun was in glare. Clouds are counted, not shadows. The years are 2015-2026, not 1937. The 0.15
-threshold misses thin cloud.
+threshold misses thin cloud. Close up, an island is bright sand ringed by surf and a shadow is dark; the
+comparison holds for the first sighting at a distance, when both are low dark marks on the sea.
 
 ## 25. Itasca's smoke pointed the wrong way
 
@@ -576,6 +577,12 @@ reanalysis wind at Howland that morning blew from 085 degrees at 14.5 kt, so the
 - Share of flight draws passing within 10 nm of the target: island alone 6.2%; island or smoke as the wind
   laid it 7.3%; the same smoke across her track 10 to 13%. Within 20 nm: 14.0%, 15.7%, 19 to 23%.
 - Twenty miles of smoke: 6.2% becomes 8.5% (across the track it would be 14 to 22%).
+
+Two outside checks on the wind. TIGHAR's summary of Itasca's weather log gives wind from the east at 7 to 11
+knots in the two hours after 0614: smoke toward 270 degrees, 12 degrees off her track, 2.1 nm of width from
+ten miles of smoke. At 7 to 11 knots smoke started at 0614 is ten miles long 55 to 85 minutes later, so the
+"ten miles" is what drift alone gives by about 0710 to 0740 ship's time. The ship reports in ICOADS nearest in
+place and time (one ship 320 to 680 nm to the north-east, 3 to 7 July) give winds mostly from 045 to 090.
 
 The smoke was close to useless for an aircraft arriving from the west with a north-south error, and no one
 could have laid it otherwise in that wind from a ship lying beside the island. The percentages for the island
