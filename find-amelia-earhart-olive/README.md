@@ -1287,6 +1287,29 @@ was wrong by 19 and 36 degrees on the only transmitter of known position it was 
 frequency, the same hours and about the same range. A match of one degree between its readings and Gardner
 is not evidence of where the sender was.
 
+### The carrier under the Howland bearing
+
+The Howland bearing of 1105 GMT on 5 July is the catalog's strongest (reception probability 0.78) and the
+only one that passed all three questions of section 30. It was taken on a "weak carrier", no call sign,
+slightly above 3105 kHz. In the same minutes four other receivers logged a carrier there that did not stop:
+
+| receiver | GMT, 5 July | as logged | record |
+|---|---|---|---|
+| SS Moorby, at sea north-west of Howland | reported 1157 | "continuous carrier wave 3105 kcs been going last couple of hours" | message file 422 |
+| Itasca | 1029-1044, 1047-1105, 1107-1124 | a smoother carrier slightly high in frequency; then "one carrier on continuously" with two or three code signals | radio log 1262, 1264, 1265 |
+| Midway | from 1103 | strong, steady, unmodulated, bearing 175, "continued for over two hours" | radio log 1753 |
+| Howland | 1105 | weak carrier, SSE or NNW | radio log 1499 |
+
+That is one carrier on the air from about 1000 to after 1300 GMT, if these are the same signal; the minutes,
+the description and the frequency offset agree, but nobody identified it. Three hours of steady carrier is
+not what a 50-watt aircraft set on a battery does, and the catalog itself calls 13 minutes of keying not
+plausible for this aircraft. At Gardner the reef strip was bare until about 1150 GMT and then flooded: 0.23 m
+at 1230 and 0.37 m at 1300 (0.10 and 0.25 m with the lower 1937 sea level). Midway's operator discarded the
+signal that night. So the best-rated bearing of the set was most likely taken on a station, not an aircraft,
+and section 30's one "pass" should be read with that in mind. What the station was is open: the two lines
+(Midway 175, Howland SSE) cross about 600 nm south-south-east of Howland (Vermilion's R3), in the direction
+of Samoa, and no record seen here names a sender.
+
 ## Rerun
 
     pip install -r requirements.txt
