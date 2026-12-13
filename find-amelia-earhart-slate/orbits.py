@@ -29,28 +29,29 @@ WH=(500,120)
 
 
 @lru_cache(None)
-def kernel():
+def kernel(lower=False,positions=False):
     AREA.mkdir(parents=True,exist_ok=True)
-    dest=(AREA/f'orbit{os.getpid()}.so').resolve()
-    subprocess.run(['c++','-std=c++17','-O3','-shared','-fPIC','orbit.cpp','-o',str(dest)],check=True)
+    dest=(AREA/f'orbit{os.getpid()}_{int(lower)}_{int(positions)}.so').resolve()
+    subprocess.run(['c++',*(['-DRANGE_1930'] if positions else []),*(['-DLOW_ALTITUDE'] if lower else []),'-std=c++17','-O3','-shared','-fPIC','orbit.cpp','-o',str(dest)],check=True)
     fn=ct.CDLL(str(dest)).orbit
     dest.unlink()
     fn.argtypes=[ct.c_int]*4+[ct.c_double]*4+[np.ctypeslib.ndpointer(dtype=np.float64,flags='C_CONTIGUOUS')]*11
+    if lower:fn.argtypes=fn.argtypes+[np.ctypeslib.ndpointer(dtype=np.float64,flags='C_CONTIGUOUS')]*2+[ct.c_double]
     fn.restype=ct.c_int
     return fn
 
 
-def fly(k,j,x,air,t,s,g,legs,noise,rule,hold,fine=False):
+def fly(k,j,x,air,t,s,g,legs,noise,rule,hold,fine=False,layer=None,positions=False,gain=1.):
     cycles,bank,sense,until=HOLDS[hold]
     z=commands(legs,s,x[:,6],rule)
-    pred=-FORECASTS[k][1]*a.unit(FORECASTS[k][0])@ROT.T
+    pred=-FORECASTS[k][1]*a.unit(FORECASTS[k][0])@ROT.T*gain
     ctr=(OLD-CURRENT)*60@ROT.T*j
-    out=np.empty((len(x),37))
+    out=np.empty((len(x),43 if positions else 37))
     u=noise.copy()
     u[:,0]=np.where(u[:,0]>=0,1.,-1.)
     args=[np.ascontiguousarray(v,dtype=float) for v in [ctr,pred,x,t,g,z,air,u,s]]
-    rc=kernel()(len(x),z.shape[1]-1,cycles,sense,1/60 if fine else 1/30,
-                np.deg2rad(3 if fine else 12),bank,until,weather(),*args,out)
+    rc=kernel(layer is not None,positions)(len(x),z.shape[1]-1,cycles,sense,1/60 if fine else 1/30,
+                np.deg2rad(3 if fine else 12),bank,until,weather(),*args,out,*(layer or ()))
     assert rc==0 and np.isfinite(out).all(),rc
     return out
 

@@ -7,6 +7,9 @@ constexpr int MORE=26;
 struct Pilot : public Flight {
     double se=1.e9,nw=1.e9,td=0.,tr=0.,nturn=0.,atB=0.,howtime=0.;
     double h1944=-1,s2013=-1,b2013=-1,bank_hours=0.;
+#ifdef RANGE_1930
+    C p1930=C(1.e6,1.e6),p1928=C(1.e6,1.e6),p1912=C(1.e6,1.e6);
+#endif
     C hdir=std::polar(1.,158.*PI/180.);
     explicit Pilot(C p):Flight(p){}
     void advance(double end,C v) {
@@ -28,6 +31,16 @@ struct Pilot : public Flight {
                 se=std::min(se,q);nw=std::min(nw,q);
             }
         }
+#ifdef RANGE_1930
+        if(end>now){
+            auto point=[&](double t,C& location){
+                if(now<=t&&end>=t)location=pos+((t-now)/(end-now))*v;
+            };
+            point(19.5,p1930);
+            point(CALLS[1],p1928);
+            point(CALLS[0],p1912);
+        }
+#endif
         double hold=19.+44.25/60.;
         if(end>now&&now<=hold&&end>=hold)h1944=std::abs(pos+((hold-now)/(end-now))*v);
         if(end>now&&now<=CALLS[2]&&end>=CALLS[2]){
@@ -57,7 +70,11 @@ extern "C" int search(int n,int legs,int reversal,double straight,double arcStep
                       double base,double local,const double* met,const double* center,
                       const double* data,const double* turnclock,const double* fuel,
                       const double* policy,const double* initial,const double* luck,
-                      double* out){
+                      double* out
+#ifdef LOW_ALTITUDE
+                      ,const double* curve,const double* randomwind,double radius
+#endif
+                      ){
     for(int i=0;i<n;++i){
         const double *row=data+i*WIDTH,*plan=policy+i*(legs+1);
         const double t=turnclock[i],stop=CALLS[2]+fuel[i]/60.,speed=row[6];
@@ -70,7 +87,21 @@ extern "C" int search(int n,int legs,int reversal,double straight,double arcStep
         if(std::abs(f.now-t)>1.e-7)return 1;
         const C arrived=f.pos,extra=vec(row+4);
         double correction=base;
-        if(local>=0)correction=-(f.weather(met,t,f.pos)+extra).imag()+local*luck[i*2];
+        auto field=[&](double now,C position) {
+            C w=extra+f.weather(met,now,position);
+#ifdef LOW_ALTITUDE
+            // Blend a different low-altitude wind discrepancy after the turn.
+            // Use the original wind field for the entire inbound trajectory.
+            double q=std::clamp((now-18.)*20.,0.,120.);
+            int a=std::min(119,int(q));
+            C delta=(a+1.-q)*vec(curve+2*a)+(q-a)*vec(curve+2*a+2);
+            double k=std::clamp((now-18.5)/.7,0.,1.);
+            if(radius>0.) w+=k*std::exp(-.5*std::norm(position)/(radius*radius))
+                            *(delta+vec(randomwind+2*i)-extra);
+#endif
+            return w;
+        };
+        if(local>=0)correction=-field(t,f.pos).imag()+local*luck[i*2];
         if(std::abs(correction)>=speed)return 2;
         double theta=std::arg(vec(initial+2*i));
         double sign=plan[0];
@@ -78,8 +109,8 @@ extern "C" int search(int n,int legs,int reversal,double straight,double arcStep
         double along=std::sqrt(speed*speed-correction*correction);
         auto step=[&](double end,C d,C half){
             double dt=end-f.now;
-            C middle=f.pos+half+dt*.5*(extra+f.weather(met,f.now,f.pos));
-            C wind=extra+f.weather(met,f.now+dt*.5,middle);
+            C middle=f.pos+half+dt*.5*field(f.now,f.pos);
+            C wind=field(f.now+dt*.5,middle);
             f.advance(end,d+dt*wind);
         };
         for(int k=0;k<legs&&f.now<stop;++k){

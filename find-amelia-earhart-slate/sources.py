@@ -39,6 +39,7 @@ HASH = {
     'nav/SWAN.pdf': 'bff12a65cc6f7aeade1ccd3157b8a7e5fe63c0137a33b30ba7d2574bc131bd00',
     'ocean06.gz': '5ed7da04fc15282157ef2d5e8aa4aa21cc08c05d36e1016f523b453afa0ae2ce',
     'ocean07.gz': '04c6a8dfc80f8cc43672117527e6d6d30513110c29658aa5f5e2a0f187e584da',
+    'radio/MSG7.PDF': '448ed5c120c8a9d407fcbbfff57803e8d44e2191aecb744dc0052dbdf4928cf4',
     'radio/MSG8.PDF': 'ef6d798663f471a3f5f6e0218a3b10e3fcbbf39c22e882a817f93657cbcd6d3d',
 }
 

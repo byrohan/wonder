@@ -1,13 +1,21 @@
 // Alternative interpretations of the 19:28 call. Wind drifts the centre
 // during a heading circle. Follows both estimated and actual positions.
 #include "bank.cpp"
+#ifdef RANGE_1930
+constexpr int OCOLS=43;
+#else
 constexpr int OCOLS=37;
+#endif
 extern "C" int orbit(int n,int legs,int howmany,int reversal,double straight,
                     double arcStep,double bank,double continuousUntil,
                     const double* met,const double* ctr,const double* forecast,
                     const double* data,const double* turnclock,const double* fuel,
                     const double* policy,const double* initial,const double* luck,
-                    const double* ests,double* out) {
+                    const double* ests,double* out
+#ifdef LOW_ALTITUDE
+                    ,const double* curve,const double* randomwind,double radius
+#endif
+                    ) {
     const C expected=vec(forecast);
     const double correction=-expected.imag();
     for(int i=0;i<n;++i){
@@ -32,10 +40,24 @@ extern "C" int orbit(int n,int legs,int howmany,int reversal,double straight,
         for(int j=0;j<3;++j)
             if(CALLS[j]<=t)reported[j]=estimate+(CALLS[j]-t)*vec(row+2);
         double turn2013=0,headingAtStop=theta;
+        auto field=[&](double now,C position) {
+            C w=extra+f.weather(met,now,position);
+#ifdef LOW_ALTITUDE
+            // Blend a different low-altitude wind discrepancy after the turn.
+            // Use the original wind field for the entire inbound trajectory.
+            double q=std::clamp((now-18.)*20.,0.,120.);
+            int a=std::min(119,int(q));
+            C delta=(a+1.-q)*vec(curve+2*a)+(q-a)*vec(curve+2*a+2);
+            double k=std::clamp((now-18.5)/.7,0.,1.);
+            if(radius>0.) w+=k*std::exp(-.5*std::norm(position)/(radius*radius))
+                            *(delta+vec(randomwind+2*i)-extra);
+#endif
+            return w;
+        };
         auto step=[&](double end,C d,C half){
             const double dt=end-f.now;
-            C middle=f.pos+half+dt*.5*(extra+f.weather(met,f.now,f.pos));
-            C wind=extra+f.weather(met,f.now+dt*.5,middle);
+            C middle=f.pos+half+dt*.5*field(f.now,f.pos);
+            C wind=field(f.now+dt*.5,middle);
             for(int j=0;j<3;++j){
                 if(f.now<CALLS[j]&&CALLS[j]<=end)
                     reported[j]=estimate+((CALLS[j]-f.now)/dt)*(d+dt*expected);
@@ -112,6 +134,11 @@ extern "C" int orbit(int n,int legs,int howmany,int reversal,double straight,
         z[26]=std::abs(reported[0]);z[27]=std::abs(reported[1]);
         z[28]=reported[2].real();z[29]=reported[2].imag();
         z[30]=beginHold;z[31]=endHold;z[32]=shiftS;z[33]=shiftB;z[34]=turn2013;z[35]=cycles;z[36]=headingAtStop;
+#ifdef RANGE_1930
+        z[37]=f.p1912.real();z[38]=f.p1912.imag();
+        z[39]=f.p1928.real();z[40]=f.p1928.imag();
+        z[41]=f.p1930.real();z[42]=f.p1930.imag();
+#endif
     }
     return 0;
 }
