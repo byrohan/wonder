@@ -218,7 +218,7 @@ the working is in brackets.
   59 nm but the Sun line only 2.6 nm, and the line the crew reported flying is the Sun's. With the wrong
   date that was actually to hand (Lae's 3 July) the error is to the east, not the west. [72]
 
-- That search has no public footprint, but its ship can be looked for from orbit. In 1,377 Sentinel-2 passes
+- That search has no public footprint, but its ship can be looked for from orbit. In all 2,655 Sentinel-2 passes
   round Howland (2022 to 2026) four compact, solid, vessel-sized objects lie on open water, and all four fall
   in the two seasons the firm was at sea. Two are one vessel that stayed five days in mid-November 2023
   about 28 nm east-south-east of Howland, in a strip this map counts as unsearched (3.7% of what remains
@@ -3002,17 +3002,18 @@ two bands 0.88 or more), which sun glint has not; (b) vessel-sized and compact, 
 (c) on open water, not in a field of cloud and shadow, where a small puff of cloud passes the other tests;
 (d) in a quiet pass, not one with hundreds of such objects (glint or sensor noise).
 
-Passes read: all nine tiles for 25 August 2023 to 10 January 2024 (the search), for the same months of
-2022 (a control, fixed before looking), and for 25 August to 20 December 2024 (the firm's return); and the
-three tiles along the middle of the band for every pass in the archive, six in 2019 and then June 2022 to
-December 2026. 1,377 passes, 302 days for the middle tiles.
+Passes read: every pass in the archive over all nine tiles, three days in 2019 and then June 2022 to
+December 2026: 2,655 passes on 304 days. Three seasons are set apart: 25 August 2023 to 10 January 2024
+(the search), the same months of 2022 (a control, fixed before looking) and 25 August to 20 December 2024
+(the firm's return). (The first census, published as R377, read the six outer tiles in those seasons only,
+1,377 passes. The other 1,278 were read afterwards and added no vessel.)
 
 | | |
 |---|---|
-| lone objects kept at 20 m | 20,507 |
-| measured at 10 m | 14,845 |
-| solid and vessel-sized | 41 |
-| of those: in a field of cloud | 29 |
+| lone objects kept at 20 m | 25,512 |
+| measured at 10 m | 19,612 |
+| solid and vessel-sized | 45 |
+| of those: in a field of cloud | 33 |
 | in a pass of glint or noise | 6 |
 | on open water but diffuse (a puff) | 2 |
 | **compact, on open water, in a quiet pass** | **4** |
@@ -3027,9 +3028,9 @@ December 2026. 1,377 passes, 302 days for the middle tiles.
 (Sizes are widths at half brightness, which run under the true length for a hull this small.)
 
 **All four fall inside the two seasons the firm was at sea.** None in the 2022 control season over the same
-nine tiles (28 days of passes), none on the 251 other days over the middle tiles. Counting only the middle
-tiles, where every day was read, and counting the November pair once, two appearances fell in seasons that
-make up 51 of 302 days: 3% by chance. The firm said in November 2024 that it had been back to its target
+nine tiles (28 days of passes), none on the 225 other days. The two seasons hold 464 of the 2,655 passes
+(17%). Counting the November pair once, two appearances both falling there has a chance of 3%; three, if
+the two of 2024 are different vessels, 0.5%. The firm said in November 2024 that it had been back to its target
 and found rock (reported 25 and 26 November); the two sightings of 2024 are from the weeks just before.
 One search-engine summary gives 1 November for the return to the target; I could not confirm that date on
 a page I could read.
@@ -3288,7 +3289,7 @@ shares good to about 0.1 points.
 About twelve minutes for everything up to section 58, most of it small downloads. Sections 59 to 64 use the
 Waitt sonar from MGDS: the grids (0.45 GB) for 59 and 60, the images (8.7 GB, and some hours of computing)
 for 61 to 63, and about 50 GB of raw files fetched and deleted in turn for 64 to 66, 68 and 70. Section 73
-reads about 20 GB of Sentinel-2 bands over HTTP, keeps 70 MB and takes about two hours. `where_pooled.py`,
+reads about 40 GB of Sentinel-2 bands over HTTP, keeps 100 MB and takes two to four hours. `where_pooled.py`,
 `waitt_relook.py`, `where_other.py` and `where_final.py` run from the files already in `out/` without any of
 that. Outputs go to `out/`. `data/`
 is not in git.

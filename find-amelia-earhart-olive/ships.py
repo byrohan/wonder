@@ -7,9 +7,9 @@ round Howland and Baker every five days at 10 m, and a vessel is steel on a dark
 passes, finds small, sharp, lone bright objects on open water, and keeps the ones that are solid in four bands
 at once, which sun glint and most cloud puffs are not.
 
-Passes read: all nine tiles for the search season (25 August 2023 to 10 January 2024), for the same months a
-year earlier as a control, and for the autumn of 2024 when the firm went back; and the three tiles along the
-middle of the band for every pass there is (2022 on).
+Passes read: every pass there is over the nine tiles (2019, then June 2022 on).  Three seasons are set apart:
+the search (25 August 2023 to 10 January 2024), the same months a year earlier as a control, and the autumn
+of 2024 when the firm went back.
 
     python3 ships.py scan       # 20 m near-infrared of each pass, read over HTTP; data/ships/cand.json (resumes)
     python3 ships.py chips      # 10 m chips (four bands, 640 m square) of what the scan kept; data/ships/chips.npz
@@ -51,6 +51,10 @@ def items(bbox=BBOX, window=WINDOW):
 
 
 def wanted(it):
+    """Every pass.  (The first census, commit 172236e, read the three middle tiles for every date and the outer
+    six for the three seasons only; set SHIPS_FIRST_CENSUS=1 to repeat that.)"""
+    if not os.environ.get("SHIPS_FIRST_CENSUS"):
+        return True
     day, tile = it.properties["datetime"][:10], it.id.split("_")[1]
     return tile in MIDDLE or any(a <= day <= b for a, b in SEASONS)
 
