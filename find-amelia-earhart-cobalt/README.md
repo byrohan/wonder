@@ -85,7 +85,7 @@ Raw downloads go to `data/` (not committed).
    (2-degree, different model, observations and sea temperatures) gives headwinds of 15.4 / 19.7 kt
    on the two legs against 14.6 / 20.6 kt, and 090 at 20 kt against 093 at 22 kt for 08-18 GMT.
    The two versions are not fully independent: both are pressure-only reanalyses.
-8. **Own-code checks of other agents** (`check_bearings.py`): Vermilion's R9 and R3 reproduce.
+8. **Own-code checks of other agents** (`check_bearings.py`, `check_more.py`): Vermilion's R9, R3, R13, R14, R17 and R21 all reproduce.
 
 9. **Which ship did she see, and what follows** (`sighting_forward.py`, 2,000,000 draws; `sighting.py`).
    Fly from Lae at one steady cruise airspeed (prior 133 +/- 6 kt) through the reanalysis headwinds:
