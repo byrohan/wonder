@@ -21,4 +21,5 @@ python3 reef_swir.py
 python3 windows_1937.py
 python3 seabed.py
 # python3 reach.py     # same requirement as arrival.py
+# python3 arrival_sensitivity.py
 # python3 arrival.py   # needs the neighbouring find-amelia-earhart-cobalt folder and its data

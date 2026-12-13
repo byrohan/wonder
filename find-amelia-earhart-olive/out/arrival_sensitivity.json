@@ -1,0 +1,731 @@
+{
+ "n": 116509,
+ "rules": {
+  "turns SSE at once on meeting the line": {
+   "reach": 79218,
+   "share_usable_min_max": [
+    0.0116,
+    0.9598
+   ],
+   "bare_reef_min_max": [
+    0.0116,
+    0.6949
+   ],
+   "up_to_0p10m_min_max": [
+    0.052,
+    0.9598
+   ],
+   "median_depth_min_max": [
+    0.0,
+    0.35
+   ],
+   "most_favourable": {
+    "reef_level_m": 0.04,
+    "tide_late_min": 20,
+    "msl_offset_m": -0.128,
+    "usable_up_to_m": 0.1,
+    "share_of_arrivals_usable": 0.9598,
+    "share_of_group": 0.6526,
+    "median_depth_m": 0.0
+   },
+   "least_favourable": {
+    "reef_level_m": -0.12,
+    "tide_late_min": -20,
+    "msl_offset_m": 0.0,
+    "usable_up_to_m": 0.0,
+    "share_of_arrivals_usable": 0.0116,
+    "share_of_group": 0.0079,
+    "median_depth_m": 0.35
+   },
+   "all": [
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0116,
+     "share_of_group": 0.0079,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.052,
+     "share_of_group": 0.0353,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0715,
+     "share_of_group": 0.0486,
+     "median_depth_m": 0.23
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.1892,
+     "share_of_group": 0.1286,
+     "median_depth_m": 0.23
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0358,
+     "share_of_group": 0.0244,
+     "median_depth_m": 0.29
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.113,
+     "share_of_group": 0.0769,
+     "median_depth_m": 0.29
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.146,
+     "share_of_group": 0.0993,
+     "median_depth_m": 0.17
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.3231,
+     "share_of_group": 0.2197,
+     "median_depth_m": 0.17
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0832,
+     "share_of_group": 0.0565,
+     "median_depth_m": 0.23
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.2107,
+     "share_of_group": 0.1432,
+     "median_depth_m": 0.23
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.2602,
+     "share_of_group": 0.1769,
+     "median_depth_m": 0.1
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.5029,
+     "share_of_group": 0.3419,
+     "median_depth_m": 0.1
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0815,
+     "share_of_group": 0.0554,
+     "median_depth_m": 0.21
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.2101,
+     "share_of_group": 0.1429,
+     "median_depth_m": 0.21
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.2632,
+     "share_of_group": 0.179,
+     "median_depth_m": 0.09
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.549,
+     "share_of_group": 0.3733,
+     "median_depth_m": 0.09
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.1615,
+     "share_of_group": 0.1098,
+     "median_depth_m": 0.15
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.3518,
+     "share_of_group": 0.2392,
+     "median_depth_m": 0.15
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.4265,
+     "share_of_group": 0.29,
+     "median_depth_m": 0.03
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.7651,
+     "share_of_group": 0.5202,
+     "median_depth_m": 0.03
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.2844,
+     "share_of_group": 0.1934,
+     "median_depth_m": 0.09
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.538,
+     "share_of_group": 0.3658,
+     "median_depth_m": 0.09
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.6289,
+     "share_of_group": 0.4276,
+     "median_depth_m": 0.0
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.9283,
+     "share_of_group": 0.6312,
+     "median_depth_m": 0.0
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.1011,
+     "share_of_group": 0.0688,
+     "median_depth_m": 0.19
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.2473,
+     "share_of_group": 0.1681,
+     "median_depth_m": 0.19
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.3077,
+     "share_of_group": 0.2092,
+     "median_depth_m": 0.07
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.6287,
+     "share_of_group": 0.4275,
+     "median_depth_m": 0.07
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.1918,
+     "share_of_group": 0.1304,
+     "median_depth_m": 0.13
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.404,
+     "share_of_group": 0.2747,
+     "median_depth_m": 0.13
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.484,
+     "share_of_group": 0.3291,
+     "median_depth_m": 0.01
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.8368,
+     "share_of_group": 0.569,
+     "median_depth_m": 0.01
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.3273,
+     "share_of_group": 0.2226,
+     "median_depth_m": 0.07
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.6021,
+     "share_of_group": 0.4094,
+     "median_depth_m": 0.07
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.6949,
+     "share_of_group": 0.4725,
+     "median_depth_m": 0.0
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.9598,
+     "share_of_group": 0.6526,
+     "median_depth_m": 0.0
+    }
+   ]
+  },
+  "turns SSE after the 2013 GMT message": {
+   "reach": 33738,
+   "share_usable_min_max": [
+    0.0,
+    0.0006
+   ],
+   "bare_reef_min_max": [
+    0.0,
+    0.0
+   ],
+   "up_to_0p10m_min_max": [
+    0.0,
+    0.0006
+   ],
+   "median_depth_min_max": [
+    0.2,
+    0.52
+   ],
+   "most_favourable": {
+    "reef_level_m": 0.04,
+    "tide_late_min": 20,
+    "msl_offset_m": -0.128,
+    "usable_up_to_m": 0.1,
+    "share_of_arrivals_usable": 0.0006,
+    "share_of_group": 0.0002,
+    "median_depth_m": 0.2
+   },
+   "least_favourable": {
+    "reef_level_m": -0.12,
+    "tide_late_min": -20,
+    "msl_offset_m": 0.0,
+    "usable_up_to_m": 0.0,
+    "share_of_arrivals_usable": 0.0,
+    "share_of_group": 0.0,
+    "median_depth_m": 0.52
+   },
+   "all": [
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.52
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.52
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.4
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.4
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.51
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.51
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.38
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.38
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.49
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.49
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.36
+    },
+    {
+     "reef_level_m": -0.12,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.36
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.38
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.38
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.26
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.26
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.37
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.37
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.24
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.24
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.22
+    },
+    {
+     "reef_level_m": 0.02,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0001,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.22
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.36
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.36
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.24
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": -20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.24
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.35
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.22
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 0,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.22
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.33
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": 0.0,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.33
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.0,
+     "share_of_arrivals_usable": 0.0,
+     "share_of_group": 0.0,
+     "median_depth_m": 0.2
+    },
+    {
+     "reef_level_m": 0.04,
+     "tide_late_min": 20,
+     "msl_offset_m": -0.128,
+     "usable_up_to_m": 0.1,
+     "share_of_arrivals_usable": 0.0006,
+     "share_of_group": 0.0002,
+     "median_depth_m": 0.2
+    }
+   ]
+  }
+ }
+}

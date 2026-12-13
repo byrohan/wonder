@@ -267,10 +267,24 @@ brackets, all draws still airborne at 2013):
 | Mili, Marshalls | 757 | 4.8 | 7% (17%) |
 | Jaluit, Marshalls | 879 | 5.7 | 3% (9%) |
 
-The easterly wind (about 17 kt along the track west) makes the southern Gilberts, 85-110 nm farther than
+The easterly wind (about 15 kt along the track west) makes the southern Gilberts, 85-110 nm farther than
 Gardner, cost the same flying time: ground speed 146 kt going west against 127 kt going down the line. On fuel
 alone, turning back for the Gilberts was as feasible as running down the line to Gardner. Mili is within reach
 in 7-17% of draws, Jaluit in 3-9%: unlikely on this fuel model, not excluded by it.
 
 One wind (20CRv3 at Howland, 1,000 ft, 2100 GMT) is used for every leg, a simplification for the long legs
 west; the fuel spread is wide (2.2 hours left at 2013 GMT in the median draw, 0.3 to 5.5 hours at 5% and 95%).
+
+## 13. How firm is the arrival result?
+
+`arrival_sensitivity.py` reruns section 6 over 36 combinations: reef flooding level -0.12, +0.02 or +0.04 m;
+tide 20 minutes early, on time or 20 minutes late; mean sea level today's or 0.13 m lower; reef counted as
+usable when bare, or with up to 0.10 m of water.
+
+- **Leaving after the 2013 GMT message:** in every combination at most 0.06% of the arrivals find a usable
+  reef, and the median water depth is 0.20 to 0.52 m. This result does not move.
+- **Turning on meeting the line:** the share finding a usable reef runs from 1% to 96% across the same
+  combinations (bare reef: 1% to 69%). This case is decided by the uncertainties, not by the data.
+
+So the measurement separates the two cases cleanly. A landing on a bare or nearly bare reef requires that the
+aircraft was already well down the line when it sent the 2013 GMT message that Itasca logged at full strength.
