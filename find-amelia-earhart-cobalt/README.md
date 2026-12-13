@@ -285,8 +285,11 @@ Raw downloads go to `data/` (not committed).
     in items 11-15. With the new position the share of flights passing the steamer within 12 nm
     at 1015-1115 GMT becomes: forecast belief of item 10, aim 90 nm south of Nauru 13.4 % (was
     20.6 %), aim 60 nm 22.2 % (was 15.3 %); best-evidence case of item 14, aim 90 nm 0.3 % (was
-    1.3 %), aim 60 nm 7.4 % (was 14.5 %). Ontario shares are unchanged. The other steamer
-    figures in items 11-15 still use the old position.
+    1.3 %), aim 60 nm 7.4 % (was 14.5 %). Ontario shares are unchanged. Item 15 re-run with the
+    new position (`STEAMER_POS=r54 python speedup.py`, outputs `out/speedup_r54.json` and
+    `out/speedup_fuel_r54.json`): steamer flights that also meet the line 1842-1918 GMT fall
+    to 325 (aim 90 nm, was 1,596) and 8,812 (aim 60 nm, was 17,174); they have 125 gal at 1912
+    and run dry at a median 2208. The steamer figures in items 11-13 still use the old position.
 
 ## Limits
 

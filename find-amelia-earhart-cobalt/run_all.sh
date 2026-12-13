@@ -35,6 +35,9 @@ python3 -m venv .venv
 .venv/bin/python check_r49.py        # re-run of R49
 .venv/bin/python check_r54.py        # the logbook ship's own course and speed (R54)
 .venv/bin/python steamer_pos.py      # sighting shares with the corrected steamer position (about 3 min)
+STEAMER_POS=r54 .venv/bin/python speedup.py && STEAMER_POS=r54 .venv/bin/python speedup_fuel.py   # item 15 with the corrected steamer position
+.venv/bin/python check_r61.py        # own-code re-run of R61
+.venv/bin/python check_r34.py        # re-run of R34
 .venv/bin/python check_r52.py        # own-code re-run of R52
 .venv/bin/python sighting_map.py     # map of the tracks, ships and Nauru
 .venv/bin/python check_r37.py        # own-code re-run of R37
