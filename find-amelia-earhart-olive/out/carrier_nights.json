@@ -1,0 +1,648 @@
+{
+ "bearing": {
+  "id": "51105HD",
+  "gmt": "5 July 1105",
+  "rating": "Credible",
+  "probability": "0.78",
+  "content": "An unidentified continuous wave signal was heard. No call sign was heard. A direction finder bearing of either south-southeast or north-northwest was obtained using a magnetic compass. The bearing ambiguity was due to ionospheric multipath interference \u2013 \u201cnight effect.\u201d The frequency was reported as \u201cslightly above\u201d 3105 kHz.",
+  "ground": "The bearing line, although directionally ambiguous, lay approximately along the line between Howland Island and Gardner. The nearest land north-northwest of Howland is Wake Island (1500 nmi); the Pan American Airways direction finder station there would not be transmitting on any frequency near 3105 kHz. The next nearest land beyond Wake is in the Kuril Islands (about 3300 nmi), but there were no stations in that vicinity operating on a frequency near 3105 kHz. This suggests that the signal originated from a source south-southeast of Howland. Earhart\u2019s transmitter was the only plausible source in that direction."
+ },
+ "long_carrier_by_night": {
+  "4": {
+   "first": "0854",
+   "last": "1137",
+   "entries": [
+    {
+     "gmt": "0854",
+     "to": "0929",
+     "by": "ITASCA2",
+     "record": 1147,
+     "log": "HEAR 1 WEAK CARRIER ON CONSTANTLY NOW ON ABT 3105 BUT UNREAD"
+    },
+    {
+     "gmt": "0936",
+     "to": "0952",
+     "by": "ITASCA2",
+     "record": 1149,
+     "log": "STILL HEAR WEAK CARRIER 3105 CONTINUOUSLY - VY WEAK QRN BAD"
+    },
+    {
+     "gmt": "1005",
+     "to": "1029",
+     "by": "ITASCA2",
+     "record": 1153,
+     "log": "STILL HEAR CARRIER BUT VERY WEAK NW"
+    },
+    {
+     "gmt": "1037",
+     "to": "1055",
+     "by": "ITASCA2",
+     "record": 1155,
+     "log": "STILL HEAR WEAK CARRIER"
+    },
+    {
+     "gmt": "1059",
+     "to": "",
+     "by": "ITASCA2",
+     "record": 1157,
+     "log": "STILL CARRIER BUT NO MORE CODE SIGS"
+    },
+    {
+     "gmt": "1127",
+     "to": "",
+     "by": "ITASCA2",
+     "record": 1160,
+     "log": "CARRIER STILL ON SEEMS TO BREAK AT TIMES"
+    },
+    {
+     "gmt": "1137",
+     "to": "",
+     "by": "ITASCA2",
+     "record": 1162,
+     "log": "STILL HEAR CARRIER ON 3105 AND NO OTHER SIGS"
+    }
+   ]
+  },
+  "5": {
+   "first": "0911",
+   "last": "1236",
+   "entries": [
+    {
+     "gmt": "0911",
+     "to": "0913",
+     "by": "ITASCA2",
+     "record": 1252,
+     "log": "HRD SAME CARRIER VY ROUGH ES THIS TIME ABT 4 OR 5 KCS LOWER IN fFREQ [SIC] CAN MAKE OUT MANS VOICE BTT UNREAD"
+    },
+    {
+     "gmt": "1020",
+     "to": "1028",
+     "by": "ITASCA2",
+     "record": 1261,
+     "log": "HEAR SAME CARRIER IMPOSSIBLE TO MAKE OUT"
+    },
+    {
+     "gmt": "1047",
+     "to": "1105",
+     "by": "ITASCA2",
+     "record": 1264,
+     "log": "STILL HEAR WEAK CARRIER ON 3105 es nw hear weak cw SIGS LITTIE HIGHER IN FREQ ES ABOUT 20 WPM BUT UNREAD"
+    },
+    {
+     "gmt": "1103",
+     "to": "",
+     "by": "MIDWAY",
+     "record": 1753,
+     "log": "...to open the DF which was done at 1103. At this time, a strong carrier was heard on 3105 KC and a shot taken on it with gonio resulting in a QTE of 175 which proved to be some unidentified station p"
+    },
+    {
+     "gmt": "1107",
+     "to": "1124",
+     "by": "ITASCA2",
+     "record": 1265,
+     "log": "HEAR ONE CARRIER CONTINUOUSLY AND TWO AND SOMETIMES THREE CW CODE SIGS BUT MAKE OUT NIL"
+    },
+    {
+     "gmt": "1223",
+     "to": "1236",
+     "by": "ALAMEDA",
+     "record": 1758,
+     "log": "Later on in the evening, Wake reported signals in the vicinity of 3105 KC, obtaining an approximate bearing of 140 degrees. However,I do not believe the signals heard at Wake were from the Earhart pla"
+    }
+   ]
+  }
+ },
+ "nights_with_a_long_carrier": [
+  4,
+  5
+ ],
+ "catalog_entries_rejected_for_being_long": [
+  {
+   "id": "40850IA",
+   "when": "0850 July 4",
+   "rating": "Not credible",
+   "probability": "0.91",
+   "ground": "Although the probability of receiving a signal from Gardner was high, it is not plausible for Earhart to have her transmitter on the air for such a long time. It is possible that Itasca was hearing the carrier of one of the Nicara"
+  },
+  {
+   "id": "40854IA",
+   "when": "0854-0929 July 4",
+   "rating": "Not Credible",
+   "probability": "0.92",
+   "ground": "It was not plausible for Earhart to key her transmitter continuously for such a long period. Itasca could have been hearing one of the Nicaraguan stations."
+  },
+  {
+   "id": "40936IA",
+   "when": "0936-0952 July 4",
+   "rating": "Not credible",
+   "probability": "0.92",
+   "ground": "It was not plausible for Earhart to key her transmitter continuously for such a long period. Itasca could have been hearing one of the Nicaraguan stations."
+  },
+  {
+   "id": "41005IA",
+   "when": "1005 to 1029 July 4",
+   "rating": "Not credible",
+   "probability": "0.91",
+   "ground": "It was not plausible for Earhart to key her transmitter continuously for 24 minutes. Itasca could have been hearing one of the Nicaraguan stations."
+  },
+  {
+   "id": "41037IA",
+   "when": "1037 to 1055 July 4",
+   "rating": "Not credible",
+   "probability": "0.44",
+   "ground": "This appears to be a continuation of the long-duration carrier reported by Itasca above, possibly from Nicaragua. It is not plausible for Earhart to have keyed her transmitter continuously for 19 minutes."
+  },
+  {
+   "id": "41127IA",
+   "when": "1127-1137 July 4",
+   "rating": "Not credible",
+   "probability": "0.68",
+   "ground": "It was not plausible for Earhart to key her transmitter for such a long period. Itasca most likely was hearing the carrier of one of the Nicaraguan stations."
+  },
+  {
+   "id": "51223WD",
+   "when": "1223-1236 July 5",
+   "rating": "Credible",
+   "probability": "0.0006",
+   "ground": "It was not plausible for Earhart to key her transmitter for 13 minutes. However, this could have been a series of short transmissions separated by brief intervals, appearing as part of the perceived unsteadiness. The fact that the"
+  }
+ ],
+ "rejected_for_being_long_and_not_credible": 6,
+ "howland_watch_on_the_night_of_the_bearing": [
+  {
+   "gmt": "1031",
+   "khz": null,
+   "record": 1498,
+   "log": "MAINTAINING SKED WITH NRUI. (STOPPED BATTERY CHARGE) RECEIVED ORDERS FROM ITASCA TO MAINTAIN WATCH ON 3105 AND OBTAIN BEARING ON KHAQQ. TO OBTAIN THE CHINESE AMATEUR OPERATORS COOPERATION IN MAINTAINING WATCHES. WATCH SET ON 3105 ",
+   "hours_after_the_bearing": -0.6
+  },
+  {
+   "gmt": "1105",
+   "khz": 3105.0,
+   "record": 1499,
+   "log": "WEAK CARRIER ON 3105. NO CALL GIVE. NO CALL GIVEN. UNILATERAL BEARING IMPOSSIBLE DUE TO NIGHT EFFECT. USING SMALL PACKED COMPASS TO DETERMINE RELATIVE DIRECTION. BEARING ONLY OPPROXIMATE [SIC] SSE OR NNW",
+   "hours_after_the_bearing": 0.0
+  },
+  {
+   "gmt": "1445",
+   "khz": null,
+   "record": 1515,
+   "log": "RELIEVED BY YAT FAI LUM (K6GNW) ONE TO GO TO NRUI F CIPRIANI RM2C",
+   "hours_after_the_bearing": 3.7
+  },
+  {
+   "gmt": "1452",
+   "khz": 3104.0,
+   "record": 1516,
+   "log": "CONTINUOUS CARRIER NEAR 3104 . NO MODULATION",
+   "hours_after_the_bearing": 3.8
+  },
+  {
+   "gmt": "1513",
+   "khz": null,
+   "record": 1517,
+   "log": "WEAK MUSIC ON CARRIER",
+   "hours_after_the_bearing": 4.1
+  },
+  {
+   "gmt": "1548",
+   "khz": 3105.0,
+   "record": 1520,
+   "log": "DISTINCT JAPANESE MUSIC ON 3105",
+   "hours_after_the_bearing": 4.7
+  },
+  {
+   "gmt": "1600",
+   "khz": null,
+   "record": 1521,
+   "log": "CONTACTED NRUI ON PORTABLE. NRUI V NRUI2 Z NRUI V NRUI2 P GR46 8005 AT 0035 HST OBTAINED BEARING ON A CONTINUOUS WAVE OF UNKNOWN ORIGIN INDICATING SOUTH SOUTH EAST OR NORTH NORTH WEST ON MAGNETIC COMPASS PERIOD UNABLE TO OBTAIN UN",
+   "hours_after_the_bearing": 4.9
+  }
+ ],
+ "what_operators_called_it": [
+  {
+   "day": 4,
+   "gmt": "0833",
+   "by": "HONOLULU",
+   "record": 1688,
+   "log": "KGU MADE AN ANNOUNCEMENT REQUESTING EARHART TRANSMIT 500, 3105, OR 6210KC IF SHE HEARS BROADCAST. IMMEDIATELY FOLLOWING BROADCAST A FAINT CARRIER IS HEARD APPROXIMATELY ON 3105. TOO WEAK TO DISTINGUISH ANY WORDS.",
+   "hours_after_the_bearing": -26.5
+  },
+  {
+   "day": 4,
+   "gmt": "1003",
+   "by": "ITASCA2",
+   "record": 1152,
+   "log": "K6GNW DE NRUI / K/ U HEAR CARRIER NW? / YES MAYBE SECOND HARMONIC FM BROADCAST STN / NO IMPOSSIBLE FER 2ND HARMONIC TO REACH 1000 MILES DID U GET BEARING ? / NO WL GET NW / R SEE U IN HALF HOUR / R",
+   "hours_after_the_bearing": -25.0
+  },
+  {
+   "day": 5,
+   "gmt": "0630",
+   "by": "HONOLULU",
+   "record": 1703,
+   "log": "KGMB REQUESTS EARHART MAKE FOUR DASHES IN ACKNOWLEDGEMENT OF THEIR BROADCAST. WE COVERING KGMB AND 3105 SIMULTANEOUSLY AND HEAR FOUR DISTINCT DASHES ON 3105 IMMEDIATELY FOLLOWING BROADCAST. INFORMED KGMB WE HEARD FOUR DA",
+   "hours_after_the_bearing": -4.6
+  },
+  {
+   "day": 5,
+   "gmt": "0630",
+   "by": "ALAMEDA",
+   "record": 1757,
+   "log": "Arriving at Mokapu Sunday, I spent most of Sunday night at the radio station and we set up a watch on 3105 KC at the DF and also at the receiving station. At 7:30 p.m. [sic - 8:00] local Honolulu time, the broadcast stat",
+   "hours_after_the_bearing": -4.6
+  },
+  {
+   "day": 5,
+   "gmt": "1103",
+   "by": "MIDWAY",
+   "record": 1753,
+   "log": "...to open the DF which was done at 1103. At this time, a strong carrier was heard on 3105 KC and a shot taken on it with gonio resulting in a QTE of 175 which proved to be some unidentified station probably in South Ame",
+   "hours_after_the_bearing": -0.0
+  },
+  {
+   "day": 5,
+   "gmt": "1223",
+   "by": "ALAMEDA",
+   "record": 1758,
+   "log": "Later on in the evening, Wake reported signals in the vicinity of 3105 KC, obtaining an approximate bearing of 140 degrees. However,I do not believe the signals heard at Wake were from the Earhart plane inasmuch as they ",
+   "hours_after_the_bearing": 1.3
+  },
+  {
+   "day": 5,
+   "gmt": "1548",
+   "by": "HOWLAND",
+   "record": 1520,
+   "log": "DISTINCT JAPANESE MUSIC ON 3105",
+   "hours_after_the_bearing": 4.7
+  },
+  {
+   "day": 6,
+   "gmt": "0652",
+   "by": "HOWLAND",
+   "record": 1533,
+   "log": "WEAK CARRIER ON AND OFF ON 3105 (JAP BROADCAST STATION) 3105",
+   "hours_after_the_bearing": 19.8
+  },
+  {
+   "day": 6,
+   "gmt": "1100",
+   "by": "HOWLAND",
+   "record": 1551,
+   "log": "F CIPRIANI RM2C ON WATCH. POORLY MODULATE JAPANESE BROADCASTING STATION CLOSE TO 3105",
+   "hours_after_the_bearing": 23.9
+  },
+  {
+   "day": 6,
+   "gmt": "1120",
+   "by": "HOWLAND",
+   "record": 1552,
+   "log": "THIS JAPANESE STATION CAUSING WW ON 3105",
+   "hours_after_the_bearing": 24.2
+  },
+  {
+   "day": 6,
+   "gmt": "1205",
+   "by": "HOWLAND",
+   "record": 1554,
+   "log": "JAP STATION STILL ON 3105",
+   "hours_after_the_bearing": 25.0
+  },
+  {
+   "day": 8,
+   "gmt": "1230",
+   "by": "HOWLAND",
+   "record": 1600,
+   "log": "WEAK JAPANESE STATION 3105",
+   "hours_after_the_bearing": 73.4
+  }
+ ],
+ "catalog_entries_naming_a_japanese_station_on_3105": [],
+ "catalog_entries_for_howland_6_to_9_july": [
+  {
+   "id": "60812HD",
+   "when": "0812 July 6",
+   "rating": "Uncertain",
+   "content": "Howland heard a weak, unreadable voice signal."
+  },
+  {
+   "id": "71125HD",
+   "when": "1125 July 7",
+   "rating": "Credible",
+   "content": "Two long dashes were heard, \u201cwith weak voice in background.\u201d"
+  },
+  {
+   "id": "71220HD",
+   "when": "1220 July 7",
+   "rating": "Credible",
+   "content": "A weak carrier, with modulation, i.e. voice, was heard."
+  },
+  {
+   "id": "80710HD",
+   "when": "0710 July 8",
+   "rating": "Uncertain",
+   "content": "Hearing weak continuous wave (CW) signals."
+  },
+  {
+   "id": "80718HD",
+   "when": "0718 July 8",
+   "rating": "Credible",
+   "content": "Heard \u201cWeak radiotelephone signals. Talk of Earhart.\u201d"
+  },
+  {
+   "id": "90712HD",
+   "when": "0712 July 9",
+   "rating": "Uncertain",
+   "content": "Weak radiophone signal"
+  },
+  {
+   "id": "90844HD",
+   "when": "0844 July 9",
+   "rating": "Uncertain",
+   "content": "Weak voice signal."
+  }
+ ],
+ "howland_watch_by_night": {
+  "5": {
+   "signals": 7,
+   "named_japanese": 1,
+   "hours": [
+    "1105",
+    "1452",
+    "1513",
+    "1517",
+    "1548",
+    "1613",
+    "1650"
+   ],
+   "log": [
+    "1105 WEAK CARRIER ON 3105. NO CALL GIVE. NO CALL GIVEN. UNILATERAL BEARING IMPOSSIBLE DUE TO NIGHT EFFECT. USING SM",
+    "1452 CONTINUOUS CARRIER NEAR 3104 . NO MODULATION",
+    "1513 WEAK MUSIC ON CARRIER",
+    "1517 WEAK CHIRPY CW SIG . UNREADABLE",
+    "1548 DISTINCT JAPANESE MUSIC ON 3105",
+    "1613 TWO WEAK UNDISTIGUISHABLE [SIC] CW STATIONS",
+    "1650 WEAK CW STATION. UNREADABLE"
+   ],
+   "catalog_entries": [
+    "50907HD Uncertain",
+    "50908HD Credible",
+    "50916HD Credible",
+    "50925HD Uncertain",
+    "51105HD Credible"
+   ]
+  },
+  "6": {
+   "signals": 12,
+   "named_japanese": 4,
+   "hours": [
+    "0652",
+    "0715",
+    "0812",
+    "0908",
+    "0925",
+    "1004",
+    "1100",
+    "1120",
+    "1205",
+    "1530",
+    "1850",
+    "1910"
+   ],
+   "log": [
+    "0652 WEAK CARRIER ON AND OFF ON 3105 (JAP BROADCAST STATION) 3105",
+    "0715 WEAK CARRIER 3105",
+    "0812 WEAK RADIOFONE SIG . UNREADABLE 3105",
+    "0908 SAW A GREEN FLARE BEARING ENE AT ABOUT 2200 RADIOFONE SIGS, MANS VOICE VERY WEAK",
+    "0925 WEAK CARRIER NO MODULATION",
+    "1004 WEAK CARRIER TESTING",
+    "1100 F CIPRIANI RM2C ON WATCH. POORLY MODULATE JAPANESE BROADCASTING STATION CLOSE TO 3105",
+    "1120 THIS JAPANESE STATION CAUSING WW ON 3105",
+    "1205 JAP STATION STILL ON 3105",
+    "1530 WEAK CW CARRIER NEAR 3105",
+    "1850 HEAVY STATIC ON 3105 WEAK CW ON 3105",
+    "1910 WEAK CW SIGS ON 3105"
+   ],
+   "catalog_entries": [
+    "60812HD Uncertain"
+   ]
+  },
+  "7": {
+   "signals": 11,
+   "named_japanese": 0,
+   "hours": [
+    "0659",
+    "0701",
+    "0705",
+    "0857",
+    "1005",
+    "1007",
+    "1125",
+    "1220",
+    "1245",
+    "1415",
+    "1452"
+   ],
+   "log": [
+    "0659 WEAK CW SIGS",
+    "0701 WEAK CW SIGS",
+    "0705 WEAK CW SIGS",
+    "0857 WEAK CARRIER",
+    "1005 WEAK CARRIER",
+    "1007 ROUGH CARRIER NO MODULATION",
+    "1125 TWO LONG DASHES (CARRIER) WITH WEAK VOICE IN BACK GROUND 3105",
+    "1220 WEAK CARRIER WITH MODULATION ABOUT R1 TO R2 3105",
+    "1245 WEAK CW SIGS 3105",
+    "1415 WEAK CW SIGS ABT R3 TO 4 STATIC BAD",
+    "1452 WEAK CW STATION CALLING CQ. QRN BAD(STATIC)"
+   ],
+   "catalog_entries": [
+    "71125HD Credible",
+    "71220HD Credible"
+   ]
+  },
+  "8": {
+   "signals": 5,
+   "named_japanese": 1,
+   "hours": [
+    "0710",
+    "0718",
+    "0903",
+    "0940",
+    "1230"
+   ],
+   "log": [
+    "0710 WEAK CW SIGS 3105",
+    "0718 WEAK RADIOPHONE SIGS. TALK OF EARHART 3105",
+    "0903 WEAK CARRIER 3105",
+    "0940 WEAK CARRIER 3105",
+    "1230 WEAK JAPANESE STATION 3105"
+   ],
+   "catalog_entries": [
+    "80710HD Uncertain",
+    "80718HD Credible"
+   ]
+  },
+  "9": {
+   "signals": 4,
+   "named_japanese": 0,
+   "hours": [
+    "0712",
+    "0844",
+    "0939",
+    "1345"
+   ],
+   "log": [
+    "0712 WEAK RADIOFONE SIG CARRIER 3105",
+    "0844 WEAK RADIO FONE 3105",
+    "0939 WEAK RADIO FONE 3105",
+    "1345 WEAK CW STATION 3105"
+   ],
+   "catalog_entries": [
+    "90712HD Uncertain",
+    "90844HD Uncertain"
+   ]
+  },
+  "10": {
+   "signals": 4,
+   "named_japanese": 1,
+   "hours": [
+    "0840",
+    "0852",
+    "0908",
+    "1315"
+   ],
+   "log": [
+    "0840 WEAK CARRIER. 3105",
+    "0852 CW SIGS",
+    "0908 WEAK CARRIER 3105",
+    "1315 MUSIC FROM JAPANESE STATION ON 3105 3105"
+   ],
+   "catalog_entries": []
+  },
+  "11": {
+   "signals": 3,
+   "named_japanese": 0,
+   "hours": [
+    "0857",
+    "1100",
+    "1245"
+   ],
+   "log": [
+    "0857 WEAK CARRIER 3105",
+    "1100 WEAK CW CARRIER 3105",
+    "1245 WEAK CW CARRIER 3105"
+   ],
+   "catalog_entries": []
+  },
+  "12": {
+   "signals": 3,
+   "named_japanese": 1,
+   "hours": [
+    "1019",
+    "1400",
+    "1545"
+   ],
+   "log": [
+    "1019 WEAK CARRIER",
+    "1400 WEAK CW CARRIER FROM JAP STATION 3105",
+    "1545 WEAK CW SIGS (CARRIER)"
+   ],
+   "catalog_entries": []
+  },
+  "13": {
+   "signals": 1,
+   "named_japanese": 0,
+   "hours": [
+    "1100"
+   ],
+   "log": [
+    "1100 WEAK CARRIER 3105"
+   ],
+   "catalog_entries": []
+  }
+ },
+ "nights_of_watch_with_an_unidentified_signal_on_3105": 9,
+ "howland_signals_logged": 50,
+ "howland_signals_named_japanese": 8,
+ "howland_signals_after_last_credible": 18,
+ "howland_catalog_entries_from_the_bearing_on": [
+  "51105HD Credible",
+  "60812HD Uncertain",
+  "71125HD Credible",
+  "71220HD Credible",
+  "80710HD Uncertain",
+  "80718HD Credible",
+  "90712HD Uncertain",
+  "90844HD Uncertain"
+ ],
+ "nights_named_japanese": [
+  5,
+  6,
+  8,
+  10,
+  12
+ ],
+ "last_credible_reception_in_catalog": "80718HD",
+ "nights_with_a_signal_after_it": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "bearing_from_midway": {
+  "Gardner": 174.8,
+  "Baker": 178.1,
+  "Tutuila, Samoa": 170.5,
+  "Tokyo": 292.8,
+  "Osaka": 291.5,
+  "Taipei": 281.8,
+  "Saipan": 257.0,
+  "Jaluit": 211.3,
+  "Managua, Nicaragua": 78.8
+ },
+ "bearing_from_howland": {
+  "Gardner": {
+   "degrees": 159.1,
+   "off_SSE_or_NNW_magnetic": 7.9
+  },
+  "Baker": {
+   "degrees": 167.3,
+   "off_SSE_or_NNW_magnetic": 0.3
+  },
+  "Tutuila, Samoa": {
+   "degrees": 159.0,
+   "off_SSE_or_NNW_magnetic": 8.0
+  },
+  "Midway": {
+   "degrees": 358.6,
+   "off_SSE_or_NNW_magnetic": 11.6
+  },
+  "Tokyo": {
+   "degrees": 315.7,
+   "off_SSE_or_NNW_magnetic": 31.3
+  },
+  "Osaka": {
+   "degrees": 312.6,
+   "off_SSE_or_NNW_magnetic": 34.4
+  },
+  "Taipei": {
+   "degrees": 297.6,
+   "off_SSE_or_NNW_magnetic": 49.4
+  },
+  "Saipan": {
+   "degrees": 293.1,
+   "off_SSE_or_NNW_magnetic": 53.9
+  },
+  "Jaluit": {
+   "degrees": 290.7,
+   "off_SSE_or_NNW_magnetic": 56.3
+  },
+  "Managua, Nicaragua": {
+   "degrees": 77.9,
+   "off_SSE_or_NNW_magnetic": 89.1
+  }
+ }
+}

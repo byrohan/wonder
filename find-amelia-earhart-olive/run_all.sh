@@ -68,3 +68,4 @@ python3 calls281.py          # fetches the radio logs (0.5 MB) and the ships' ta
 python3 press_reef.py        # reads 59 newspaper pages from loc.gov, a few seconds apart (about 15 minutes)
 python3 who_heard_words.py
 python3 template281.py
+python3 carrier_nights.py

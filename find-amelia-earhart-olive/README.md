@@ -102,6 +102,11 @@ the working is in brackets.
   Island". The Coast Guard found his next report false. 41 hours after the first, Hawaii copied
   "281 north Howland". And from about 0800 GMT that night Honolulu's broadcast station was telling the
   aircraft it believed her north of Howland and asking for four dashes if north, six if south. [51]
+- The catalog's best-rated bearing (Howland, 5 July) was taken on a weak carrier with no call. The same
+  watch logged "distinct Japanese music on 3105" 4.7 hours later, a "Japanese broadcasting station close to
+  3105" at the same hour the next night, and a carrier on 3105 on every night to 13 July, five nights after
+  the last signal TIGHAR accepts. The night before, TIGHAR rejects the same kind of carrier as too long for
+  the aircraft. The direction does not fit Japan well (31 degrees off), so the sender stays unknown. [52]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1715,6 +1720,111 @@ hoaxer on the mainland, somebody on the net, and the aircraft herself (north of 
 Wailupe gave no frequency and no bearing was taken on it. What the record removes is the idea that the
 message's form could only have come from the aircraft: it had been supplied to the search two days before,
 by a source the Coast Guard itself rejected.
+
+## 52. The catalog's best bearing was taken on a carrier the same watch later logged as a Japanese station
+
+TIGHAR's catalog rates one bearing far above the others: Howland, 1105 GMT on 5 July, entry 51105HD,
+"credible", reception probability 0.78. Its ground is that the line "south-south-east or north-north-west"
+runs toward Gardner, that the nearest land to the north-north-west is Wake and then the Kurils, where no
+station worked near 3105 kHz, and so "Earhart's transmitter was the only plausible source in that direction".
+Section 43 showed the carrier lasted two to three hours. `carrier_nights.py` reads the rest of the Howland
+log, which runs to 14 July, and the catalog's entries for the same kind of signal on other nights.
+
+**The night of the bearing, in the Howland log** (GMT, 5 July; hours after the bearing in brackets):
+
+| GMT | Howland log | record |
+|---|---|---|
+| 1105 | weak carrier on 3105, no call given; bearing by pocket compass, SSE or NNW | 1499 |
+| 1452 (+3.8 h) | "CONTINUOUS CARRIER NEAR 3104 . NO MODULATION" | 1516 |
+| 1513 (+4.1 h) | "WEAK MUSIC ON CARRIER" | 1517 |
+| 1548 (+4.7 h) | "DISTINCT JAPANESE MUSIC ON 3105" | 1520 |
+| 1600 (+4.9 h) | the bearing is reported to the Itasca: "a continuous wave of unknown origin ... frequency is slightly above 3105" | 1521 |
+
+The report of the bearing went to the Itasca twelve minutes after the watch wrote "distinct Japanese music on
+3105", and did not mention it. The operator who took the bearing had gone off watch at 1445 leaving "one to
+go to NRUI" (record 1515), so the message was most likely written before the music was heard and sent as
+left.
+
+**The next night, the same hour.** At 1100 GMT on 6 July, 24 hours after the bearing: "POORLY MODULATE[D]
+JAPANESE BROADCASTING STATION CLOSE TO 3105"; at 1120 "THIS JAPANESE STATION CAUSING WW ON 3105"; at 1205
+"JAP STATION STILL ON 3105". Earlier that evening, 0652: "WEAK CARRIER ON AND OFF ON 3105 (JAP BROADCAST
+STATION)".
+
+**The whole watch.** From the bearing to the end of the watch the Howland log has 50 entries of an
+unidentified signal on or near 3105 (carrier, voice, music or Morse; the Itasca's own calls left out):
+
+| night (July) | entries | named Japanese by the operator | in the catalog |
+|---|---|---|---|
+| 5 | 7 | 1 | 51105HD credible (the bearing) |
+| 6 | 12 | 4 | 60812HD uncertain |
+| 7 | 11 | 0 | 71125HD, 71220HD credible |
+| 8 | 5 | 1 | 80710HD uncertain, 80718HD credible |
+| 9 | 4 | 0 | 90712HD, 90844HD uncertain |
+| 10 | 4 | 1 | none |
+| 11 | 3 | 0 | none |
+| 12 | 3 | 1 | none |
+| 13 | 1 | 0 | none |
+
+- A signal was logged on 3105 on every one of the nine nights. Eight entries on five nights name a Japanese
+  station (music twice, "broadcast station" twice). None of the eight is in the catalog.
+- The last reception the catalog rates credible, from anyone, is 80718HD at 0718 GMT on 8 July. Howland
+  logged 18 more signals on 3105 after it, on six nights, to 13 July. Weak carriers on 3105 did not stop
+  when, on TIGHAR's account, the aircraft did.
+- The catalog has eight entries from Howland for these nights, four of them credible. The other 42 log
+  entries are not listed.
+
+**The catalog's own rule, applied one night earlier.** On 4 July the Itasca logged a weak carrier "on
+constantly" from 0854 to 1137 GMT. The catalog has six entries for it (40850IA to 41127IA), all "not
+credible", each on the ground that it was "not plausible for Earhart to key her transmitter continuously for
+such a long period", and suggests a Nicaraguan station. On 5 July the Itasca logged "one carrier
+continuously" (1107-1124), Midway a "steady unmodulated carrier [that] continued for over two hours", and a
+steamer a continuous carrier "going last couple of hours" (section 43). The Howland bearing was taken in
+those minutes on a weak carrier with no call, and it is rated credible. The same ground would reject it.
+The one entry of 5 July that carries the "not plausible to key" sentence, Wake's 13-minute signal, is rated
+credible anyway.
+
+**Direction: what does not fit.** This is the part against a station in Japan.
+
+| from Howland to | true bearing | off the logged SSE-or-NNW (magnetic; 167 or 347 true) |
+|---|---|---|
+| Baker | 167 | 0 |
+| Gardner | 159 | 8 |
+| Tutuila, Samoa | 159 | 8 |
+| Midway | 359 | 12 |
+| Tokyo | 316 | 31 |
+| Osaka | 313 | 34 |
+
+- Japan lies north-west of Howland, 31 degrees from north-north-west. The compass the bearing was taken with
+  was 4 and 30 degrees off on the Itasca the next night (section 43), so 31 degrees is at the edge of what
+  it did on a known transmitter, not inside its sector.
+- Midway's bearing of 175 on a strong carrier at 1103 points south (Gardner 175, Baker 178, Tutuila 171) and
+  not at Japan (293). If Midway and Howland had the same carrier, it was not in Japan.
+- But they need not have had the same one. In those minutes the Itasca logged "another carrier ... slightly
+  higher in freq than last one" (1029), "one carrier continuously and two and sometimes three CW code sigs"
+  (1107) and "several carriers on and near 3105" (1215). Howland's was "slightly above 3105". There was
+  more than one carrier on the frequency, and nothing ties the bearing to any one of them.
+
+**What this does and does not show.**
+
+- It does not show that the 1105 carrier was the Japanese station. The log names the station 4.7 hours later
+  and again a day later at the same hour; at 1105 it gives no name. The direction fits the south better than
+  Japan.
+- "Japanese" is the operators' word. No station is identified here, and I know of none assigned to 3105 kHz.
+  1548 GMT is 0048 in Tokyo, an odd hour for a home broadcast; 1100 to 1205 GMT is 2000 to 2105 there.
+  A harmonic or a receiver image of a broadcast transmitter is possible and unproven; the Howland operator
+  suggested a broadcast harmonic for the 4 July carrier and the Itasca thought it impossible at that range.
+- It does show that the catalog's ground for calling this bearing credible fails on the log it cites. "No
+  station near 3105 in that direction, so only Earhart is plausible" cannot stand when the same watch wrote
+  down a broadcast station on 3105 five times in eight days and a carrier there every night for nine.
+- It shows the watch could not tell an unmodulated carrier from a weakly heard broadcast: "continuous carrier
+  ... no modulation" at 1452 became "weak music on carrier" at 1513.
+- And it gives a background rate. With no aircraft on the air (9 to 13 July, by the catalog's own account)
+  Howland still logged a weak carrier on 3105 every night. A weak carrier with no call, on one night, is
+  what that receiver heard on any night.
+
+With section 43 (the same instrument 4 and 30 degrees off on the Itasca; the carrier two to three hours
+long) the bearing of 5 July is not evidence for Gardner. It is not evidence against it either: a bearing on
+an unknown carrier says nothing about the aircraft.
 
 ## Rerun
 
