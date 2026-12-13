@@ -1,6 +1,6 @@
-# Which clocks can we trust?
+# Checking the clocks and store records in the Simpson case
 
-A public-record timing study of June 12–13, 1994, for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/the-truth-behind-the-oj-simpson-case). Each experiment separates recorded events from later estimates. These are tests of particular readings and assumptions. They cannot establish who killed Nicole Brown Simpson and Ronald Goldman.
+A study of public records and testimony for [Wonder](https://wonder-production-053eea4a.up.railway.app/q/the-truth-behind-the-oj-simpson-case). Each experiment separates recorded events from later estimates. These are tests of particular readings and assumptions. They cannot establish who killed Nicole Brown Simpson and Ronald Goldman.
 
 ## Run
 
@@ -164,7 +164,7 @@ On Apple silicon the two Whisper models each recovered the adjacent “called he
 
 Run `python3 store.py` for the join, time-window sensitivity and price checks. These page numbers refer to the PDF viewer, counting from one. Read these links in order.
 
-1. [FBI Part 1, p.434](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-01/at_download/file#page=434) lists four size 12 orders for the New York Bloomingdale's. Match the order IDs, not just date or store. The lead list refers to department 406 while the wholesaler sheets say 540. The same four order numbers, dates and quantities link the two lists. The department codes are unresolved.
+1. [FBI Part 1, p.434](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-01/at_download/file#page=434) lists four size 12 orders for the New York Bloomingdale's. Match the order IDs, not just date or store. The lead list refers to department 406 while the wholesaler sheets say 540. The same four order numbers, dates and quantities link the two lists. The [supplier's own directory](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=459) prints 540 and 406 together in the same listing.
 2. Read the [brand catalog](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=460) and the “invoiced” column on [p.466](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=466), [p.468](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=468) and [p.469](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=469). Some orders have a separate size 13 line. “1 of 4” on the October size 12 line counts one size 12, not four.
 3. [Part 2, p.587](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=587) describes the card file. [Page 589](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=589) is a summary, [p.591](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=591) the underlying entry at top right. These are the **same charge**. The separate September 1992 entry on p.590 names a different label. The November entry only identifies men's shoes.
 
@@ -202,3 +202,26 @@ python3 purchase.py
 ```
 
 The four scans take about 214 MB. The scripts also work with just the published page references. For optional local OCR on macOS use `swiftc scan.swift -o .cache/scan && .cache/scan .cache/vault/02.pdf .cache/vision/02 589 591`. For a second reader install `ocr-requirements.txt` in a separate Python environment and run `python3 rescan.py --part 02 --pages 589:591`. Specify all nine parts to `vault.py --download` before a complete scan. OCR frequently drops digits, shifts columns or misses these pages entirely. Always check the rendered page. `VAULT_CACHE` can point to an existing folder containing the numbered PDFs.
+
+## Reconstructing the national size 12 count
+
+Run `python3 reconcile.py`. Compare these hand transcriptions directly with the scans.
+
+* [Part 1, pp.429–437](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-01/at_download/file#page=429) gives a headline of 296, then store leads. In `leads.tsv` each entry is order date, order number(s), and size 12 quantity. A plus sign groups two numbers under one quantity. C indicates an explicit closeout label. The list yields 37 locations, 71 dated entries, 73 order numbers and **292** units.
+* [Part 2, pp.456–459](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=456) gives 40 directory listings. Costa Mesa, Bellevue and Dallas are absent from those 37. Bellevue has a size 13 entry on p.466. I found no clear size 12 Dallas entry. The directory is a list of contacts, including a Yonkers listing without exact stores.
+* [Part 2, pp.461–469](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=461) gives the supplier printout. Each line in `supplier.txt` starts with the page. Each order has one or more `style:quantity` values separated by +. A multiplier repeats a row. Count only size 12, use the first number in “x of y”, and keep repeated rows. This yields **296** across 188 rows and 74 orders. Two bottom lines are partly clipped (86769 on p.463 and 21821 on p.466). Dropping both yields 294. Their inclusion is consistent with the separate store list. The transcription is inspectable, not independent verification of the scans.
+
+### Exactly where they differ
+
+Of 71 entries, 69 agree by number and summed quantity. The [Syms list on p.435](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-01/at_download/file#page=435) has 31173 with 31181. [The supplier on p.467](https://vault.fbi.gov/orenthal-james-simpson-oj-simpson/orenthal-james-simpson-oj-simpson-part-02/at_download/file#page=467) appears to have 31178 with 31181. The store, date, companion number and combined 23 agree. If those are the same, two quantity differences explain the net gap.
+
+| Change from the store leads | Units |
+|---|---:|
+| Store leads | 292 |
+| Add Costa Mesa 89870 on p.465, absent from the leads | +6 |
+| Use 13 for Syms 31322 on p.467 in place of 15 on p.435 | −2 |
+| Supplier printout | 296 |
+
+**There is a break between years.** All 21 orders from 1990 containing several size 12 rows repeat a style code within the order. None of the 18 such orders from 1991–93 does. A particularly clear example on p.464 is ten identical size 12 lines for 86986, each reading “1 of 1”. We cannot tell if these point to separate pairs, a printing issue, or detail lost in the report. The four New York Bloomingdale's rows all fall in 1991 and have no such within-order repetition.
+
+The [criminal testimony](https://walraven.org/simpson/jun19.html) at lines 2870–2888 and 4321–4337 distinguishes distribution and returns. The [civil testimony](https://walraven.org/simpson/nov20-96.html) at 5673–5679 speaks of 299 sold from 1991 through 1993. I cannot derive 299 distinct sales from these records. By order year, 116 of the 296 units are from 1990. Of the remaining 180, 137 are at locations marked for closeouts. Part 1 p.429 explains that these could be unsold stock from other stores. There is no justification here for either deducting all 137 or counting each as a new pair. Distribution, resale and distinct wearers are different quantities.

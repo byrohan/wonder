@@ -71,7 +71,7 @@ def analyze():
     return dict(
         text_anchors=verify(CITES),
         sources={k:[source(k,p) for p in pages] for k,pages in {
-            '01':[42,429,434], '02':[460,466,468,469,587,589,590,591],
+            '01':[42,429,434], '02':[459,460,466,468,469,587,589,590,591],
             '08':[83,84,85,86]}.items()},
         historical_tax=TAX_REFERENCE,
         charge_day=CHARGE, size_12_orders=joined,
