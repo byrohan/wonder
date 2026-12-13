@@ -28,7 +28,7 @@ def select(path):
         return [(x,y) for s,a,b,x,y in map(json.loads,f)
                 if s>=.80 and min(a,b)>=.95]
 
-def challenge(links,infer):
+def challenge(links,infer,stable=False):
     # Shift the right side by half a list. This intentionally breaks topical
     # matches but preserves the answer and document distributions. It is not
     # a labeled set of negatives, since coincidences can occur.
@@ -47,6 +47,9 @@ def challenge(links,infer):
     def summary(rows):
         return {'both_at_least_95':[sum(x>=.95 for x in col) for col in zip(*rows)],
                 'stable_above_95':sum(min(row)>=.95 for row in rows)}
+    if stable:
+        return [dict(left=x,right=y,bidirectional_min_scores=row)
+                for (x,y),row in zip(links,results) if min(row)>=.95]
     return dict(size=len(links),context_words_each_side=[0,12,28],
                 matched=summary(results[:len(links)]),rotated=summary(results[len(links):]),
                 examples=[[x,y,row] for (x,y),row in zip(links,results)
@@ -55,6 +58,7 @@ if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('queues',type=Path,nargs='+')
     ap.add_argument('--download',action='store_true')
+    ap.add_argument('--stable',action='store_true',help='show stable match locations for manual review')
     args=ap.parse_args()
     score=model('nli',args.download)
-    print(json.dumps({p.name:challenge(select(p),score) for p in args.queues},indent=2))
+    print(json.dumps({p.name:challenge(select(p),score,args.stable) for p in args.queues},indent=2))

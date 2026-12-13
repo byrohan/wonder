@@ -17,3 +17,10 @@ class TestPairs(unittest.TestCase):
         line=json.dumps([.99,.95,.94,['a',1,2],['b',3,4]])
         self.assertEqual(report([line])['similarity_80_bidirectional_95'],0)
         with self.assertRaises(ValueError): report([line,line])
+    def test_source_partition(self):
+        from pathlib import Path
+        a,b,c=[json.loads(Path(p).read_text()) for p in
+               ['witness-sources.json','more-sources.json','corpus.json']]
+        self.assertFalse(set(a)&set(b))
+        self.assertEqual(a|b,c)
+        self.assertEqual(len(c),288)

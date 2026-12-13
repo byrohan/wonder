@@ -435,3 +435,16 @@ Two separate textual issues surfaced.
 
 1. [November 22](https://walraven.org/simpson/nov22-96.html) 5239–5247 distinguishes Barbieri's local home number from her Florida cellular number. At 6007–6021 counsel describes both 20:58 and 20:59 as going to her home. Simpson expresses uncertainty. [November 25](https://walraven.org/simpson/nov25-96.html) 201–213 calls both destinations cellular, and Simpson agrees. Treating these as the same two entries with one destination each gives no common assignment. The second reading fits [counsel's caveat about missing local records](https://walraven.org/simpson/jan21-97.html) 2416–2428 if the local call would have gone unlisted. The actual rows of exhibits 2216 and 2217 would settle the point. This is principally a discrepancy in the questions.
 2. **Two consecutive answers by Simpson** on November 25 at 240–253 concern what he told Walker. He agreed with a multi-part readback including a message about golf, then immediately denied having told her about a long message on that subject. His subsequent answers at 326–370 favor the denial and describe a general greeting about travel. Agreement with a compound question can be imprecise. This is a distinct question from the time of the drive. The public readback alone cannot establish the contents of a recording.
+
+### Additional deposition comparisons
+
+The 69 documents in `more-sources.json` complete the 288-file manifest without overlapping the 219-file list. Eighteen supplied 2,083 eligible passages. I repeated the cross-document search with the same 4,505 passages on the other side. New nearest neighbors were selected among these 2,083 alone. Use the QA environment described above.
+
+```sh
+.cache/qa/bin/python witness_search.py --download --index more-sources.json > .cache/extra.jsonl
+python3 audit_pairs.py .cache/extra.jsonl
+.cache/qa/bin/python context_check.py .cache/extra.jsonl
+.cache/qa/bin/python context_check.py --stable .cache/extra.jsonl
+```
+
+Of 18,268 additional comparisons, 47 passed the first screen. Seven survived all three changes of context, versus zero after rotation. **All seven still failed manual review.** Two compared cellphone ownership by different people. One compared parking with walking. Three confused speaking during the recital with an earlier invitation, a different speaker or a conversation afterward. The last compared putting toiletries away at a hotel (oj_depo2, 4412–4422) to a golf bag in its cover in a garage (rk_depo1, 6725–6743). The phrase “travel bag” applied to different objects. The new run brings the total queue to 73,382 comparisons. The figures are neither unique claims nor estimates of the accuracy of a witness.
