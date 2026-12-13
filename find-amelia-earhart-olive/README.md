@@ -34,7 +34,8 @@ the working is in brackets.
 **For it**
 
 - The "281 north" message of 5 July carries Gardner's distance from the equator, a 2 to 8% match by chance
-  for that island, and was copied in the very hour the reef strip began to flood. [15] The four other credible
+  for that island, and was copied in the very hour the reef strip began to flood. [15] By TIGHAR's own
+  figure it had a 0.6% chance of being heard in Hawaii from Gardner. [15, 17] The four other credible
   messages that speak of water show no such timing. [16]
 - High waters grew through the week as the credible receptions died away. [20]
 
@@ -384,6 +385,8 @@ from the equator in nautical miles.
   0.37 m at 1300 (with the lower 1937 sea level: none at 1200, 0.10 m at 1230, 0.25 m at 1300). A given hour
   holds the start of a flood about 8% of the time. A message about being unable to stay "above water" could
   also have been called a match at high water, so the two figures should not simply be multiplied.
+- Against it: by TIGHAR's own propagation figure the chance of Wailupe hearing a signal from Gardner on
+  3105 kHz at that hour was 0.006 (section 17). The message fails the "could it arrive" test of section 23.
 
 ## 16. The other messages that speak of water
 
