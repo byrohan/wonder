@@ -484,3 +484,22 @@ Run `python3 stockdale.py`. The [January deposition](https://walraven.org/simpso
 * **Which copy?** Compare the assumption about a mini cassette on [August 3](https://walraven.org/simpson/aug03.html) at 2388–2402 with her hearing testimony at 2934–2972, 3085–3099 and 3172–3228. She disputed an interview report describing an only copy. She recalled making a telephone playback recording first and believed she later handed over the regular cassette from the service. She said she taped over the personal copy months afterward. A single service copy can coexist with two recordings. The newspaper wording put to her was only approximately confirmed. This does not establish a verbatim recording or tampering.
 
 The computations test assumptions. The best missing checks are the native call row with field definitions, the service's stamping convention and a dated incoming message. A tentative plan for Monday, conditional on travel, does not conflict with separate testimony about a Wednesday dinner.
+
+## Four pieces from two lists of three
+
+Run `python3 bag_crosscheck.py`. First combine the positive identifications from [James Williams at LAX](https://walraven.org/simpson/mar29.html) and [Jim Merrill at O'Hare](https://walraven.org/simpson/jul13.html). Then compare that reconstruction with [Simpson's four-piece account](https://walraven.org/simpson/nov25-96.html) at 2953–2999 and 4261–4273, after his stated consolidation at the curb.
+
+| Candidate item | LAX check-in | Chicago arrival |
+|---|---|---|
+| Vuitton garment bag, 1062 | Hanging bag checked. Williams identified his code on the Chicago tag. | Merrill expressly allowed that he could have missed it. |
+| Golf bag, 1063 | Checked according to Williams. The surviving tag he was shown for this bag concerned the return trip. | Collected at carousel |
+| Black grip or duffel, 1064 | Seen in addition to the two checked bags | Carried off the plane |
+| Black O.J.S. suit bag, 1065 | No additional bag reported | Carried off the plane. Merrill recognized the initials. |
+
+The two three-item lists overlap on just two items. Of 81 assignments of those four candidates to checked, carried or absent, one fits both lists of positive sightings. It gives the same split as Simpson. It assumes each bag traveled in one mode, that the grip references match and that the exhibit identifications are sound. Williams described the duffel by type. Merrill described a resemblance. The exercise cannot exclude an extra item outside this list.
+
+Treat either three-item list as exhaustive and no solution survives. Collapse the two garment bags and one item would have to fly both checked and in the cabin. Drop either unique garment observation and a three-item solution becomes possible. Losing one of the shared observations leaves the four-piece result intact. The day on the tag remains a separate issue. This analysis gives no information about contents or what happened before check-in.
+
+Two other details remain in tension for the airport-to-hotel trip. [Simpson's deposition](https://walraven.org/simpson/oj_depo5.html) at 1322–1331 excludes a sedan and at 1394–1395 singles out the grip as the item he was sure he carried to the vehicle. In November he again described a truck but accepted carrying the two checked items. [Merrill in July](https://walraven.org/simpson/jul13.html) at 3375–3387 and 3459–3478 named a Lincoln Town Car and said he took the duffel and garment bag. [His later account](https://walraven.org/simpson/jan08-97.html) at 2050–2089 also has him taking two bags. A handoff is possible. A person waiting beside a vehicle need not have been sitting in it.
+
+**A control on memory.** At 4366–4394 in November Simpson first agreed and then doubted he received Merrill's work number from him. [Merrill's deposition read in December](https://walraven.org/simpson/dec05-96.html) at 1058–1080 explains the distinction. He initially agreed he gave two numbers, corrected the count to three and specified that the office number was on the card. Compare July 3542–3547 and January 2130–2140. Two handwritten additions and a third number already on the card fit both recollections. This does not show what was already in Simpson's travel folder.
