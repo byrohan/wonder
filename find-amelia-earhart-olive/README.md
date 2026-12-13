@@ -77,6 +77,10 @@ the working is in brackets.
   arm bones, the ratio is about 1 to 20, and 1 to 12 against a European man. The bones are those of an average
   European man (0.1 to 0.2 standard deviations from the mean) and about 2 standard deviations long for a
   woman. [44]
+- The aircraft has to vanish from the reef in the 35 to 37 hours between the last credible signal and the
+  flyover. In those hours the ships within 300 nm logged the sea as smooth or slight in all 87 entries, with
+  the swell coming from the south-east, the far side of the island. Satellite passes show that in June to
+  August the strip is the quietest reef on the atoll: no foam beside it in half the passes. [47]
 - A null, in Gardner's favour: the "281 north" message was not an echo of the searchers' own messages. None
   of 241 earlier official messages holds its number or its distinctive words. [45]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
@@ -1426,6 +1430,66 @@ Every search of the island, reef, lagoon and slope so far has ended without an i
 aircraft. That is absence of a find in a hard place to search (section 11: public sonar maps 6% of the first
 250 m below the reef), not proof of absence.
 
+## 47. The sea that week: what was there to wash an aircraft off the reef?
+
+The Gardner account has the aircraft standing on the reef, able to run an engine, until the last reception
+rated credible (0718 GMT on 8 July, at Howland), and out of sight when the Colorado's planes came over on
+the morning of 9 July: 35 to 37 hours. Surf is what is said to have taken it. Section 34 found that ordinary
+surf does not reach the strip, and left open what the weather of that week did. Two checks close part of
+that gap.
+
+**The ships' own logs** (`seastate.py`). The Jacobson database holds the hourly deck-log weather of the
+searching ships as one table: wind, state of the sea as a 0 to 9 code, and the direction the swell came
+from. 2,275 entries carry weather.
+
+![State of the sea and swell direction logged by ships within 450 nm of Gardner, 2-10 July 1937](out/seastate.png)
+
+- Between the last credible signal and the flyover, 87 entries were logged within 300 nm of Gardner by three
+  ships. The sea is code 1 in 68 and code 2 in 19, never higher; the wind is 11 knots at the median and 18 at
+  most. The 17 entries within 150 nm (the Colorado, closing from 150 to 39 nm) are code 1 in 16 and code 2 in
+  one.
+- When the Colorado was 14 nm from Gardner, at 2130 GMT on 9 July, she logged sea 1, wind east 12 knots,
+  swell from the south-east.
+- The swell came from between east-north-east and south-south-east in all 242 entries within 450 nm for the
+  whole week. None came from the half of the compass the strip faces (it faces 284 degrees, west-north-west).
+- Rougher water was logged, farther off: the Ontario, 390 to 450 nm south of Gardner on 8 July, had
+  south-east winds of 24 to 30 knots and sea code 5. That is the trade wind belt that sent the south-east
+  swell, and it too blows toward the far side of the island from the strip.
+- Before 8 July the nearest ships were 325 to 450 nm away, near Howland: sea code 2 or 3, swell from the
+  east and south-east.
+
+The file gives the codes without a key. On the scale printed in US deck logs of the time, as I read it, 1 is
+smooth and 2 is slight; within each ship the median wind rises with the code (Colorado: 13 knots at code 1,
+17 at code 2, 21 at codes 3 and 4), so the codes do track the sea.
+
+**Which side takes the surf** (`lee.py`). Whether a south-east swell leaves the strip in the lee is
+measured, not assumed. In each of 82 clear satellite passes, the band of open sea 10 to 50 m outside the
+reef edge is scanned right round the atoll, and the share of it that is foam-bright is counted, by the way
+each stretch of reef faces.
+
+![Share of the reef-edge band in foam by the direction the reef faces, June-August against December-February](out/lee.png)
+
+| season | clear passes | foam beside the strip (median, upper quartile) | passes with no foam there | whole perimeter (median) | where the surf is |
+|---|---|---|---|---|---|
+| June to August | 29 | 1%, 14% | 48% | 18% | reef facing east round to south-west (19 to 27%) |
+| September to November | 9 | 2%, 4% | 33% | 20% | south and south-east |
+| December to February | 24 | 20%, 37% | 0% | 14% | reef facing north-west and north (37 to 55%) |
+| March to May | 20 | 11%, 30% | 25% | 14% | spread round |
+
+In June to August the stretch of reef the strip lies on is the quietest on the atoll: the 30-degree sector
+it faces has a median of 3.7% of its band in foam against 19 to 27% on the windward sides, and in half the
+passes there is no foam beside the strip at all. The surf that reaches this reef comes in the northern
+winter, from the north-west. In 5 of the 29 June-to-August passes more than a fifth of the band beside the
+strip was bright; section 34 found stray cloud among such passes, so that is an upper limit on rough days,
+about one in six.
+
+What it means. In the hours when the aircraft has to vanish, the ships nearest Gardner logged a smooth to
+slight sea and a swell arriving from the far side of the island, in the season when this reef is the calmest
+part of the atoll. High water over the strip in those hours was about 0.6 m (sections 19 and 40), below the
+belly of an aircraft standing on its wheels. Nothing in the record supplies the force the account needs. It
+is not excluded: nobody logged the surf at Gardner itself before the flyover, swell height was not recorded,
+and one pass in six in the modern record shows something bright on this reef in these months.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1476,3 +1540,4 @@ and `winds.py` first; then run the eight by hand.
 - Purdue University, 18 October 2026, on the Taraia Object expedition: https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis/
 - National Geographic, August 2019, on the Nautilus search: https://www.nationalgeographic.com/culture/article/tantalizing-clue-marks-end-amelia-earhart-expedition
 - Penn State, 2022, on neutron imaging of 2-2-V-1: https://news.engr.psu.edu/2022/beck-daniel-microplastics-research-amelia-earhart-mystery.aspx
+- Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

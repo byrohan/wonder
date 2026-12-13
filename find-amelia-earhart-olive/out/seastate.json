@@ -1,0 +1,359 @@
+{
+ "observations": 2275,
+ "strip_faces_deg": 285.0,
+ "sea_scale": {
+  "0": "calm",
+  "1": "smooth",
+  "2": "slight",
+  "3": "moderate",
+  "4": "rough",
+  "5": "very rough"
+ },
+ "window_last_signal_to_flyover": {
+  "from_gmt": "193707080718",
+  "to_gmt": "193707092000",
+  "hours": 36.7,
+  "within_150_nm": {
+   "n": 17,
+   "ships": {
+    "Colorado": 17
+   },
+   "nearest_nm": 39,
+   "sea_codes": {
+    "1": 16,
+    "2": 1
+   },
+   "sea_max": 2,
+   "wind_kt_median_max": [
+    13.0,
+    17.0
+   ],
+   "swell_from": {
+    "se": 17
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 17
+  },
+  "within_300_nm": {
+   "n": 87,
+   "ships": {
+    "Colorado": 37,
+    "Itasca": 27,
+    "Swan": 23
+   },
+   "nearest_nm": 39,
+   "sea_codes": {
+    "1": 68,
+    "2": 19
+   },
+   "sea_max": 2,
+   "wind_kt_median_max": [
+    11.0,
+    18.0
+   ],
+   "swell_from": {
+    "se": 59,
+    "ese": 16,
+    "e": 10,
+    "ene": 2
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 87
+  }
+ },
+ "by_day_within_450_nm": {
+  "2 July": {
+   "n": 1,
+   "ships": {
+    "Itasca": 1
+   },
+   "nearest_nm": 372,
+   "sea_codes": {
+    "2": 1
+   },
+   "sea_max": 2,
+   "wind_kt_median_max": [
+    11.0,
+    11.0
+   ],
+   "swell_from": {
+    "exn": 1
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 1
+  },
+  "3 July": {
+   "n": 24,
+   "ships": {
+    "Itasca": 24
+   },
+   "nearest_nm": 344,
+   "sea_codes": {
+    "1": 1,
+    "2": 17,
+    "3": 6
+   },
+   "sea_max": 3,
+   "wind_kt_median_max": [
+    11.0,
+    16.0
+   ],
+   "swell_from": {
+    "exn": 7,
+    "ese": 6,
+    "se": 6,
+    "e": 5
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 24
+  },
+  "4 July": {
+   "n": 12,
+   "ships": {
+    "Itasca": 12
+   },
+   "nearest_nm": 404,
+   "sea_codes": {
+    "2": 9,
+    "3": 3
+   },
+   "sea_max": 3,
+   "wind_kt_median_max": [
+    11.0,
+    16.0
+   ],
+   "swell_from": {
+    "se": 7,
+    "ese": 5
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 12
+  },
+  "5 July": {
+   "n": 10,
+   "ships": {
+    "Itasca": 10
+   },
+   "nearest_nm": 429,
+   "sea_codes": {
+    "2": 10
+   },
+   "sea_max": 2,
+   "wind_kt_median_max": [
+    11.0,
+    16.0
+   ],
+   "swell_from": {
+    "ese": 6,
+    "e": 4
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 10
+  },
+  "6 July": {
+   "n": 1,
+   "ships": {
+    "Ontario": 1
+   },
+   "nearest_nm": 448,
+   "sea_codes": {
+    "5": 1
+   },
+   "sea_max": 5,
+   "wind_kt_median_max": [
+    20.0,
+    20.0
+   ],
+   "swell_from": {
+    "e": 1
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 1
+  },
+  "7 July": {
+   "n": 28,
+   "ships": {
+    "Ontario": 3,
+    "Itasca": 13,
+    "Colorado": 12
+   },
+   "nearest_nm": 325,
+   "sea_codes": {
+    "1": 21,
+    "2": 4,
+    "4": 3
+   },
+   "sea_max": 4,
+   "wind_kt_median_max": [
+    10.0,
+    27.0
+   ],
+   "swell_from": {
+    "se": 20,
+    "e": 7,
+    "ese": 1
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 28
+  },
+  "8 July": {
+   "n": 92,
+   "ships": {
+    "Colorado": 24,
+    "Itasca": 24,
+    "Swan": 23,
+    "Ontario": 21
+   },
+   "nearest_nm": 186,
+   "sea_codes": {
+    "1": 44,
+    "2": 27,
+    "4": 1,
+    "5": 20
+   },
+   "sea_max": 5,
+   "wind_kt_median_max": [
+    11.0,
+    30.0
+   ],
+   "swell_from": {
+    "se": 65,
+    "ese": 20,
+    "sse": 3,
+    "sexe": 3,
+    "exs": 1
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 92
+  },
+  "9 July": {
+   "n": 74,
+   "ships": {
+    "Colorado": 24,
+    "Itasca": 24,
+    "Swan": 24,
+    "Ontario": 2
+   },
+   "nearest_nm": 14,
+   "sea_codes": {
+    "1": 61,
+    "2": 11,
+    "5": 2
+   },
+   "sea_max": 5,
+   "wind_kt_median_max": [
+    12.0,
+    24.0
+   ],
+   "swell_from": {
+    "se": 36,
+    "ese": 21,
+    "e": 14,
+    "ene": 2,
+    "exs": 1
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 74
+  },
+  "10 July": {
+   "n": 73,
+   "ships": {
+    "Colorado": 24,
+    "Itasca": 24,
+    "Swan": 25
+   },
+   "nearest_nm": 37,
+   "sea_codes": {
+    "1": 58,
+    "2": 15
+   },
+   "sea_max": 2,
+   "wind_kt_median_max": [
+    12.0,
+    22.0
+   ],
+   "swell_from": {
+    "e": 32,
+    "ne": 17,
+    "ese": 14,
+    "se": 4,
+    "exs": 4,
+    "exn": 2
+   },
+   "swell_onshore_at_strip": 0,
+   "swell_reports": 73
+  }
+ },
+ "week_within_300_nm": {
+  "n": 104,
+  "ships": {
+   "Colorado": 46,
+   "Itasca": 31,
+   "Swan": 27
+  },
+  "nearest_nm": 14,
+  "sea_codes": {
+   "1": 77,
+   "2": 27
+  },
+  "sea_max": 2,
+  "wind_kt_median_max": [
+   11.0,
+   18.0
+  ],
+  "swell_from": {
+   "se": 68,
+   "ese": 19,
+   "e": 14,
+   "ene": 2,
+   "exs": 1
+  },
+  "swell_onshore_at_strip": 0,
+  "swell_reports": 104
+ },
+ "week_within_450_nm": {
+  "n": 242,
+  "ships": {
+   "Itasca": 108,
+   "Ontario": 27,
+   "Colorado": 60,
+   "Swan": 47
+  },
+  "nearest_nm": 14,
+  "sea_codes": {
+   "1": 127,
+   "2": 79,
+   "3": 9,
+   "4": 4,
+   "5": 23
+  },
+  "sea_max": 5,
+  "wind_kt_median_max": [
+   11.0,
+   30.0
+  ],
+  "swell_from": {
+   "se": 134,
+   "ese": 59,
+   "e": 31,
+   "exn": 8,
+   "sse": 3,
+   "sexe": 3,
+   "exs": 2,
+   "ene": 2
+  },
+  "swell_onshore_at_strip": 0,
+  "swell_reports": 242
+ },
+ "colorado_closest": {
+  "ship": "Colorado",
+  "gmt": "193707092130",
+  "lat": -4.4523,
+  "lon": 185.5475,
+  "wind_from": "e",
+  "wind_kt": 12.0,
+  "sea": 1,
+  "swell_from": "se",
+  "nm": 13.933834049345807
+ }
+}
