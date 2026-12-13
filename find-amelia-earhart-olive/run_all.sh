@@ -13,3 +13,4 @@ python3 marshalls.py
 python3 reef_fetch.py   # about 3 minutes, 300 small windowed reads from AWS Open Data
 python3 reef.py
 python3 reef_1937.py
+python3 reef_sensitivity.py

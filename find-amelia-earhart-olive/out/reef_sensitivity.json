@@ -1,0 +1,102 @@
+{
+ "k free 2-10 | with gauge": {
+  "fitted": 555,
+  "z_median_m": 0.02,
+  "z_p10_m": -0.39,
+  "z_p90_m": 0.06,
+  "k_median": 4.0,
+  "r2_median": 0.8
+ },
+ "k free 2-10 | tide only": {
+  "fitted": 515,
+  "z_median_m": -0.08,
+  "z_p10_m": -0.32,
+  "z_p90_m": 0.06,
+  "k_median": 3.0,
+  "r2_median": 0.76
+ },
+ "k=3 | with gauge": {
+  "fitted": 559,
+  "z_median_m": -0.08,
+  "z_p10_m": -0.4,
+  "z_p90_m": 0.04,
+  "k_median": 3.0,
+  "r2_median": 0.75
+ },
+ "k=3 | tide only": {
+  "fitted": 517,
+  "z_median_m": -0.08,
+  "z_p10_m": -0.4,
+  "z_p90_m": 0.06,
+  "k_median": 3.0,
+  "r2_median": 0.76
+ },
+ "k=4 | with gauge": {
+  "fitted": 570,
+  "z_median_m": -0.02,
+  "z_p10_m": -0.4,
+  "z_p90_m": 0.08,
+  "k_median": 4.0,
+  "r2_median": 0.81
+ },
+ "k=4 | tide only": {
+  "fitted": 536,
+  "z_median_m": -0.04,
+  "z_p10_m": -0.36,
+  "z_p90_m": 0.1,
+  "k_median": 4.0,
+  "r2_median": 0.77
+ },
+ "k=6 | with gauge": {
+  "fitted": 584,
+  "z_median_m": 0.02,
+  "z_p10_m": -0.3,
+  "z_p90_m": 0.12,
+  "k_median": 6.0,
+  "r2_median": 0.82
+ },
+ "k=6 | tide only": {
+  "fitted": 535,
+  "z_median_m": 0.0,
+  "z_p10_m": -0.3,
+  "z_p90_m": 0.14,
+  "k_median": 6.0,
+  "r2_median": 0.74
+ },
+ "k=8 | with gauge": {
+  "fitted": 576,
+  "z_median_m": 0.04,
+  "z_p10_m": -0.26,
+  "z_p90_m": 0.18,
+  "k_median": 8.0,
+  "r2_median": 0.79
+ },
+ "k=8 | tide only": {
+  "fitted": 520,
+  "z_median_m": 0.04,
+  "z_p10_m": -0.28,
+  "z_p90_m": 0.18,
+  "k_median": 8.0,
+  "r2_median": 0.71
+ },
+ "even passes": {
+  "fitted": 461,
+  "z_median_m": -0.02,
+  "z_p10_m": -0.4,
+  "z_p90_m": 0.06,
+  "k_median": 3.0,
+  "r2_median": 0.69
+ },
+ "odd passes": {
+  "fitted": 531,
+  "z_median_m": -0.12,
+  "z_p10_m": -0.46,
+  "z_p90_m": 0.08,
+  "k_median": 4.0,
+  "r2_median": 0.79
+ },
+ "range_of_medians_m": [
+  -0.12,
+  0.04
+ ]
+}

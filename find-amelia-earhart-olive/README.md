@@ -123,7 +123,8 @@ passes), and fits to every 10 m pixel the sea level `z` at which it starts to da
 - On the reef flat 100 to 700 m north of the Norwich City wreck (the stretch usually proposed for a landing),
   574 of 900 pixels give a clean fit. Their flooding level is **+0.02 m about mean sea level** (middle 80%:
   -0.40 to +0.08 m; -0.04 m if the gauge correction is left out). The three 50 m bands going inshore from the
-  wreck's longitude give +0.02, +0.02 and 0.00 m.
+  wreck's longitude give +0.02, +0.02 and 0.00 m. `reef_sensitivity.py` varies the fit (attenuation rate, gauge
+  correction, odd and even halves of the passes): the strip's level stays between -0.12 and +0.04 m.
 - TIGHAR's 2006 table put the aircraft's position at 52 inches on its datum, which is 0.65 m above mean sea level
   by the fit in section 2. No part of the strip floods that late: the highest tenth floods at +0.08 m.
 
