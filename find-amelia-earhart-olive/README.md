@@ -887,6 +887,34 @@ depend on the clouded passes.
 
 The strip level of +0.02 m, on which the arrival and bearing results rest, is unchanged.
 
+## 36. The neighbour: does McKean Island have a reef to land on?
+
+McKean is the nearest island to Gardner, about 69 nm to its north-east, and the other Phoenix island near the
+157-337 line. `mckean.py` fetches the same 304 Sentinel-2 passes for it (127 clear) and asks the same
+questions, using the Gardner tide prediction for sea level.
+
+| | McKean | Gardner strip (sections 5, 31) |
+|---|---|---|
+| land | 0.47 km2 | |
+| pixels bright at low water, off the shore | 4,006 (0.40 km2), reaching about 140 m from land | 900 |
+| pixels whose brightness follows the sea level | 65 (2%) | 574 (64%) |
+| their flooding level | -0.62 m (-0.72 to -0.53) | +0.02 m (-0.40 to +0.08) |
+| pixels flooding above +0.2 m | none | none |
+
+Half of McKean's bright-at-low-water pixels (52%) stay bright with the sea at +0.3 m or more, but their
+brightness varies from pass to pass and does not follow the sea level at all: none of those 2,098 pixels takes
+a fit. Brightness that ignores the tide is breaking water or a pale shallow bottom, not a reef flat that
+dries. The 65 pixels that do follow the tide flood at about 0.6 m below mean sea level, so they are bare only
+at the lowest waters.
+
+So this method finds no drying reef flat at McKean comparable to the strip at Gardner. If the aircraft came
+down on a bare reef anywhere near the south end of the line, Gardner's north-west reef is where the reef is;
+McKean offers only the island itself. That is a point for Gardner over its neighbour, not for a dry landing:
+sections 6, 14 and 30 still apply.
+
+Limits: the tide at McKean is taken as Gardner's (the two are close, but this is not checked); McKean's reef
+is narrow, so surf covers much of it and may hide flat reef beneath; 10 m pixels.
+
 ## Rerun
 
     pip install -r requirements.txt

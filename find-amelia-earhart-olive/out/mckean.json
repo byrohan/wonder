@@ -1,0 +1,76 @@
+{
+ "passes": 304,
+ "clear_passes": 127,
+ "passes_low": 49,
+ "passes_high": 33,
+ "land_pixels": 4672,
+ "land_area_km2": 0.47,
+ "reef_pixels": 4006,
+ "reef_area_km2": 0.4,
+ "median_low_water_brightness": 1016,
+ "share_of_low_water_brightness_kept_percentiles": {
+  "10": 0.22,
+  "25": 0.34,
+  "50": 0.75,
+  "75": 1.05,
+  "90": 1.5
+ },
+ "bands": {
+  "0-0.25": {
+   "share": 0.138,
+   "median_m_from_land": 98
+  },
+  "0.25-0.5": {
+   "share": 0.239,
+   "median_m_from_land": 103
+  },
+  "0.5-0.7": {
+   "share": 0.1,
+   "median_m_from_land": 95
+  },
+  "0.7-9": {
+   "share": 0.524,
+   "median_m_from_land": 57
+  }
+ },
+ "stays bright and steady (scatter under 0.2)": {
+  "share_of_reef": 0.0,
+  "median_m_from_land": 51
+ },
+ "stays bright and flickers: surf": {
+  "share_of_reef": 0.523,
+  "median_m_from_land": 57
+ },
+ "reef_width_m_median_distance_of_outer_reef_pixels_from_land": 141,
+ "steady_bright_reef_pixels": 1,
+ "steady_bright_more_than_40m_from_land": 1,
+ "fitted_flooding_level": {
+  "grid_m": [
+   -0.8,
+   0.6
+  ],
+  "reef_pixels_fitted": 65,
+  "share_fitted": 0.02,
+  "z_median_m": -0.62,
+  "z_p10_p90_m": [
+   -0.72,
+   -0.53
+  ],
+  "z_max_m": -0.48,
+  "share_flooding_above_0p2m": 0.0,
+  "share_flooding_above_0p3m": 0.0,
+  "inner_reef_within_60m_of_land": {
+   "fitted": 65,
+   "z_median_m": -0.62
+  },
+  "outer_reef": {
+   "fitted": 0,
+   "z_median_m": NaN
+  },
+  "of_pixels_keeping_70pct": {
+   "pixels": 2098,
+   "fitted": 0,
+   "z_median_m": null
+  }
+ }
+}
