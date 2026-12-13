@@ -1,7 +1,7 @@
 [
  {
-  "bearing": "Midway 175 (4 July 1512)",
-  "off_gardner_deg": 0.3,
+  "bearing": "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)",
+  "off_gardner_deg": 39.2,
   "tighar_reception_probability": 0.00037,
   "water_over_strip_m": 0.46,
   "water_with_lower_1937_sea_level_m": 0.33,
@@ -75,6 +75,24 @@
    0.43
   ],
   "hours_from_nearest_high_water": -2.6,
+  "passes_all_three": false
+ },
+ {
+  "bearing": "Midway 175 (5 July 1103, two-hour carrier, doubtful)",
+  "off_gardner_deg": 0.3,
+  "tighar_reception_probability": null,
+  "water_over_strip_m": 0,
+  "water_with_lower_1937_sea_level_m": 0,
+  "water_min_max_over_18_combinations_m": [
+   0,
+   0.0
+  ],
+  "hours_from_nearest_high_water": -4.0,
+  "water_two_hours_later_m": 0.39,
+  "water_two_hours_later_min_max_m": [
+   0.14,
+   0.61
+  ],
   "passes_all_three": false
  }
 ]

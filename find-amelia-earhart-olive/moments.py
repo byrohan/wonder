@@ -13,7 +13,7 @@ from reef import load, clear_scenes, rowcol, WRECK
 
 H = os.path.dirname(os.path.abspath(__file__)); O = os.path.join(H, "out")
 MOMENTS = [("Low water, 2 July 1750 GMT", "1937-07-02 17:50"), ("Last message, 2 July 2013", "1937-07-02 20:13"), ("Earliest radio-passing arrival, 2 July 2200", "1937-07-02 22:00"), ("Arrival after the last message, 2 July 2330", "1937-07-02 23:30"),
-           ("Mokapu 215 bearing, 5 July 0630", "1937-07-05 06:30"), ("'281 north' message, 5 July 1200", "1937-07-05 12:00"), ("Midway 175, Mokapu 213 bearings, 4 July 1512", "1937-07-04 15:12"), ("Navy planes overhead, 9 July 1945", "1937-07-09 19:45")]
+           ("Mokapu 215 bearing, 5 July 0630", "1937-07-05 06:30"), ("'281 north' message, 5 July 1200", "1937-07-05 12:00"), ("Mokapu bearings (175, then 213), 4 July 1512", "1937-07-04 15:12"), ("Navy planes overhead, 9 July 1945", "1937-07-09 19:45")]
 
 def main():
     when, tide, an, nir, red, blue = load(); ok, sea = clear_scenes(nir, red, blue); h = tide + np.where(np.isfinite(an), an, float(np.nanmean(an[ok])))

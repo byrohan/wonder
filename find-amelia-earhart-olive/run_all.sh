@@ -32,7 +32,8 @@ python3 water_messages.py
 python3 catalog_probability.py
 python3 calls_and_answers.py
 python3 core_set.py
-python3 stations.py
+python3 bearings_itasca.py   # fetches the Itasca's track (34 kB) from tighar.org
+python3 stations.py          # reads the same track
 python3 bearings_tide.py
 python3 figure.py
 python3 moments.py

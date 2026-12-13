@@ -1,0 +1,295 @@
+{
+ "track_rows": 532,
+ "track_from": "1937-07-02 23:30:00",
+ "track_to": "1937-07-21 07:00:00",
+ "on_the_itasca": [
+  {
+   "station": "Mokapu",
+   "reading": 210.0,
+   "gmt": "1937-07-05 03:30",
+   "itasca_lat": 0.898,
+   "itasca_lon": -179.597,
+   "itasca_true_bearing": 229.0,
+   "range_nm": 1773,
+   "reading_minus_true": -19.0,
+   "cross_track_error_nm": 578,
+   "note": "shortly before the 0630 dashes (RADREST 1757); time taken as her last 3105 call before them",
+   "itasca_true_bearing_at_each_3105_call_0030_to_0815": [
+    229.9,
+    230.0,
+    229.2,
+    229.2,
+    229.0,
+    228.3,
+    228.7,
+    229.0
+   ],
+   "reading_minus_true_range": [
+    -20.0,
+    -18.3
+   ]
+  },
+  {
+   "station": "Mokapu",
+   "reading": 196.5,
+   "gmt": "1937-07-06 09:47",
+   "itasca_lat": 5.371,
+   "itasca_lon": -176.997,
+   "itasca_true_bearing": 232.1,
+   "range_nm": 1475,
+   "reading_minus_true": -35.6,
+   "cross_track_error_nm": 859,
+   "note": "the test the Itasca asked for (MSG9 453, 465)"
+  }
+ ],
+ "gardner_from_mokapu": {
+  "true_bearing": 214.2,
+  "range_nm": 1846,
+  "cross_track_nm_per_degree": 32.2
+ },
+ "unknown_signals": [
+  {
+   "station": "Mokapu",
+   "gmt": "1937-07-04 15:12",
+   "readings": [
+    175.0
+   ],
+   "gardner_true": 214.2,
+   "itasca_true": 229.7,
+   "off_gardner": [
+    -39.2
+   ],
+   "off_itasca": [
+    -54.7
+   ],
+   "signal": "faint voice; 'might be 175'; relayed by Midway",
+   "itasca_lat": 1.584,
+   "itasca_lon": -179.398,
+   "gardner_and_itasca_apart_deg": 15.5
+  },
+  {
+   "station": "Mokapu",
+   "gmt": "1937-07-04 15:26",
+   "readings": [
+    213.0,
+    210.0,
+    213.5
+   ],
+   "gardner_true": 214.2,
+   "itasca_true": 229.8,
+   "off_gardner": [
+    -1.2,
+    -4.2,
+    -0.7
+   ],
+   "off_itasca": [
+    -16.8,
+    -19.8,
+    -16.3
+   ],
+   "signal": "weak, swinging carrier; 213, 210 or 213.5 by three reports",
+   "itasca_lat": 1.572,
+   "itasca_lon": -179.466,
+   "gardner_and_itasca_apart_deg": 15.6
+  },
+  {
+   "station": "Mokapu",
+   "gmt": "1937-07-05 06:30",
+   "readings": [
+    213.0,
+    215.0
+   ],
+   "gardner_true": 214.2,
+   "itasca_true": 228.3,
+   "off_gardner": [
+    -1.2,
+    0.8
+   ],
+   "off_itasca": [
+    -15.3,
+    -13.3
+   ],
+   "signal": "dashes after the KGMB broadcast; 213, or 215 'very doubtful'",
+   "itasca_lat": 0.638,
+   "itasca_lon": -179.333,
+   "gardner_and_itasca_apart_deg": 14.1
+  },
+  {
+   "station": "Midway",
+   "gmt": "1937-07-05 06:38",
+   "readings": [
+    201.0
+   ],
+   "gardner_true": 174.7,
+   "itasca_true": 184.3,
+   "off_gardner": [
+    26.3
+   ],
+   "off_itasca": [
+    16.7
+   ],
+   "signal": "faint, short voice signal; 'quick shot'",
+   "itasca_lat": 0.678,
+   "itasca_lon": -179.333,
+   "gardner_and_itasca_apart_deg": 9.5
+  },
+  {
+   "station": "Midway",
+   "gmt": "1937-07-05 11:03",
+   "readings": [
+    175.0
+   ],
+   "gardner_true": 174.7,
+   "itasca_true": 183.8,
+   "off_gardner": [
+    0.3
+   ],
+   "off_itasca": [
+    -8.8
+   ],
+   "signal": "strong steady carrier for over two hours; discarded by the operator",
+   "itasca_lat": 1.376,
+   "itasca_lon": -179.063,
+   "gardner_and_itasca_apart_deg": 9.0
+  },
+  {
+   "station": "Howland",
+   "gmt": "1937-07-05 11:05",
+   "readings": [
+    "SSE or NNW magnetic (167 or 347 true)"
+   ],
+   "gardner_true": 159.0,
+   "itasca_true": 282.9,
+   "off_gardner": [
+    8.0
+   ],
+   "off_itasca": [
+    64.1
+   ],
+   "signal": "weak carrier; SSE or NNW by pocket compass",
+   "itasca_lat": 1.368,
+   "itasca_lon": -179.062,
+   "gardner_and_itasca_apart_deg": 123.9
+  },
+  {
+   "station": "Wake",
+   "gmt": "1937-07-05 12:23",
+   "readings": [
+    144.0,
+    140.0
+   ],
+   "gardner_true": 140.2,
+   "itasca_true": 140.4,
+   "off_gardner": [
+    3.8,
+    -0.2
+   ],
+   "off_itasca": [
+    3.6,
+    -0.4
+   ],
+   "signal": "unsteady voice carrier, 13 minutes; 144, or 140 in the Mokapu report",
+   "itasca_lat": 1.066,
+   "itasca_lon": -178.959,
+   "gardner_and_itasca_apart_deg": 0.2
+  }
+ ],
+ "mokapu_side_by_side": {
+  "read_on_the_itasca": [
+   210.0,
+   196.5
+  ],
+  "error_on_the_itasca": [
+   -19.0,
+   -35.6
+  ],
+  "read_on_the_unknown_signals": [
+   [
+    213.0,
+    210.0,
+    213.5
+   ],
+   [
+    213.0,
+    215.0
+   ]
+  ],
+  "unknown_minus_reading_on_itasca_5_july": [
+   [
+    3.0,
+    0.0,
+    3.5
+   ],
+   [
+    3.0,
+    5.0
+   ]
+  ],
+  "error_if_the_source_was_gardner": [
+   [
+    -1.2,
+    -4.2,
+    -0.7
+   ],
+   [
+    -1.2,
+    0.8
+   ]
+  ],
+  "error_if_the_source_was_where_the_itasca_was": [
+   [
+    -16.8,
+    -19.8,
+    -16.3
+   ],
+   [
+    -15.3,
+    -13.3
+   ]
+  ],
+  "true_bearing_if_the_error_was_as_on_the_itasca": [
+   [
+    232.0,
+    248.6
+   ],
+   [
+    234.0,
+    250.6
+   ]
+  ],
+  "mokapu_two_readings_11_to_18_minutes_apart_4_july": {
+   "readings": [
+    175.0,
+    213.0
+   ],
+   "apart_deg": 38.0
+  }
+ },
+ "howland_on_the_itasca_6_july": [
+  {
+   "gmt": "1937-07-06 08:00",
+   "reading": "NNW or SSE",
+   "reading_centre_magnetic": 337.5,
+   "itasca_magnetic_bearing": 341.4,
+   "reading_minus_actual": -3.9,
+   "range_nm": 273
+  },
+  {
+   "gmt": "1937-07-06 09:30",
+   "reading": "NW (time of the reading uncertain)",
+   "reading_centre_magnetic": 315.0,
+   "itasca_magnetic_bearing": 345.1,
+   "reading_minus_actual": -30.1,
+   "range_nm": 273
+  }
+ ],
+ "summary": {
+  "known_transmitter_errors_deg": [
+   -19.0,
+   -35.6,
+   -3.9,
+   -30.1
+  ],
+  "note": "Three of four bearings on a known transmitter were 19 to 36 degrees wrong. The Itasca's log has her listening, not sending, at 1523-1530 GMT 4 July and 0630 GMT 5 July, so this does not say those signals were hers; it says the instrument that read 213 could not tell her direction from Gardner's."
+ }
+}

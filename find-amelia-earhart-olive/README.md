@@ -53,10 +53,21 @@ the working is in brackets.
 
 - McKean, the neighbouring island, has no reef flat that dries; Gardner's north-west reef is the only such
   surface near the south end of the line. [36]
-- Of 17 places where a radio set stood in 1937, none fits the six direction-finding bearings as well as
-  Gardner (4 degrees RMS without Midway's 201; next is Baker at 7). [29] But the two bearings that point most
-  exactly at Gardner were taken with 0.2 to 0.65 m of water over the reef strip, and had under a 1% chance
-  of being heard. [30]
+- Of 17 places where a radio set stood in 1937, none fits the direction-finding bearings better than
+  Gardner once Midway's 201 is set aside (4.5 degrees RMS; Baker 7.4). With all five counted, Baker and
+  Gardner tie (12.2 and 12.4). [29] This line is weaker than first written: see the correction in section 29
+  and the instrument test below. The Mokapu bearing of 4 July was taken with 0.2 to 0.6 m of water over the
+  reef strip and had under a 1% chance of being heard. [30]
+
+**About the radio bearings (added 13 December 2026)**
+
+- The Mokapu direction finder, which gave the two readings that match Gardner (213 and 215; Gardner bears
+  214), was also pointed at the cutter Itasca, whose position is known. It read 210 when she bore 229, and
+  196.5 when she bore 232: 19 and 36 degrees wrong, which is 580 and 860 nautical miles across the line of
+  sight. Its readings on the "Gardner" signals differ from its reading on the Itasca by 3 to 5 degrees. The
+  instrument could not tell the Itasca's direction from Gardner's. [43]
+- An error of mine, corrected: "Midway 175, 4 July" was never a Midway bearing. Midway could take none; it
+  relayed that Honolulu's "might be 175". [29, 43]
 
 **About the radio evidence itself**
 
@@ -673,32 +684,48 @@ documented here. Fuel in the tanks that a tail-down aircraft cannot reach is not
 
 ## 29. The radio bearings against known radio stations
 
+**Corrected on 13 December 2026.** The first version of this section counted six bearings and began with
+"Midway 175 (4 July 1512 GMT)", which sat 0.3 degrees from Gardner. No such bearing was taken. The Midway
+memo says the signal was too weak for a bearing there and that Honolulu "reported taking a QTE on it which
+might be 175 approximately" (record 1740 in Jacobson's radio log file). So the 175 of 4 July is Mokapu's, and
+from Mokapu it points 39 degrees away from Gardner. I had read the catalog entry, filed under Midway, as
+Midway's own reading. Midway did read 175 the next night, at 1103 GMT on 5 July, on a strong steady carrier
+that lasted over two hours; its operator put that down to a foreign station and discarded it. Both 175s are
+now listed apart and kept out of the score. Result R117 and the first row of R118 on the site rest on the old
+table.
+
 Other agents showed the 1937 bearings do not fix a point, and that a submerged reef fits them as well as
 Gardner. `stations.py` runs a different control: do the bearings point at any place where a transmitter is
-known to have stood? Six bearings from the catalog, 17 places, WGS84 geodesics.
+known to have stood? Five bearings from the catalog, 17 places and the Itasca where she was at each bearing's
+minute, WGS84 geodesics.
 
-| place | Midway 175 | Mokapu 213 | Mokapu 215 | Midway 201 | Howland SSE/NNW | Wake 144 | RMS without the 201 |
-|---|---|---|---|---|---|---|---|
-| Gardner | 0.3 | 1.2 | 0.8 | 26.3 | 8.0 | 3.8 | 4.0 |
-| Baker (colonists' set) | 3.1 | 10.2 | 8.2 | 22.9 | 0.1 | 7.0 | 6.8 |
-| Apia, Samoa | 3.1 | 10.4 | 12.4 | 29.1 | 5.1 | 1.5 | 7.7 |
-| McKean | 1.2 | 1.7 | 0.3 | 27.2 | 16.7 | 5.8 | 8.0 |
-| Howland (Itasca's base) | 3.4 | 11.3 | 9.3 | 22.6 | | 7.7 | 8.4 |
-| Tutuila, Samoa (US Navy radio) | 4.6 | 12.2 | 14.2 | 30.6 | 8.2 | 0.6 | 9.4 |
-| Suva, Fiji | 10.5 | 0.6 | 2.6 | 15.5 | 27.2 | 18.0 | 15.4 |
+| place | Mokapu 213 | Mokapu 215 | Midway 201 | Howland SSE/NNW | Wake 144 | RMS, all five | RMS without the 201 | Mokapu "175" | Midway 175 (discarded) |
+|---|---|---|---|---|---|---|---|---|---|
+| Gardner | 1.2 | 0.8 | 26.3 | 8.0 | 3.8 | 12.4 | 4.5 | 39.2 | 0.3 |
+| Baker (colonists' set) | 10.2 | 8.2 | 22.9 | 0.1 | 7.0 | 12.2 | 7.4 | 48.2 | 3.1 |
+| Apia, Samoa | 10.4 | 12.4 | 29.1 | 5.1 | 1.5 | 15.1 | 8.5 | 27.6 | 3.1 |
+| McKean | 1.7 | 0.3 | 27.2 | 16.7 | 5.8 | 14.5 | 8.9 | 39.7 | 1.2 |
+| Howland (Itasca's base) | 11.3 | 9.3 | 22.6 | | 7.7 | 14.0 | 9.5 | 49.3 | 3.4 |
+| Tutuila, Samoa (US Navy radio) | 12.2 | 14.2 | 30.6 | 8.2 | 0.6 | 16.5 | 10.2 | 25.8 | 4.6 |
+| Suva, Fiji | 0.6 | 2.6 | 15.5 | 27.2 | 18.0 | 16.2 | 16.4 | 37.4 | 10.5 |
+| Itasca, where she was each time | 16.8 | 13.3 | 16.7 | 64.1 | 3.6 | 31.2 | 33.8 | 54.7 | 8.8 |
 
 (Degrees between the measured bearing and the place. The Howland bearing is a compass sector of plus or minus
 11.25 degrees. Nauru, Ocean Island, Tarawa, Jaluit, Jarvis, Fanning, Tahiti and Rarotonga are all worse than
-19 degrees RMS.)
+25 degrees RMS.)
 
-- No known station fits the set as well as Gardner. This control goes Gardner's way.
+- With all five bearings counted, Baker and Gardner tie. With Midway's 201 set aside Gardner is best, 4.5
+  against Baker's 7.4. That is a smaller lead than the first version gave (4.0 against 6.8 on six bearings).
 - Taken one at a time the bearings are weak. Wake's 144 passes 0.6 degrees from the Navy station at Tutuila
-  and 1.5 from Apia, closer than it passes Gardner (3.8). Howland's sector holds Baker, Gardner, Apia and
-  Tutuila. Midway's 175 passes within 5 degrees of six of the places. Only the two Mokapu bearings separate
-  the Phoenix Islands from the stations to the north-west and south.
+  and 1.5 from Apia, closer than it passes Gardner (3.8), and 3.6 from the Itasca, which was sending on 3105
+  that minute (Vermilion's R2). Howland's sector holds Baker, Gardner, Apia and Tutuila. Only the two Mokapu
+  bearings separate the Phoenix Islands from the stations to the north-west and south.
 - Midway's 201 fits nothing in the Phoenix Islands (26 degrees off Gardner); it passes Tarawa at 0.2 degrees.
+- These residuals of a few degrees are far smaller than the errors the same instruments made on a transmitter
+  whose position is known (19 to 36 degrees, section 43). A lead of 3 degrees RMS means nothing at that
+  accuracy.
 
-Whether any of these stations was sending on or near 3105 kHz at those minutes is not established here.
+Whether any of the fixed stations was sending on or near 3105 kHz at those minutes is not established here.
 
 ## 30. Three questions for each bearing
 
@@ -708,16 +735,19 @@ reef strip at that minute; in brackets the range over 18 combinations of reef le
 
 | bearing | off Gardner | reception probability | water over the strip |
 |---|---|---|---|
-| Midway 175, 4 July 1512 GMT | 0.3 deg | 0.0004 | 0.46 m (0.25-0.65) |
+| Mokapu "might be 175", 4 July 1512 GMT (not a Midway bearing; corrected) | 39.2 deg | 0.0004 | 0.46 m (0.25-0.65) |
 | Mokapu 213, 4 July 1523 | 1.2 deg | 0.009 | 0.43 m (0.21-0.62) |
 | Mokapu 215, 5 July 0630 | 0.8 deg | 0.2 | bare |
 | Midway 201, 5 July 0638 | 26.3 deg | 0.015 | bare |
 | Howland SSE or NNW, 5 July 1105 | 8.0 deg, inside the sector | 0.78 | bare |
 | Wake 144, 5 July 1223 | 3.8 deg | 0.0006 | 0.19 m (0-0.43) |
+| Midway 175, 5 July 1103, a steady carrier for over two hours (discarded by its operator) | 0.3 deg | no catalog entry | bare at 1103; 0.39 m (0.14-0.61) two hours later |
 
-The two bearings that point most exactly at Gardner were taken an hour and a half after high water, with a
-quarter to two thirds of a metre of water over the strip in every combination, and each had under a 1%
-chance of being heard at all by TIGHAR's figures. Only the Howland bearing passes all three questions, and it
+**Corrected on 13 December 2026.** The first row used to read "Midway 175, 0.3 deg" (see section 29). The
+sentence that stood here, that the two bearings pointing most exactly at Gardner were both taken over a
+flooded strip, is true of one bearing only: Mokapu's 213 of 4 July, taken an hour and a half after high
+water with 0.2 to 0.6 m over the strip in every combination and under a 1% chance of being heard by
+TIGHAR's figures. The reading taken eleven minutes before it by the same station was 175, 39 degrees away. Only the Howland bearing passes all three questions, and it
 is a 22-degree compass sector that also holds Baker, Apia and Tutuila. Mokapu's 215 passes two (bare reef,
 0.8 degrees) with a one-in-five reception chance.
 
@@ -803,7 +833,7 @@ red circle is the "patch" of the table, behind the beach.*
 
 ![South coast at low sea level (two passes) and at +0.44 m](out/high_ground_south.png)
 
-So with the sea 0.3 m or more above its mean, as it was when the Midway 175 and Mokapu 213 bearings were
+So with the sea 0.3 m or more above its mean, as it was when the Mokapu bearings of 4 July were
 taken, an aircraft on Gardner was in water or up on the beach, unless it stood on a spot too small for
 this search to see. An earlier draft of this README said "beach, not reef
 flat" on the strength of the fitted pixels alone; this section replaces that. The steadiness threshold and
@@ -1184,6 +1214,79 @@ one with a short lens give almost the same picture of a flat island. So the phot
 the aircraft was, at least not from a 404-pixel copy and hand-traced points. It also says nothing about the
 north-west reef, which is at the far end of the lagoon in the haze.
 
+## 43. The direction finders tested on the Itasca
+
+The case that the bearings point at Gardner leans on the Pan American station at Mokapu, Oahu: it read 213
+on 4 July and 213 to 215 on 5 July, and Gardner bears 214 from Mokapu. Section 29 showed these two are the
+only bearings that separate the Phoenix Islands from other places. So how good was that instrument on
+3105 kHz at that range? The searchers of 1937 asked the same question and ran the test. `bearings_itasca.py`
+puts their answer beside the "Gardner" readings.
+
+The cutter Itasca was sending on 3105 kHz through these nights, and her track survives half-hour by
+half-hour from her deck log (Jacobson's database, `ITASCA.PDF`; 532 rows, written to `out/itasca_track.csv`).
+Two bearings were taken on her from Mokapu:
+
+- Pan American's report from Mokapu on the dashes of 0630 GMT 5 July says that shortly before them "we had
+  taken bearings on the Itasca on this frequency", about 210 degrees, and then got about 213 on the dashes
+  (radio log file, record 1757). Her log has her calling on 3105 at 0030, 0100, 0300, 0306 and 0330 GMT.
+- At 0815 GMT on 6 July the Itasca asked Honolulu, "for purpose determining corrective factor on Earhart
+  bearing", to take a bearing on her on 3105 at 2215 and 2315 Honolulu time (message file, records 453 and
+  808). The answer: Mokapu 196.5 at 2317, "believed to be on Itasca phone transmitter" (record 465). 2317
+  Honolulu time is 0947 GMT; her log has her sending on 3105 at 0945.
+
+| bearing on the Itasca | Mokapu read | she truly bore | error | across the line of sight |
+|---|---|---|---|---|
+| 5 July, about 0330 GMT (0.90 N 179.60 W, 1,773 nm) | 210 | 229.0 (228.3 to 230.0 for any of her calls from 0030 to 0815) | 19 low | 580 nm |
+| 6 July, 0947 GMT (5.37 N 177.00 W, 1,475 nm) | 196.5 | 232.1 | 36 low | 860 nm |
+
+![Mokapu's readings on the Itasca and on the unknown signals](out/bearings_itasca.png)
+
+My true bearings agree with the ones Jacobson gives in his search chronology (229.2 and 232.4), which notes
+both errors. What is added here is the comparison with the readings said to point at Gardner:
+
+| Mokapu reading | Gardner bears | the Itasca bore at that minute | reading on the Itasca that week |
+|---|---|---|---|
+| 4 July 1523-1530: 213 (210 and 213.5 in two other reports) | 214.2 | 229.8 | 210, 196.5 |
+| 5 July 0630: 213, or 215 "very doubtful" | 214.2 | 228.3 | 210, 196.5 |
+| 4 July 1512: "might be 175" | 214.2 | 229.7 | |
+
+- Mokapu's readings on the unknown signals differ from its reading on the Itasca by 0 to 5 degrees. Seen
+  from Mokapu, Gardner and the Itasca were 14 to 16 degrees apart. The instrument did not separate them.
+- If it was as wrong on the unknown signals as on the Itasca, a reading of 213 means a true bearing of 232
+  or 249. The Itasca bore 228 to 230, Howland 224, Gardner 214.
+- At Gardner's range from Mokapu (1,846 nm) one degree is 32 nm. Errors of 19 and 36 degrees are 600 and
+  1,100 nm there.
+- The same station read 175 and then 213 on what Midway took for one signal, 11 to 18 minutes apart.
+- On Howland the pocket-compass bearings on the Itasca of 6 July were 4 and 30 degrees off (Vermilion worked
+  these in R5; my figures from the same track are 3.9 and 30.1). Three of the four bearings taken on a known
+  transmitter that week were 19 to 36 degrees wrong.
+- Pan American's own report from Mokapu gives the 4 July reading as 210 and says "I believe the signals heard
+  by Mr. Paulson were from the Itasca". It also says of Wake's 144 (which it gives as 140) that the writer
+  did not believe it came from the aircraft.
+
+For the other stations at the minute of each bearing (degrees from the reading):
+
+| bearing | Gardner | the Itasca | the signal, as logged |
+|---|---|---|---|
+| Midway 201, 5 July 0638 | 26.3 | 16.7 | faint, short voice signal; a "quick shot" |
+| Midway 175, 5 July 1103 | 0.3 | 8.8 | strong steady carrier for over two hours; discarded by the operator |
+| Howland SSE or NNW, 5 July 1105 | 8.0 | 64.1 | weak carrier, same minutes as Midway's carrier; the Itasca logged "one carrier on continuously" |
+| Wake 144 (or 140), 5 July 1223-1236 | 3.8 (0.2) | 3.6 (0.4) | unsteady voice carrier; the Itasca was sending on 3105 at 1223 (R2) |
+
+Midway's 175 is the one reading of good quality (strong, steady, two hours) and it points at Gardner within
+a degree. But a carrier held for two hours is not what the aircraft's radio could do, by the catalog's own
+account of a 13-minute signal, and by the end of those two hours the reef strip was under 0.39 m of water
+(0.14 to 0.61; section 30). Its operator threw it out at the time.
+
+What this does not say. It does not say the signals were the Itasca's: her log has her listening and
+hearing nothing at 1523-1530 GMT on 4 July and at 0630 GMT on 5 July. That both Mokapu bearings "on the
+Itasca" were really on her rests on the operators' word; the second was a test arranged by message and taken
+two minutes after the appointed time. Night bearings on a sky wave swing, so a fixed correction of 19 or 36
+degrees is not established either. What it says is narrower: the one instrument whose readings match Gardner
+was wrong by 19 and 36 degrees on the only transmitter of known position it was tried on, at the same
+frequency, the same hours and about the same range. A match of one degree between its readings and Gardner
+is not evidence of where the sender was.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1222,3 +1325,6 @@ and `winds.py` first; then run the eight by hand.
 - "Lost & Found", TIGHAR Research Bulletin 68 (the 1 December 1938 aerial photographs): https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/68_LostandFound/68_LostandFound.html
 - The 9 July 1937 Navy photograph, TIGHAR Research Document 2: https://tighar.org/Projects/Earhart/Archives/Documents/Lambrecht_Photo.html
 - Esri World Imagery tile service (zoom 17), used for section 41: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+- Randall Jacobson's database on tighar.org, used for sections 29 and 43: the Itasca's track (https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/NAVIG/ITASCA.PDF), the radio logs and Pan American memoranda (.../RADIOLOG/RADREST.PDF) and the message file (.../RADIOMES/MSG9.PDF).
+- Jacobson, "The 1937 Search: The Itasca Search": https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/Itascasearch.html
+- Pan American Airways memoranda of July 1937 (Midway, Honolulu, Wake): https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmMidway.html

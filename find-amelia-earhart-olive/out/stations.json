@@ -1,10 +1,65 @@
 {
+ "order_by_one_line_per_station": [
+  "Baker (colonists' set)",
+  "Gardner (Nikumaroro)",
+  "Howland (Itasca's base, colonists' set)",
+  "Apia, Samoa (radio)",
+  "McKean",
+  "Tutuila, Samoa (US Navy radio)",
+  "Suva, Fiji (radio)",
+  "Funafuti",
+  "Canton",
+  "Rarotonga (radio)",
+  "Itasca (where she was at each bearing's minute)",
+  "Jaluit (Japanese radio)",
+  "Tarawa",
+  "Papeete, Tahiti (radio)",
+  "Ocean Island (radio)",
+  "Nauru (radio)",
+  "Jarvis (colonists' set)",
+  "Fanning (cable and radio station)"
+ ],
+ "order_without_midway_201": [
+  "Gardner (Nikumaroro)",
+  "Baker (colonists' set)",
+  "Apia, Samoa (radio)",
+  "McKean",
+  "Howland (Itasca's base, colonists' set)",
+  "Tutuila, Samoa (US Navy radio)",
+  "Suva, Fiji (radio)",
+  "Funafuti",
+  "Canton",
+  "Rarotonga (radio)",
+  "Itasca (where she was at each bearing's minute)",
+  "Jaluit (Japanese radio)",
+  "Papeete, Tahiti (radio)",
+  "Tarawa",
+  "Jarvis (colonists' set)",
+  "Ocean Island (radio)",
+  "Nauru (radio)",
+  "Fanning (cable and radio station)"
+ ],
+ "order_with_the_two_175s": [
+  "Apia, Samoa (radio)",
+  "Tutuila, Samoa (US Navy radio)",
+  "Gardner (Nikumaroro)",
+  "McKean",
+  "Suva, Fiji (radio)",
+  "Baker (colonists' set)",
+  "Howland (Itasca's base, colonists' set)",
+  "Funafuti",
+  "Canton",
+  "Rarotonga (radio)",
+  "Itasca (where she was at each bearing's minute)",
+  "Papeete, Tahiti (radio)",
+  "Jarvis (colonists' set)",
+  "Tarawa",
+  "Jaluit (Japanese radio)",
+  "Ocean Island (radio)",
+  "Fanning (cable and radio station)",
+  "Nauru (radio)"
+ ],
  "observations": [
-  {
-   "site": "Midway",
-   "bearing_true": 175.0,
-   "when": "4 July 1512"
-  },
   {
    "site": "Mokapu",
    "bearing_true": 213.0,
@@ -29,35 +84,41 @@
    "site": "Wake",
    "bearing_true": 144.0,
    "when": "5 July 1223"
+  },
+  {
+   "site": "Mokapu",
+   "bearing_true": 175.0,
+   "when": "4 July 1512, relayed by Midway, doubtful"
+  },
+  {
+   "site": "Midway",
+   "bearing_true": 175.0,
+   "when": "5 July 1103, two-hour carrier, doubtful"
   }
  ],
  "order_best_first": [
-  "Gardner (Nikumaroro)",
   "Baker (colonists' set)",
-  "Apia, Samoa (radio)",
-  "McKean",
+  "Gardner (Nikumaroro)",
   "Howland (Itasca's base, colonists' set)",
-  "Tutuila, Samoa (US Navy radio)",
+  "McKean",
+  "Apia, Samoa (radio)",
   "Suva, Fiji (radio)",
+  "Tutuila, Samoa (US Navy radio)",
   "Funafuti",
   "Canton",
   "Rarotonga (radio)",
-  "Papeete, Tahiti (radio)",
+  "Itasca (where she was at each bearing's minute)",
   "Jaluit (Japanese radio)",
   "Tarawa",
-  "Jarvis (colonists' set)",
   "Ocean Island (radio)",
+  "Papeete, Tahiti (radio)",
   "Nauru (radio)",
+  "Jarvis (colonists' set)",
   "Fanning (cable and radio station)"
  ],
  "places": {
   "Gardner (Nikumaroro)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 174.7,
-     "off_deg": 0.3,
-     "nm": 1972
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 214.2,
      "off_deg": 1.2,
@@ -82,21 +143,28 @@
      "true_bearing": 140.2,
      "off_deg": 3.8,
      "nm": 1813
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 214.2,
+     "off_deg": 39.2,
+     "nm": 1846
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 174.7,
+     "off_deg": 0.3,
+     "nm": 1972
     }
    },
-   "within_5_deg": 5,
-   "within_10_deg": 5,
-   "of": 6,
-   "rms_off_deg": 11.3,
-   "rms_without_midway_201": 4.0
+   "within_5_deg": 4,
+   "within_10_deg": 4,
+   "of": 5,
+   "rms_off_deg": 12.4,
+   "rms_without_midway_201": 4.5,
+   "rms_one_line_per_station": 13.9,
+   "rms_with_the_two_175s": 18.2
   },
   "McKean": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 173.8,
-     "off_deg": 1.2,
-     "nm": 1910
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 214.7,
      "off_deg": 1.7,
@@ -121,21 +189,28 @@
      "true_bearing": 138.2,
      "off_deg": 5.8,
      "nm": 1777
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 214.7,
+     "off_deg": 39.7,
+     "nm": 1779
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 173.8,
+     "off_deg": 1.2,
+     "nm": 1910
     }
    },
-   "within_5_deg": 3,
-   "within_10_deg": 4,
-   "of": 6,
-   "rms_off_deg": 13.3,
-   "rms_without_midway_201": 8.0
+   "within_5_deg": 2,
+   "within_10_deg": 3,
+   "of": 5,
+   "rms_off_deg": 14.5,
+   "rms_without_midway_201": 8.9,
+   "rms_one_line_per_station": 16.2,
+   "rms_with_the_two_175s": 19.4
   },
   "Howland (Itasca's base, colonists' set)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 178.4,
-     "off_deg": 3.4,
-     "nm": 1638
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 224.3,
      "off_deg": 11.3,
@@ -156,21 +231,28 @@
      "true_bearing": 136.3,
      "off_deg": 7.7,
      "nm": 1480
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 224.3,
+     "off_deg": 49.3,
+     "nm": 1656
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 178.4,
+     "off_deg": 3.4,
+     "nm": 1638
     }
    },
-   "within_5_deg": 1,
-   "within_10_deg": 3,
-   "of": 5,
-   "rms_off_deg": 12.6,
-   "rms_without_midway_201": 8.4
+   "within_5_deg": 0,
+   "within_10_deg": 2,
+   "of": 4,
+   "rms_off_deg": 14.0,
+   "rms_without_midway_201": 9.5,
+   "rms_one_line_per_station": 15.0,
+   "rms_with_the_two_175s": 23.2
   },
   "Baker (colonists' set)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 178.1,
-     "off_deg": 3.1,
-     "nm": 1675
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 223.2,
      "off_deg": 10.2,
@@ -195,21 +277,28 @@
      "true_bearing": 137.0,
      "off_deg": 7.0,
      "nm": 1513
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 223.2,
+     "off_deg": 48.2,
+     "nm": 1678
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 178.1,
+     "off_deg": 3.1,
+     "nm": 1675
     }
    },
-   "within_5_deg": 2,
-   "within_10_deg": 4,
-   "of": 6,
-   "rms_off_deg": 11.2,
-   "rms_without_midway_201": 6.8
+   "within_5_deg": 1,
+   "within_10_deg": 3,
+   "of": 5,
+   "rms_off_deg": 12.2,
+   "rms_without_midway_201": 7.4,
+   "rms_one_line_per_station": 12.8,
+   "rms_with_the_two_175s": 21.0
   },
   "Jarvis (colonists' set)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 146.7,
-     "off_deg": 28.3,
-     "nm": 1980
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 186.0,
      "off_deg": 27.0,
@@ -234,21 +323,28 @@
      "true_bearing": 117.0,
      "off_deg": 27.0,
      "nm": 2290
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 186.0,
+     "off_deg": 11.0,
+     "nm": 1310
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 146.7,
+     "off_deg": 28.3,
+     "nm": 1980
     }
    },
    "within_5_deg": 0,
    "within_10_deg": 0,
-   "of": 6,
-   "rms_off_deg": 43.5,
-   "rms_without_midway_201": 41.1
+   "of": 5,
+   "rms_off_deg": 46.0,
+   "rms_without_midway_201": 43.7,
+   "rms_one_line_per_station": 49.5,
+   "rms_with_the_two_175s": 40.5
   },
   "Tutuila, Samoa (US Navy radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 170.4,
-     "off_deg": 4.6,
-     "nm": 2568
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 200.8,
      "off_deg": 12.2,
@@ -273,21 +369,28 @@
      "true_bearing": 144.6,
      "off_deg": 0.6,
      "nm": 2412
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 200.8,
+     "off_deg": 25.8,
+     "nm": 2266
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 170.4,
+     "off_deg": 4.6,
+     "nm": 2568
     }
    },
-   "within_5_deg": 3,
-   "within_10_deg": 3,
-   "of": 6,
-   "rms_off_deg": 15.1,
-   "rms_without_midway_201": 9.4
+   "within_5_deg": 2,
+   "within_10_deg": 2,
+   "of": 5,
+   "rms_off_deg": 16.5,
+   "rms_without_midway_201": 10.2,
+   "rms_one_line_per_station": 17.2,
+   "rms_with_the_two_175s": 17.1
   },
   "Apia, Samoa (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 171.9,
-     "off_deg": 3.1,
-     "nm": 2533
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 202.6,
      "off_deg": 10.4,
@@ -312,21 +415,28 @@
      "true_bearing": 145.5,
      "off_deg": 1.5,
      "nm": 2354
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 202.6,
+     "off_deg": 27.6,
+     "nm": 2263
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 171.9,
+     "off_deg": 3.1,
+     "nm": 2533
     }
    },
-   "within_5_deg": 3,
-   "within_10_deg": 3,
-   "of": 6,
-   "rms_off_deg": 13.8,
-   "rms_without_midway_201": 7.7
+   "within_5_deg": 2,
+   "within_10_deg": 2,
+   "of": 5,
+   "rms_off_deg": 15.1,
+   "rms_without_midway_201": 8.5,
+   "rms_one_line_per_station": 15.9,
+   "rms_with_the_two_175s": 16.5
   },
   "Suva, Fiji (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 185.5,
-     "off_deg": 10.5,
-     "nm": 2780
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 212.4,
      "off_deg": 0.6,
@@ -351,21 +461,28 @@
      "true_bearing": 162.0,
      "off_deg": 18.0,
      "nm": 2341
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 212.4,
+     "off_deg": 37.4,
+     "nm": 2748
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 185.5,
+     "off_deg": 10.5,
+     "nm": 2780
     }
    },
    "within_5_deg": 2,
    "within_10_deg": 2,
-   "of": 6,
-   "rms_off_deg": 15.4,
-   "rms_without_midway_201": 15.4
+   "of": 5,
+   "rms_off_deg": 16.2,
+   "rms_without_midway_201": 16.4,
+   "rms_one_line_per_station": 18.1,
+   "rms_with_the_two_175s": 20.1
   },
   "Fanning (cable and radio station)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 141.4,
-     "off_deg": 33.6,
-     "nm": 1783
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 185.3,
      "off_deg": 27.7,
@@ -390,21 +507,28 @@
      "true_bearing": 110.5,
      "off_deg": 33.5,
      "nm": 2196
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 185.3,
+     "off_deg": 10.3,
+     "nm": 1055
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 141.4,
+     "off_deg": 33.6,
+     "nm": 1783
     }
    },
    "within_5_deg": 0,
    "within_10_deg": 0,
-   "of": 6,
-   "rms_off_deg": 50.1,
-   "rms_without_midway_201": 48.0
+   "of": 5,
+   "rms_off_deg": 52.8,
+   "rms_without_midway_201": 51.0,
+   "rms_one_line_per_station": 57.3,
+   "rms_with_the_two_175s": 46.6
   },
   "Canton": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 169.0,
-     "off_deg": 6.0,
-     "nm": 1882
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 211.1,
      "off_deg": 1.9,
@@ -429,21 +553,28 @@
      "true_bearing": 133.5,
      "off_deg": 10.5,
      "nm": 1839
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 211.1,
+     "off_deg": 36.1,
+     "nm": 1664
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 169.0,
+     "off_deg": 6.0,
+     "nm": 1882
     }
    },
    "within_5_deg": 2,
-   "within_10_deg": 3,
-   "of": 6,
-   "rms_off_deg": 21.8,
-   "rms_without_midway_201": 19.2
+   "within_10_deg": 2,
+   "of": 5,
+   "rms_off_deg": 23.8,
+   "rms_without_midway_201": 21.2,
+   "rms_one_line_per_station": 26.5,
+   "rms_with_the_two_175s": 24.4
   },
   "Nauru (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 210.5,
-     "off_deg": 35.5,
-     "nm": 1941
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 242.2,
      "off_deg": 29.2,
@@ -468,21 +599,28 @@
      "true_bearing": 179.2,
      "off_deg": 35.2,
      "nm": 1183
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 242.2,
+     "off_deg": 67.2,
+     "nm": 2453
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 210.5,
+     "off_deg": 35.5,
+     "nm": 1941
     }
    },
    "within_5_deg": 0,
    "within_10_deg": 1,
-   "of": 6,
-   "rms_off_deg": 42.5,
-   "rms_without_midway_201": 46.4
+   "of": 5,
+   "rms_off_deg": 43.8,
+   "rms_without_midway_201": 48.7,
+   "rms_one_line_per_station": 46.9,
+   "rms_with_the_two_175s": 46.8
   },
   "Ocean Island (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 205.7,
-     "off_deg": 30.7,
-     "nm": 1895
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 239.4,
      "off_deg": 26.4,
@@ -507,21 +645,28 @@
      "true_bearing": 171.6,
      "off_deg": 27.6,
      "nm": 1215
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 239.4,
+     "off_deg": 64.4,
+     "nm": 2337
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 205.7,
+     "off_deg": 30.7,
+     "nm": 1895
     }
    },
    "within_5_deg": 1,
    "within_10_deg": 1,
-   "of": 6,
-   "rms_off_deg": 40.9,
-   "rms_without_midway_201": 44.8
+   "of": 5,
+   "rms_off_deg": 42.7,
+   "rms_without_midway_201": 47.6,
+   "rms_one_line_per_station": 46.0,
+   "rms_with_the_two_175s": 45.0
   },
   "Tarawa": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 200.8,
-     "off_deg": 25.8,
-     "nm": 1699
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 238.9,
      "off_deg": 25.9,
@@ -546,21 +691,28 @@
      "true_bearing": 160.2,
      "off_deg": 16.2,
      "nm": 1132
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 238.9,
+     "off_deg": 63.9,
+     "nm": 2094
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 200.8,
+     "off_deg": 25.8,
+     "nm": 1699
     }
    },
    "within_5_deg": 1,
    "within_10_deg": 1,
-   "of": 6,
-   "rms_off_deg": 35.7,
-   "rms_without_midway_201": 39.1
+   "of": 5,
+   "rms_off_deg": 37.3,
+   "rms_without_midway_201": 41.7,
+   "rms_one_line_per_station": 39.8,
+   "rms_with_the_two_175s": 40.9
   },
   "Jaluit (Japanese radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 211.5,
-     "off_deg": 36.5,
-     "nm": 1524
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 248.7,
      "off_deg": 35.7,
@@ -585,21 +737,28 @@
      "true_bearing": 167.2,
      "off_deg": 23.2,
      "nm": 817
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 248.7,
+     "off_deg": 73.7,
+     "nm": 2110
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 211.5,
+     "off_deg": 36.5,
+     "nm": 1524
     }
    },
    "within_5_deg": 0,
    "within_10_deg": 0,
-   "of": 6,
-   "rms_off_deg": 35.5,
-   "rms_without_midway_201": 38.6
+   "of": 5,
+   "rms_off_deg": 35.3,
+   "rms_without_midway_201": 39.1,
+   "rms_one_line_per_station": 35.5,
+   "rms_with_the_two_175s": 43.1
   },
   "Funafuti": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 185.7,
-     "off_deg": 10.7,
-     "nm": 2203
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 219.6,
      "off_deg": 6.6,
@@ -624,21 +783,28 @@
      "true_bearing": 154.8,
      "off_deg": 10.8,
      "nm": 1819
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 219.6,
+     "off_deg": 44.6,
+     "nm": 2247
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 185.7,
+     "off_deg": 10.7,
+     "nm": 2203
     }
    },
    "within_5_deg": 1,
    "within_10_deg": 2,
-   "of": 6,
-   "rms_off_deg": 17.8,
-   "rms_without_midway_201": 18.3
+   "of": 5,
+   "rms_off_deg": 18.9,
+   "rms_without_midway_201": 19.7,
+   "rms_one_line_per_station": 21.0,
+   "rms_with_the_two_175s": 23.6
   },
   "Papeete, Tahiti (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 146.0,
-     "off_deg": 29.0,
-     "nm": 3175
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 167.7,
      "off_deg": 45.3,
@@ -663,21 +829,28 @@
      "true_bearing": 127.6,
      "off_deg": 16.4,
      "nm": 3393
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 167.7,
+     "off_deg": 7.3,
+     "nm": 2378
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 146.0,
+     "off_deg": 29.0,
+     "nm": 3175
     }
    },
    "within_5_deg": 0,
    "within_10_deg": 0,
-   "of": 6,
-   "rms_off_deg": 41.1,
-   "rms_without_midway_201": 37.7
+   "of": 5,
+   "rms_off_deg": 43.1,
+   "rms_without_midway_201": 39.6,
+   "rms_one_line_per_station": 42.3,
+   "rms_with_the_two_175s": 38.1
   },
   "Rarotonga (radio)": {
    "bearings": {
-    "Midway 175 (4 July 1512)": {
-     "true_bearing": 159.0,
-     "off_deg": 16.0,
-     "nm": 3125
-    },
     "Mokapu 213 (4 July 1523)": {
      "true_bearing": 182.8,
      "off_deg": 30.2,
@@ -702,13 +875,71 @@
      "true_bearing": 139.1,
      "off_deg": 4.9,
      "nm": 3123
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 182.8,
+     "off_deg": 7.8,
+     "nm": 2552
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 159.0,
+     "off_deg": 16.0,
+     "nm": 3125
     }
    },
    "within_5_deg": 1,
    "within_10_deg": 1,
-   "of": 6,
-   "rms_off_deg": 27.5,
-   "rms_without_midway_201": 23.5
+   "of": 5,
+   "rms_off_deg": 29.2,
+   "rms_without_midway_201": 25.0,
+   "rms_one_line_per_station": 28.7,
+   "rms_with_the_two_175s": 25.6
+  },
+  "Itasca (where she was at each bearing's minute)": {
+   "bearings": {
+    "Mokapu 213 (4 July 1523)": {
+     "true_bearing": 229.8,
+     "off_deg": 16.8,
+     "nm": 1739
+    },
+    "Mokapu 215 (5 July 0630)": {
+     "true_bearing": 228.3,
+     "off_deg": 13.3,
+     "nm": 1773
+    },
+    "Midway 201 (5 July 0638)": {
+     "true_bearing": 184.3,
+     "off_deg": 16.7,
+     "nm": 1649
+    },
+    "Howland 167 (5 July 1105 (SSE or NNW magnetic))": {
+     "true_bearing": 282.9,
+     "off_deg": 64.1,
+     "nm": 151
+    },
+    "Wake 144 (5 July 1223)": {
+     "true_bearing": 140.4,
+     "off_deg": 3.6,
+     "nm": 1379
+    },
+    "Mokapu 175 (4 July 1512, relayed by Midway, doubtful)": {
+     "true_bearing": 229.7,
+     "off_deg": 54.7,
+     "nm": 1736
+    },
+    "Midway 175 (5 July 1103, two-hour carrier, doubtful)": {
+     "true_bearing": 183.8,
+     "off_deg": 8.8,
+     "nm": 1606
+    }
+   },
+   "within_5_deg": 1,
+   "within_10_deg": 1,
+   "of": 5,
+   "rms_off_deg": 31.2,
+   "rms_without_midway_201": 33.8,
+   "rms_one_line_per_station": 34.0,
+   "rms_with_the_two_175s": 33.7
   }
  }
 }
