@@ -243,3 +243,34 @@ about 1,650 m. TIGHAR's 2012 plan was sonar to 1,500 m and video to 1,000 m, and
 maximum" for the vehicle.
 
 Seabed sonar mosaic: https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_mosaic/ImageServer (NOAA NCEI). TIGHAR 2012 expedition plan and log: https://www.tighar.org/Publications/TTracks/2012Vol_28/June_2012.pdf , https://tighar.org/Projects/Earhart/Niku7/niku7dailies3.html
+
+## 12. Where the fuel could take her
+
+`reach.py` runs the same flight-and-fuel draws as section 6 against 14 islands in every direction. Share of
+draws that reach each island when leaving after the 2013 GMT message (draws on the line by 1918 GMT; in
+brackets, all draws still airborne at 2013):
+
+| island | nm from Howland | hours needed | share reaching |
+|---|---|---|---|
+| Baker | 38 | 0.6 | 84% (90%) |
+| McKean | 304 | 2.7 | 36% (52%) |
+| Nikunau, Gilberts | 436 | 2.9 | 32% (50%) |
+| Arorae, Gilberts | 445 | 3.0 | 30% (47%) |
+| Gardner (Nikumaroro) | 352 | 3.0 | 29% (45%) |
+| Beru, Gilberts | 461 | 3.1 | 29% (47%) |
+| Canton | 365 | 3.2 | 26% (41%) |
+| Tamana, Gilberts | 487 | 3.3 | 25% (42%) |
+| Tabiteuea, Gilberts | 531 | 3.5 | 22% (38%) |
+| Hull | 416 | 3.6 | 20% (34%) |
+| Tarawa, Gilberts | 624 | 4.0 | 15% (29%) |
+| Butaritari, Gilberts | 649 | 4.1 | 13% (27%) |
+| Mili, Marshalls | 757 | 4.8 | 7% (17%) |
+| Jaluit, Marshalls | 879 | 5.7 | 3% (9%) |
+
+The easterly wind (about 17 kt along the track west) makes the southern Gilberts, 85-110 nm farther than
+Gardner, cost the same flying time: ground speed 146 kt going west against 127 kt going down the line. On fuel
+alone, turning back for the Gilberts was as feasible as running down the line to Gardner. Mili is within reach
+in 7-17% of draws, Jaluit in 3-9%: unlikely on this fuel model, not excluded by it.
+
+One wind (20CRv3 at Howland, 1,000 ft, 2100 GMT) is used for every leg, a simplification for the long legs
+west; the fuel spread is wide (2.2 hours left at 2013 GMT in the median draw, 0.3 to 5.5 hours at 5% and 95%).

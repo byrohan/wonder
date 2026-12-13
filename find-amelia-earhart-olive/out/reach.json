@@ -1,0 +1,388 @@
+{
+ "draws": 380000,
+ "wind_used": {
+  "u_kt": -14.6,
+  "v_kt": -1.2,
+  "spread_kt": 5.0
+ },
+ "groups": {
+  "all draws airborne at 2013 GMT": {
+   "n": 333044,
+   "hours_of_fuel_after_2013_p5_p50_p95": [
+    0.49,
+    3.28,
+    7.35
+   ],
+   "still_air_range_nm_after_2013_p5_p50_p95": [
+    68,
+    433,
+    916
+   ]
+  },
+  "on the line by 1918 GMT and airborne at 2013": {
+   "n": 116509,
+   "hours_of_fuel_after_2013_p5_p50_p95": [
+    0.26,
+    2.21,
+    5.53
+   ],
+   "still_air_range_nm_after_2013_p5_p50_p95": [
+    36,
+    301,
+    731
+   ]
+  }
+ },
+ "targets": {
+  "Baker": {
+   "nm_from_howland": 38,
+   "bearing_from_howland": 167,
+   "median_ground_speed_kt": 128,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.9822,
+    "median_arrival_gmt_h": 20.42,
+    "median_hours_needed": 0.7
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.9044,
+    "median_arrival_gmt_h": 21.15,
+    "median_hours_needed": 0.7
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.9997,
+    "median_arrival_gmt_h": 19.45,
+    "median_hours_needed": 0.64
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.8356,
+    "median_arrival_gmt_h": 21.01,
+    "median_hours_needed": 0.64
+   }
+  },
+  "McKean": {
+   "nm_from_howland": 304,
+   "bearing_from_howland": 151,
+   "median_ground_speed_kt": 125,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.7097,
+    "median_arrival_gmt_h": 22.53,
+    "median_hours_needed": 2.84
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.5237,
+    "median_arrival_gmt_h": 23.37,
+    "median_hours_needed": 2.84
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.7651,
+    "median_arrival_gmt_h": 21.47,
+    "median_hours_needed": 2.7
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.3574,
+    "median_arrival_gmt_h": 23.11,
+    "median_hours_needed": 2.7
+   }
+  },
+  "Gardner (Nikumaroro)": {
+   "nm_from_howland": 352,
+   "bearing_from_howland": 159,
+   "median_ground_speed_kt": 127,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.6341,
+    "median_arrival_gmt_h": 22.88,
+    "median_hours_needed": 3.19
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.4536,
+    "median_arrival_gmt_h": 23.74,
+    "median_hours_needed": 3.19
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.6825,
+    "median_arrival_gmt_h": 21.81,
+    "median_hours_needed": 3.04
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2915,
+    "median_arrival_gmt_h": 23.46,
+    "median_hours_needed": 3.04
+   }
+  },
+  "Canton": {
+   "nm_from_howland": 365,
+   "bearing_from_howland": 126,
+   "median_ground_speed_kt": 121,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.5866,
+    "median_arrival_gmt_h": 23.11,
+    "median_hours_needed": 3.4
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.4121,
+    "median_arrival_gmt_h": 23.96,
+    "median_hours_needed": 3.4
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.6312,
+    "median_arrival_gmt_h": 22.02,
+    "median_hours_needed": 3.24
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2554,
+    "median_arrival_gmt_h": 23.68,
+    "median_hours_needed": 3.24
+   }
+  },
+  "Hull (Orona)": {
+   "nm_from_howland": 416,
+   "bearing_from_howland": 140,
+   "median_ground_speed_kt": 123,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.4996,
+    "median_arrival_gmt_h": 23.5,
+    "median_hours_needed": 3.78
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.3404,
+    "median_arrival_gmt_h": 24.37,
+    "median_hours_needed": 3.78
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.5352,
+    "median_arrival_gmt_h": 22.4,
+    "median_hours_needed": 3.62
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.1968,
+    "median_arrival_gmt_h": 24.07,
+    "median_hours_needed": 3.62
+   }
+  },
+  "Arorae (Gilberts)": {
+   "nm_from_howland": 445,
+   "bearing_from_howland": 242,
+   "median_ground_speed_kt": 144,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.6464,
+    "median_arrival_gmt_h": 22.86,
+    "median_hours_needed": 3.14
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.4669,
+    "median_arrival_gmt_h": 23.65,
+    "median_hours_needed": 3.14
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.684,
+    "median_arrival_gmt_h": 21.83,
+    "median_hours_needed": 3.03
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2948,
+    "median_arrival_gmt_h": 23.47,
+    "median_hours_needed": 3.03
+   }
+  },
+  "Nikunau (Gilberts)": {
+   "nm_from_howland": 436,
+   "bearing_from_howland": 253,
+   "median_ground_speed_kt": 146,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.6798,
+    "median_arrival_gmt_h": 22.71,
+    "median_hours_needed": 2.99
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.4969,
+    "median_arrival_gmt_h": 23.48,
+    "median_hours_needed": 2.99
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.7194,
+    "median_arrival_gmt_h": 21.69,
+    "median_hours_needed": 2.9
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.3211,
+    "median_arrival_gmt_h": 23.32,
+    "median_hours_needed": 2.9
+   }
+  },
+  "Tamana (Gilberts)": {
+   "nm_from_howland": 487,
+   "bearing_from_howland": 246,
+   "median_ground_speed_kt": 145,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.5895,
+    "median_arrival_gmt_h": 23.13,
+    "median_hours_needed": 3.39
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.4177,
+    "median_arrival_gmt_h": 23.91,
+    "median_hours_needed": 3.39
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.6193,
+    "median_arrival_gmt_h": 22.09,
+    "median_hours_needed": 3.28
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2516,
+    "median_arrival_gmt_h": 23.73,
+    "median_hours_needed": 3.28
+   }
+  },
+  "Beru (Gilberts)": {
+   "nm_from_howland": 461,
+   "bearing_from_howland": 254,
+   "median_ground_speed_kt": 146,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.6437,
+    "median_arrival_gmt_h": 22.88,
+    "median_hours_needed": 3.15
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.465,
+    "median_arrival_gmt_h": 23.65,
+    "median_hours_needed": 3.15
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.6782,
+    "median_arrival_gmt_h": 21.86,
+    "median_hours_needed": 3.06
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2913,
+    "median_arrival_gmt_h": 23.49,
+    "median_hours_needed": 3.06
+   }
+  },
+  "Tabiteuea (Gilberts)": {
+   "nm_from_howland": 531,
+   "bearing_from_howland": 256,
+   "median_ground_speed_kt": 146,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.5407,
+    "median_arrival_gmt_h": 23.36,
+    "median_hours_needed": 3.61
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.3782,
+    "median_arrival_gmt_h": 24.14,
+    "median_hours_needed": 3.61
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.5623,
+    "median_arrival_gmt_h": 22.32,
+    "median_hours_needed": 3.5
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.217,
+    "median_arrival_gmt_h": 23.95,
+    "median_hours_needed": 3.5
+   }
+  },
+  "Tarawa (Gilberts)": {
+   "nm_from_howland": 624,
+   "bearing_from_howland": 273,
+   "median_ground_speed_kt": 146,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.4294,
+    "median_arrival_gmt_h": 23.89,
+    "median_hours_needed": 4.12
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.289,
+    "median_arrival_gmt_h": 24.69,
+    "median_hours_needed": 4.12
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.4393,
+    "median_arrival_gmt_h": 22.84,
+    "median_hours_needed": 4.01
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.1483,
+    "median_arrival_gmt_h": 24.47,
+    "median_hours_needed": 4.01
+   }
+  },
+  "Butaritari (Gilberts)": {
+   "nm_from_howland": 649,
+   "bearing_from_howland": 282,
+   "median_ground_speed_kt": 146,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.4022,
+    "median_arrival_gmt_h": 24.03,
+    "median_hours_needed": 4.25
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.2688,
+    "median_arrival_gmt_h": 24.83,
+    "median_hours_needed": 4.25
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.4089,
+    "median_arrival_gmt_h": 22.98,
+    "median_hours_needed": 4.14
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.1334,
+    "median_arrival_gmt_h": 24.6,
+    "median_hours_needed": 4.14
+   }
+  },
+  "Mili (Marshalls)": {
+   "nm_from_howland": 757,
+   "bearing_from_howland": 295,
+   "median_ground_speed_kt": 145,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.2658,
+    "median_arrival_gmt_h": 24.78,
+    "median_hours_needed": 4.96
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.171,
+    "median_arrival_gmt_h": 25.6,
+    "median_hours_needed": 4.96
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.2641,
+    "median_arrival_gmt_h": 23.7,
+    "median_hours_needed": 4.84
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.074,
+    "median_arrival_gmt_h": 25.32,
+    "median_hours_needed": 4.84
+   }
+  },
+  "Jaluit (Marshalls)": {
+   "nm_from_howland": 879,
+   "bearing_from_howland": 291,
+   "median_ground_speed_kt": 145,
+   "all draws airborne at 2013 GMT | leaving on meeting the line": {
+    "share_reaching": 0.1462,
+    "median_arrival_gmt_h": 25.68,
+    "median_hours_needed": 5.8
+   },
+   "all draws airborne at 2013 GMT | leaving after the 2013 GMT message": {
+    "share_reaching": 0.0904,
+    "median_arrival_gmt_h": 26.52,
+    "median_hours_needed": 5.8
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving on meeting the line": {
+    "share_reaching": 0.1408,
+    "median_arrival_gmt_h": 24.55,
+    "median_hours_needed": 5.66
+   },
+   "on the line by 1918 GMT and airborne at 2013 | leaving after the 2013 GMT message": {
+    "share_reaching": 0.033,
+    "median_arrival_gmt_h": 26.19,
+    "median_hours_needed": 5.66
+   }
+  }
+ }
+}
