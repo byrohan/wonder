@@ -86,3 +86,5 @@ python3 waitt_relook.py
 python3 waitt_contacts.py 320   # about 20 GB of raw files in turn, 75 minutes on one core; "waitt_contacts.py 320 i/n" lets n copies share it
 python3 waitt_clutter.py fetch   # 72 raw files, about 2 GB in all, fetched one at a time and deleted once read; 15 minutes
 python3 waitt_clutter.py
+python3 waitt_relooks.py fetch   # 98 raw files, 12.6 GB in all, fetched and deleted in turn; 25 minutes with "fetch i/3" three times
+python3 waitt_relooks.py

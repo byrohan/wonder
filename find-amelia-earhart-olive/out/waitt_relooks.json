@@ -1,0 +1,21 @@
+{
+ "oversized_files": 98,
+ "files_with_close_passes": 48,
+ "sites": 17,
+ "dives": [
+  "MSN0021B",
+  "MSN0024B",
+  "MSN0025B",
+  "MSN0041A",
+  "MSN0043B",
+  "MSN0056B",
+  "MSN0057A",
+  "MSN0062A"
+ ],
+ "photo_height_sites": 6,
+ "photo_height_minutes": 348,
+ "weakest_target_chased_x_floor": 3.1,
+ "photo_height_sites_on_rough_ground": 2,
+ "within_150m_of_a_scan_candidate": 0,
+ "within_150m_of_a_confirmed_contact": 0
+}

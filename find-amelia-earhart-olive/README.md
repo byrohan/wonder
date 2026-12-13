@@ -161,6 +161,9 @@ the working is in brackets.
 - In the raw records rock echoes 3 times as loudly as sediment and a quarter of rough ground is as loud as
   the confirmed contacts. On rock an aircraft-strength return with a shadow turns up 3.4 times per square
   kilometre (0.06 on sediment), and the sonar's beam cannot tell an aircraft from a boulder its size. [65]
+- The 2009 team's second looks are in the public archive, unlisted: six sites flown at 8 to 10 m with a
+  410 kHz sonar. On sediment it went back for returns as weak as 3 times the floor; on rock once, for one
+  of 13. It did not go back to the contact at 0.2411N 176.6678W. [66]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2530,8 +2533,8 @@ good range (75 to 550 m) each show a return at least 3 times the floor.
 - One more is worth naming because it is alone: 1.42870N 176.75729W, two looks ten minutes apart on one
   dive, 12 m across with a shadow that makes it 4 to 7 m high, with two smaller returns within 60 m.
   That is taller than a Lockheed 10E in any attitude it could lie in (3 m on its wheels).
-- The dive list holds no dive that goes back over a single target: the short dives with many headings
-  are cut-short survey legs. Six dives are missing from the listing (16A, 32A, 54A, 2B, 14B, 24B).
+- The 2009 team did go back to targets, and the records of it are in the archive (section 66). None of
+  its six second looks was at A, at C, or within 450 m of anything in this table.
 
 None of this identifies anything. The table is a list of places where the 2009 records show a hard
 object of the right size twice, for whoever next has a camera or a finer sonar in that water. Positions
@@ -2571,8 +2574,8 @@ same dive. 61 files could be read at survey height (30 dives, 34 sq km of each k
 - The sonar cannot settle them by shape. Its beam is 0.011 radian wide, 3 m at 300 m range and 6 m at
   550 m, and pings fall 1.85 m apart: an aircraft 12 m by 17 m is two to eight pings. That separates a hard
   object from flat mud, not an aircraft from a boulder of the same size.
-- One reading of the 2009 dive list fits this: it has no dive that returns to look at single targets
-  (section 64), so whatever the records showed on rock was judged from the survey passes alone.
+- The team's own second looks fit this (section 66). On sediment it went back for returns as weak as
+  3 times the floor. Its one second look on rock was at a return of 13 times the floor and 6 m high.
 - About 5% of the rough ground was in acoustic shadow behind relief on the pass sampled, and never returned
   an echo on that pass at all.
 
@@ -2587,6 +2590,56 @@ per square kilometre.
 Each dive's sediment echo comes from one file. The return counter is crude (4 m of range, two successive
 pings, 4 to 25 m along the track, under 12 m across).
 
+## 66. Where the 2009 team went back for a second look
+
+The Institute's 2010 release says that when a target appeared the vehicles were sent back for a closer
+sonar pass and photographs, and names what was photographed: a pipe, a chain, a metal drum and a cable. The
+public listing shows no such dives. They are there all the same. `waitt_relooks.py` picks out the 98 raw
+files that are far larger than the rest of their dive, most of them listed without a position, and reads
+their headers. In 48 of them the vehicle has left its lane, come down from 60 m to 8 to 10 m above the
+bottom, and switched to its 410 kHz sonar at 50 to 100 m of range; the rest are descents and ascents.
+
+| date (2009) | dive | position | time low | pattern | how the target looked in the survey |
+|---|---|---|---|---|---|
+| 13 March | 21B | 0.7159N 176.8017W | 64 min at 10.6 m | grid, 300 m square, lines 30 m apart both ways | 13.1 times the floor, 6 m high, two days before (rocky field) |
+| 14 April | 41A | 1.2436N 177.0959W | 40 min at 8.1 m | cross | 5.1 times, the day before |
+| 14 April | 41A | 1.2277N 177.1119W | 40 min at 8.2 m | cross | 3.2 and 3.8 times, the day before |
+| 20 April | 43B | 1.2808N 176.8175W | 26 min at 10.2 m | two straight lines, 1 km each | no earlier pass at a good range |
+| 2 May | 57A | 0.9844N 177.1929W | 60 min at 10.1 m | cross | 3.1 times, the day before |
+| 6 May | 62A | 0.6257N 177.0610W | 127 min at 10.2 m | cross, six lines each way, 16 m apart | 9.9 times from 563 m, 20 hours before |
+
+![second looks](out/waitt_relooks.png)
+
+- **Six second looks at photo height, 5.8 hours in all.** Eleven shorter passes at 20 to 30 m with the
+  same sonar open or close some of those dives and two others (`out/waitt_relooks.csv`).
+- **On sediment the team chased small, weak things.** Four of the five targets it went back for on
+  smooth ground returned 3 to 5 times the floor in the survey. In the close passes two of them are single
+  objects a metre or two across, alone on flat mud; one is too small to show at all. A search that goes
+  back for those does not miss an intact aircraft on the same ground. The 0.9 used for well-seen sediment
+  in section 60 is, if anything, low.
+- **On rock it went back once,** to the strongest kind of return there (13 times the floor, 6 m high), and
+  flew a full grid over it. The close passes show clusters of angular blocks. At the rates of section 65
+  there were thousands of weaker look-alikes it could not have visited.
+- **It did not go back to contact A.** A returned 8 to 9 times the floor on 18 and 20 February and stood
+  3 m high, more than four of the five sediment targets above. No second look is recorded there, or
+  anywhere before 13 March. Either the team judged A to be rock from the outcrops around it, or second
+  looks had not begun in February, or the record is in a dive the archive lacks (six dive numbers are
+  missing: 16A, 32A, 54A, 2B, 14B, 31B). The archive cannot say which.
+- **None of the six is at anything my scan listed** (nearest candidate 450 m to 2.2 km away). The scan
+  looks for aircraft-sized patches with shadows and does not see metre-sized objects, so it is no stand-in
+  for the team's own eyes on sediment. It is a second opinion only on things of an aircraft's size.
+- The 43B lines are not a cross over a point. Two straight runs of a kilometre at 10 m look like following
+  something long; the release's cable would fit, but the sonar pictures of those runs show nothing.
+
+**What this changes.** The well-seen sediment of the Waitt survey is better searched than I had allowed,
+and the doubt about rough ground (sections 62 and 65) is left where it was: the team's behaviour shows a
+much higher bar there, 13 times the floor against 3. Contact A stays what it was, a hard object of the
+right size that two survey passes show and no close pass visited.
+
+**Limits.** The photographs are not in the archive; only the sonar of the close passes is. Second looks
+inside the nine March dives of one vehicle, whose files are all large, would not stand out by size and
+were not looked for. Site positions are the middle of the low track, good to some tens of metres.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2594,7 +2647,7 @@ pings, 4 to 25 m along the track, under 12 m across).
 
 About twelve minutes for everything up to section 58, most of it small downloads. Sections 59 to 64 use the
 Waitt sonar from MGDS: the grids (0.45 GB) for 59 and 60, the images (8.7 GB, and some hours of computing)
-for 61 to 63, and about 20 GB of raw files fetched and deleted in turn for 64. `where_pooled.py` and
+for 61 to 63, and about 35 GB of raw files fetched and deleted in turn for 64 to 66. `where_pooled.py` and
 `waitt_relook.py` run from the files already in `out/` without any of that. Outputs go to `out/`. `data/`
 is not in git.
 
