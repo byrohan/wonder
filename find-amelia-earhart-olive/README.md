@@ -715,6 +715,29 @@ reef, and that is the thing measured here.
 So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
 have sent and those stations could hardly have heard.
 
+## 31. Wet or dry, with no fitting
+
+Sections 6, 13, 14, 19, 20 and 30 all turn on the height of the reef strip. Section 5 gets it by fitting a
+curve. `wet_or_dry.py` does no fitting: it sorts the 116 clear satellite passes by the sea level at the moment
+of the pass and reports how bright the strip is in near infrared, which water absorbs within decimetres.
+
+| sea level at the pass | passes | strip brightness, share of its low-tide value |
+|---|---|---|
+| below -0.3 m | 32 | 100% |
+| -0.3 to -0.1 | 16 | 77% |
+| -0.1 to 0.0 | 11 | 62% |
+| 0.0 to +0.1 | 5 | 43% |
+| +0.1 to +0.2 | 14 | 41% |
+| +0.2 to +0.3 | 12 | 26% |
+| +0.3 to +0.45 | 19 | 15% |
+| +0.45 to +0.7 | 7 | 12% |
+
+The strip dims steadily from below mean sea level upward. In 25 of the 26 passes with the sea 0.3 m or more
+above its mean, the strip is under half its low-tide brightness; in 22 it is under a quarter. A reef that
+stayed dry until the sea stood 0.65 m above its mean, as TIGHAR's 2006 table assumes for the aircraft's
+position, would be as bright in those passes as at low tide. With near-infrared loss of 4 to 8 per metre the
+12-15% corresponds to 0.24 to 0.52 m of water, which is what the fitted level (+0.02 m) gives.
+
 ## Rerun
 
     pip install -r requirements.txt

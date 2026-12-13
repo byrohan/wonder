@@ -14,6 +14,7 @@ python3 reef_fetch.py   # about 3 minutes, 300 small windowed reads from AWS Ope
 python3 reef.py
 python3 reef_1937.py
 python3 reef_sensitivity.py
+python3 wet_or_dry.py
 python3 tide_from_orbit.py
 python3 atoll_fetch.py  # about 2 minutes
 python3 atoll.py

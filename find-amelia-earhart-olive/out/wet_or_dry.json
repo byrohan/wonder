@@ -1,0 +1,126 @@
+{
+ "clear_passes": 116,
+ "strip_pixels": 900,
+ "brightness_at_low_tide": 1214,
+ "bins": [
+  {
+   "sea_level_m": [
+    -0.8,
+    -0.3
+   ],
+   "passes": 32,
+   "strip_brightness_median": 1214,
+   "share_of_low_tide_brightness": 1.0,
+   "brightest_pass_share": 1.914,
+   "upper_quartile_pixels_share": 1.496
+  },
+  {
+   "sea_level_m": [
+    -0.3,
+    -0.1
+   ],
+   "passes": 16,
+   "strip_brightness_median": 934,
+   "share_of_low_tide_brightness": 0.77,
+   "brightest_pass_share": 1.026,
+   "upper_quartile_pixels_share": 1.181,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.03,
+    0.07
+   ]
+  },
+  {
+   "sea_level_m": [
+    -0.1,
+    0.0
+   ],
+   "passes": 11,
+   "strip_brightness_median": 753,
+   "share_of_low_tide_brightness": 0.62,
+   "brightest_pass_share": 1.087,
+   "upper_quartile_pixels_share": 0.869,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.06,
+    0.12
+   ]
+  },
+  {
+   "sea_level_m": [
+    0.0,
+    0.1
+   ],
+   "passes": 5,
+   "strip_brightness_median": 516,
+   "share_of_low_tide_brightness": 0.425,
+   "brightest_pass_share": 0.774,
+   "upper_quartile_pixels_share": 0.711,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.11,
+    0.21
+   ]
+  },
+  {
+   "sea_level_m": [
+    0.1,
+    0.2
+   ],
+   "passes": 14,
+   "strip_brightness_median": 503,
+   "share_of_low_tide_brightness": 0.414,
+   "brightest_pass_share": 1.209,
+   "upper_quartile_pixels_share": 0.616,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.11,
+    0.22
+   ]
+  },
+  {
+   "sea_level_m": [
+    0.2,
+    0.3
+   ],
+   "passes": 12,
+   "strip_brightness_median": 318,
+   "share_of_low_tide_brightness": 0.262,
+   "brightest_pass_share": 0.735,
+   "upper_quartile_pixels_share": 0.469,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.17,
+    0.33
+   ]
+  },
+  {
+   "sea_level_m": [
+    0.3,
+    0.45
+   ],
+   "passes": 19,
+   "strip_brightness_median": 180,
+   "share_of_low_tide_brightness": 0.148,
+   "brightest_pass_share": 1.221,
+   "upper_quartile_pixels_share": 0.257,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.24,
+    0.48
+   ]
+  },
+  {
+   "sea_level_m": [
+    0.45,
+    0.7
+   ],
+   "passes": 7,
+   "strip_brightness_median": 149,
+   "share_of_low_tide_brightness": 0.123,
+   "brightest_pass_share": 0.419,
+   "upper_quartile_pixels_share": 0.179,
+   "implied_water_depth_m_if_loss_is_4_to_8_per_m": [
+    0.26,
+    0.52
+   ]
+  }
+ ],
+ "passes_with_sea_0p3m_or_more_above_mean": 26,
+ "of_those_strip_brighter_than_half_low_tide": 1,
+ "of_those_strip_brighter_than_a_quarter": 4
+}
