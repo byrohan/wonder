@@ -99,8 +99,8 @@ def local(ll):
 def stamp(t):
     return str(datetime.timedelta(milliseconds=int(t)))
 
-def measure(ids):
-    box,change,_=compute()
+def measure(ids,key='R385'):
+    box,change,_=compute(key)
     z=np.concatenate([locate(i) for i in ids])
     sb=local(z[:,:2]);tree=cKDTree(sb*1852.)
     data=[]
@@ -109,7 +109,7 @@ def measure(ids):
     pts=np.stack(np.meshgrid(x[nx],y[ny]),-1).reshape(-1,2)
     cs=local(H-[360.,0.]+pts/60.)
     cc=mask[np.ix_(ny,nx)].reshape(-1)>0
-    for k,poly in [('R385',box),('change',change),('remainder',box.difference(change)),('alternate',alternate(change))]:
+    for k,poly in [(key,box),('change',change),('remainder',box.difference(change)),('alternate',alternate(change))]:
         use=sh.contains_xy(poly,*sb.T)
         good=sh.contains_xy(poly,*cs.T)
         assert abs(good.sum()*step**2-poly.area)<.5
@@ -138,8 +138,9 @@ def measure(ids):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('files',type=int,nargs='*')
     p.add_argument('--out')
+    p.add_argument('--window',choices=['R385','R389'],default='R385')
     a=p.parse_args()
-    rows=measure(a.files or list(TIMES))
+    rows=measure(a.files or list(TIMES),a.window)
     if a.out:
         with open(a.out+'.csv','w',newline='') as f:
             w=csv.writer(f)

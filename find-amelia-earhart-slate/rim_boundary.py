@@ -27,12 +27,12 @@ def cut(chart,origin,matrix,box):
     poly=affine_transform(q,[*inv.ravel(),*(-inv@origin)])
     return sh.intersection(poly,box)
 
-def compute():
+def compute(key='R385'):
     chart=Chart()
     a,b=chart.mult.real,chart.mult.imag
     u=np.array([chart.origin.real,chart.origin.imag])
     B=np.array([[a,b],[b,-a]])@ROT.T
-    s,v,r=PATCHES['R385']
+    s,v,r=PATCHES[key]
     box=sh.box(s-r,v-r,s+r,v+r)
     old=cut(chart,u,B,box)
     new=cut(chart,CENTRE,A,box)
@@ -97,6 +97,16 @@ def output(path):
                 source='Nauticos combined chart, Wonder R381 and R385, Slate RIM.md',
                 description='Map comparison for historical research only. No contact, search clearance or navigational information.')
         if key=='rimChange':props.update(depth_color_fraction=color)
+        geo.append(dict(type='Feature',properties=props,geometry=mapping(poly_geo(p))))
+    other,area,_=compute('R389')
+    both=area.intersection(change)
+    print('Shared disagreement',both.area,'fraction of R385',both.area/change.area)
+    for key,title,p in [('R389','Survey records square from R389',other),
+                        ('R389change','R389 disagreement area',area)]:
+        cent=geographic(p.centroid.coords)[0]
+        props=dict(name=title,id=key,area_sq_nm=p.area,lon=cent[0],lat=cent[1],
+                source='Nauticos combined chart, Wonder R381 and R389, Slate RIM.md',
+                description='For checking records only. No evidence of wreckage.')
         geo.append(dict(type='Feature',properties=props,geometry=mapping(poly_geo(p))))
     if path:
         with open(path+'.geojson','w') as f:

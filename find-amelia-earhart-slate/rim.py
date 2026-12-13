@@ -11,7 +11,7 @@ from olive_core import X_EDGES,Y_EDGES
 
 # Centres in the WGS84 frame of R381. The flight maps being ranked
 # retain Slate's local coordinates for consistency with SCALE.
-PATCHES={'R385':(79,-11,5),'NW84':(84,-12,10),'NW83':(83,-13,10),
+PATCHES={'R385':(79,-11,5),'R389':(75,-11,5),'NW84':(84,-12,10),'NW83':(83,-13,10),
          'rim':(79,-11,15),'north':(80,-10,35)}
 
 def area_masks(chart,covered,res,geo=False):

@@ -62,10 +62,22 @@ def save(prefix,rim=None):
     fs=list(features())
     if rim:
         extra=json.loads(Path(rim).read_text())['features']
-        assert [f['properties']['id'] for f in extra]==['R385','rimChange','rimAlternate']
+        assert [f['properties']['id'] for f in extra]==['R385','rimChange','rimAlternate','R389','R389change']
+        parts=extra.pop()
+        from shapely.geometry import mapping
+        from pyproj import Geod
+        ellipsoid=Geod(ellps='WGS84')
+        polygons=sorted(shape(parts['geometry']).geoms,key=lambda p:-p.area)
+        assert len(polygons)==3
+        for i,g in enumerate(polygons,1):
+            data=parts['properties'].copy()
+            data.update(id='R389part'+str(i),name=f'R389 disputed part {i} (WGS84)',
+                        area_sq_nm=abs(ellipsoid.geometry_area_perimeter(g)[0])/1852**2,
+                        lon=g.centroid.x,lat=g.centroid.y)
+            extra.append(dict(type='Feature',geometry=mapping(g),properties=data))
         for f in extra:
             p=f['properties'];key=p['id']
-            p.update(visible=False,style='alt' if key=='R385' else 'lane' if key=='rimChange' else 'east')
+            p.update(visible=False,style='alt' if key in ['R385','R389'] else 'lane' if key=='rimChange' else 'east')
             p['description']+=f" {p['area_sq_nm']:.2f} square NM. {p['source']}. {LINK}/RIM.md"
             poly=shape(f['geometry'])
             assert poly.is_valid and poly.exterior.is_ccw
@@ -93,7 +105,7 @@ def save(prefix,rim=None):
     for f in fs:
         p=f['properties'];g=f['geometry'];ispoint=g['type']=='Point'
         group='Island references' if ispoint else ('Primary comparisons' if p['visible'] else 'More alternatives')
-        if p['id'] in ('R385','rimChange','rimAlternate'):group='Northern survey boundary'
+        if p['id'].startswith('R389') or p['id'] in ('R385','rimChange','rimAlternate'):group='Northern survey boundary'
         pm=add(groups[group],'Placemark');add(pm,'name',p['name']);add(pm,'visibility',int(p['visible']))
         add(pm,'description',p['description'])
         def append_coords(a,coords):
