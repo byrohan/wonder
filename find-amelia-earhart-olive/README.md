@@ -744,6 +744,18 @@ stayed dry until the sea stood 0.65 m above its mean, as TIGHAR's 2006 table ass
 position, would be as bright in those passes as at low tide. With near-infrared loss of 4 to 8 per metre the
 12-15% corresponds to 0.24 to 0.52 m of water, which is what the fitted level (+0.02 m) gives.
 
+The same thing as pictures. `moments.py` takes each key moment of July 1937, reads the sea level at Gardner
+from the hindcast (the lower of the two sea-level cases, which shows the least water), and shows the clear
+satellite pass whose sea level is closest.
+
+![The reef north of the wreck at the sea level of eight moments of July 1937](out/moments.png)
+
+*Near infrared, 750 m across. Bare reef is bright, water is black, land is white. At low water on 2 July the
+northern part of the strip is bare; the dark area in its southern half is a pool that does not dry. By the sea
+level of the earliest arrival that passes the radio test the reef is dim, and at the levels of an arrival
+after the last message, of the Midway and Mokapu bearings of 4 July and of the Navy overflight it is black
+apart from surf at the reef edge. The last two panels are the same pass.*
+
 ## 32. Is there any high ground on the reef?
 
 Section 7 fitted a flooding level to 28% of the reef pixels; the highest floods at +0.26 m. That leaves the

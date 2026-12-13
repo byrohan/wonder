@@ -1,0 +1,58 @@
+[
+ {
+  "moment": "Low water, 2 July 1750 GMT",
+  "sea_level_1937_lower_case_m": -0.57,
+  "sea_level_1937_no_change_m": -0.44,
+  "pass_date": "2026-05-14",
+  "pass_sea_level_m": -0.53
+ },
+ {
+  "moment": "Last message, 2 July 2013",
+  "sea_level_1937_lower_case_m": -0.29,
+  "sea_level_1937_no_change_m": -0.16,
+  "pass_date": "2024-05-24",
+  "pass_sea_level_m": -0.32
+ },
+ {
+  "moment": "Earliest radio-passing arrival, 2 July 2200",
+  "sea_level_1937_lower_case_m": 0.08,
+  "sea_level_1937_no_change_m": 0.21,
+  "pass_date": "2025-11-30",
+  "pass_sea_level_m": 0.06
+ },
+ {
+  "moment": "Arrival after the last message, 2 July 2330",
+  "sea_level_1937_lower_case_m": 0.27,
+  "sea_level_1937_no_change_m": 0.39,
+  "pass_date": "2022-08-18",
+  "pass_sea_level_m": 0.24
+ },
+ {
+  "moment": "Mokapu 215 bearing, 5 July 0630",
+  "sea_level_1937_lower_case_m": -0.47,
+  "sea_level_1937_no_change_m": -0.35,
+  "pass_date": "2024-12-30",
+  "pass_sea_level_m": -0.48
+ },
+ {
+  "moment": "'281 north' message, 5 July 1200",
+  "sea_level_1937_lower_case_m": -0.04,
+  "sea_level_1937_no_change_m": 0.09,
+  "pass_date": "2026-05-04",
+  "pass_sea_level_m": -0.09
+ },
+ {
+  "moment": "Midway 175, Mokapu 213 bearings, 4 July 1512",
+  "sea_level_1937_lower_case_m": 0.35,
+  "sea_level_1937_no_change_m": 0.48,
+  "pass_date": "2025-12-25",
+  "pass_sea_level_m": 0.34
+ },
+ {
+  "moment": "Navy planes overhead, 9 July 1945",
+  "sea_level_1937_lower_case_m": 0.38,
+  "sea_level_1937_no_change_m": 0.51,
+  "pass_date": "2025-12-25",
+  "pass_sea_level_m": 0.34
+ }
+]
