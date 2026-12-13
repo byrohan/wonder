@@ -115,6 +115,13 @@ class Tile:
             with Image.open(io.BytesIO(raw),formats=['TIFF']) as im:
                 assert im.mode=='L' and im.width*im.height<=350_000_000
                 x,y,z,t=self.box
+                if self.uid==319019:
+                    # Same NW origin, but the grid catalogue extends the
+                    # eastern edge by 16 m beyond the image catalogue.
+                    np.testing.assert_allclose(np.subtract(self.box,self.other),
+                                               [0.,16.,0.,0.],atol=1.e-7)
+                    assert im.size==(16688,9417)
+                    y=self.other[1]
                 assert abs(im.width-y+x)<=5 and abs(im.height-t+z)<=5
                 return np.asarray(im)
         finally:
