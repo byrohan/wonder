@@ -1,0 +1,179 @@
+id,gmt,freq_khz,who,where,credibility,credibility_text,page
+30006IA,1937-07-03 00:06,500,Itasca,At sea,tx,n/a,2
+30010IA,1937-07-03 00:10,500,Itasca,At sea,tx,n/a,2
+30200MC,1937-07-03 02:00,6210,"Walter McMenamy, radio amateur",Los Angeles,not,Not Credible.,2
+30400PN,1937-07-03 04:00,3105,"Karl Pierson, radio amateur",Los Angeles,not,Not Credible,2
+30420IA,1937-07-03 04:20,3105,Itasca,At sea,tx,n/a,2
+30425IA,1937-07-03 04:25,3105,Itasca,At sea,tx,n/a,2
+30427IA,1937-07-03 04:27,3105,Itasca,At sea,tx,n/a,2
+30437IA,1937-07-03 04:37,3105,Itasca,At sea,tx,n/a,2
+30517PU,1937-07-03 05:17,3105,Pan American Airways radio direction finding station,"Mokapu Point, Oahu, Hawaii",uncertain,Uncertain,2
+30530IA,1937-07-03 05:30,3105,Itasca,At sea,uncertain,Uncertain,2
+30531IA,1937-07-03 05:31,3105,Itasca,At sea,tx,n/a,2
+30537IA,1937-07-03 05:37,3105,Itasca,At sea,tx,n/a,2
+30542IA,1937-07-03 05:42,7500,Itasca,Central Pacific,tx,n/a,2
+30555PU,1937-07-03 05:55,3105,Pan American Airways radio direction finding station,"Mokapu Point, Oahu, Hawaii",uncertain,Uncertain,2
+30555IA,1937-07-03 05:55,3105,Itasca,Central Pacific,credible,Credible,2
+30600IA,1937-07-03 06:00,3105,Itasca,At sea,tx,n/a,2
+30600AS,1937-07-03 06:00,3105,"HMS Achilles , British Royal Navy warship","At 0700 Z, Latitude 10.00 S, Longitude 160.50 W at",credible,Credible,2
+30600NW,1937-07-03 06:00,3105,"Cargo Liner New Zealand Star, Blue Star Lines Ltd",1200 miles from Howland Island. Position coordinat,credible,Credible,2
+30604IA,1937-07-03 06:04,3105,Itasca,Central Pacific,credible,Credible,2
+30606IA,1937-07-03 06:06,3105,Itasca,Central Pacific,tx,n/a,2
+30607IA,1937-07-03 06:07,3105,Itasca,Central Pacific,credible,Credible,2
+30608IA,1937-07-03 06:08,3105,Itasca,Central Pacific,tx,n/a,2
+30615IA,1937-07-03 06:15,3105,Itasca,Central Pacific,tx,n/a,2
+30630IA,1937-07-03 06:30,3105,Itasca,Central Pacific,tx,n/a,2
+30635IA,1937-07-03 06:35,7500,Itasca,Central Pacific,tx,n/a,2
+30727CC,1937-07-03 07:27,3105,"Coast Guard Commander, Hawaiian Sector (COMHAWSEC)","Honolulu, Hawaii",credible,Credible.,2
+30800CC,1937-07-03 08:00,6210,"Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",Honolulu,credible,Credible,2
+30800LE,1937-07-03 08:00,,Mrs. Mabel Larremore,"Amarillo, Texas",credible,Credible,2
+30831NA,1937-07-03 08:31,6210,Nauru Radio (Amalgamated Wireless station),"Nauru Island, near midpoint of Earhart’s planned r",credible,Credible,2
+30833IA,1937-07-03 08:33,3105,Itasca,Central Pacific,uncertain,Uncertain,2
+30835IA,1937-07-03 08:35,3105,Itasca,Central Pacific,tx,n/a,2
+30837IA,1937-07-03 08:37,3105,Itasca,Central Pacific,uncertain,Uncertain,2
+30840IA,1937-07-03 08:40,3105,Itasca,Central Pacific,tx,n/a,2
+30843NA,1937-07-03 08:43,6210,Nauru Radio (Amalgamated Wireless station),"Nauru Island, near midpoint of Earhart’s planned r",credible,Credible,2
+30843IA,1937-07-03 08:43,3105,Itasca,Central Pacific,credible,Credible,2
+30854NA,1937-07-03 08:54,6210,Nauru Radio (Amalgamated Wireless station),"Nauru Island, near midpoint of Earhart’s planned r",credible,Credible,2
+30900IA,1937-07-03 09:00,3105,Itasca,Central Pacific,uncertain,Uncertain,2
+30916IA,1937-07-03 09:16,3105,Itasca,Central Pacific,tx,n/a,2
+30920MC,1937-07-03 09:20,3105,"Walter McMenamy, Karl Pierson, Kenneth Bartell, and Robert R",Los Angeles,not,Not credible.,2
+30958IA,1937-07-03 09:58,3105,Itasca,Central Pacific,tx,n/a,2
+31057CC,1937-07-03 10:57,3105,Coast Guard Commander Hawaiian Sector (COMHAWSEC),"Honolulu, Hawaii",credible,Credible,2
+31115MC,1937-07-03 11:15,,"Walter McMenamy and Robert Rypinski, radio amateurs","Los Angeles, CA",not,Not credible.,2
+31119IA,1937-07-03 11:19,3105,Itasca,Central Pacific,tx,n/a,2
+31330CF,1937-07-03 13:30,3105,CGFS,Los Angeles,not,Not credible.,2
+31455ML,1937-07-03 14:55,3488,Charles Miguel,"Oakland, CA",not,Not Credible,2
+31655BL,1937-07-03 16:55,,Kenneth Bartell and Walter McMenamy,Los Angeles,not,Not Credible,2
+31900PX,1937-07-03 19:00,,Nina Paxton,"Ashland, Kentucky",credible,Credible,2
+40620CC,1937-07-04 06:20,3105,"Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",Honolulu,uncertain,Uncertain.,3
+40645IA,1937-07-04 06:45,3110,Itasca,Central Pacific,uncertain,Uncertain,3
+40650HD,1937-07-04 06:50,3105,Amateur radio operator,Howland Island,credible,Credible,3
+40653IA,1937-07-04 06:53,3110,Itasca,Central Pacific,uncertain,Uncertain,3
+40720BR,1937-07-04 07:20,3105,Amateur radio operator Paul Yat Lum,Baker Island,credible,Credible,3
+40833KU,1937-07-04 08:33,750,Radio Station KGU,Honolulu,tx,n/a,3
+40834PU,1937-07-04 08:34,3105,Pan American Airways radio direction finding station,"Mokapu Point, Oahu",credible,Credible,3
+40850IA,1937-07-04 08:50,3105,Itasca,Central Pacific,not,Not credible,3
+40851IA,1937-07-04 08:51,3105,Itasca,Central Pacific,uncertain,Uncertain,3
+40854IA,1937-07-04 08:54,3105,Itasca,Central Pacific,not,Not Credible,3
+40936IA,1937-07-04 09:36,3105,Itasca,Central Pacific,not,Not credible,3
+41000KB,1937-07-04 10:00,1320,Broadcast station KGMB,Honolulu,tx,n/a,3
+41005IA,1937-07-04 10:05,3105,Itasca,Central Pacific,not,Not credible,3
+41012PU,1937-07-04 10:12,3105,Pan American Airways Radio direction finding station,"Mokapu Point, Oahu",uncertain,Uncertain,3
+41022PU,1937-07-04 10:22,3105,Pan American Airways Radio direction finding station,"Mokapu Point, Oahu",credible,Credible,3
+41031PU,1937-07-04 10:31,3105,Pan American Airways radio direction finding station,"Mokapu Point, Oahu",credible,Credible,3
+41031PU,1937-07-04 10:31,3105,Pan American Airways radio direction finding station,"Mokapu Point, Oahu",uncertain,Uncertain,3
+41035CC,1937-07-04 10:35,3105,"Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",Honolulu,credible,Credible,3
+41037IA,1937-07-04 10:37,3105,Itasca,Central Pacific,not,Not credible,3
+41057IA,1937-07-04 10:57,3105,Itasca,Central Pacific,not,Not credible,3
+41059IA,1937-07-04 10:59,3105,Itasca,Central Pacific,not,Not credible,3
+41110PU,1937-07-04 11:10,3105,Pan American Airways Radio direction finding station,"Mokapu Point, Oahu",uncertain,Uncertain,3
+41114IA,1937-07-04 11:14,3105,Itasca,Central Pacific,not,Not credible,3
+41122IA,1937-07-04 11:22,3105,Itasca,Central Pacific,not,Not credible.,3
+41127IA,1937-07-04 11:27,3105,Itasca,Central Pacific,not,Not credible.,3
+41200CV,1937-07-04 12:00,6210,COMFRANDIV,San Francisco,uncertain,Uncertain,3
+41153CV,1937-07-04 11:53,3105,COMFRANDIV,San Francisco,uncertain,Uncertain.,3
+41200CC,1937-07-04 12:00,3105,"Coast Guard Commander, Hawaiian Section (COMHAWSEC)",Honolulu,credible,Credible,3
+41215WD,1937-07-04 12:15,3105,Pan American Airways radio direction finding station,Wake Island,credible,Credible,3
+41200DN,1937-07-04 12:00,3105,Mr. Donaldson,"Wahiawa, Oahu, Hawaii",uncertain,Uncertain,3
+41330MC,1937-07-04 13:30,6210,"Walter McMenamy, Karl Pierson and “Bo” McKneely",Los Angeles,not,Not credible,3
+41437PY,1937-07-04 14:37,3105,Pan American Airways radio direction finding station,Midway Island,uncertain,Uncertain,3
+41500RH,1937-07-04 15:00,15525,Dana Randolph,"Rock Springs, Wyoming",credible,Credible,3
+41500CB,1937-07-04 15:00,18630,Mrs. Ernest Crabb,"Toronto, Canada",credible,Credible,3
+41512PY,1937-07-04 15:12,3105,Pan American Airways Radio direction finding station,Midway Island,credible,Credible,3
+41523PU,1937-07-04 15:23,3105,Pan American Airways Radio direction finding station,"Mokapu, Oahu",credible,Credible,3
+41553PY,1937-07-04 15:53,3105,Pan American Airways Radio direction finding station,Midway Island,credible,Credible.,3
+42100IA,1937-07-04 21:00,3105,Itasca,Central Pacific,tx,n/a,3
+42130IA,1937-07-04 21:30,3105,Itasca,Central Pacific,tx,n/a,3
+42200IA,1937-07-04 22:00,3105,Itasca,Central Pacific,tx,n/a,3
+42230IA,1937-07-04 22:30,3105,Itasca,Central Pacific,tx,n/a,3
+42300IA,1937-07-04 23:00,3105,Itasca,Central Pacific,tx,n/a,3
+42330IA,1937-07-04 23:30,3105,Itasca,Central Pacific,tx,n/a,3
+50000IA,1937-07-05 00:00,3105,Itasca,Central Pacific,tx,n/a,4
+50030IA,1937-07-05 00:30,3105,Itasca,Central Pacific,tx,n/a,4
+50100IA,1937-07-05 01:00,3105,Itasca,Central Pacific,tx,n/a,4
+50130IA,1937-07-05 01:30,3105,Itasca,Central Pacific,tx,n/a,4
+50200IA,1937-07-05 02:00,3105,Itasca,Central Pacific,tx,n/a,4
+50230IA,1937-07-05 02:30,3105,Itasca,Central Pacific,tx,n/a,4
+50300IA,1937-07-05 03:00,3105,Itasca,Central Pacific,tx,n/a,4
+50330IA,1937-07-05 03:30,3105,Itasca,Central Pacific,tx,n/a,4
+50630PU,1937-07-05 06:30,3105,Pan American Airways Radio direction finding station,"Mokapu Point, Oahu",credible,Credible,4
+50630CC,1937-07-05 06:30,3105,"Coast Guard Commander, Hawaiian Section (COMHAWSEC)",Honolulu,credible,Credible,4
+50638PY,1937-07-05 06:38,3105,Pan American Airways Radio direction finding station,Midway Island,credible,Credible,4
+50700TA,1937-07-05 07:00,3105,U.S. Navy radio station,"Tutuila, Samoa",credible,Credible,4
+50714TA,1937-07-05 07:14,3105,U.S. Navy radio station,"Tutuila, Samoa",credible,Credible,4
+50727TA,1937-07-05 07:27,3105,U.S. Navy radio station,"Tutuila, Samoa",credible,Credible,4
+50730IA,1937-07-05 07:30,3105,Itasca,Central Pacific,tx,n/a,4
+50730CV,1937-07-05 07:30,3105,COMFRANDIV,San Francisco,credible,Credible,4
+50745IA,1937-07-05 07:45,6210,Itasca,Central Pacific,tx,n/a,4
+50800IA,1937-07-05 08:00,7500,Itasca,Central Pacific,tx,n/a,4
+50815IA,1937-07-05 08:15,3105,Itasca,Central Pacific,tx,n/a,4
+50815CV,1937-07-05 08:15,3105,COMFRANDIV,San Francisco,credible,Credible,4
+50907HD,1937-07-05 09:07,3105,Itasca detachment,Howland Island,uncertain,Uncertain,4
+50908HD,1937-07-05 09:08,3105,Itasca detachment,Howland Island,credible,Credible,4
+50910BR,1937-07-05 09:10,3105,Ham radio operator,Baker Island (30 miles south of Howland Island),credible,Credible,4
+50915CV,1937-07-05 09:15,3105,COMFRANDIV,San Francisco,credible,Credible,4
+50916HD,1937-07-05 09:16,3105,Ham radio operator K6GNW,Howland Island,credible,Credible,4
+50916CS,1937-07-05 09:16,15525,Howard Coons,San Francisco,credible,Credible,4
+50916HN,1937-07-05 09:16,,Earnest Henderson,"Auburn, Washington",not,Not Credible,4
+50925HD,1937-07-05 09:25,3105,Itasca detachment,Howland Island,uncertain,Uncertain,4
+50948WD,1937-07-05 09:48,3105,Pan American Airways Radio direction finding station,Wake Island,credible,Credible,4
+51015CV,1937-07-05 10:15,3105,COMFRANDIV,San Francisco,credible,Credible,4
+51105HD,1937-07-05 11:05,3105,Itasca detachment,Howland Island,credible,Credible,4
+51115CV,1937-07-05 11:15,3105,COMFRANDIV,San Francisco,credible,Credible.,4
+51130WE,1937-07-05 11:30,3105,Navy radio station Wailupe,Oahu,credible,Credible,4
+51200ME,1937-07-05 12:00,3105,Unnamed ham radio operator,"Melbourne, Australia",credible,Credible,4
+51213IA,1937-07-05 12:13,7500,Itasca,Central Pacific,tx,n/a,4
+51215CV,1937-07-05 12:15,3105,COMFRANDIV,San Francisco,credible,Credible.,4
+51223WD,1937-07-05 12:23,3105,Pan American Airways Radio direction finding station,Wake Island,credible,Credible,4
+51230PN,1937-07-05 12:30,3105,"Karl Pierson, Radio engineer and Ham radio operator","Los Angeles, CA",not,Not Credible.,4
+51235IA,1937-07-05 12:35,3105,Itasca,Central Pacific,tx,n/a,4
+51240IA,1937-07-05 12:40,3105,Itasca,Central Pacific,tx,n/a,4
+51245IA,1937-07-05 12:45,3105,Itasca,Central Pacific,tx,n/a,4
+51250IA,1937-07-05 12:50,3105,Itasca,Central Pacific,tx,n/a,4
+51254IA,1937-07-05 12:54,3105,Itasca,Central Pacific,tx,n/a,4
+51300IA,1937-07-05 13:00,7500,Itasca,Central Pacific,tx,n/a,4
+51305CV,1937-07-05 13:05,3105,COMFRANDIV,San Francisco,credible,Credible.,4
+51350PU,1937-07-05 13:50,3105,Pan American Airways Radio direction finding station,"Mokapu Point, Oahu",uncertain,Uncertain,4
+51417CV,1937-07-05 14:17,3105,COMFRANDIV,San Francisco,credible,Credible,4
+51700CB,1937-07-05 17:00,18630,Mrs. Ernest Crabb,"Toronto, Canada",credible,Credible,4
+52130IA,1937-07-05 21:30,3105,Itasca,Central Pacific,tx,n/a,4
+52130KK,1937-07-05 21:30,24840,Betty Klenck,"St. Petersburg, Florida",credible,Credible,4
+52135IA,1937-07-05 21:35,3105,Itasca,Central Pacific,tx,n/a,4
+52152IA,1937-07-05 21:52,3105,Itasca,Central Pacific,tx,n/a,4
+60606IA,1937-07-06 06:06,3105,Itasca,Central Pacific,tx,n/a,5
+60610IA,1937-07-06 06:10,,Itasca,Central Pacific,tx,n/a,5
+60619IA,1937-07-06 06:19,,Itasca,Central Pacific,tx,n/a,5
+60630IA,1937-07-06 06:30,,Itasca,Central Pacific,tx,n/a,5
+60640IA,1937-07-06 06:40,3105,Itasca,Central Pacific,tx,n/a,5
+60700IA,1937-07-06 07:00,3105,Itasca,Central Pacific,tx,n/a,5
+60800IA,1937-07-06 08:00,3105,Itasca,Central Pacific,tx,n/a,5
+60812HD,1937-07-06 08:12,3105,Itasca detachment,Howland Island,uncertain,Uncertain.,5
+60831RL,1937-07-06 08:31,,Charles L. Russell,"Dennison, Ohio",not,Not Credible,5
+60500YG,1937-07-06 05:00,,Mrs. Young,Willmette. Illinois,not,Not Credible.,5
+60835IA,1937-07-06 08:35,3105,Itasca,Central Pacific,tx,n/a,5
+60843IA,1937-07-06 08:43,3105,Itasca,Central Pacific,tx,n/a,5
+60920IA,1937-07-06 09:20,,Itasca,Central Pacific,tx,n/a,5
+61040CV,1937-07-06 10:40,3105,Unknown,Unknown,not,Not credible,5
+61345IA,1937-07-06 13:45,,Itasca,Central Pacific,tx,n/a,5
+61400IA,1937-07-06 14:00,,Itasca,Central Pacific,tx,n/a,5
+61400CB,1937-07-06 14:00,18630,Mrs. Ernest Crabb,"Toronto, Canada",credible,Credible,5
+61435ML,1937-07-06 14:35,3488,Charles Miguel,"Oakland, CA",not,Not credible,5
+70330TN,1937-07-07 03:30,3105,"W. H. Tippin, amateur radio operator W5SFQ","5 miles NW of El Paso, TX",not,Not credible.,5
+70700TN,1937-07-07 07:00,3105,"W. H. Tippin, amateur radio operator W5SFQ","5 miles NW of El Paso, TX",not,Not credible,5
+70747KB,1937-07-07 07:47,3105,"Mr. Stanley, Radio station KGMB",Honolulu,uncertain,Uncertain,5
+71125HD,1937-07-07 11:25,3105,Itasca detachment,Howland Island,credible,Credible.,5
+71210ML,1937-07-07 12:10,,Charles Miguel,"Oakland, CA",not,Not Credible,5
+71220HD,1937-07-07 12:20,3105,Itasca detachment,Howland Island,credible,Credible,5
+71230LC,1937-07-07 12:30,15525,Thelma Lovelace,"St. Stephens, New Brunswick, Canada",credible,Credible,5
+71430ML,1937-07-07 14:30,3105,Charles Miguel,"Oakland, CA",not,Not credible.,5
+80245FZ,1937-07-08 02:45,1420,Manuel Fernandez,"Hilo airport, Hawaii",not,Not credible,5
+80540HS,1937-07-08 05:40,3105,Ray Havens,"Conrad, Montana",not,Not Credible,5
+80710HD,1937-07-08 07:10,3105,Itasca detachment,Howland Island,uncertain,Uncertain,5
+80718HD,1937-07-08 07:18,3105,Itasca detachment,Howland Island,credible,Credible,5
+90200MS,1937-07-09 02:00,6210,Arthur Monsees,"San Francisco, CA",not,Not credible.,5
+90300AD,1937-07-09 03:00,,Mrs. Joe Arnold,"Okmulgee, Oklahoma",not,Not credible.,5
+90300RD,1937-07-09 03:00,,Mr. And Mrs. George Roland,"Schulter, Oklahoma (8 miles south of Okmulgee, Okl",not,Not credible.,5
+90712HD,1937-07-09 07:12,3105,Itasca detachment,Howland Island,uncertain,Uncertain,5
+90800FS,1937-07-09 08:00,,Frank Freitas,"20 miles east of Yreka, California",not,Not credible,5
+90844HD,1937-07-09 08:44,3105,Itasca detachment,Howland Island,uncertain,Uncertain,5

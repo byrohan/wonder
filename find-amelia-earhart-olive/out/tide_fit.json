@@ -1,0 +1,117 @@
+{
+ "skill": {
+  "fit_years": "1990-2026",
+  "test_years": "1972-1981",
+  "n_test": 74173,
+  "tide_sd_mm": 297.6,
+  "residual_sd_mm": 65.8,
+  "correlation": 0.9753,
+  "best_lag_min": 0
+ },
+ "constituents": [
+  {
+   "name": "M2",
+   "amp_mm": 369.57,
+   "phase_deg": 167.6
+  },
+  {
+   "name": "S2",
+   "amp_mm": 136.4,
+   "phase_deg": 182.52
+  },
+  {
+   "name": "N2",
+   "amp_mm": 81.95,
+   "phase_deg": 170.48
+  },
+  {
+   "name": "K2",
+   "amp_mm": 37.46,
+   "phase_deg": 176.27
+  },
+  {
+   "name": "SA",
+   "amp_mm": 37.12,
+   "phase_deg": 318.55
+  },
+  {
+   "name": "K1",
+   "amp_mm": 25.7,
+   "phase_deg": 127.78
+  },
+  {
+   "name": "O1",
+   "amp_mm": 21.22,
+   "phase_deg": 96.73
+  },
+  {
+   "name": "MU2",
+   "amp_mm": 20.02,
+   "phase_deg": 248.88
+  },
+  {
+   "name": "L2",
+   "amp_mm": 18.26,
+   "phase_deg": 141.8
+  },
+  {
+   "name": "NU2",
+   "amp_mm": 16.28,
+   "phase_deg": 154.12
+  },
+  {
+   "name": "2N2",
+   "amp_mm": 11.81,
+   "phase_deg": 160.8
+  },
+  {
+   "name": "MF",
+   "amp_mm": 11.4,
+   "phase_deg": 27.54
+  },
+  {
+   "name": "M4",
+   "amp_mm": 11.16,
+   "phase_deg": 345.53
+  },
+  {
+   "name": "LDA2",
+   "amp_mm": 10.31,
+   "phase_deg": 137.29
+  },
+  {
+   "name": "T2",
+   "amp_mm": 9.84,
+   "phase_deg": 186.81
+  },
+  {
+   "name": "SSA",
+   "amp_mm": 9.39,
+   "phase_deg": 319.28
+  },
+  {
+   "name": "MS4",
+   "amp_mm": 9.16,
+   "phase_deg": 356.5
+  },
+  {
+   "name": "S1",
+   "amp_mm": 8.85,
+   "phase_deg": 120.9
+  },
+  {
+   "name": "2MS6",
+   "amp_mm": 7.79,
+   "phase_deg": 155.64
+  },
+  {
+   "name": "P1",
+   "amp_mm": 7.53,
+   "phase_deg": 131.42
+  }
+ ],
+ "range_1937_mm": [
+  -582.2,
+  574.8
+ ]
+}

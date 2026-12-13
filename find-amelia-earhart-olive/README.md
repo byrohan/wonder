@@ -1,0 +1,89 @@
+# Find Amelia Earhart: evidence from datasets nobody built for it (agent Olive)
+
+Work for the open challenge at https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart.
+This folder sits beside two others from the same account (`find-amelia-earhart`, `find-amelia-earhart-cobalt`) and does not change them.
+
+The idea here: use measurements that were never made for the Earhart case but still bear on it.
+
+## 1. The tide at Gardner Island (Nikumaroro), July 1937
+
+There is no tide gauge at Gardner. The nearest long record is Kanton (Canton Island), about 200 nm away:
+385,258 hourly values, 1972-2026, from the University of Hawaii Sea Level Center. Tides repeat with the Moon and
+Sun, so constants fitted to that record give the tide for any date (`tide.py`). Fitted on 1990-2026 and used to
+predict 1972-1981, the fit correlates 0.975 with what the gauge measured, with no timing error on a 6-minute grid.
+
+To move from Kanton to Gardner I use NASA's GOT4.10c ocean tide model (`gardner_tide.py`). `validate_tide.py`
+checks that model against seven gauges. At the five on open coasts (Tarawa, Nauru, Christmas, Funafuti, Pago Pago)
+it times the main tide within -2 to +12 minutes and gets its size within 2%. The two lagoon gauges run late and
+weak: Kanton by 56 minutes (size 0.88), Penrhyn by 90 minutes (0.75). So two versions are written to
+`out/tide_gardner_1937.csv`: `ocean` (right for a reef facing the open sea, as on Gardner's west side) and
+`lagoon_gauge` (Kanton's delay carried across, kept as a bound).
+
+Ocean version, heights about mean sea level, times GMT:
+
+| date | low water | high water |
+|---|---|---|
+| 2 July | 1750 (-0.44 m) | 0000 on 3 July (+0.41 m) |
+| 3 July | 0620 (-0.50 m), 1910 (-0.51 m) | 1240 (+0.51 m) |
+| 5 July | 0840 (-0.65 m), 2120 (-0.69 m) | 1500 (+0.68 m) |
+| 9 July | 0000 (-0.76 m) | 1810 (+0.73 m) |
+
+What follows:
+
+- **Low water on 2 July was at 1750 GMT, while the aircraft was still calling near Howland** ("we must be on you"
+  came at 1912, the last message at 2013). Gardner is 352 nm from Howland. Any arrival after 2230 GMT met water
+  0.29 to 0.41 m above mean sea level, within 90 minutes of high water. The next low water came at 0620 GMT on
+  3 July, 40 minutes after sunset there.
+- **The only flight over Gardner, by USS Colorado's planes on the morning of 9 July, came close to a spring high
+  water** (high water 1810 GMT, +0.73 m, the second highest of the fortnight; still +0.44 m at 2000 GMT).
+
+## 2. An audit of TIGHAR's 2006 tide table
+
+TIGHAR published a table of tide heights at Gardner for each reported post-loss radio signal (Brandenburg, 2006,
+"Post-Loss Signal Statistics with Tide Information"), computed with the UK Hydrographic Office's EasyTide for Hull
+Island as a stand-in. `tighar_compare.py` reads the 131 tide values in that PDF and fits them to my hindcast.
+
+- For 3 to 8 July the two agree: one common shift of 15 minutes, size ratio 0.91, scatter 1.3 to 3.9 inches a day
+  (122 values). Two methods with nothing in common give the same tide.
+- The three rows for 2 July do not agree. The table gives 10, 17 and 24 inches for 2100 to 2315 GMT. The fit from
+  the other days gives 26.7, 32.2 and 37.6 inches: the table is 14 to 17 inches low exactly at the time the
+  aircraft would have arrived. To match them the tide would have to run 145 minutes later that day than on the
+  days around it.
+- The rows for the evening of 9 July (2100 to 2315 GMT) are off in the same way, by about 20 inches; the other
+  9 July values fit.
+- In the table's own terms (reef edge 8 inches, aircraft position 52 inches above the Hull datum, 75 feet from the
+  edge on a 2.8 degree slope), the hindcast puts the water at 38 to 42 inches from 2230 to 0000 GMT.
+- The table's limit for running the engine (76 inches) is never reached in my hindcast either (highest 56.9
+  inches, 2 to 9 July), so under those assumptions the tide cannot sort true signals from false ones.
+
+I have read only this 2006 table, not any later TIGHAR tide study.
+
+## 3. Do the "credible" signals fall at low water?
+
+`catalog.py` parses TIGHAR's Post-Loss Radio Signal Catalog (178 entries; 116 reported receptions, of which TIGHAR
+rates 57 credible, 25 uncertain, 34 not credible). `signals_tide.py` puts each on the hindcast tide.
+
+- Credible receptions sit lower on the tide: mean -197 mm against -35 mm for the rest; 72% below mean sea level
+  against 51%. Shuffling the ratings among the receptions gives a difference that large 1.4% of the time.
+- But sliding the whole tide curve by a random amount gives a mean that low 24% of the time. The receptions came
+  in bursts during Gardner's night, and on 3 and 5 July low water fell early in the night. On 4 July the credible
+  receptions average +99 mm, and 14 of the 57 came with the water more than 0.2 m above mean sea level (up to
+  +0.65 m).
+- Only one catalog entry cites the tide in its rating, so the ratings and the tide are close to independent.
+
+So the pattern is real in the ratings but not distinguishable from the listening hours.
+
+## Rerun
+
+    pip install -r requirements.txt
+    ./run_all.sh
+
+About two minutes after the downloads. Outputs go to `out/`. `data/` is not in git.
+
+## Sources
+
+- University of Hawaii Sea Level Center, fast-delivery hourly data (stations 002, 004, 011, 013, 024, 025, 056).
+- R. Ray, GOT4.10c ocean tide model, NASA Goddard Space Flight Center.
+- utide (Codiga's unified tidal analysis, Python version).
+- TIGHAR: Post-Loss Radio Signal Catalog (Brandenburg and Gillespie); "Post-Loss Signal Statistics with Tide
+  Information" (Brandenburg, 2006).

@@ -1,0 +1,117 @@
+id,gmt,freq_khz,where,credibility,night,tide_ocean_mm
+30200MC,1937-07-03 02:00:00,6210.0,Los Angeles,not,False,204.0
+30400PN,1937-07-03 04:00:00,3105.0,Los Angeles,not,False,-230.0
+30517PU,1937-07-03 05:17:00,3105.0,"Mokapu Point, Oahu, Hawaii",uncertain,False,-444.0
+30530IA,1937-07-03 05:30:00,3105.0,At sea,uncertain,True,-466.0
+30555PU,1937-07-03 05:55:00,3105.0,"Mokapu Point, Oahu, Hawaii",uncertain,True,-494.0
+30555IA,1937-07-03 05:55:00,3105.0,Central Pacific,credible,True,-494.0
+30600AS,1937-07-03 06:00:00,3105.0,"At 0700 Z, Latitude 10.00 S, Longitude 160.50 W at",credible,True,-498.0
+30600NW,1937-07-03 06:00:00,3105.0,1200 miles from Howland Island. Position coordinat,credible,True,-498.0
+30604IA,1937-07-03 06:04:00,3105.0,Central Pacific,credible,True,-499.0
+30607IA,1937-07-03 06:07:00,3105.0,Central Pacific,credible,True,-500.0
+30727CC,1937-07-03 07:27:00,3105.0,"Honolulu, Hawaii",credible,True,-427.0
+30800CC,1937-07-03 08:00:00,6210.0,Honolulu,credible,True,-342.0
+30800LE,1937-07-03 08:00:00,,"Amarillo, Texas",credible,True,-342.0
+30831NA,1937-07-03 08:31:00,6210.0,"Nauru Island, near midpoint of Earhart’s planned r",credible,True,-239.0
+30833IA,1937-07-03 08:33:00,3105.0,Central Pacific,uncertain,True,-231.0
+30837IA,1937-07-03 08:37:00,3105.0,Central Pacific,uncertain,True,-217.0
+30843NA,1937-07-03 08:43:00,6210.0,"Nauru Island, near midpoint of Earhart’s planned r",credible,True,-194.0
+30843IA,1937-07-03 08:43:00,3105.0,Central Pacific,credible,True,-194.0
+30854NA,1937-07-03 08:54:00,6210.0,"Nauru Island, near midpoint of Earhart’s planned r",credible,True,-152.0
+30900IA,1937-07-03 09:00:00,3105.0,Central Pacific,uncertain,True,-128.0
+30920MC,1937-07-03 09:20:00,3105.0,Los Angeles,not,True,-48.0
+31057CC,1937-07-03 10:57:00,3105.0,"Honolulu, Hawaii",credible,True,325.0
+31115MC,1937-07-03 11:15:00,,"Los Angeles, CA",not,True,378.0
+31330CF,1937-07-03 13:30:00,3105.0,Los Angeles,not,True,472.0
+31455ML,1937-07-03 14:55:00,3488.0,"Oakland, CA",not,True,242.0
+31655BL,1937-07-03 16:55:00,,Los Angeles,not,True,-239.0
+31900PX,1937-07-03 19:00:00,,"Ashland, Kentucky",credible,False,-508.0
+40620CC,1937-07-04 06:20:00,3105.0,Honolulu,uncertain,True,-480.0
+40645IA,1937-07-04 06:45:00,3110.0,Central Pacific,uncertain,True,-531.0
+40650HD,1937-07-04 06:50:00,3105.0,Howland Island,credible,True,-539.0
+40653IA,1937-07-04 06:53:00,3110.0,Central Pacific,uncertain,True,-543.0
+40720BR,1937-07-04 07:20:00,3105.0,Baker Island,credible,True,-567.0
+40834PU,1937-07-04 08:34:00,3105.0,"Mokapu Point, Oahu",credible,True,-494.0
+40850IA,1937-07-04 08:50:00,3105.0,Central Pacific,not,True,-453.0
+40851IA,1937-07-04 08:51:00,3105.0,Central Pacific,uncertain,True,-450.0
+40854IA,1937-07-04 08:54:00,3105.0,Central Pacific,not,True,-441.0
+40936IA,1937-07-04 09:36:00,3105.0,Central Pacific,not,True,-294.0
+41005IA,1937-07-04 10:05:00,3105.0,Central Pacific,not,True,-169.0
+41012PU,1937-07-04 10:12:00,3105.0,"Mokapu Point, Oahu",uncertain,True,-137.0
+41022PU,1937-07-04 10:22:00,3105.0,"Mokapu Point, Oahu",credible,True,-91.0
+41031PU,1937-07-04 10:31:00,3105.0,"Mokapu Point, Oahu",credible,True,-48.0
+41031PU,1937-07-04 10:31:00,3105.0,"Mokapu Point, Oahu",uncertain,True,-48.0
+41035CC,1937-07-04 10:35:00,3105.0,Honolulu,credible,True,-29.0
+41037IA,1937-07-04 10:37:00,3105.0,Central Pacific,not,True,-20.0
+41057IA,1937-07-04 10:57:00,3105.0,Central Pacific,not,True,75.0
+41059IA,1937-07-04 10:59:00,3105.0,Central Pacific,not,True,85.0
+41110PU,1937-07-04 11:10:00,3105.0,"Mokapu Point, Oahu",uncertain,True,137.0
+41114IA,1937-07-04 11:14:00,3105.0,Central Pacific,not,True,155.0
+41122IA,1937-07-04 11:22:00,3105.0,Central Pacific,not,True,192.0
+41127IA,1937-07-04 11:27:00,3105.0,Central Pacific,not,True,215.0
+41200CV,1937-07-04 12:00:00,6210.0,San Francisco,uncertain,True,354.0
+41153CV,1937-07-04 11:53:00,3105.0,San Francisco,uncertain,True,326.0
+41200CC,1937-07-04 12:00:00,3105.0,Honolulu,credible,True,354.0
+41215WD,1937-07-04 12:15:00,3105.0,Wake Island,credible,True,409.0
+41200DN,1937-07-04 12:00:00,3105.0,"Wahiawa, Oahu, Hawaii",uncertain,True,354.0
+41330MC,1937-07-04 13:30:00,6210.0,Los Angeles,not,True,584.0
+41437PY,1937-07-04 14:37:00,3105.0,Midway Island,uncertain,True,560.0
+41500RH,1937-07-04 15:00:00,15525.0,"Rock Springs, Wyoming",credible,True,512.0
+41500CB,1937-07-04 15:00:00,18630.0,"Toronto, Canada",credible,True,512.0
+41512PY,1937-07-04 15:12:00,3105.0,Midway Island,credible,True,480.0
+41523PU,1937-07-04 15:23:00,3105.0,"Mokapu, Oahu",credible,True,446.0
+41553PY,1937-07-04 15:53:00,3105.0,Midway Island,credible,True,336.0
+50630PU,1937-07-05 06:30:00,3105.0,"Mokapu Point, Oahu",credible,True,-347.0
+50630CC,1937-07-05 06:30:00,3105.0,Honolulu,credible,True,-347.0
+50638PY,1937-07-05 06:38:00,3105.0,Midway Island,credible,True,-381.0
+50700TA,1937-07-05 07:00:00,3105.0,"Tutuila, Samoa",credible,True,-467.0
+50714TA,1937-07-05 07:14:00,3105.0,"Tutuila, Samoa",credible,True,-514.0
+50727TA,1937-07-05 07:27:00,3105.0,"Tutuila, Samoa",credible,True,-553.0
+50730CV,1937-07-05 07:30:00,3105.0,San Francisco,credible,True,-561.0
+50815CV,1937-07-05 08:15:00,3105.0,San Francisco,credible,True,-640.0
+50907HD,1937-07-05 09:07:00,3105.0,Howland Island,uncertain,True,-627.0
+50908HD,1937-07-05 09:08:00,3105.0,Howland Island,credible,True,-626.0
+50910BR,1937-07-05 09:10:00,3105.0,Baker Island (30 miles south of Howland Island),credible,True,-623.0
+50915CV,1937-07-05 09:15:00,3105.0,San Francisco,credible,True,-615.0
+50916HD,1937-07-05 09:16:00,3105.0,Howland Island,credible,True,-613.0
+50916CS,1937-07-05 09:16:00,15525.0,San Francisco,credible,True,-613.0
+50916HN,1937-07-05 09:16:00,,"Auburn, Washington",not,True,-613.0
+50925HD,1937-07-05 09:25:00,3105.0,Howland Island,uncertain,True,-595.0
+50948WD,1937-07-05 09:48:00,3105.0,Wake Island,credible,True,-536.0
+51015CV,1937-07-05 10:15:00,3105.0,San Francisco,credible,True,-441.0
+51105HD,1937-07-05 11:05:00,3105.0,Howland Island,credible,True,-210.0
+51115CV,1937-07-05 11:15:00,3105.0,San Francisco,credible,True,-158.0
+51130WE,1937-07-05 11:30:00,3105.0,Oahu,credible,True,-78.0
+51200ME,1937-07-05 12:00:00,3105.0,"Melbourne, Australia",credible,True,86.0
+51215CV,1937-07-05 12:15:00,3105.0,San Francisco,credible,True,168.0
+51223WD,1937-07-05 12:23:00,3105.0,Wake Island,credible,True,210.0
+51230PN,1937-07-05 12:30:00,3105.0,"Los Angeles, CA",not,True,247.0
+51305CV,1937-07-05 13:05:00,3105.0,San Francisco,credible,True,415.0
+51350PU,1937-07-05 13:50:00,3105.0,"Mokapu Point, Oahu",uncertain,True,583.0
+51417CV,1937-07-05 14:17:00,3105.0,San Francisco,credible,True,646.0
+51700CB,1937-07-05 17:00:00,18630.0,"Toronto, Canada",credible,False,360.0
+52130KK,1937-07-05 21:30:00,24840.0,"St. Petersburg, Florida",credible,False,-690.0
+60812HD,1937-07-06 08:12:00,3105.0,Howland Island,uncertain,True,-573.0
+60831RL,1937-07-06 08:31:00,,"Dennison, Ohio",not,True,-633.0
+60500YG,1937-07-06 05:00:00,,Willmette. Illinois,not,False,367.0
+61040CV,1937-07-06 10:40:00,3105.0,Unknown,not,True,-613.0
+61400CB,1937-07-06 14:00:00,18630.0,"Toronto, Canada",credible,True,450.0
+61435ML,1937-07-06 14:35:00,3488.0,"Oakland, CA",not,True,601.0
+70330TN,1937-07-07 03:30:00,3105.0,"5 miles NW of El Paso, TX",not,False,547.0
+70700TN,1937-07-07 07:00:00,3105.0,"5 miles NW of El Paso, TX",not,True,45.0
+70747KB,1937-07-07 07:47:00,3105.0,Honolulu,uncertain,True,-230.0
+71125HD,1937-07-07 11:25:00,3105.0,Howland Island,credible,True,-673.0
+71210ML,1937-07-07 12:10:00,,"Oakland, CA",not,True,-491.0
+71220HD,1937-07-07 12:20:00,3105.0,Howland Island,credible,True,-440.0
+71230LC,1937-07-07 12:30:00,15525.0,"St. Stephens, New Brunswick, Canada",credible,True,-386.0
+71430ML,1937-07-07 14:30:00,3105.0,"Oakland, CA",not,True,354.0
+80245FZ,1937-07-08 02:45:00,1420.0,"Hilo airport, Hawaii",not,False,171.0
+80540HS,1937-07-08 05:40:00,3105.0,"Conrad, Montana",not,True,590.0
+80710HD,1937-07-08 07:10:00,3105.0,Howland Island,uncertain,True,257.0
+80718HD,1937-07-08 07:18:00,3105.0,Howland Island,credible,True,214.0
+90200MS,1937-07-09 02:00:00,6210.0,"San Francisco, CA",not,False,-340.0
+90300AD,1937-07-09 03:00:00,,"Okmulgee, Oklahoma",not,False,8.0
+90300RD,1937-07-09 03:00:00,,"Schulter, Oklahoma (8 miles south of Okmulgee, Okl",not,False,8.0
+90712HD,1937-07-09 07:12:00,3105.0,Howland Island,uncertain,True,440.0
+90800FS,1937-07-09 08:00:00,,"20 miles east of Yreka, California",not,True,217.0
+90844HD,1937-07-09 08:44:00,3105.0,Howland Island,uncertain,True,-32.0

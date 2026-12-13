@@ -1,0 +1,190 @@
+{
+ "n_table_values": 131,
+ "table_range_in": [
+  0.0,
+  57.0
+ ],
+ "tide_ocean_mm": {
+  "lag_min": 20,
+  "amp_ratio": 0.898,
+  "msl_in_table_datum_in": 26.2,
+  "rms_in": 4.65,
+  "rms_in_at_zero_lag": 5.1
+ },
+ "tide_lagoon_gauge_mm": {
+  "lag_min": -40,
+  "amp_ratio": 1.102,
+  "msl_in_table_datum_in": 26.2,
+  "rms_in": 4.84,
+  "rms_in_at_zero_lag": 7.06
+ },
+ "without_2_july": {
+  "n": 128,
+  "lag_min": 15,
+  "amp_ratio": 0.91,
+  "msl_in_table_datum_in": 26.5,
+  "rms_in": 4.11,
+  "rows_2_july": [
+   {
+    "gmt": "1937-07-02 21:15",
+    "tighar_in": 10.0,
+    "fit_in": 26.7,
+    "table_minus_fit_in": -16.7
+   },
+   {
+    "gmt": "1937-07-02 22:00",
+    "tighar_in": 17.0,
+    "fit_in": 32.2,
+    "table_minus_fit_in": -15.2
+   },
+   {
+    "gmt": "1937-07-02 22:52",
+    "tighar_in": 24.0,
+    "fit_in": 37.6,
+    "table_minus_fit_in": -13.6
+   }
+  ]
+ },
+ "by_day": {
+  "2": {
+   "n": 3,
+   "best_lag_min": 145,
+   "rms_in": 1.82,
+   "rms_in_at_common_lag": 15.22
+  },
+  "3": {
+   "n": 25,
+   "best_lag_min": 50,
+   "rms_in": 2.27,
+   "rms_in_at_common_lag": 3.85
+  },
+  "4": {
+   "n": 41,
+   "best_lag_min": 25,
+   "rms_in": 1.9,
+   "rms_in_at_common_lag": 2.32
+  },
+  "5": {
+   "n": 31,
+   "best_lag_min": 15,
+   "rms_in": 1.93,
+   "rms_in_at_common_lag": 1.93
+  },
+  "6": {
+   "n": 7,
+   "best_lag_min": 20,
+   "rms_in": 1.22,
+   "rms_in_at_common_lag": 1.25
+  },
+  "7": {
+   "n": 13,
+   "best_lag_min": 15,
+   "rms_in": 2.58,
+   "rms_in_at_common_lag": 2.58
+  },
+  "8": {
+   "n": 5,
+   "best_lag_min": 0,
+   "rms_in": 0.42,
+   "rms_in_at_common_lag": 2.21
+  },
+  "9": {
+   "n": 6,
+   "best_lag_min": -40,
+   "rms_in": 10.74,
+   "rms_in_at_common_lag": 14.88
+  }
+ },
+ "hindcast_in_table_datum": {
+  "1937-07-02 17:50": {
+   "hindcast_in": 8.8,
+   "tighar_table_in": []
+  },
+  "1937-07-02 20:13": {
+   "hindcast_in": 19.9,
+   "tighar_table_in": []
+  },
+  "1937-07-02 21:00": {
+   "hindcast_in": 26.4,
+   "tighar_table_in": [
+    10.0
+   ]
+  },
+  "1937-07-02 21:30": {
+   "hindcast_in": 30.5,
+   "tighar_table_in": [
+    10.0,
+    17.0
+   ]
+  },
+  "1937-07-02 22:30": {
+   "hindcast_in": 37.6,
+   "tighar_table_in": [
+    17.0,
+    24.0
+   ]
+  },
+  "1937-07-02 23:15": {
+   "hindcast_in": 41.0,
+   "tighar_table_in": [
+    24.0
+   ]
+  },
+  "1937-07-03 00:00": {
+   "hindcast_in": 42.3,
+   "tighar_table_in": []
+  },
+  "1937-07-03 02:00": {
+   "hindcast_in": 34.2,
+   "tighar_table_in": [
+    40.0
+   ]
+  },
+  "1937-07-03 06:00": {
+   "hindcast_in": 6.6,
+   "tighar_table_in": [
+    14.0,
+    14.0,
+    14.0,
+    14.0
+   ]
+  },
+  "1937-07-03 07:00": {
+   "hindcast_in": 7.5,
+   "tighar_table_in": [
+    11.0,
+    12.0
+   ]
+  },
+  "1937-07-04 15:00": {
+   "hindcast_in": 46.4,
+   "tighar_table_in": [
+    51.0,
+    50.0,
+    48.0,
+    47.0
+   ]
+  },
+  "1937-07-05 14:17": {
+   "hindcast_in": 51.7,
+   "tighar_table_in": [
+    49.0,
+    51.0
+   ]
+  },
+  "1937-07-07 17:17": {
+   "hindcast_in": 55.6,
+   "tighar_table_in": [
+    57.0,
+    57.0
+   ]
+  }
+ },
+ "hindcast_max_in_table_datum_2_to_9_july": 56.9,
+ "tighar_aircraft_spot_in": 52,
+ "tighar_max_tide_for_engine_in": 76,
+ "model_m2_hull_vs_gardner": {
+  "amp_ratio": 0.905,
+  "hull_later_min": -2.8
+ }
+}

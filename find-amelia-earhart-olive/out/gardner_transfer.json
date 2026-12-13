@@ -1,0 +1,255 @@
+{
+ "transfer": [
+  {
+   "name": "M2",
+   "gauge_kanton_mm": 369.6,
+   "gauge_kanton_phase": 167.6,
+   "model_kanton_mm": 433.2,
+   "model_kanton_phase": 139.5,
+   "model_gardner_mm": 489.0,
+   "model_gardner_phase": 145.3,
+   "amp_ratio": 1.129,
+   "phase_lag_deg": 5.8
+  },
+  {
+   "name": "S2",
+   "gauge_kanton_mm": 136.4,
+   "gauge_kanton_phase": 182.5,
+   "model_kanton_mm": 175.4,
+   "model_kanton_phase": 144.8,
+   "model_gardner_mm": 199.0,
+   "model_gardner_phase": 148.7,
+   "amp_ratio": 1.134,
+   "phase_lag_deg": 3.9
+  },
+  {
+   "name": "N2",
+   "gauge_kanton_mm": 81.9,
+   "gauge_kanton_phase": 170.5,
+   "model_kanton_mm": 103.3,
+   "model_kanton_phase": 138.1,
+   "model_gardner_mm": 117.1,
+   "model_gardner_phase": 141.2,
+   "amp_ratio": 1.133,
+   "phase_lag_deg": 3.2
+  },
+  {
+   "name": "K2",
+   "gauge_kanton_mm": 37.5,
+   "gauge_kanton_phase": 176.3,
+   "model_kanton_mm": 47.1,
+   "model_kanton_phase": 139.8,
+   "model_gardner_mm": 54.6,
+   "model_gardner_phase": 143.1,
+   "amp_ratio": 1.16,
+   "phase_lag_deg": 3.3
+  },
+  {
+   "name": "K1",
+   "gauge_kanton_mm": 25.7,
+   "gauge_kanton_phase": 127.8,
+   "model_kanton_mm": 33.0,
+   "model_kanton_phase": 109.9,
+   "model_gardner_mm": 46.1,
+   "model_gardner_phase": 84.3,
+   "amp_ratio": 1.397,
+   "phase_lag_deg": -25.6
+  },
+  {
+   "name": "O1",
+   "gauge_kanton_mm": 21.2,
+   "gauge_kanton_phase": 96.7,
+   "model_kanton_mm": 23.2,
+   "model_kanton_phase": 74.9,
+   "model_gardner_mm": 31.6,
+   "model_gardner_phase": 58.7,
+   "amp_ratio": 1.363,
+   "phase_lag_deg": -16.2
+  },
+  {
+   "name": "P1",
+   "gauge_kanton_mm": 7.5,
+   "gauge_kanton_phase": 131.4,
+   "model_kanton_mm": 10.4,
+   "model_kanton_phase": 107.3,
+   "model_gardner_mm": 14.6,
+   "model_gardner_phase": 82.4,
+   "amp_ratio": 1.407,
+   "phase_lag_deg": -24.9
+  },
+  {
+   "name": "Q1",
+   "gauge_kanton_mm": 4.4,
+   "gauge_kanton_phase": 67.7,
+   "model_kanton_mm": 4.6,
+   "model_kanton_phase": 47.5,
+   "model_gardner_mm": 6.6,
+   "model_gardner_phase": 38.5,
+   "amp_ratio": 1.432,
+   "phase_lag_deg": -9.0
+  }
+ ],
+ "kanton_gauge_vs_ocean_model_m2": {
+  "amp_ratio": 0.853,
+  "delay_min": 58.2
+ },
+ "m2_time_lag_gardner_after_kanton_min": 12.1,
+ "high_and_low_waters_gmt": [
+  [
+   "01 03:50",
+   -466
+  ],
+  [
+   "01 10:10",
+   407
+  ],
+  [
+   "01 16:20",
+   -422
+  ],
+  [
+   "01 22:40",
+   406
+  ],
+  [
+   "02 05:00",
+   -468
+  ],
+  [
+   "02 11:30",
+   440
+  ],
+  [
+   "02 17:50",
+   -442
+  ],
+  [
+   "03 00:00",
+   408
+  ],
+  [
+   "03 06:20",
+   -503
+  ],
+  [
+   "03 12:40",
+   507
+  ],
+  [
+   "03 19:10",
+   -509
+  ],
+  [
+   "04 01:20",
+   445
+  ],
+  [
+   "04 07:30",
+   -569
+  ],
+  [
+   "04 13:50",
+   596
+  ],
+  [
+   "04 20:20",
+   -602
+  ],
+  [
+   "05 02:30",
+   504
+  ],
+  [
+   "05 08:40",
+   -649
+  ],
+  [
+   "05 15:00",
+   683
+  ],
+  [
+   "05 21:20",
+   -693
+  ],
+  [
+   "06 03:30",
+   562
+  ],
+  [
+   "06 09:30",
+   -722
+  ],
+  [
+   "06 15:50",
+   748
+  ],
+  [
+   "06 22:10",
+   -756
+  ],
+  [
+   "07 04:20",
+   605
+  ],
+  [
+   "07 10:20",
+   -769
+  ],
+  [
+   "07 16:40",
+   779
+  ],
+  [
+   "07 23:00",
+   -780
+  ],
+  [
+   "08 05:10",
+   620
+  ],
+  [
+   "08 11:10",
+   -781
+  ],
+  [
+   "08 17:30",
+   772
+  ],
+  [
+   "08 23:40",
+   -763
+  ],
+  [
+   "09 05:50",
+   610
+  ],
+  [
+   "09 11:50",
+   -755
+  ],
+  [
+   "09 18:10",
+   731
+  ],
+  [
+   "10 00:20",
+   -714
+  ],
+  [
+   "10 06:30",
+   576
+  ],
+  [
+   "10 12:30",
+   -696
+  ],
+  [
+   "10 18:50",
+   665
+  ]
+ ],
+ "range_mm": [
+  -781,
+  779
+ ]
+}

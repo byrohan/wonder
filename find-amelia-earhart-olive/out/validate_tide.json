@@ -1,0 +1,152 @@
+{
+ "gauges": [
+  {
+   "gauge": "Tarawa",
+   "lat": 1.36,
+   "lon": 172.93,
+   "n_hours": 52303,
+   "M2": {
+    "gauge_mm": 592.2,
+    "model_mm": 581.3,
+    "amp_ratio_gauge_over_model": 1.019,
+    "gauge_later_than_model_min": 6.8
+   },
+   "S2": {
+    "gauge_mm": 307.1,
+    "model_mm": 297.1,
+    "amp_ratio_gauge_over_model": 1.034,
+    "gauge_later_than_model_min": 6.2
+   },
+   "whole_tide_best_lag_min": 5,
+   "whole_tide_correlation_at_best_lag": 0.99
+  },
+  {
+   "gauge": "Nauru",
+   "lat": -0.53,
+   "lon": 166.91,
+   "n_hours": 45892,
+   "M2": {
+    "gauge_mm": 543.4,
+    "model_mm": 546.6,
+    "amp_ratio_gauge_over_model": 0.994,
+    "gauge_later_than_model_min": 0.0
+   },
+   "S2": {
+    "gauge_mm": 302.8,
+    "model_mm": 306.0,
+    "amp_ratio_gauge_over_model": 0.989,
+    "gauge_later_than_model_min": 0.3
+   },
+   "whole_tide_best_lag_min": 0,
+   "whole_tide_correlation_at_best_lag": 0.9812
+  },
+  {
+   "gauge": "Christmas",
+   "lat": 2.01,
+   "lon": 202.51,
+   "n_hours": 48680,
+   "M2": {
+    "gauge_mm": 271.7,
+    "model_mm": 275.3,
+    "amp_ratio_gauge_over_model": 0.987,
+    "gauge_later_than_model_min": -2.3
+   },
+   "S2": {
+    "gauge_mm": 89.2,
+    "model_mm": 89.5,
+    "amp_ratio_gauge_over_model": 0.997,
+    "gauge_later_than_model_min": -1.8
+   },
+   "whole_tide_best_lag_min": -5,
+   "whole_tide_correlation_at_best_lag": 0.8523
+  },
+  {
+   "gauge": "Kanton",
+   "lat": -2.81,
+   "lon": 188.29,
+   "n_hours": 32332,
+   "M2": {
+    "gauge_mm": 382.0,
+    "model_mm": 433.0,
+    "amp_ratio_gauge_over_model": 0.882,
+    "gauge_later_than_model_min": 55.9
+   },
+   "S2": {
+    "gauge_mm": 143.3,
+    "model_mm": 175.3,
+    "amp_ratio_gauge_over_model": 0.818,
+    "gauge_later_than_model_min": 71.7
+   },
+   "whole_tide_best_lag_min": 55,
+   "whole_tide_correlation_at_best_lag": 0.9699
+  },
+  {
+   "gauge": "Penrhyn",
+   "lat": -8.98,
+   "lon": 201.95,
+   "n_hours": 48801,
+   "M2": {
+    "gauge_mm": 95.2,
+    "model_mm": 126.6,
+    "amp_ratio_gauge_over_model": 0.751,
+    "gauge_later_than_model_min": 90.0
+   },
+   "S2": {
+    "gauge_mm": 23.9,
+    "model_mm": 31.8,
+    "amp_ratio_gauge_over_model": 0.753,
+    "gauge_later_than_model_min": 86.0
+   },
+   "whole_tide_best_lag_min": 90,
+   "whole_tide_correlation_at_best_lag": 0.8108
+  },
+  {
+   "gauge": "Funafuti",
+   "lat": -8.5,
+   "lon": 179.21,
+   "n_hours": 49714,
+   "M2": {
+    "gauge_mm": 575.2,
+    "model_mm": 573.2,
+    "amp_ratio_gauge_over_model": 1.004,
+    "gauge_later_than_model_min": 1.8
+   },
+   "S2": {
+    "gauge_mm": 242.4,
+    "model_mm": 237.5,
+    "amp_ratio_gauge_over_model": 1.021,
+    "gauge_later_than_model_min": 2.7
+   },
+   "whole_tide_best_lag_min": 0,
+   "whole_tide_correlation_at_best_lag": 0.9695
+  },
+  {
+   "gauge": "Pago Pago",
+   "lat": -14.28,
+   "lon": 189.32,
+   "n_hours": 43588,
+   "M2": {
+    "gauge_mm": 378.3,
+    "model_mm": 379.3,
+    "amp_ratio_gauge_over_model": 0.997,
+    "gauge_later_than_model_min": 11.6
+   },
+   "S2": {
+    "gauge_mm": 59.5,
+    "model_mm": 68.0,
+    "amp_ratio_gauge_over_model": 0.874,
+    "gauge_later_than_model_min": 8.0
+   },
+   "whole_tide_best_lag_min": 10,
+   "whole_tide_correlation_at_best_lag": 0.9644
+  }
+ ],
+ "summary": {
+  "m2_timing_other_six_gauges_min": {
+   "mean": 18.0,
+   "sd": 32.5,
+   "min": -2.3,
+   "max": 90.0
+  }
+ }
+}

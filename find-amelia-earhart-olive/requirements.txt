@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+requests
+utide
+netCDF4
+matplotlib
+pymupdf
+skyfield
