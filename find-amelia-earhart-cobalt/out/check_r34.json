@@ -1,0 +1,14 @@
+{
+ "ontario": {
+  "within_12nm": 12589,
+  "forward_half": 5990,
+  "within_45deg": 2918,
+  "within_45deg_and_on_line_by_1918": 0
+ },
+ "steamer": {
+  "within_12nm": 250,
+  "forward_half": 113,
+  "within_45deg": 49,
+  "within_45deg_and_on_line_by_1918": 28
+ }
+}
