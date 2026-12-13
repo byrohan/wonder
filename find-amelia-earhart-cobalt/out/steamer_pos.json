@@ -1,0 +1,38 @@
+[
+ {
+  "case": "forecast belief of R25, reanalysis wind",
+  "aim_nm_south_of_nauru": 90,
+  "steamer_position": "new",
+  "ontario": 0.0345,
+  "ontario_and_on_line_by_1918": 0.001,
+  "steamer": 0.1339,
+  "steamer_and_on_line_by_1918": 0.0646
+ },
+ {
+  "case": "forecast belief of R25, reanalysis wind",
+  "aim_nm_south_of_nauru": 60,
+  "steamer_position": "new",
+  "ontario": 0.0008,
+  "ontario_and_on_line_by_1918": 0.0,
+  "steamer": 0.222,
+  "steamer_and_on_line_by_1918": 0.1071
+ },
+ {
+  "case": "best evidence (R51): believed ESE 23 then ENE 18, wind corrected",
+  "aim_nm_south_of_nauru": 90,
+  "steamer_position": "new",
+  "ontario": 0.1477,
+  "ontario_and_on_line_by_1918": 0.0046,
+  "steamer": 0.0029,
+  "steamer_and_on_line_by_1918": 0.0012
+ },
+ {
+  "case": "best evidence (R51): believed ESE 23 then ENE 18, wind corrected",
+  "aim_nm_south_of_nauru": 60,
+  "steamer_position": "new",
+  "ontario": 0.1157,
+  "ontario_and_on_line_by_1918": 0.0019,
+  "steamer": 0.0735,
+  "steamer_and_on_line_by_1918": 0.0353
+ }
+]

@@ -33,6 +33,9 @@ python3 -m venv .venv
 .venv/bin/python myrtlebank.py       # logbook voyage against newspaper notices for the Myrtlebank
 .venv/bin/python check_r41.py        # re-run of R41
 .venv/bin/python check_r49.py        # re-run of R49
+.venv/bin/python check_r54.py        # the logbook ship's own course and speed (R54)
+.venv/bin/python steamer_pos.py      # sighting shares with the corrected steamer position (about 3 min)
+.venv/bin/python check_r52.py        # own-code re-run of R52
 .venv/bin/python sighting_map.py     # map of the tracks, ships and Nauru
 .venv/bin/python check_r37.py        # own-code re-run of R37
 .venv/bin/python check_r28.py        # own-code re-run of R28

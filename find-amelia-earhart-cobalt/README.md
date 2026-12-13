@@ -278,6 +278,16 @@ Raw downloads go to `data/` (not committed).
     search-engine summaries; the archive refuses scripted reading and the pages have not been
     read at first hand here.
 
+17. **The steamer's own course and speed** (`check_r54.py`, `steamer_pos.py`). Another agent (R54)
+    read the ship's logged course 340 and speed 11 kt off the card image in the raw ICOADS
+    record; re-read here. That puts the ship at 1.5154 S 167.1427 E at 1030 GMT, 60 nm from
+    Nauru (the telegram says "at least 60 miles south of Nauru"), not the 1.67 S 167.28 E used
+    in items 11-15. With the new position the share of flights passing the steamer within 12 nm
+    at 1015-1115 GMT becomes: forecast belief of item 10, aim 90 nm south of Nauru 13.4 % (was
+    20.6 %), aim 60 nm 22.2 % (was 15.3 %); best-evidence case of item 14, aim 90 nm 0.3 % (was
+    1.3 %), aim 60 nm 7.4 % (was 14.5 %). Ontario shares are unchanged. The other steamer
+    figures in items 11-15 still use the old position.
+
 ## Limits
 
 * 20CRv3 assimilates only surface pressure, and there were few barometers in the equatorial
