@@ -21,7 +21,7 @@ Nothing here locates the aircraft. What the work does establish, with the caveat
   11 kt, puts it 60 nm from Nauru at 1030 GMT 2 July, when Nauru heard Earhart say "a ship in sight
   ahead" (item 17; earlier items used 62-72 nm from a cruder run-on). A State Department telegram of 3 July
   relays Nauru naming the ship as the Myrtlebank, "at least 60 miles south of Nauru", arrived at
-  daybreak; the logbook ship arrives two hours before sunrise (items 1, 8, 13). Newspaper
+  daybreak; the logbook ship arrives two to three hours before sunrise (items 1, 8, 13, 17). Newspaper
   shipping notices for the Myrtlebank (left Auckland 24 June, left Nauru 3 July for Lyttelton) match
   the logbook voyage, so the logbook ship is very probably the Myrtlebank (item 16).
 * **Timing against geometry.** At steady airspeed a 1030 pass of USS Ontario leaves the aircraft
