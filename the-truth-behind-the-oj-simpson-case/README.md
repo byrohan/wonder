@@ -32,3 +32,25 @@ I matched the flight numbers and airport pairs read from two separate tags on [M
 * [July 10](https://walraven.org/simpson/jul10.html), 4773–4801. Interpreting the 06:05 Los Angeles call to the Chicago hotel in origin time gives 08:05 in Chicago, **144 minutes after gate arrival**. Subtracting the greeter's approximate ten minutes for bags and seven to ten for driving (July 13, 3491–3495 and 3554–3559) leaves 124–127 minutes for all other activities. That is not observed time in the room. [Simpson's deposition](https://walraven.org/simpson/oj_depo8.html), 4114–4164, describes the hotel arrival time as a guess inferred from the journey.
 
 The flight file contains no passenger or luggage information. It cannot verify boarding by any individual, the time of a check-in, or earlier events in Los Angeles.
+
+## A same-account control for the two 22:03 calls
+
+Run `python3 calls.py`. See [the carrier custodian on June 21](https://walraven.org/simpson/jun21.html), HTML lines 2315–2348, 2386–2431, 2444–2517, 2556–2580, 2677–2708. Telephone numbers are unnecessary. I used the durations read from backup records. The charge column rounds up, so two one-minute charges need not occupy two minutes. The witness described a switch timer recording when each call was made. The incomplete second attempt is still a recorded event.
+
+| Displayed time | Actual durations read in order (seconds) | Charged minutes |
+|---|---|---|
+| 14:18 | 189 | 4 |
+| 14:22 | 46, 13 | 1, 1 |
+| 14:23 | 87 | 2 |
+| 14:24 | 90 | 2 |
+| 22:03 | 33, 23 | 1, 1 |
+
+The repeated discussion of 14:24 is counted once. The witness clarifies which entry is under discussion and the question at line 2515 summarizes four afternoon calls following 14:18. This is a reading of testimony, not the original switch output.
+
+**A check independent of the evening pair.** Suppose one account makes serial nonoverlapping calls in the given order. Assume each duration measures occupancy from start to end. Suppose the printed times were end minutes. From the end of the first 14:22 call to the end of the 14:24 call, the next three durations alone require 13 + 87 + 90 = **190 seconds**. Four reported ends can span at most 179 seconds on a whole-second grid (strictly less than 180 in continuous time). An arbitrary common shift of the clock, including nearest-minute display, cannot cure that conflict. It takes at least 6 seconds of independent symmetric tolerance on the stamps, or equivalent changes to durations, order or overlap. Even reducing each duration by three seconds leaves 181 seconds. Dropping any one of the four rows makes the alternative feasible. This tests an interpretation of four rows, without alleging any carrier error.
+
+**If the minute contains the start**, all five afternoon rows fit. The first 14:22 start can be only 00–13 seconds into that minute. A minimum delay between successive calls greater than 11 seconds is inconsistent with the afternoon sequence. This is a limit on a common mandatory delay, not a limit on every individual gap.
+
+Under the same assumptions, on the switch clock, the first evening call starts at **22:03:00–26**, the second starts at **22:03:33–59** and the second ends at **22:03:56–22:04:22**. The possible starts are coupled. There are 378 legal whole-second pairs, with no probability assigned. A five-second minimum gap cuts the latest first start to 22:03:21. A two-second reduction in each duration permits 22:03:28. On a continuous scale the first start is strictly before 22:03:27 for the baseline durations. If the carrier instead rounded the start to nearest minute, shift all three baseline ranges 30 seconds earlier. No absolute clock calibration follows. The records alone do not locate the handset, establish who used it, specify when speech began or imply a journey started on hang-up.
+
+The solver projects all valid start assignments forward and then removes states with no valid completion. Tests use direct enumeration and a separate count over interior states. Taking the billed minute counts as exact elapsed durations fails for both sequences.
