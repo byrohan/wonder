@@ -34,6 +34,7 @@ python3 core_set.py
 # python3 arrival_sensitivity.py
 # python3 strength.py
 # python3 strength_gain.py
+# python3 engine_hours.py   # after core_set.py
 # python3 noseover.py   # after strength.py
 # python3 smoke.py
 # python3 arrival.py   # needs the neighbouring find-amelia-earhart-cobalt folder and its data

@@ -621,6 +621,30 @@ Violet said. The tide conclusion does not: even with the link 12 dB better at 20
 distance, no more than 5% of passing arrivals find the strip bare. The reason is in the arrival times: loosening
 the test admits flights that left the Howland area earlier, but only by about 20 minutes at the early end.
 
+## 28. Fuel left on the reef against the hours on the air
+
+The Gardner account has the radio fed by an engine run on the reef. `engine_hours.py` sets the fuel left on
+arrival (same draws as section 14) against the time on the air the catalog implies.
+
+Supply, US gallons left on arrival (5%, 25%, median, 75%, 95%): turning down the line at once 6, 28, 58, 95,
+153; leaving after the 2013 GMT message 3, 17, 38, 68, 120. At 6 gallons an hour of engine running that is a
+median 9.6 hours (at once) or 6.4 hours (late); at 4 and 10 gallons an hour, 14 and 6 hours, or 10 and 4.
+
+Demand: the 57 credible receptions fall in 41 distinct quarter hours over six nights (8, 10, 18, 1, 3, 1),
+about 10 hours if each quarter hour means 15 minutes of engine. The 38 core receptions of section 23 fall in
+21 quarter hours, about 5 hours.
+
+| share of arrivals with the fuel for | 4 gal/h | 6 gal/h | 10 gal/h |
+|---|---|---|---|
+| 5 hours, turning at once | 82% | 72% | 55% |
+| 10 hours, turning at once | 64% | 47% | 21% |
+| 5 hours, leaving after 2013 | 71% | 58% | 37% |
+| 10 hours, leaving after 2013 | 47% | 30% | 9% |
+
+Fuel does not rule the account out, and does not strain it unless the whole credible list is taken at face
+value with a thirsty engine. The idle consumption of the engine is the number that matters and is not
+documented here. Fuel in the tanks that a tail-down aircraft cannot reach is not allowed for.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -628,10 +652,10 @@ the test admits flights that left the Howland area earlier, but only by about 20
 
 About twelve minutes in all, most of it small downloads. Outputs go to `out/`. `data/` is not in git.
 
-Seven scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `strength_gain.py`, `reach.py`,
-`noseover.py`, `smoke.py`) reuse the flight-and-fuel draws of the
+Eight scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `strength_gain.py`, `reach.py`,
+`noseover.py`, `smoke.py`, `engine_hours.py`) reuse the flight-and-fuel draws of the
 neighbouring folder `find-amelia-earhart-cobalt`. Check that folder out beside this one and run its `fetch_20cr.py`
-and `winds.py` first; then run the seven by hand.
+and `winds.py` first; then run the eight by hand.
 
 ## Sources
 
