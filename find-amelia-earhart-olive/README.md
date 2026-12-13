@@ -78,7 +78,7 @@ So the pattern is real in the ratings but not distinguishable from the listening
     pip install -r requirements.txt
     ./run_all.sh
 
-About two minutes after the downloads. Outputs go to `out/`. `data/` is not in git.
+About six minutes in all. Outputs go to `out/`. `data/` is not in git.
 
 ## Sources
 
@@ -108,3 +108,44 @@ What this is worth: a dated, positioned record, made for another purpose, of the
 Jaluit in the week of the disappearance, and it did not go toward Mili. What it cannot say: the archive holds
 merchant ships that kept weather logs. Naval vessels (the survey ship usually named in the Mili story) are not
 in it, and a ship in port made no reports, so local trips of a day or two from Jaluit would not show.
+
+## 5. The height of the reef flat, measured from orbit with the tide as the ruler
+
+Section 2 had to borrow TIGHAR's figure for how high the reef stands. This section measures it.
+
+Water absorbs near-infrared light within a few decimetres. A reef pixel is bright in near-infrared while exposed
+and darkens as the sea covers it. Sentinel-2 passed over Nikumaroro 304 times between 2022 and 2026, always at
+2207 GMT, at tides from -0.80 to +0.49 m. `reef_fetch.py` reads a 2.9 x 2.7 km window of each pass from the public
+copies on AWS. `reef.py` keeps the 116 passes that are clear over the north-west corner, tags each with the sea
+level from section 1 (plus the Kanton gauge's non-tidal sea level that day, where the gauge was working: 53
+passes), and fits to every 10 m pixel the sea level `z` at which it starts to darken.
+
+- On the reef flat 100 to 700 m north of the Norwich City wreck (the stretch usually proposed for a landing),
+  574 of 900 pixels give a clean fit. Their flooding level is **+0.02 m about mean sea level** (middle 80%:
+  -0.40 to +0.08 m; -0.04 m if the gauge correction is left out). The three 50 m bands going inshore from the
+  wreck's longitude give +0.02, +0.02 and 0.00 m.
+- TIGHAR's 2006 table put the aircraft's position at 52 inches on its datum, which is 0.65 m above mean sea level
+  by the fit in section 2. No part of the strip floods that late: the highest tenth floods at +0.08 m.
+
+`reef_1937.py` then puts the 1937 tide on that level. Mean sea level was lower in 1937, so two cases are carried:
+no change, and the Kanton gauge's own trend (2.05 mm a year over 41 years) run back to 1937, which gives -0.13 m.
+
+| GMT, 2-3 July 1937 | water over the strip, no sea-level change | with the Kanton trend |
+|---|---|---|
+| 1750 (low water) to 2100 | dry | dry |
+| 2200 | 0.19 m (7 in) | 0.06 m (2 in) |
+| 2230 | 0.27 m (11 in) | 0.14 m (6 in) |
+| 2300 | 0.33 m (13 in) | 0.21 m (8 in) |
+| 0000 (high water) | 0.39 m (15 in) | 0.26 m (10 in) |
+| 0200 | 0.18 m (7 in) | 0.06 m (2 in) |
+| dry again from | 0250 | 0210 |
+
+So the strip was dry until 2110 to 2150 GMT and then under water for about five hours. An aircraft that left the
+Howland area after the 2013 GMT message could not be there before about 2230.
+
+For the radio signals: at 41 or 42 of TIGHAR's 57 credible receptions the strip was dry; at 5 to 12 it was under
+more than 0.3 m; at none or one was the water above the 24 inch (0.61 m) propeller clearance TIGHAR quotes.
+
+Limits. `z` is the ocean tide level at which a pixel begins to be covered under ordinary surf, which is the right
+quantity for "was there water on it", but it is not a surveyed height. It assumes Gardner's sea level moves with
+Kanton's, and that the reef surface is where it was in 1937. Ten-metre pixels cannot see a single dry lane.

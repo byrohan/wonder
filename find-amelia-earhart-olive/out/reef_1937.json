@@ -1,0 +1,171 @@
+{
+ "strip": "strip_100_700m_north_of_wreck_within_150m_of_its_longitude",
+ "z_m": 0.02,
+ "z_tide_only_m": -0.04,
+ "z_p10_p90_m": [
+  -0.4,
+  0.08
+ ],
+ "kanton_trend_mm_per_yr": 2.05,
+ "years_used": 41,
+ "msl_1937_about_record_mean_m": -0.128,
+ "no_sea_level_change": {
+  "07-02 17:50": {
+   "sea_level_m": -0.44,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 19:10": {
+   "sea_level_m": -0.34,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 20:10": {
+   "sea_level_m": -0.17,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 21:00": {
+   "sea_level_m": 0.0,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 22:00": {
+   "sea_level_m": 0.21,
+   "depth_over_strip_m": 0.19,
+   "depth_in": 7.4
+  },
+  "07-02 22:30": {
+   "sea_level_m": 0.29,
+   "depth_over_strip_m": 0.27,
+   "depth_in": 10.6
+  },
+  "07-02 23:00": {
+   "sea_level_m": 0.35,
+   "depth_over_strip_m": 0.33,
+   "depth_in": 13.2
+  },
+  "07-03 00:00": {
+   "sea_level_m": 0.41,
+   "depth_over_strip_m": 0.39,
+   "depth_in": 15.3
+  },
+  "07-03 01:00": {
+   "sea_level_m": 0.35,
+   "depth_over_strip_m": 0.33,
+   "depth_in": 13.2
+  },
+  "07-03 02:00": {
+   "sea_level_m": 0.2,
+   "depth_over_strip_m": 0.18,
+   "depth_in": 7.2
+  },
+  "07-03 03:00": {
+   "sea_level_m": -0.01,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-03 04:00": {
+   "sea_level_m": -0.23,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "strip_under_water_from_to_gmt": [
+   "07-02 21:10",
+   "07-03 02:50"
+  ],
+  "deepest_m": 0.39,
+  "with_z_p90": {
+   "under_water_from": "07-02 21:30",
+   "depth_at_2230": 0.21,
+   "depth_at_0000": 0.33
+  },
+  "credible_receptions": {
+   "n": 57,
+   "strip_dry": 41,
+   "depth_over_0p3m": 12,
+   "depth_over_0p61m_prop_clearance": 1,
+   "deepest_m": 0.63
+  }
+ },
+ "kanton_trend_back_to_1937": {
+  "07-02 17:50": {
+   "sea_level_m": -0.57,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 19:10": {
+   "sea_level_m": -0.47,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 20:10": {
+   "sea_level_m": -0.3,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 21:00": {
+   "sea_level_m": -0.12,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-02 22:00": {
+   "sea_level_m": 0.08,
+   "depth_over_strip_m": 0.06,
+   "depth_in": 2.3
+  },
+  "07-02 22:30": {
+   "sea_level_m": 0.16,
+   "depth_over_strip_m": 0.14,
+   "depth_in": 5.6
+  },
+  "07-02 23:00": {
+   "sea_level_m": 0.23,
+   "depth_over_strip_m": 0.21,
+   "depth_in": 8.1
+  },
+  "07-03 00:00": {
+   "sea_level_m": 0.28,
+   "depth_over_strip_m": 0.26,
+   "depth_in": 10.2
+  },
+  "07-03 01:00": {
+   "sea_level_m": 0.23,
+   "depth_over_strip_m": 0.21,
+   "depth_in": 8.1
+  },
+  "07-03 02:00": {
+   "sea_level_m": 0.08,
+   "depth_over_strip_m": 0.06,
+   "depth_in": 2.2
+  },
+  "07-03 03:00": {
+   "sea_level_m": -0.14,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "07-03 04:00": {
+   "sea_level_m": -0.36,
+   "depth_over_strip_m": 0.0,
+   "depth_in": 0.0
+  },
+  "strip_under_water_from_to_gmt": [
+   "07-02 21:50",
+   "07-03 02:10"
+  ],
+  "deepest_m": 0.26,
+  "with_z_p90": {
+   "under_water_from": "07-02 22:10",
+   "depth_at_2230": 0.08,
+   "depth_at_0000": 0.2
+  },
+  "credible_receptions": {
+   "n": 57,
+   "strip_dry": 42,
+   "depth_over_0p3m": 5,
+   "depth_over_0p61m_prop_clearance": 0,
+   "deepest_m": 0.5
+  }
+ },
+ "tighar_2006_aircraft_height_about_msl_m": 0.65
+}

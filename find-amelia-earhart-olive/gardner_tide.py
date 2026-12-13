@@ -30,6 +30,22 @@ def model(name, p):
     w = np.array([(1 - fy) * (1 - fx), (1 - fy) * fx, fy * (1 - fx), fy * fx]); v = np.array([z[i, j], z[i, j + 1], z[i + 1, j], z[i + 1, j + 1]]); ok = ~np.isnan(v)
     return complex(np.sum(w[ok] * v[ok]) / np.sum(w[ok]))                              # bilinear over the ocean cells present
 
+
+def predictor(version="ocean"):
+    """Return f(times) -> tide at Gardner in mm about the 1972-2026 mean sea level of the Kanton record, plus the Kanton
+    record's own non-tidal residual (observed minus fitted tide), daily means, as a pandas Series."""
+    s = load().dropna(); c = utide.solve(s.index, s.values, lat=LAT, method="ols", conf_int="none", trend=False, nodal=True, verbose=False)
+    resid = pd.Series(s.values - utide.reconstruct(s.index, c, verbose=False).h, index=s.index).resample("1D").mean()
+    names = ["M2", "S2", "N2", "K2", "K1", "O1", "P1", "Q1"]; frq = c.aux.frq; A0, g0 = c.A.copy(), c.g.copy(); kM2, kK1 = list(c.name).index("M2"), list(c.name).index("K1")
+    gauge = lambda k: A0[k] * np.exp(-1j * np.radians(g0[k])); zg = {n: model(n, GARDNER) for n in names}; zk = {n: model(n, KANTON) for n in names}
+    for k, n in enumerate(c.name):
+        semi, diur = 0.07 < frq[k] < 0.09, 0.03 < frq[k] < 0.05
+        if version == "ocean": z = zg[n] if n in zg else gauge(k) * (zg["M2"] / gauge(kM2)) if semi else gauge(k) * (zg["K1"] / gauge(kK1)) if diur else gauge(k) if frq[k] < 0.03 else 0.0
+        else: z = gauge(k) * ((zg[n] / zk[n]) if n in zg else (zg["M2"] / zk["M2"]) if semi else (zg["K1"] / zk["K1"]) if diur else 1.0)
+        c.A[k] = abs(z); c.g[k] = np.degrees(-np.angle(z)) % 360 if abs(z) > 0 else 0.0
+    mean = c.mean
+    return (lambda times: utide.reconstruct(pd.DatetimeIndex(times), c, verbose=False).h - mean), resid
+
 def main():
     os.makedirs(O, exist_ok=True); s = load().dropna()
     c = utide.solve(s.index, s.values, lat=LAT, method="ols", conf_int="none", trend=False, nodal=True, verbose=False)

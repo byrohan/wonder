@@ -7,3 +7,6 @@ netCDF4
 matplotlib
 pymupdf
 skyfield
+rasterio
+pystac-client
+pyproj

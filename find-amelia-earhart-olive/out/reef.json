@@ -1,0 +1,108 @@
+{
+ "scenes": 304,
+ "clear": 116,
+ "clear_with_gauge": 53,
+ "tide_plus_gauge": {
+  "scenes": 53,
+  "sea_level_range_m": [
+   -0.59,
+   0.62
+  ]
+ },
+ "tide_only": {
+  "scenes": 116,
+  "sea_level_range_m": [
+   -0.64,
+   0.59
+  ]
+ },
+ "mean_gauge_anomaly_m": 0.095,
+ "whole_western_reef": {
+  "pixels": 18870,
+  "fitted": 1918,
+  "z_median_m": -0.04,
+  "z_p10_p90_m": [
+   -0.5,
+   0.08
+  ],
+  "z_median_tide_only_m": -0.14,
+  "k_median": 4.0
+ },
+ "strip_100_700m_north_of_wreck_within_150m_of_its_longitude": {
+  "pixels": 900,
+  "fitted": 574,
+  "z_median_m": 0.02,
+  "z_p10_p90_m": [
+   -0.4,
+   0.08
+  ],
+  "z_median_tide_only_m": -0.04,
+  "k_median": 4.0
+ },
+ "north_strip_0_50m_inshore_of_wreck_longitude": {
+  "pixels": 300,
+  "fitted": 241,
+  "z_median_m": 0.02,
+  "z_p10_p90_m": [
+   -0.36,
+   0.08
+  ],
+  "z_median_tide_only_m": -0.04,
+  "k_median": 4.0
+ },
+ "north_strip_50_100m_inshore_of_wreck_longitude": {
+  "pixels": 300,
+  "fitted": 198,
+  "z_median_m": 0.02,
+  "z_p10_p90_m": [
+   -0.4,
+   0.06
+  ],
+  "z_median_tide_only_m": -0.04,
+  "k_median": 4.0
+ },
+ "north_strip_100_150m_inshore_of_wreck_longitude": {
+  "pixels": 300,
+  "fitted": 135,
+  "z_median_m": 0.0,
+  "z_p10_p90_m": [
+   -0.4,
+   0.08
+  ],
+  "z_median_tide_only_m": -0.08,
+  "k_median": 4.0
+ },
+ "north_strip_150_200m_inshore_of_wreck_longitude": {
+  "pixels": 300,
+  "fitted": 90,
+  "z_median_m": -0.36,
+  "z_p10_p90_m": [
+   -0.44,
+   0.02
+  ],
+  "z_median_tide_only_m": -0.5,
+  "k_median": 4.0
+ },
+ "north_strip_200_300m_inshore_of_wreck_longitude": {
+  "pixels": 600,
+  "fitted": 51,
+  "z_median_m": -0.4,
+  "z_p10_p90_m": [
+   -0.56,
+   -0.34
+  ],
+  "z_median_tide_only_m": -0.6,
+  "k_median": 4.0
+ },
+ "strip_100_600m_south_of_wreck": {
+  "pixels": 750,
+  "fitted": 6,
+  "z_median_m": 0.11,
+  "z_p10_p90_m": [
+   0.09,
+   0.13
+  ],
+  "z_median_tide_only_m": null,
+  "k_median": 4.0
+ }
+}
