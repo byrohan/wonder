@@ -96,3 +96,9 @@ A drogued buoy was inside the March 31 area at all four six-hourly fixes. Both p
 [Full grid and method](SEASON.md) · [Sensitivity to coherent drift errors](STRESS.md) · [Figure](results/season.png)
 
 The initial grid has a high-overlap interval near 31.3°S. The follow-up tests show why it cannot exclude a launch area. Run `python3 season_check.py` and `python3 stress_check.py` for offline audits.
+
+## What surface records matter to the two R4 image blanks?
+
+[March 19 flight-line comparison](FOCUS.md) · [Figure](results/focus.png)
+
+Near the southern blank nearly all simulated geographic opportunities depend on March 19. A 40 NM search pattern means even complete overlap can give very few close approaches to the inferred lines. Run `python3 focus_check.py` to check the counts.
