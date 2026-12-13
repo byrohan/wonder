@@ -1,0 +1,80 @@
+[
+ {
+  "aim_nm_south_of_nauru": 75,
+  "ontario": 0.0068,
+  "steamer": 0.2233,
+  "steamer_and_on_line_by_1918": 0.1111,
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.4
+  ],
+  "steamer_draws_nm_along_line_plus_NNW": [
+   31.8,
+   58.9,
+   89.4
+  ],
+  "steamer_draws_tas_kt": [
+   123.1,
+   133.6,
+   144.9
+  ],
+  "steamer_draws_position_time_gmt_h": [
+   5.6,
+   6.2,
+   6.9
+  ]
+ },
+ {
+  "aim_nm_south_of_nauru": 45,
+  "ontario": 0.0001,
+  "steamer": 0.1319,
+  "steamer_and_on_line_by_1918": 0.0587,
+  "steamer_draws_meet_line_gmt_h": [
+   18.4,
+   19.4,
+   20.6
+  ],
+  "steamer_draws_nm_along_line_plus_NNW": [
+   -2.5,
+   22.7,
+   47.4
+  ],
+  "steamer_draws_tas_kt": [
+   122.9,
+   133.5,
+   144.6
+  ],
+  "steamer_draws_position_time_gmt_h": [
+   5.6,
+   6.2,
+   6.9
+  ]
+ },
+ {
+  "aim_nm_south_of_nauru": 30,
+  "ontario": 0.0,
+  "steamer": 0.047,
+  "steamer_and_on_line_by_1918": 0.0181,
+  "steamer_draws_meet_line_gmt_h": [
+   18.5,
+   19.5,
+   20.7
+  ],
+  "steamer_draws_nm_along_line_plus_NNW": [
+   -20.4,
+   3.9,
+   26.5
+  ],
+  "steamer_draws_tas_kt": [
+   122.4,
+   132.9,
+   144.1
+  ],
+  "steamer_draws_position_time_gmt_h": [
+   5.6,
+   6.2,
+   6.8
+  ]
+ }
+]

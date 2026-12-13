@@ -291,7 +291,11 @@ Raw downloads go to `data/` (not committed).
     to 325 (aim 90 nm, was 1,596) and 8,812 (aim 60 nm, was 17,174); they have 125 gal at 1912
     and run dry at a median 2208. Item 11 re-run (`out/sighting2d_r54.json`): on a direct track the
     steamer is passed within 12 nm at 1015-1115 GMT in 0.08 % of draws (was 0.47 %), so Ontario
-    is 139 times the likelier sighting (was 25). Items 12-13 still use the old position.
+    is 139 times the likelier sighting (was 25). Item 13's table re-run (`steamer_aims.py`,
+    forecast belief of item 10): steamer share 13.4 % aimed 90 nm south of Nauru, 22.3 % at 75,
+    22.2 % at 60, 13.2 % at 45, 4.7 % at 30. The best fit is now a track 60-75 nm south of
+    Nauru, which is where the telegram puts the aircraft; those flights meet the line at a
+    median 1924 GMT, about 60 nm NNW of Howland. Item 12 still uses the old position.
 
 ## Limits
 
