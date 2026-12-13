@@ -1,0 +1,14 @@
+{
+ "1937-07-02 sun rise GMT": "02 Jul 1746",
+ "1937-07-02 sun set GMT": "03 Jul 0537",
+ "1937-07-02 civil_twilight dawn GMT": "02 Jul 1723",
+ "1937-07-02 civil_twilight dusk GMT": "03 Jul 0600",
+ "1937-07-03 sun rise GMT": "03 Jul 1746",
+ "1937-07-03 sun set GMT": "04 Jul 0537",
+ "1937-07-03 civil_twilight dawn GMT": "03 Jul 1723",
+ "1937-07-03 civil_twilight dusk GMT": "04 Jul 0600",
+ "first_evening_opening_3_July_GMT": {
+  "no change since 1937, bare below -0.4 m": "0457-0738",
+  "sea 0.128 m lower in 1937, bare below -0.4 m": "0413-0821"
+ }
+}

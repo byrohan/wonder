@@ -855,6 +855,11 @@ reach the beach dry-shod at once, but the way was open some eight hours later an
 (Two earlier commits of this paragraph were wrong: the first had the low reef awash at low water, the second
 gave the opening as "an hour or so".)
 
+That first evening opening came late in the day. `daylight.py` puts sunset at Gardner at 0537 GMT on 3 July and
+the end of civil twilight at 0600; the opening began at 0457 (0413 in the lower sea-level case). So the first
+chance to cross came with 40 to 85 minutes of daylight left, and the Moon was a thin waning crescent that rose
+before dawn. Sunrise on 2 July was at 1746 GMT, four minutes before low water.
+
 One consequence matters for the radio tests of sections 3, 23 and 30. They assume the aircraft stayed on the
 strip, where the tide decides when an engine can run. If it was moved to the beach at that first evening
 opening, the tide no longer limits its transmissions at all. And no reception that TIGHAR rates credible
