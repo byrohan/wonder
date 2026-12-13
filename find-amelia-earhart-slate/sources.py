@@ -8,6 +8,16 @@ NODC = ("https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/"
 JAC = 'https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/'
 ICO = 'https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/'
 HASH = {
+    'ocean01.gz': '5010bc91ac13dcfcd6aa169856494fd7aad98b42db3e821993699fe54fd4e4c5',
+    'ocean02.gz': '774ae22afbd3c01eac53d80efacdc6da3e1b6bbb7e525d5680f32c1a339ff233',
+    'ocean03.gz': '013a273147275d1323d849a0c60db757fe5d87c23073e23f5cf5925e6816a78a',
+    'ocean04.gz': 'c636a4fb8b6e04d77b2f0ffdb9b9c254533ad3f740f7f95eb158ff06628b6308',
+    'ocean05.gz': 'fe921a82f27449b5dcbed35c6620fffccb49913634e627fc5e2e6fcef0a430f3',
+    'ocean08.gz': '0138a7f68ed6e7894d2a9d2cc84b7ad7919089f90cc47d3e498c01196223279f',
+    'ocean09.gz': '0140533f39248a6754eb06b2d98ac597835d25d349b09a960c44ffd3c33f1d1d',
+    'ocean10.gz': '1ea5965e5c13e620701f4b8fa70f9bcf7975c9efd697374a92e5d0561c9e3625',
+    'ocean11.gz': 'f168c89bfa6dfa926b6dd19f671512d9c32cc79e10b69e37fd4f89a7597627d6',
+    'ocean12.gz': '4c641582fe766637813aac70ec7e143db118dc8ccb560b7e9bb597ed9e158d7d',
     'nodc/11.dat': '77189b11c504bbc5388c85c3a8284c154176b16295057825bf96a63d5bf3c5df',
     'nodc/12.dat': '329fd49afbd7a55cda28dcd2f5043f73c0f7d4280aa162eb1c89b2833596c8ee',
     'nodc/28.dat': 'f60591028edffccfd0636833a762e8f5ac312bbfefe9abc84a7a11c2083e801e',

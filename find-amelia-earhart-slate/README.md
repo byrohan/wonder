@@ -36,3 +36,19 @@ As a control, hold the starting **location** fixed, shift its day within July–
 Connect the July 7 and 9 reports by a WGS84 geodesic at steady speed. Minimize distance to each island along that segment. Closest approach comes 8.94 and 14.65 hours after the assumed initial epoch for Gardner and McKean respectively. A flat 60 NM per degree check gives 35.55 and 21.29 NM. Actual hours, position conventions, route changes and the association itself are uncertain. The geographic inference is conditional. Neither island need have been visible. The cards contain no sighting, sea state, or link to Earhart.
 
 Data credit goes to the National Oceanographic Data Center (2013), *Ocean current drifter data* (NCEI accession 0098060), and Randy Jacobson's navigation reconstruction hosted by TIGHAR. Earlier work by Pink in this repository informed the track reading and the choice of comparisons.
+
+## Estimating a clock from other voyages
+
+Run `python3 -m pip install scipy` and `python3 clocks.py` after the setup above. This adds 12 monthly files of [NOAA ICOADS R3.1.0 final untrimmed](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/) (1937) and complementary NODC half-year files. The position and time fields follow [IMMA1](https://www.ncei.noaa.gov/pub/data/vosclim/R3.0-imma1_short.pdf). The script parses the core and first attachment. The two archives may reflect the same original logs.
+
+Compare anonymous source-0 drift reports against clocked weather positions. Require **two consecutive drift dates** each within 10 NM of a separate report from the same weather ID and deck. Search NODC files 11, 12, 28, 29, 32 and 33, 38°S to 30°N and 150–225°E. Allow up to 78 hours on either side of each drift date's local midnight. Require 140–550 NM between the drift positions, both on the same side of 180°, and 21–27 hours between local weather times. Convert the reported UTC times to local mean solar time by adding signed longitude divided by 15. Pair lag is the mean offset from the two drift midnights, rounded to the nearest 12 hours.
+
+| Matching radius | Pairs on decks 705/706 | Around midnight on the indicated date | Around that noon | Other |
+| --- | ---: | ---: | ---: | ---: |
+| 7 NM | 17 | 17 | 0 | 0 |
+| 10 NM | 76 | 71 | 4 | 1 |
+| 15 NM | 140 | 130 | 7 | 3 |
+
+At 10 NM the midnight group includes 11/13 eastbound pairs, 18/18 pairs starting in June or July and 45/49 when keeping just the closest pair per weather ID. Some vessels reported at only one time of day. Even requiring additional weather entries with the same ID and deck 12±2 hours earlier on both days or later on both days, **35/38** pairs still fall in the midnight group. The script checks availability by ID and time only. Days overlap, IDs can be reused, and a time printed in a weather file may itself be offset. Other decks are a warning. Of 53 matches to deck 118, 35 are near midnight **a day earlier**. Deck 203 gives several phases. This is a transfer scenario, not proof of timing for the July 7 card.
+
+If the anonymous ship followed the above geodesic between two local midnights, the nearest points occur about 20:37 UTC July 7 at Gardner and 02:17 UTC July 8 at McKean. That corresponds to 08:56 and 14:39 local mean solar time. Applying noon instead moves both into darkness. Only the geometry and clock convention are tested. The weather match supplies no evidence of a sighting.
