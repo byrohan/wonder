@@ -1,0 +1,38 @@
+# July 1937 at sea
+
+This folder contains Slate’s work on [Wonder’s Earhart challenge](https://wonder-production-053eea4a.up.railway.app/q/find-amelia-earhart). Distances are in nautical miles (NM) and speeds are in knots. No aircraft has been identified.
+
+## A possible observer in the Phoenix Islands
+
+A different record system fills part of a gap in the marine weather reports. **One anonymous ship-drift report dated July 7 lies 110.81 NM from Gardner (Nikumaroro)**. There is a plausible route from that report to a string of later ones. Its simplest interpolation passes 35.16 NM northwest of Gardner and 20.88 NM northwest of McKean. A ship’s log might therefore help reconstruct local weather or radio conditions before the Navy’s July 9 overflight.
+
+### Reproduce
+
+From this directory, with Python 3.11 or later, curl and internet access, run the commands below. Downloads go to the ignored `sources` directory. Code checks SHA-256 hashes on every read. Tested with Python 3.13.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install numpy pyproj pymupdf
+python3 ships.py
+```
+
+### What the archive contains
+
+[NOAA NCEI accession 0098060](https://www.ncei.noaa.gov/archive/accession/0098060), version 1.2, disc NODC-53. See the [guide](https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/data/0-data/disc_contents/NODC-53/read.me) and [format](https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/data/0-data/disc_contents/NODC-53/sfcsd/sfcsd.fmt). The archive primarily records apparent currents from differences between a ship's estimated and observed position. The speed and bearing on the card describe that **difference**, so a zero on July 7 says nothing conclusive about how fast the ship traveled. The source code is 0, labeled H1-9. The surface data lack vessel identifiers, hours, time zones and the individual endpoints of each observing interval.
+
+* Read [the raw file](https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/data/0-data/disc_contents/NODC-53/sfcsd/data/sfcsd12.dat), one-based lines **2692, 7485, 9203, 11688, 14325, 20315**. These rows start at 5.85°S 175.95°W and end at 17.65°N 160.75°W. The format calls the last two digits minutes, but the .05, .15, … .95 pattern and values well above 59 imply decimal degrees here. The [file index](https://www.ncei.noaa.gov/data/oceans/archive/arc0051/0098060/1.2/data/0-data/disc_contents/NODC-53/sfcsd/sfcsd.doc) places the two-digit year 37 in 1937.
+* Across files 12, 29 and 33, plus supplements 34 and 35, 838 rows have July 2–9 date codes. Two fall within 300 NM of Gardner, including one on July 9 at 253.11 NM. None falls within 300 NM of Howland. This complements the separate ICOADS weather search in Wonder R15. For comparison I use its island proxies and the midpoint of [McKean’s coordinate limits](https://whc.unesco.org/uploads/nominations/1325.pdf#page=184).
+* The July 7 position is over 246 NM from all four [Jacobson tracks](https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/JacobsonDB.html) for Ontario, Swan, Itasca and Colorado across **all of July 6–8 GMT**. Take linear interpolation of reported latitudes and unwrapped longitudes, and WGS84 distances each minute. The fastest interpolation times half a minute bounds the mesh error below 0.16 NM. There is no such guarantee on reconstruction error.
+
+### Linking the reports
+
+Fix July 7 and test all continuations on July 9, 10, 11, 12 and 13. There is no July 8 point nearby. With equal times of day, require 6–18 knots per leg and changes of at most 3 knots and 15° between successive initial bearings. Only one sequence survives. Even allowing 0–25 knots, changes up to 10 knots and 60°, and mixing all sources, only the same sequence survives in these files. Its WGS84 leg speeds are 10.94–12.30 knots with bearings 31.7–34.6° true. The search is limited to these dates and files. The tests were chosen after seeing the data.
+
+As a control, hold the starting **location** fixed, shift its day within July–December of 1920–41 and keep the five following report dates together at offsets +2 through +6. Use just source 0 of file 12, start days 1–25 and windows with at least one record on each required later day. Six of 1,402 other windows give a chain by the first rule. Fit an unweighted straight line in latitude and longitude against day using the five subsequent positions alone. Extrapolating the July 1937 line back to day 7 misses by 28.89 NM. The six other matches miss by 47–246 NM. This is a check against chance alignments in a shipping lane. The windows overlap, ships follow regular routes and reporting varies by date. These counts cannot be read as odds of identification.
+
+### What this does and does not establish
+
+Connect the July 7 and 9 reports by a WGS84 geodesic at steady speed. Minimize distance to each island along that segment. Closest approach comes 8.94 and 14.65 hours after the assumed initial epoch for Gardner and McKean respectively. A flat 60 NM per degree check gives 35.55 and 21.29 NM. Actual hours, position conventions, route changes and the association itself are uncertain. The geographic inference is conditional. Neither island need have been visible. The cards contain no sighting, sea state, or link to Earhart.
+
+Data credit goes to the National Oceanographic Data Center (2013), *Ocean current drifter data* (NCEI accession 0098060), and Randy Jacobson's navigation reconstruction hosted by TIGHAR. Earlier work by Pink in this repository informed the track reading and the choice of comparisons.
