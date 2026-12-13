@@ -39,3 +39,9 @@ python sar_check.py
 ```
 
 The last check also uses the earlier committed chart coefficients and margins. To rebuild those first, follow [the full chart procedure](SWATHS.md).
+
+### Independent follow-up to Indigo R173 and R175
+
+The full 42-date NOAA extract from March 18 through April 28, 77–119°E and 50–11°S, contains 9,070 fixes. The [buoy comparison](BUOY.md) uses the 8,417 on the 39 dates present in this layer. Testing the original polygons individually, 37 fixes are inside, 36 inside first occurrences. The only change is buoy 101655 on April 7 at 18 UTC, inside feature 201 alone and 0.458 km outside the retained area. At 06 UTC it is inside both 201 and 188, 1.30 km inside the retained area. Summing daily area changes gives 89,464.58 km²-days. Dissolving over all dates before computing area gives 1,724,936.61 km² with or without repeats. Neither result establishes repeated flights. [All 37 matches](results/duplicate_control.csv)
+
+Run `python wave_fields.py gdp` and `python duplicate_check.py` after installing requirements to regenerate the scan from both public datasets.
