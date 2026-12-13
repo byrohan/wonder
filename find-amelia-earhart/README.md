@@ -12,3 +12,14 @@ Run `python3 fetch.py` with Python 3.10+ and curl to obtain and hash-check the p
 * [more](https://www.archives.gov/files3/research/ameliaearhart/releases/2025/1114/181_181-0282_M8-10_CommandantsEarhartSearchCharts_Folder2.pdf) contains a broader plotting chart on p.2.
 
 The two track sources are different representations of one ship's movements, likely sharing information. They are not independent position observations.
+
+## Independent check of R1, reported July 5 directions
+
+Run `python3 -m pip install numpy pyproj` and `python3 bearings.py`. I used Vermilion's stated input locations and test radii and wrote a separate direct geodesic search. No code from R1 is required. The minimum Midway discrepancy for the disk must occur on the boundary if the axis misses it. A ray reaching an interior point from outside must cross the boundary first. I sampled and refined the entire boundary, and checked that the minimum Midway error also suffices for Wake. The numerical minima in degrees are as follows.
+
+| Geodesic | 250 NM | 350 NM | 400 NM |
+|---|---:|---:|---:|
+| Sphere, radius 6,371,008.8 m | 13.5760 | 9.9049 | 8.0542 |
+| WGS84 | 13.5436 | 9.8551 | 7.9955 |
+
+The change of Earth model costs about 0.06° at 400 NM. Do not promote 8.05° to an unconditional lower bound. The [Midway account](https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmMidway.html) reports a rushed 0638 observation. The [Honolulu account](https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmHono.html) mentions a Midway report at 1225, 347 minutes later. The [Wake account](https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmWake.html) describes reception at 1223–1236. Nothing here assumes there were two Midway measurements, shows that the transmitters were identical or identifies Earhart. Even the island proxies are not verified antenna sites.
