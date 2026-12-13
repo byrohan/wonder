@@ -51,7 +51,7 @@ def wall(day, hhmm, airport):
         raise ValueError(hhmm)
     return datetime(1994, 6, day, tzinfo=ZONES[airport]) + (60*h+m)*MIN
 
-def operations():
+def operations(keys=(OUT, BACK), *, route_day=None):
     with bz2.open(file(), 'rt', encoding='ascii', newline='') as src:
         hdr = next(csv.reader(src))
         for line in src:
@@ -59,7 +59,10 @@ def operations():
                 continue
             row = dict(zip(hdr, next(csv.reader([line])), strict=True))
             key = (row['FlightNum'], row['Origin'], row['Dest'])
-            if key not in (OUT, BACK):
+            if route_day is not None:
+                origin,dest,day_filter = route_day
+                if key[1:]!=(origin,dest) or int(row["DayofMonth"])!=day_filter: continue
+            elif key not in keys:
                 continue
             if row['Cancelled'] != '0' or row['Diverted'] != '0':
                 raise ValueError(f'check operation status {key}, day {row["DayofMonth"]}')
