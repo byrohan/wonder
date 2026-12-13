@@ -822,9 +822,20 @@ not of 1937.
 
 Getting there is another matter. Section 5's fit puts the reef between the strip and the beach lower than the
 strip: flooding level -0.36 m at 150 to 200 m inshore of the wreck's longitude and -0.40 m at 200 to 300 m
-(90 and 51 pixels fitted, so thinly measured), against +0.02 m on the strip. That is the dark band beside the
-beach in the pictures of section 31. An aircraft moving from the strip to the beach would cross a moat about
-0.4 m deeper than the strip, awash even at the low water of 2 July (-0.44 to -0.57 m).
+(90 and 51 pixels fitted, so thinly measured), against +0.02 m on the strip. A direct look agrees
+(`out/moat.json`, cloud-guarded passes, median brightness by distance seaward of the beach):
+
+| sea level | passes | 10-30 m | 30-50 m | 50-80 m | 80-120 m | 120-180 m |
+|---|---|---|---|---|---|---|
+| below -0.45 m | 8 | 1813 | 1634 | 1537 | 1430 | 1820 |
+| -0.45 to -0.3 m | 11 | 1320 | 1106 | 1034 | 1110 | 1305 |
+| -0.1 to +0.1 m | 10 | 901 | 448 | 440 | 692 | 822 |
+
+At the lowest waters the whole width is bare. Near mean sea level the band 30 to 80 m off the beach is about
+half as bright as the reef farther out: it floods first. So the way from the strip to the beach was open on
+bare rock only while the sea was below about -0.4 m, which on 2 July was the hour or so round low water at
+1750 GMT, before the last radio message. After that an aircraft crossing to the beach went through water
+deeper than on the strip. (An earlier commit of this paragraph had this the wrong way round.)
 
 What it means for the story: an aircraft that stayed dry while the reef was flooded would have been on open
 sand in front of the scrub, where the Navy flyers of 9 July were looking. An aircraft out on the reef would
