@@ -3633,6 +3633,19 @@ sonar's contacts: the nearest are half a mile off, weak, and absent from the raw
 **Limits.** One change at a time. The wind is the reanalysis wind of section 53 (14.5 kt from the east at
 1,000 ft), not a measured one. The 2023 rectangles are those of section 67.
 
+## 82. One picture
+
+`overview.py`, `out/overview.png`.
+
+![where the sea map stands](out/overview.png)
+
+What remains after the sonar of 2002 to 2017 (colour), the charted sonar (cyan), the frame drawn on the
+searchers' chart (yellow, section 78), the first 2,000 sq nm of the consensus search order (white boxes,
+section 80), where half of what remains would lie if the wind was not allowed for on the line (magenta,
+section 81), the vessels seen from orbit in the 2023 and 2024 seasons (green triangles, section 73), the
+2023 sonar target that proved to be rock (green ring) and the one aircraft-sized contact in the 2009
+records (star, section 70).
+
 ## Rerun
 
     pip install -r requirements.txt
