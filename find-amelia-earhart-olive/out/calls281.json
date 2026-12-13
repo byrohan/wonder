@@ -1,0 +1,531 @@
+{
+ "text": "281 NORTH HOWLAND CALL KHAQQ BEYOND NORTH DONT HOLD WITH US MUCH LONGER ABOVE WATER SHUT OFF",
+ "window_gmt_5_july": [
+  "1130",
+  "1230"
+ ],
+ "log_records": 606,
+ "logged_1040_to_1300": [
+  {
+   "gmt": "1044",
+   "end": "1046",
+   "source": "ITASCA2",
+   "record": 1263,
+   "khz": null,
+   "key": false,
+   "literal": "NRUI WRKNG NPM"
+  },
+  {
+   "gmt": "1045",
+   "end": "",
+   "source": "WAKE",
+   "record": 1726,
+   "khz": null,
+   "key": false,
+   "literal": "At 1045 listening watch on 3105 was stopped and the circuit watch opened. Immediately after sequence, it was decided that BH, BF, and BI would start a DF watch immediately using C6 for QSO from the DF as on the previous night."
+  },
+  {
+   "gmt": "1045",
+   "end": "",
+   "source": "MIDWAY",
+   "record": 1752,
+   "khz": null,
+   "key": false,
+   "literal": "and at 1045 GCT contacted KNBF again who instructed us to open the DF..."
+  },
+  {
+   "gmt": "1047",
+   "end": "1105",
+   "source": "ITASCA2",
+   "record": 1264,
+   "khz": 3105.0,
+   "key": true,
+   "literal": "STILL HEAR WEAK CARRIER ON 3105 es nw hear weak cw SIGS LITTIE HIGHER IN FREQ ES ABOUT 20 WPM BUT UNREAD"
+  },
+  {
+   "gmt": "1103",
+   "end": "",
+   "source": "MIDWAY",
+   "record": 1753,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "...to open the DF which was done at 1103. At this time, a strong carrier was heard on 3105 KC and a shot taken on it with gonio resulting in a QTE of 175 which proved to be some unidentified station probably in South America or Russia and was later definitely disregarded as a possibility. A check up revealed that it was just about a half degree on the dial from the position where this strange fone signal was being received. This steady unmodulated carrier continued for over two hours."
+  },
+  {
+   "gmt": "1105",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1499,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "WEAK CARRIER ON 3105. NO CALL GIVE. NO CALL GIVEN. UNILATERAL BEARING IMPOSSIBLE DUE TO NIGHT EFFECT. USING SMALL PACKED COMPASS TO DETERMINE RELATIVE DIRECTION. BEARING ONLY OPPROXIMATE [SIC] SSE OR NNW"
+  },
+  {
+   "gmt": "1107",
+   "end": "1124",
+   "source": "ITASCA2",
+   "record": 1265,
+   "khz": 3105.0,
+   "key": true,
+   "literal": "HEAR ONE CARRIER CONTINUOUSLY AND TWO AND SOMETIMES THREE CW CODE SIGS BUT MAKE OUT NIL"
+  },
+  {
+   "gmt": "1110",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1500,
+   "khz": 2670.0,
+   "key": false,
+   "literal": "CALLING NRUI WITH PP 2670"
+  },
+  {
+   "gmt": "1125",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1266,
+   "khz": null,
+   "key": false,
+   "literal": "WATCH RELD BY L G BELLARTS CRM SKED IN 5 Min wid K6GNW G E THOMPSON RM3C"
+  },
+  {
+   "gmt": "1140",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1267,
+   "khz": null,
+   "key": false,
+   "literal": "CALLED K6GNW BUT NO ANSWER SENT BLIND TO GET ON COMPASS DURING SKED 0030 0130"
+  },
+  {
+   "gmt": "1200",
+   "end": "1205",
+   "source": "ITASCA2",
+   "record": 1268,
+   "khz": null,
+   "key": false,
+   "literal": "L.G.B. CRM ON"
+  },
+  {
+   "gmt": "1212",
+   "end": "",
+   "source": "WAKE",
+   "record": 1727,
+   "khz": null,
+   "key": false,
+   "literal": "Accordingly at 1212, I opened the DF guard on 3105 KC;"
+  },
+  {
+   "gmt": "1213",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1269,
+   "khz": 7500.0,
+   "key": true,
+   "literal": "NRUI CLNG KHAQQ INDICATE RECEPTION BY FOUR LONG DASHES AND THEN GIVE BEARING HOWLAND NORTH OR SOUTH DE NRUI 7500"
+  },
+  {
+   "gmt": "1215",
+   "end": "1219",
+   "source": "ITASCA2",
+   "record": 1270,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "HEAR SEVERAL CARRIERS ON AND NEAR 3105 BUT NO ACKNOWLEDEGEMENT [SIC]"
+  },
+  {
+   "gmt": "1220",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1501,
+   "khz": null,
+   "key": false,
+   "literal": "NO RESULTS WITH NRUI"
+  },
+  {
+   "gmt": "1223",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1271,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "ANOTHER CALL AS ABOVE //3105"
+  },
+  {
+   "gmt": "1223",
+   "end": "1236",
+   "source": "WAKE",
+   "record": 1728,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "at 1223 a very unsteady voice modulated carrier was observed at 94.5 degrees (5 degrees up from C5) on the detector dial using 'C' coils (3105 KC appx). This transmission lasted until 1236 GCT. I was able to get an approximate bearing of 144 degrees. In spite of the extreme eccentricity of this signal during the entire length of the transmission, the splits were definite and pretty fair. Inasmuch as the Wake inner system was not recently calibrated in this sector, I used past C5 curves and considerable sinosidual [sic] curve juggling of my own in arriving at the corrected bearing of 144 degrees true appx. At the time I believed this bearing to be reasonable accurate and I am still of that opinion. After I obtained the observed bearing, I advised Midway to listen for the signal (couldn't raise HNL). He apparently did not hear it. This signal started in at a carrier strength of QSA5 and at 1236, when the transmission stopped it had gradually petered out to QSA2 during the intervals when it was audible. The characteristics of this signal were identical with those of the signal mentioned as being heard the previous night on the 1496 at the receiver station with the exception that at the DF the complete periods of no signal occurred during shorter intervals. See attached radio sent to honolulu for description details. While no identification call letters were distinguished in either case, I was positive at the time that this was KHAQQ. At this date, I amstill of this opinion."
+  },
+  {
+   "gmt": "1223",
+   "end": "1236",
+   "source": "ALAMEDA",
+   "record": 1758,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "Later on in the evening, Wake reported signals in the vicinity of 3105 KC, obtaining an approximate bearing of 140 degrees. However,I do not believe the signals heard at Wake were from the Earhart plane inasmuch as they were unheard at Mokapu at this time. The signals heard at Wake were a continuous carrier for several minutes at a time and we were of the opinion that possibly these signals emanated from somewhere in Japan."
+  },
+  {
+   "gmt": "1225",
+   "end": "",
+   "source": "HONOLULU",
+   "record": 1704,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "SIGNAL STRENGTH RISES SUFFICENTLY FOR WAKE TO OBTAIN AN APPROXIMATE BEARING OF 144 DEGREES. THIS SEEMS TO TIE IN FAIRLY WELL WITH OUR TWO BEARINGS OF 213 AND 215. AT SAME TIME MIDWAY REPORTS OBTAINING A VERY POOR BEARING - DUE TO SWINGING - OF 201 DEGREES."
+  },
+  {
+   "gmt": "1227",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1502,
+   "khz": null,
+   "key": false,
+   "literal": "FLASHES SEEN IN SSW DIRECTION . NOT POSITIVE AS TO WHETHER ITS LIGHTNING OR FLARES"
+  },
+  {
+   "gmt": "1230",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1272,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "HEARD THREE DASHES/ VERY RAGGED/ OFF FREQ"
+  },
+  {
+   "gmt": "1230",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1503,
+   "khz": null,
+   "key": false,
+   "literal": "SKED WITH K6INF. NO RESULTS"
+  },
+  {
+   "gmt": "1234",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1504,
+   "khz": null,
+   "key": false,
+   "literal": "CALLING ITASCA WITH P"
+  },
+  {
+   "gmt": "1235",
+   "end": "",
+   "source": "MIDWAY",
+   "record": 1754,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "At 1235 GCT, NRUI, the Coast Guard Cutter, Itasca, was heard on 3105 KC calling the Earhart plane giving insturctions [sic] but no acknowledgement of her signals was heard by this strange fone signal."
+  },
+  {
+   "gmt": "1235",
+   "end": "1800",
+   "source": "MIDWAY",
+   "record": 1755,
+   "khz": null,
+   "key": false,
+   "literal": "From 1235 GCT until 1800 GCT when the DF was closed no further signals were heard on 3105 KC. During the balance of this period a guard was also kept on 6210 KC but to no avail."
+  },
+  {
+   "gmt": "1240",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1273,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "CALLED EARHART FONE//"
+  },
+  {
+   "gmt": "1240",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1505,
+   "khz": null,
+   "key": false,
+   "literal": "STOPPED CALLING NRUI IN ORDER TO BE CONSERVATIVE ON BATTERIES."
+  },
+  {
+   "gmt": "1241",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1506,
+   "khz": null,
+   "key": false,
+   "literal": "ITASCA ON 3105 GIVING INSTRUCTION TO KHAQQ \"GIVE US 4 LOND [SIC] DASHES IF YOU HEAR US\" ETC."
+  },
+  {
+   "gmt": "1245",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1274,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "CALLDE [SIC] EARHART 3105"
+  },
+  {
+   "gmt": "1250",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1507,
+   "khz": null,
+   "key": false,
+   "literal": "ITASCA GIVING INSTRUCTION TO PLANE BLIND"
+  },
+  {
+   "gmt": "1254",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1275,
+   "khz": 3105.0,
+   "key": false,
+   "literal": "CALLED EARHART 3105"
+  },
+  {
+   "gmt": "1300",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1276,
+   "khz": 7500.0,
+   "key": true,
+   "literal": "NOTHING HRD FROM KHAQQ ///------- CALLED EARHART ON 7500 KCS"
+  }
+ ],
+ "carriers_and_code_heard_1040_to_1300": [
+  {
+   "gmt": "1047",
+   "end": "1105",
+   "source": "ITASCA2",
+   "record": 1264,
+   "literal": "STILL HEAR WEAK CARRIER ON 3105 es nw hear weak cw SIGS LITTIE HIGHER IN FREQ ES ABOUT 20 WPM BUT UNREAD"
+  },
+  {
+   "gmt": "1103",
+   "end": "",
+   "source": "MIDWAY",
+   "record": 1753,
+   "literal": "...to open the DF which was done at 1103. At this time, a strong carrier was heard on 3105 KC and a shot taken on it with gonio resulting in a QTE of 175 which proved to be some unidentified station probably in South America or Russia and w"
+  },
+  {
+   "gmt": "1105",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1499,
+   "literal": "WEAK CARRIER ON 3105. NO CALL GIVE. NO CALL GIVEN. UNILATERAL BEARING IMPOSSIBLE DUE TO NIGHT EFFECT. USING SMALL PACKED COMPASS TO DETERMINE RELATIVE DIRECTION. BEARING ONLY OPPROXIMATE [SIC] SSE OR NNW"
+  },
+  {
+   "gmt": "1107",
+   "end": "1124",
+   "source": "ITASCA2",
+   "record": 1265,
+   "literal": "HEAR ONE CARRIER CONTINUOUSLY AND TWO AND SOMETIMES THREE CW CODE SIGS BUT MAKE OUT NIL"
+  },
+  {
+   "gmt": "1213",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1269,
+   "literal": "NRUI CLNG KHAQQ INDICATE RECEPTION BY FOUR LONG DASHES AND THEN GIVE BEARING HOWLAND NORTH OR SOUTH DE NRUI 7500"
+  },
+  {
+   "gmt": "1215",
+   "end": "1219",
+   "source": "ITASCA2",
+   "record": 1270,
+   "literal": "HEAR SEVERAL CARRIERS ON AND NEAR 3105 BUT NO ACKNOWLEDEGEMENT [SIC]"
+  },
+  {
+   "gmt": "1223",
+   "end": "1236",
+   "source": "WAKE",
+   "record": 1728,
+   "literal": "at 1223 a very unsteady voice modulated carrier was observed at 94.5 degrees (5 degrees up from C5) on the detector dial using 'C' coils (3105 KC appx). This transmission lasted until 1236 GCT. I was able to get an approximate bearing of 14"
+  },
+  {
+   "gmt": "1223",
+   "end": "1236",
+   "source": "ALAMEDA",
+   "record": 1758,
+   "literal": "Later on in the evening, Wake reported signals in the vicinity of 3105 KC, obtaining an approximate bearing of 140 degrees. However,I do not believe the signals heard at Wake were from the Earhart plane inasmuch as they were unheard at Moka"
+  },
+  {
+   "gmt": "1230",
+   "end": "",
+   "source": "ITASCA2",
+   "record": 1272,
+   "literal": "HEARD THREE DASHES/ VERY RAGGED/ OFF FREQ"
+  },
+  {
+   "gmt": "1241",
+   "end": "",
+   "source": "HOWLAND",
+   "record": 1506,
+   "literal": "ITASCA ON 3105 GIVING INSTRUCTION TO KHAQQ \"GIVE US 4 LOND [SIC] DASHES IF YOU HEAR US\" ETC."
+  }
+ ],
+ "itasca_calls_to_aircraft_2_to_9_july": 39,
+ "of_those_with_howland_and_north": [
+  {
+   "day": 5,
+   "gmt": "1213",
+   "khz": 7500.0,
+   "key": true,
+   "record": 1269,
+   "literal": "NRUI CLNG KHAQQ INDICATE RECEPTION BY FOUR LONG DASHES AND THEN GIVE BEARING HOWLAND NORTH OR SOUTH DE NRUI 7500"
+  },
+  {
+   "day": 6,
+   "gmt": "0610",
+   "khz": null,
+   "key": false,
+   "record": 1346,
+   "literal": "CALLED EARHART INDICATE RECEPTION BY 4 LONG DASHES/ BEARING NO SO HOWLLAND [SIC] NRUI NECR PAN AMER AIRWAYS THROUGH COR- YOUNG REPORT RADIO BEARING ON PLANE SIGNAL MORNING FIFTH AS ONE FOUR DEGREES FR"
+  }
+ ],
+ "first_call_with_howland_and_north": {
+  "day": 5,
+  "gmt": "1213",
+  "inside_window": true,
+  "words_of_281_text_in_it": [
+   "CALL",
+   "HOWLAND",
+   "KHAQQ",
+   "NORTH"
+  ],
+  "words_of_281_text_not_in_it": [
+   "281",
+   "ABOVE",
+   "BEYOND",
+   "DONT",
+   "HOLD",
+   "LONGER",
+   "MUCH",
+   "OFF",
+   "SHUT",
+   "US",
+   "WATER",
+   "WITH"
+  ]
+ },
+ "that_call_as_others_heard_it": [
+  {
+   "gmt": "1241",
+   "source": "HOWLAND",
+   "record": 1506,
+   "literal": "ITASCA ON 3105 GIVING INSTRUCTION TO KHAQQ \"GIVE US 4 LOND [SIC] DASHES IF YOU HEAR US\" ETC."
+  },
+  {
+   "gmt": "1250",
+   "source": "HOWLAND",
+   "record": 1507,
+   "literal": "ITASCA GIVING INSTRUCTION TO PLANE BLIND"
+  }
+ ],
+ "ships_in_the_hour": {
+  "Itasca": {
+   "1130": {
+    "lat": 1.27,
+    "lon_east": 180.944,
+    "bearing from Howland": 280.8,
+    "bearing to Howland": 100.7,
+    "nm from Howland": 149.0,
+    "statute miles from Howland": 171.5,
+    "nm from equator": 76.2
+   },
+   "1200": {
+    "lat": 1.167,
+    "lon_east": 181.0,
+    "bearing from Howland": 278.6,
+    "bearing to Howland": 98.6,
+    "nm from Howland": 144.7,
+    "statute miles from Howland": 166.5,
+    "nm from equator": 70.0
+   },
+   "1230": {
+    "lat": 1.036,
+    "lon_east": 181.054,
+    "bearing from Howland": 275.6,
+    "bearing to Howland": 95.6,
+    "nm from Howland": 140.5,
+    "statute miles from Howland": 161.7,
+    "nm from equator": 62.1
+   }
+  },
+  "Swan": {
+   "1130": {
+    "lat": 5.923,
+    "lon_east": 188.252,
+    "bearing from Howland": 43.4,
+    "bearing to Howland": 223.7,
+    "nm from Howland": 423.6,
+    "statute miles from Howland": 487.5,
+    "nm from equator": 355.4
+   },
+   "1200": {
+    "lat": 5.875,
+    "lon_east": 188.219,
+    "bearing from Howland": 43.5,
+    "bearing to Howland": 223.8,
+    "nm from Howland": 420.2,
+    "statute miles from Howland": 483.6,
+    "nm from equator": 352.5
+   },
+   "1230": {
+    "lat": 5.828,
+    "lon_east": 188.186,
+    "bearing from Howland": 43.6,
+    "bearing to Howland": 223.8,
+    "nm from Howland": 416.8,
+    "statute miles from Howland": 479.6,
+    "nm from equator": 349.7
+   }
+  },
+  "Colorado": {
+   "1130": {
+    "lat": 14.463,
+    "lon_east": 195.296,
+    "bearing from Howland": 40.2,
+    "bearing to Howland": 221.8,
+    "nm from Howland": 1082.8,
+    "statute miles from Howland": 1246.0,
+    "nm from equator": 867.8
+   },
+   "1200": {
+    "lat": 14.358,
+    "lon_east": 195.191,
+    "bearing from Howland": 40.2,
+    "bearing to Howland": 221.8,
+    "nm from Howland": 1073.9,
+    "statute miles from Howland": 1235.9,
+    "nm from equator": 861.5
+   },
+   "1230": {
+    "lat": 14.252,
+    "lon_east": 195.085,
+    "bearing from Howland": 40.2,
+    "bearing to Howland": 221.7,
+    "nm from Howland": 1065.1,
+    "statute miles from Howland": 1225.7,
+    "nm from equator": 855.1
+   }
+  }
+ },
+ "readings_within_3_of_281_during_the_hour": [
+  {
+   "ship": "Itasca",
+   "reading": "bearing from Howland",
+   "from": 275.6,
+   "to": 280.8
+  }
+ ],
+ "share_of_numbers_100_to_400_matching": {
+  "the Itasca's bearing from Howland in the hour": 0.037,
+  "any of five readings of the Itasca": 0.153,
+  "any of five readings of the three ships": 0.219
+ },
+ "share_of_3_to_9_july_with_itasca_bearing_281_from_howland": 0.045
+}

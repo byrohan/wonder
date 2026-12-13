@@ -64,3 +64,4 @@ python3 bones.py             # fetches two public skeleton files (1.3 MB) from t
 python3 echo281.py           # fetches two 1937 message files (0.8 MB) from tighar.org
 python3 seastate.py          # fetches the ships' weather table (0.2 MB) from tighar.org
 python3 lee.py               # reads the whole-atoll image stack made by atoll_fetch.py
+python3 calls281.py          # fetches the radio logs (0.5 MB) and the ships' table from tighar.org

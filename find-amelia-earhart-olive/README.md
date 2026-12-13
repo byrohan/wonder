@@ -83,6 +83,11 @@ the working is in brackets.
   August the strip is the quietest reef on the atoll: no foam beside it in half the passes. [47]
 - A null, in Gardner's favour: the "281 north" message was not an echo of the searchers' own messages. None
   of 241 earlier official messages holds its number or its distinctive words. [45]
+- But its ordinary words were on the air from the search itself in that hour. Inside the hour of the
+  reception the Itasca keyed, for the first time, a call to the aircraft with the words KHAQQ, HOWLAND and
+  NORTH in it, and her own bearing from Howland as the hour began was 281 degrees true. The call asked
+  whether the aircraft was north or south of Howland; the message says north twice, and Gardner is south.
+  The distinctive words (HOLD WITH US MUCH LONGER, ABOVE WATER, SHUT OFF) still have no source. [48]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -1490,6 +1495,66 @@ part of the atoll. High water over the strip in those hours was about 0.6 m (sec
 belly of an aircraft standing on its wheels. Nothing in the record supplies the force the account needs. It
 is not excluded: nobody logged the surf at Gardner itself before the flyover, swell height was not recorded,
 and one pass in six in the modern record shows something bright on this reef in these months.
+
+## 48. The hour of the "281 north" message, minute by minute
+
+Section 45 searched the official messages for the words of the 281 text and found only the common ones. It
+could not see what was actually keyed on the air, because that is in the stations' radio logs, not in the
+message files. `calls281.py` reads the logs (606 records, RADREST.PDF in the Jacobson database) and the
+ships' deck-log positions (WEATHER.PDF) for the hour in which Navy Radio Wailupe copied the text, 1130 to
+1230 GMT on 5 July. The Navy's report gives no frequency and describes "fragmentary phrases" in poor keying
+behind a carrier.
+
+**What the logs hold for that hour**
+
+| GMT | Station | Logged |
+|---|---|---|
+| 1047 to 1105 | Itasca | weak carrier on 3105 and weak Morse a little higher, about 20 words a minute, unreadable |
+| 1103 | Midway | strong steady carrier on 3105, heard for over two hours; the operator judged it not Earhart |
+| 1105 | Howland | weak carrier slightly above 3105, no call sign |
+| 1107 to 1124 | Itasca | one carrier on continuously and two or three Morse signals |
+| 1140 | Itasca | told Howland, blind, to use its direction finder at 1200 and 1300 |
+| 1157 | SS Moorsby (by message) | continuous carrier on 3105 for the last couple of hours |
+| **1213** | **Itasca, in Morse on 7500** | **"NRUI CLNG KHAQQ INDICATE RECEPTION BY FOUR LONG DASHES AND THEN GIVE BEARING HOWLAND NORTH OR SOUTH DE NRUI"** |
+| 1215 to 1219 | Itasca | several carriers on and near 3105 |
+| **1223** | **Itasca, on 3105** | **"another call as above"** (her press summary says voice and key) |
+| 1223 to 1236 | Wake | unsteady voice carrier near 3105 |
+| 1230 | Itasca | three ragged dashes, off frequency |
+| 1235, 1241 | Midway, Howland | both hear the Itasca on 3105 giving the aircraft instructions |
+
+**Three findings**
+
+1. *The ordinary half of the text was being sent by the Itasca.* The text opens "281 NORTH HOWLAND CALL
+   KHAQQ". The Itasca's call holds CALL (as CLNG), KHAQQ, HOWLAND and NORTH. Of the 39 calls to the aircraft
+   in the Itasca's log from 2 to 9 July, only two hold HOWLAND and NORTH. The first of them is the call of
+   1213, inside the hour, sent in Morse, and repeated on 3105 ten minutes later. Midway, Howland and San
+   Francisco all heard the Itasca's calls on 3105 that night, so Hawaii could have.
+2. *The Itasca asked a question, and the text reads as its answer.* She asked the aircraft to say whether it
+   was north or south of Howland. The text says NORTH twice. Gardner is 350 nm south-south-east of Howland. So
+   if the text is an answer, the sender claimed to be north. If it is not an answer, the same four words were
+   on the air twice over by coincidence.
+3. *The number has a second reading, and it belongs to the Itasca.* Reading each ship's position the five ways
+   section 15 read the islands (bearing from Howland, bearing to Howland, nautical and statute miles from
+   Howland, nautical miles from the equator): at 1130 GMT, as the reception began, the Itasca bore 280.8
+   degrees true from Howland, 149 nm away. By 1230 she bore 275.6. No other reading of the Itasca, the Swan
+   or the Colorado comes within 3 of 281.
+
+**How much the number match is worth.** A number drawn from 100 to 400 would match the Itasca's bearing in
+that hour 3.7% of the time, any of her five readings 15%, and any reading of the three ships 22%. The Itasca
+bore 281 from Howland (within 3 degrees) in 4.5% of the week. For comparison, section 15 put the match to
+Gardner's distance from the equator at 2%, and to any of Gardner's five readings at 8%. The two coincidences
+are the same size. The Gardner reading needs the word NORTH explained away; the Itasca reading comes with the
+words that were being sent.
+
+**What this does not show.** The Itasca's log does not record her sending the number, and the distinctive
+words of the text (BEYOND, DONT HOLD WITH US MUCH LONGER, ABOVE WATER, SHUT OFF) are in no logged
+transmission of that night. The Howland station was on batteries with its charger stopped and gave up
+calling the Itasca at 1240 to save them, but its own traffic that hour was on 2670 and its words are not
+recorded. So nobody is shown to have sent the whole text. What changes is the weight of the first five
+words: they cannot be counted as independent evidence of the aircraft, and read as an answer they point
+north of Howland, away from Gardner. A hoaxer who heard the Itasca's call would fit the record too; so would
+Earhart answering from somewhere north. Earhart sending those words from Gardner, unprompted, is the reading
+that needs the coincidence.
 
 ## Rerun
 
