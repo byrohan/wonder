@@ -46,6 +46,9 @@ the working is in brackets.
 - On an ordinary June-to-August morning about 4 cloud shadows the size of Howland lie within 10 nm of any
   point there, and about 15 within 20 nm; 87% of satellite passes show at least one within 10 nm. [24]
 
+- Itasca's ten miles of smoke lay almost straight back along her incoming track, because of the wind. It
+  widened the target across her track by about 2 nm. [25]
+
 **Other hypotheses**
 
 - On fuel, the southern Gilberts cost the same flying time as Gardner because of the easterly wind. Mili in
@@ -562,6 +565,23 @@ about 20 degrees up, in the east, so shadows lay stretched and displaced west of
 toward the Sun was in glare. Clouds are counted, not shadows. The years are 2015-2026, not 1937. The 0.15
 threshold misses thin cloud.
 
+## 25. Itasca's smoke pointed the wrong way
+
+Itasca's deck log has her drifting just west of Howland, laying heavy smoke from 0614 ship's time (1744 GMT);
+Thompson's transcript says it stretched ten miles (TIGHAR doubts that length). Smoke drifts downwind. The
+reanalysis wind at Howland that morning blew from 085 degrees at 14.5 kt, so the smoke lay toward 265 degrees
+(5-95%: 241 to 288). The aircraft was coming from 258 degrees. `smoke.py` works out what that does.
+
+- Ten miles of smoke widened the target across her track by a median 1.8 nm (5-95%: 0.2 to 5.2 nm).
+- Share of flight draws passing within 10 nm of the target: island alone 6.2%; island or smoke as the wind
+  laid it 7.3%; the same smoke across her track 10 to 13%. Within 20 nm: 14.0%, 15.7%, 19 to 23%.
+- Twenty miles of smoke: 6.2% becomes 8.5% (across the track it would be 14 to 22%).
+
+The smoke was close to useless for an aircraft arriving from the west with a north-south error, and no one
+could have laid it otherwise in that wind from a ship lying beside the island. The percentages for the island
+alone depend on the flight model (the cobalt folder's forecast-wind draws, which meet the line a median 51 nm
+north-north-west of Howland); the ratio between the three cases depends much less on it.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -569,9 +589,9 @@ threshold misses thin cloud.
 
 About twelve minutes in all, most of it small downloads. Outputs go to `out/`. `data/` is not in git.
 
-Four scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `reach.py`) reuse the flight-and-fuel draws of the
+Six scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `reach.py`, `noseover.py`, `smoke.py`) reuse the flight-and-fuel draws of the
 neighbouring folder `find-amelia-earhart-cobalt`. Check that folder out beside this one and run its `fetch_20cr.py`
-and `winds.py` first; then run the four by hand.
+and `winds.py` first; then run the six by hand.
 
 ## Sources
 

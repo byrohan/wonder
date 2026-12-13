@@ -1,0 +1,114 @@
+{
+ "wind": {
+  "from_deg": 85,
+  "kt": 14.5,
+  "spread_kt": 5.0
+ },
+ "smoke_drifts_toward_deg_p5_p50_p95": [
+  241,
+  265,
+  288
+ ],
+ "aircraft_comes_from_deg": 258,
+ "draws": 40000,
+ "nm_along_line_where_met_p5_p50_p95": [
+  3,
+  51,
+  108
+ ],
+ "cases": {
+  "5 nm of smoke": {
+   "extra_width_across_track_nm_p5_p50_p95": [
+    0.1,
+    0.9,
+    2.6
+   ],
+   "passes_within_5_nm": {
+    "island_alone": 0.03,
+    "island_or_smoke_as_the_wind_laid_it": 0.035,
+    "smoke_laid_across_the_track_one_way": 0.053,
+    "smoke_laid_across_the_track_centred": 0.043
+   },
+   "passes_within_10_nm": {
+    "island_alone": 0.062,
+    "island_or_smoke_as_the_wind_laid_it": 0.068,
+    "smoke_laid_across_the_track_one_way": 0.093,
+    "smoke_laid_across_the_track_centred": 0.076
+   },
+   "passes_within_15_nm": {
+    "island_alone": 0.099,
+    "island_or_smoke_as_the_wind_laid_it": 0.108,
+    "smoke_laid_across_the_track_one_way": 0.136,
+    "smoke_laid_across_the_track_centred": 0.115
+   },
+   "passes_within_20_nm": {
+    "island_alone": 0.14,
+    "island_or_smoke_as_the_wind_laid_it": 0.149,
+    "smoke_laid_across_the_track_one_way": 0.183,
+    "smoke_laid_across_the_track_centred": 0.157
+   }
+  },
+  "10 nm of smoke": {
+   "extra_width_across_track_nm_p5_p50_p95": [
+    0.2,
+    1.8,
+    5.2
+   ],
+   "passes_within_5_nm": {
+    "island_alone": 0.03,
+    "island_or_smoke_as_the_wind_laid_it": 0.039,
+    "smoke_laid_across_the_track_one_way": 0.083,
+    "smoke_laid_across_the_track_centred": 0.062
+   },
+   "passes_within_10_nm": {
+    "island_alone": 0.062,
+    "island_or_smoke_as_the_wind_laid_it": 0.073,
+    "smoke_laid_across_the_track_one_way": 0.13,
+    "smoke_laid_across_the_track_centred": 0.099
+   },
+   "passes_within_15_nm": {
+    "island_alone": 0.099,
+    "island_or_smoke_as_the_wind_laid_it": 0.114,
+    "smoke_laid_across_the_track_one_way": 0.179,
+    "smoke_laid_across_the_track_centred": 0.14
+   },
+   "passes_within_20_nm": {
+    "island_alone": 0.14,
+    "island_or_smoke_as_the_wind_laid_it": 0.157,
+    "smoke_laid_across_the_track_one_way": 0.233,
+    "smoke_laid_across_the_track_centred": 0.186
+   }
+  },
+  "20 nm of smoke": {
+   "extra_width_across_track_nm_p5_p50_p95": [
+    0.4,
+    3.7,
+    10.4
+   ],
+   "passes_within_5_nm": {
+    "island_alone": 0.03,
+    "island_or_smoke_as_the_wind_laid_it": 0.049,
+    "smoke_laid_across_the_track_one_way": 0.163,
+    "smoke_laid_across_the_track_centred": 0.099
+   },
+   "passes_within_10_nm": {
+    "island_alone": 0.062,
+    "island_or_smoke_as_the_wind_laid_it": 0.085,
+    "smoke_laid_across_the_track_one_way": 0.223,
+    "smoke_laid_across_the_track_centred": 0.14
+   },
+   "passes_within_15_nm": {
+    "island_alone": 0.099,
+    "island_or_smoke_as_the_wind_laid_it": 0.129,
+    "smoke_laid_across_the_track_one_way": 0.285,
+    "smoke_laid_across_the_track_centred": 0.186
+   },
+   "passes_within_20_nm": {
+    "island_alone": 0.14,
+    "island_or_smoke_as_the_wind_laid_it": 0.174,
+    "smoke_laid_across_the_track_one_way": 0.347,
+    "smoke_laid_across_the_track_centred": 0.238
+   }
+  }
+ }
+}
