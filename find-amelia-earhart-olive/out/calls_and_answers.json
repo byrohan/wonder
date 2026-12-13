@@ -1,0 +1,126 @@
+{
+ "transmissions": 62,
+ "by_rating": {
+  "credible": {
+   "n": 57,
+   "share_within_15_min_after_a_transmission": 0.281,
+   "same_moved_by_whole_days_15": [
+    0.123,
+    0.053,
+    0.158,
+    0.053
+   ],
+   "share_within_30_min_after_a_transmission": 0.298,
+   "same_moved_by_whole_days_30": [
+    0.228,
+    0.07,
+    0.298,
+    0.123
+   ],
+   "share_within_60_min_after_a_transmission": 0.421,
+   "same_moved_by_whole_days_60": [
+    0.351,
+    0.263,
+    0.386,
+    0.193
+   ],
+   "median_minutes_since_transmission": 85.0
+  },
+  "uncertain": {
+   "n": 25,
+   "share_within_15_min_after_a_transmission": 0.16,
+   "same_moved_by_whole_days_15": [
+    0.12,
+    0.2,
+    0.16,
+    0.16
+   ],
+   "share_within_30_min_after_a_transmission": 0.24,
+   "same_moved_by_whole_days_30": [
+    0.16,
+    0.24,
+    0.24,
+    0.24
+   ],
+   "share_within_60_min_after_a_transmission": 0.44,
+   "same_moved_by_whole_days_60": [
+    0.16,
+    0.52,
+    0.28,
+    0.36
+   ],
+   "median_minutes_since_transmission": 70.0
+  },
+  "not": {
+   "n": 34,
+   "share_within_15_min_after_a_transmission": 0.059,
+   "same_moved_by_whole_days_15": [
+    0.059,
+    0.176,
+    0.0,
+    0.088
+   ],
+   "share_within_30_min_after_a_transmission": 0.147,
+   "same_moved_by_whole_days_30": [
+    0.059,
+    0.265,
+    0.029,
+    0.176
+   ],
+   "share_within_60_min_after_a_transmission": 0.294,
+   "same_moved_by_whole_days_60": [
+    0.088,
+    0.353,
+    0.147,
+    0.206
+   ],
+   "median_minutes_since_transmission": 98.0
+  }
+ },
+ "daily": {
+  "3": {
+   "credible": 14,
+   "not": 7,
+   "tx": 20,
+   "uncertain": 6
+  },
+  "4": {
+   "credible": 13,
+   "not": 11,
+   "tx": 8,
+   "uncertain": 11
+  },
+  "5": {
+   "credible": 25,
+   "not": 2,
+   "tx": 22,
+   "uncertain": 3
+  },
+  "6": {
+   "credible": 1,
+   "not": 4,
+   "tx": 12,
+   "uncertain": 1
+  },
+  "7": {
+   "credible": 3,
+   "not": 4,
+   "tx": 0,
+   "uncertain": 1
+  },
+  "8": {
+   "credible": 1,
+   "not": 2,
+   "tx": 0,
+   "uncertain": 1
+  },
+  "9": {
+   "credible": 0,
+   "not": 4,
+   "tx": 0,
+   "uncertain": 2
+  }
+ },
+ "daily_correlation_transmissions_vs_credible": 0.82,
+ "daily_correlation_transmissions_vs_other_receptions": 0.22
+}

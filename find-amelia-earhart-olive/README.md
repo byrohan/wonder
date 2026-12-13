@@ -432,3 +432,18 @@ hours a day over 0.5 m from 7 July. The credible receptions fall away over the s
 1, 3, 1 and none). That is what the Gardner account expects of an aircraft being swamped; it is also what a
 wave of public attention that peaks and fades would give. On 4 July more than half the credible receptions
 (7 of 13) were logged with over 0.3 m of water on the strip.
+
+## 21. Calls and answers
+
+`calls_and_answers.py` sets the catalog's 57 credible receptions against the 62 transmissions it lists by the
+searchers themselves (Itasca, Navy and Coast Guard stations, the Honolulu broadcaster KGMB).
+
+- 28% of the credible receptions (16 of 57) were logged within 15 minutes after a searcher's transmission.
+  Moved by whole days, which keeps the hour of the night, the same receptions give 5 to 16%. Receptions rated
+  uncertain (16%, against 12-20%) and not credible (6%, against 0-18%) show no such coupling.
+- By day, the number of credible receptions follows the number of searcher transmissions (correlation 0.82
+  over the seven days 3-9 July); the other receptions do not (0.22).
+
+A genuine reply and a mistaken hearing of the searchers' own traffic both put a reception just after a call,
+and a rater who counts "answered a request" as a mark of credibility produces the same coupling. The number
+does not choose between them. It does say that the credible set is tied to what the searchers were sending.
