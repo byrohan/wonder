@@ -17,8 +17,9 @@ plus a JPL DE421 ephemeris for the sun line and the Moon.
 
 Nothing here locates the aircraft. What the work does establish, with the caveats in each item below:
 
-* **The ship.** A British steamer's logbook in ICOADS puts it 62-72 nm south of Nauru at 1030 GMT
-  2 July, when Nauru heard Earhart say "a ship in sight ahead". A State Department telegram of 3 July
+* **The ship.** A British steamer's logbook in ICOADS, run on at its own logged course 340 and
+  11 kt, puts it 60 nm from Nauru at 1030 GMT 2 July, when Nauru heard Earhart say "a ship in sight
+  ahead" (item 17; earlier items used 62-72 nm from a cruder run-on). A State Department telegram of 3 July
   relays Nauru naming the ship as the Myrtlebank, "at least 60 miles south of Nauru", arrived at
   daybreak; the logbook ship arrives two hours before sunrise (items 1, 8, 13). Newspaper
   shipping notices for the Myrtlebank (left Auckland 24 June, left Nauru 3 July for Lyttelton) match
@@ -26,8 +27,9 @@ Nothing here locates the aircraft. What the work does establish, with the caveat
 * **Timing against geometry.** At steady airspeed a 1030 pass of USS Ontario leaves the aircraft
   about 215 nm short of Howland at 1912 GMT, when she said "we must be on you"; a pass of the steamer
   fits that call (item 9). But the steamer lay 66 nm off the direct track and ordinary ship's lights
-  carry about 12 nm at night, so on a direct track Ontario is 25 times the likelier sighting
-  (items 10, 11). A track bent 4-9 nm toward Nauru removes the conflict, but only if the navigator
+  carry about 12 nm at night, so on a direct track Ontario is 25 times the likelier sighting, 139
+  times with the corrected steamer position (items 10, 11, 17). A track 60-75 nm south of Nauru,
+  9 nm longer, removes the conflict, but only if the navigator
   believed the lighter of the two wind forecasts; Earhart's own "wind 23 knots" suggests he did not
   (item 13 and its stress tests). If the airspeed rose by about 14 kt after 1030 GMT the Ontario
   reading also meets the line on time, with the tanks dry near 2047 GMT against 2213 for the steamer
@@ -38,8 +40,8 @@ Nothing here locates the aircraft. What the work does establish, with the caveat
 * **Which side of Howland.** Depends on the forecast the navigator trusted and on whether he got a
   star fix: medians run from 78 nm NNW to 20 nm SSE of the island (item 10). With the wind
   corrected and the crew's own wind report, 5-30 nm NNW (item 14).
-* **Fuel.** Tanks dry at a median 2224-2400 GMT; fuel to reach Gardner (Nikumaroro) in 28-45 % of
-  draws whichever ship she saw (items 3, 12).
+* **Fuel.** Tanks dry at a median 2224-2400 GMT at steady airspeed; fuel to reach Gardner
+  (Nikumaroro) in 29-49 % of draws whichever ship she saw (items 3, 12, 17).
 
 Map: `out/sighting_map.png`.
 
