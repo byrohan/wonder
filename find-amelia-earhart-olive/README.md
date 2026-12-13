@@ -521,6 +521,9 @@ Almost all are weak carriers, dashes or unreadable voice on 3105 kHz. Two name t
 Every message with content, the "281" message, Betty's notebook and the other home listeners, falls outside
 the core, because its path had under a 5% chance.
 
+The count moves with the thresholds: 43 receptions at a probability of 0.2 or more, 38 at 0.5, 31 at 0.8;
+36 with a strictly bare reef, 43 allowing 0.3 m of water. The description of the set does not change.
+
 So the part of the radio evidence that passes a physical test says "a weak voice and dashes on her night
 frequency, heard within 400 nm of the Phoenix Islands, for three nights". It does not say where. The full
 table is in `out/core_set.csv`.
