@@ -1,0 +1,109 @@
+{
+ "tiles": 188,
+ "planted": 9316,
+ "depths": [
+  80,
+  0
+ ],
+ "recovered_overall": {
+  "80": 0.505,
+  "0": 0.492
+ },
+ "by_roughness": [
+  {
+   "roughness": "0 to 8",
+   "planted": 3931,
+   "recovered_at_80": 0.942,
+   "recovered_at_0": 0.774,
+   "survey_sq_nm": 898.4,
+   "share_of_survey": 0.4089
+  },
+  {
+   "roughness": "8 to 12",
+   "planted": 1417,
+   "recovered_at_80": 0.507,
+   "recovered_at_0": 0.606,
+   "survey_sq_nm": 315.6,
+   "share_of_survey": 0.1436
+  },
+  {
+   "roughness": "12 to 16",
+   "planted": 1218,
+   "recovered_at_80": 0.17,
+   "recovered_at_0": 0.36,
+   "survey_sq_nm": 271.6,
+   "share_of_survey": 0.1236
+  },
+  {
+   "roughness": "16 to 20",
+   "planted": 807,
+   "recovered_at_80": 0.059,
+   "recovered_at_0": 0.203,
+   "survey_sq_nm": 187.3,
+   "share_of_survey": 0.0853
+  },
+  {
+   "roughness": "20 to 25",
+   "planted": 656,
+   "recovered_at_80": 0.027,
+   "recovered_at_0": 0.085,
+   "survey_sq_nm": 154.7,
+   "share_of_survey": 0.0704
+  },
+  {
+   "roughness": "25 to 30",
+   "planted": 442,
+   "recovered_at_80": 0.007,
+   "recovered_at_0": 0.034,
+   "survey_sq_nm": 112.3,
+   "share_of_survey": 0.0511
+  },
+  {
+   "roughness": "30 to 40",
+   "planted": 487,
+   "recovered_at_80": 0.004,
+   "recovered_at_0": 0.018,
+   "survey_sq_nm": 144.4,
+   "share_of_survey": 0.0657
+  },
+  {
+   "roughness": "40 to 60",
+   "planted": 319,
+   "recovered_at_80": 0.0,
+   "recovered_at_0": 0.0,
+   "survey_sq_nm": 95.4,
+   "share_of_survey": 0.0434
+  },
+  {
+   "roughness": "60 to 500",
+   "planted": 39,
+   "recovered_at_80": 0.0,
+   "recovered_at_0": 0.0,
+   "survey_sq_nm": 17.3,
+   "share_of_survey": 0.0079
+  }
+ ],
+ "survey_cells_sq_nm": 2197.1,
+ "expected_recovery_over_survey": 0.474,
+ "sq_nm_where_recovery_under_half": 983.1,
+ "share_where_recovery_under_half": 0.4474,
+ "sq_nm_where_recovery_under_quarter": 711.5,
+ "relief_check": {
+  "roughness 0 to 8": {
+   "median_slope_deg": 0.7,
+   "share_steeper_than_3_deg": 0.037
+  },
+  "roughness 8 to 20": {
+   "median_slope_deg": 0.8,
+   "share_steeper_than_3_deg": 0.063
+  },
+  "roughness 20 to 30": {
+   "median_slope_deg": 1.07,
+   "share_steeper_than_3_deg": 0.118
+  },
+  "roughness 30 to 500": {
+   "median_slope_deg": 1.4,
+   "share_steeper_than_3_deg": 0.211
+  }
+ }
+}

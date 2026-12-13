@@ -1,0 +1,954 @@
+{
+ "blocks": 100,
+ "footprint_sq_nm": 2172.1,
+ "covered_twice_or_more_sq_nm": 288.4,
+ "surveyed_outline_sq_nm": 2201.2,
+ "gaps_inside_outline_sq_nm": 29.5,
+ "gaps_share_of_outline": 0.0134,
+ "gaps_over_0p1_sq_nm": 34,
+ "largest_gaps_sq_nm": [
+  5.02,
+  0.63,
+  0.48,
+  0.46,
+  0.46,
+  0.39,
+  0.31,
+  0.31,
+  0.27,
+  0.23
+ ],
+ "utm_bounds": [
+  464990.88,
+  541070.88,
+  10161.7,
+  177921.7
+ ],
+ "per_block": {
+  "Block_01A_Mosaic": {
+   "sq_nm": 31.8,
+   "data_share_of_grid": 0.629,
+   "node_m": 4.0,
+   "west": 509680.51,
+   "east": 525580.51,
+   "south": 10161.7,
+   "north": 21069.7
+  },
+  "Block_01B_Mosaic": {
+   "sq_nm": 29.0,
+   "data_share_of_grid": 0.62,
+   "node_m": 4.0,
+   "west": 524149.08,
+   "east": 540265.0800000001,
+   "south": 14207.0,
+   "north": 24139.0
+  },
+  "Block_01C-03C_Mosaic": {
+   "sq_nm": 29.8,
+   "data_share_of_grid": 0.652,
+   "node_m": 4.0,
+   "west": 467756.43,
+   "east": 478764.43,
+   "south": 113114.15,
+   "north": 127326.15
+  },
+  "Block_01C_Mosaic": {
+   "sq_nm": 28.2,
+   "data_share_of_grid": 0.669,
+   "node_m": 4.0,
+   "west": 464990.88,
+   "east": 475966.88,
+   "south": 124343.62,
+   "north": 137391.62
+  },
+  "Block_01E-02E_Mosaic": {
+   "sq_nm": 28.9,
+   "data_share_of_grid": 0.688,
+   "node_m": 4.0,
+   "west": 501463.32,
+   "east": 514939.32,
+   "south": 161824.22,
+   "north": 172488.22
+  },
+  "Block_01F_Mosaic": {
+   "sq_nm": 28.4,
+   "data_share_of_grid": 0.634,
+   "node_m": 4.0,
+   "west": 511598.35,
+   "east": 524702.35,
+   "south": 166195.02,
+   "north": 177915.02
+  },
+  "Block_02A_Mosaic_S10": {
+   "sq_nm": 31.8,
+   "data_share_of_grid": 0.627,
+   "node_m": 4.0,
+   "west": 508154.8,
+   "east": 524062.8,
+   "south": 16594.39,
+   "north": 27510.39
+  },
+  "Block_02B_Mosaic_Mid": {
+   "sq_nm": 16.6,
+   "data_share_of_grid": 0.479,
+   "node_m": 4.0,
+   "west": 522745.94,
+   "east": 538253.94,
+   "south": 21013.53,
+   "north": 28685.53
+  },
+  "Block_02B_Mosaic_N": {
+   "sq_nm": 7.7,
+   "data_share_of_grid": 0.326,
+   "node_m": 4.0,
+   "west": 522585.76,
+   "east": 537481.76,
+   "south": 24847.34,
+   "north": 30299.34
+  },
+  "Block_02B_Mosaic_S": {
+   "sq_nm": 6.5,
+   "data_share_of_grid": 0.276,
+   "node_m": 4.0,
+   "west": 523959.42,
+   "east": 538663.4199999999,
+   "south": 20005.7,
+   "north": 25485.7
+  },
+  "Block_02C-04C_Mosaic-S4": {
+   "sq_nm": 28.2,
+   "data_share_of_grid": 0.456,
+   "node_m": 4.0,
+   "west": 468178.38,
+   "east": 485622.38,
+   "south": 115745.84,
+   "north": 127737.84
+  },
+  "Block_02C_Mosaic": {
+   "sq_nm": 28.8,
+   "data_share_of_grid": 0.691,
+   "node_m": 4.0,
+   "west": 472714.59,
+   "east": 483230.59,
+   "south": 125357.9,
+   "north": 138945.9
+  },
+  "Block_02E-03E_Mosaic": {
+   "sq_nm": 25.4,
+   "data_share_of_grid": 0.551,
+   "node_m": 4.0,
+   "west": 503675.0,
+   "east": 516927.0,
+   "south": 153873.4,
+   "north": 165613.4
+  },
+  "Block_02F_Mosaic": {
+   "sq_nm": 22.9,
+   "data_share_of_grid": 0.512,
+   "node_m": 4.0,
+   "west": 513585.44,
+   "east": 526713.44,
+   "south": 158166.55,
+   "north": 169902.55
+  },
+  "Block_03A_Mosaic_S4-10": {
+   "sq_nm": 31.0,
+   "data_share_of_grid": 0.629,
+   "node_m": 4.0,
+   "west": 506833.65,
+   "east": 522701.65,
+   "south": 23047.89,
+   "north": 33639.89
+  },
+  "Block_03B_Mosaic_S4": {
+   "sq_nm": 28.9,
+   "data_share_of_grid": 0.624,
+   "node_m": 4.0,
+   "west": 520968.63,
+   "east": 536980.63,
+   "south": 26823.449999999997,
+   "north": 36683.45
+  },
+  "Block_03C-05C_Mosaic": {
+   "sq_nm": 29.7,
+   "data_share_of_grid": 0.653,
+   "node_m": 4.0,
+   "west": 470551.47,
+   "east": 481551.47,
+   "south": 101916.34,
+   "north": 116112.34
+  },
+  "Block_03E-04E_Mosaic": {
+   "sq_nm": 26.8,
+   "data_share_of_grid": 0.589,
+   "node_m": 4.0,
+   "west": 505697.12,
+   "east": 518933.12,
+   "south": 145871.5,
+   "north": 157611.5
+  },
+  "Block_03F_Mosaic": {
+   "sq_nm": 25.1,
+   "data_share_of_grid": 0.56,
+   "node_m": 4.0,
+   "west": 515607.9,
+   "east": 528703.9,
+   "south": 150191.19,
+   "north": 161895.19
+  },
+  "Block_04A-5A_Mosaic-S3": {
+   "sq_nm": 31.4,
+   "data_share_of_grid": 0.6,
+   "node_m": 4.0,
+   "west": 504200.87,
+   "east": 520328.87,
+   "south": 32597.46,
+   "north": 43553.46
+  },
+  "Block_04A_Mosaic_S-S3": {
+   "sq_nm": 17.9,
+   "data_share_of_grid": 0.497,
+   "node_m": 4.0,
+   "west": 505799.87,
+   "east": 521539.87,
+   "south": 29400.17,
+   "north": 37156.17
+  },
+  "Block_04B_Mosaic-S3": {
+   "sq_nm": 29.7,
+   "data_share_of_grid": 0.636,
+   "node_m": 4.0,
+   "west": 519379.61,
+   "east": 535623.61,
+   "south": 33325.49,
+   "north": 43173.49
+  },
+  "Block_04C-06C_Mosaic_S10": {
+   "sq_nm": 25.9,
+   "data_share_of_grid": 0.676,
+   "node_m": 4.0,
+   "west": 477496.47,
+   "east": 488020.47,
+   "south": 105655.06,
+   "north": 118139.06
+  },
+  "Block_04E-05E_Mosaic": {
+   "sq_nm": 33.3,
+   "data_share_of_grid": 0.407,
+   "node_m": 4.0,
+   "west": 505770.03,
+   "east": 520654.03,
+   "south": 138301.77,
+   "north": 156993.77
+  },
+  "Block_04F-5F_Mosaic": {
+   "sq_nm": 14.4,
+   "data_share_of_grid": 0.358,
+   "node_m": 4.0,
+   "west": 518252.33,
+   "east": 531096.3300000001,
+   "south": 141665.58,
+   "north": 152293.58
+  },
+  "Block_04F_Mosaic": {
+   "sq_nm": 28.5,
+   "data_share_of_grid": 0.623,
+   "node_m": 4.0,
+   "west": 517404.82,
+   "east": 530696.8200000001,
+   "south": 142162.34,
+   "north": 153890.34
+  },
+  "Block_05A-6A_Mosaic-S4": {
+   "sq_nm": 31.1,
+   "data_share_of_grid": 0.599,
+   "node_m": 4.0,
+   "west": 502602.07,
+   "east": 518766.07,
+   "south": 38991.99,
+   "north": 49987.99
+  },
+  "Block_05B-06B_Mosaic-S3": {
+   "sq_nm": 56.3,
+   "data_share_of_grid": 0.677,
+   "node_m": 4.0,
+   "west": 516356.23,
+   "east": 534264.23,
+   "south": 39620.68,
+   "north": 55408.68
+  },
+  "Block_05C-07C_PORT_Mosaic": {
+   "sq_nm": 13.0,
+   "data_share_of_grid": 0.311,
+   "node_m": 4.0,
+   "west": 473910.07,
+   "east": 484350.07,
+   "south": 91183.51,
+   "north": 104919.51
+  },
+  "Block_05C-07C_STBD_Mosaic": {
+   "sq_nm": 19.8,
+   "data_share_of_grid": 0.467,
+   "node_m": 4.0,
+   "west": 473343.98,
+   "east": 483987.98,
+   "south": 90709.14,
+   "north": 104337.14
+  },
+  "Block_05E-06E_Mosaic": {
+   "sq_nm": 33.7,
+   "data_share_of_grid": 0.464,
+   "node_m": 4.0,
+   "west": 507451.03,
+   "east": 522411.03,
+   "south": 131872.64,
+   "north": 148492.64
+  },
+  "Block_05E_0000_Mosaic-S3": {
+   "sq_nm": 3.5,
+   "data_share_of_grid": 0.334,
+   "node_m": 4.0,
+   "west": 512020.13,
+   "east": 522048.13,
+   "south": 132112.25,
+   "north": 135688.25
+  },
+  "Block_05F_Mosaic-S5-5-2": {
+   "sq_nm": 39.2,
+   "data_share_of_grid": 0.543,
+   "node_m": 4.0,
+   "west": 518252.33,
+   "east": 532696.3300000001,
+   "south": 135265.58,
+   "north": 152293.58
+  },
+  "Block_06A-7A_Mosaic": {
+   "sq_nm": 23.1,
+   "data_share_of_grid": 0.647,
+   "node_m": 4.0,
+   "west": 501414.54,
+   "east": 517170.54,
+   "south": 45399.88,
+   "north": 53171.88
+  },
+  "Block_06B-7B_Mosaic_S": {
+   "sq_nm": 32.1,
+   "data_share_of_grid": 0.625,
+   "node_m": 4.0,
+   "west": 514440.0,
+   "east": 531004.0,
+   "south": 51221.68,
+   "north": 61677.68
+  },
+  "Block_06C-08C_Mosaic_S9-10": {
+   "sq_nm": 29.0,
+   "data_share_of_grid": 0.696,
+   "node_m": 4.0,
+   "west": 480291.52,
+   "east": 490811.52,
+   "south": 94944.25,
+   "north": 108540.25
+  },
+  "Block_06E-07E_Mosaic-S3": {
+   "sq_nm": 28.9,
+   "data_share_of_grid": 0.691,
+   "node_m": 4.0,
+   "west": 512023.11,
+   "east": 525483.11,
+   "south": 119585.51,
+   "north": 130225.51
+  },
+  "Block_06E_Mosaic-S3": {
+   "sq_nm": 18.1,
+   "data_share_of_grid": 0.557,
+   "node_m": 4.0,
+   "west": 510924.44,
+   "east": 523884.44,
+   "south": 127075.76000000001,
+   "north": 135691.76
+  },
+  "Block_06F-07F_Mosaic_S3": {
+   "sq_nm": 28.1,
+   "data_share_of_grid": 0.689,
+   "node_m": 4.0,
+   "west": 522791.25,
+   "east": 535923.25,
+   "south": 122395.63,
+   "north": 132995.63
+  },
+  "Block_06F_Mosaic-S3": {
+   "sq_nm": 30.9,
+   "data_share_of_grid": 0.48,
+   "node_m": 4.0,
+   "west": 520277.95,
+   "east": 534305.95,
+   "south": 128869.43,
+   "north": 144585.43
+  },
+  "Block_07A_Mosaic-S3": {
+   "sq_nm": 25.6,
+   "data_share_of_grid": 0.6,
+   "node_m": 4.0,
+   "west": 500214.54,
+   "east": 516370.54,
+   "south": 50199.66,
+   "north": 59103.66
+  },
+  "Block_07B-08B_Mosaic": {
+   "sq_nm": 9.8,
+   "data_share_of_grid": 0.4,
+   "node_m": 4.0,
+   "west": 514445.51,
+   "east": 529373.51,
+   "south": 57646.27,
+   "north": 63290.27
+  },
+  "Block_07C-09C_Mosaic": {
+   "sq_nm": 31.4,
+   "data_share_of_grid": 0.46,
+   "node_m": 4.0,
+   "west": 474261.16,
+   "east": 487141.16,
+   "south": 81111.13,
+   "north": 99267.13
+  },
+  "Block_07E-08E_Mosaic-S3": {
+   "sq_nm": 27.6,
+   "data_share_of_grid": 0.617,
+   "node_m": 4.0,
+   "west": 514018.26,
+   "east": 527474.26,
+   "south": 111984.51,
+   "north": 123380.51
+  },
+  "Block_07F-08F_Mosaic_S3": {
+   "sq_nm": 28.5,
+   "data_share_of_grid": 0.674,
+   "node_m": 4.0,
+   "west": 524386.57,
+   "east": 537914.57,
+   "south": 114368.66,
+   "north": 124992.66
+  },
+  "Block_08A_Mosaic_port": {
+   "sq_nm": 20.3,
+   "data_share_of_grid": 0.419,
+   "node_m": 4.0,
+   "west": 498819.22,
+   "east": 514755.22,
+   "south": 54858.73,
+   "north": 65214.73
+  },
+  "Block_08A_Mosaic_stbd": {
+   "sq_nm": 12.7,
+   "data_share_of_grid": 0.263,
+   "node_m": 4.0,
+   "west": 499358.66,
+   "east": 515082.66,
+   "south": 55416.759999999995,
+   "north": 65872.76
+  },
+  "Block_08B_Mosaic": {
+   "sq_nm": 28.9,
+   "data_share_of_grid": 0.638,
+   "node_m": 4.0,
+   "west": 513090.85,
+   "east": 529014.85,
+   "south": 59248.69,
+   "north": 68964.69
+  },
+  "Block_08C_Mosaic": {
+   "sq_nm": 29.3,
+   "data_share_of_grid": 0.677,
+   "node_m": 4.0,
+   "west": 482687.13,
+   "east": 493607.13,
+   "south": 83734.28,
+   "north": 97338.28
+  },
+  "Block_08E-08F_Mosaic_S3": {
+   "sq_nm": 25.4,
+   "data_share_of_grid": 0.438,
+   "node_m": 4.0,
+   "west": 515678.13,
+   "east": 538714.13,
+   "south": 108500.12,
+   "north": 116992.12
+  },
+  "Block_09A_Mosaic": {
+   "sq_nm": 14.9,
+   "data_share_of_grid": 0.387,
+   "node_m": 4.0,
+   "west": 497665.87,
+   "east": 513537.87,
+   "south": 61472.46000000001,
+   "north": 69748.46
+  },
+  "Block_09A_Mosaic_N": {
+   "sq_nm": 14.8,
+   "data_share_of_grid": 0.427,
+   "node_m": 4.0,
+   "west": 496866.42,
+   "east": 512742.42,
+   "south": 65523.32000000001,
+   "north": 72951.32
+  },
+  "Block_09A_Mosaic_fill": {
+   "sq_nm": 5.0,
+   "data_share_of_grid": 0.254,
+   "node_m": 4.0,
+   "west": 499075.73,
+   "east": 513707.73,
+   "south": 61237.46000000001,
+   "north": 65877.46
+  },
+  "Block_09B_Mosaic": {
+   "sq_nm": 29.6,
+   "data_share_of_grid": 0.56,
+   "node_m": 4.0,
+   "west": 510948.56,
+   "east": 527460.56,
+   "south": 64475.83,
+   "north": 75371.83
+  },
+  "Block_09C_Mosaic": {
+   "sq_nm": 29.3,
+   "data_share_of_grid": 0.698,
+   "node_m": 4.0,
+   "west": 478526.89,
+   "east": 489534.89,
+   "south": 69905.38,
+   "north": 82961.38
+  },
+  "Block_10A-11A_Mosaic": {
+   "sq_nm": 14.4,
+   "data_share_of_grid": 0.419,
+   "node_m": 4.0,
+   "west": 495049.36,
+   "east": 510777.36,
+   "south": 73157.32,
+   "north": 80597.32
+  },
+  "Block_10A_Mosaic": {
+   "sq_nm": 15.0,
+   "data_share_of_grid": 0.431,
+   "node_m": 4.0,
+   "west": 495954.69,
+   "east": 511866.69,
+   "south": 69986.03,
+   "north": 77422.03
+  },
+  "Block_10B_Mosaic": {
+   "sq_nm": 27.1,
+   "data_share_of_grid": 0.271,
+   "node_m": 4.0,
+   "west": 496464.9,
+   "east": 525912.9,
+   "south": 68648.78,
+   "north": 80176.78
+  },
+  "Block_10B_Mosaic_Fill": {
+   "sq_nm": 1.1,
+   "data_share_of_grid": 0.579,
+   "node_m": 4.0,
+   "west": 510729.95,
+   "east": 514193.95,
+   "south": 75767.86,
+   "north": 77703.86
+  },
+  "Block_10B_Mosaic_Fill2": {
+   "sq_nm": 2.9,
+   "data_share_of_grid": 0.381,
+   "node_m": 4.0,
+   "west": 513796.87,
+   "east": 522224.87,
+   "south": 76495.5,
+   "north": 79603.5
+  },
+  "Block_10C_Mosaic": {
+   "sq_nm": 29.3,
+   "data_share_of_grid": 0.676,
+   "node_m": 4.0,
+   "west": 485477.15,
+   "east": 496397.15,
+   "south": 72523.74,
+   "north": 86135.74
+  },
+  "Block_11A-12A_Mosaic": {
+   "sq_nm": 14.6,
+   "data_share_of_grid": 0.426,
+   "node_m": 4.0,
+   "west": 493435.41,
+   "east": 509151.41,
+   "south": 79549.49,
+   "north": 86981.49
+  },
+  "Block_11A_Mosaic": {
+   "sq_nm": 16.4,
+   "data_share_of_grid": 0.344,
+   "node_m": 4.0,
+   "west": 494240.33,
+   "east": 514184.33,
+   "south": 75641.21,
+   "north": 83781.21
+  },
+  "Block_11B-12B_Mosaic": {
+   "sq_nm": 29.8,
+   "data_share_of_grid": 0.618,
+   "node_m": 4.0,
+   "west": 506637.67,
+   "east": 523117.67,
+   "south": 83258.61,
+   "north": 93202.61
+  },
+  "Block_11B_Mosaic": {
+   "sq_nm": 30.0,
+   "data_share_of_grid": 0.57,
+   "node_m": 4.0,
+   "west": 508267.87,
+   "east": 524743.87,
+   "south": 75722.98,
+   "north": 86590.98
+  },
+  "Block_11C_Mosaic": {
+   "sq_nm": 29.9,
+   "data_share_of_grid": 0.422,
+   "node_m": 4.0,
+   "west": 481319.9,
+   "east": 491927.9,
+   "south": 60303.61,
+   "north": 83159.61
+  },
+  "Block_12A-13A_Mosaic-S10": {
+   "sq_nm": 15.0,
+   "data_share_of_grid": 0.45,
+   "node_m": 4.0,
+   "west": 491802.91,
+   "east": 507550.91,
+   "south": 86117.9,
+   "north": 93397.9
+  },
+  "Block_12A_Mosaic": {
+   "sq_nm": 15.5,
+   "data_share_of_grid": 0.45,
+   "node_m": 4.0,
+   "west": 492587.72,
+   "east": 508351.72,
+   "south": 82752.52,
+   "north": 90192.52
+  },
+  "Block_12B-13B_Mosaic": {
+   "sq_nm": 28.6,
+   "data_share_of_grid": 0.604,
+   "node_m": 4.0,
+   "west": 505089.52,
+   "east": 521549.52,
+   "south": 89677.59,
+   "north": 99513.59
+  },
+  "Block_12C_Mosaic": {
+   "sq_nm": 31.9,
+   "data_share_of_grid": 0.637,
+   "node_m": 4.0,
+   "west": 488293.27,
+   "east": 499589.27,
+   "south": 59729.229999999996,
+   "north": 74933.23
+  },
+  "Block_13A_Mosaic_S10": {
+   "sq_nm": 18.9,
+   "data_share_of_grid": 0.488,
+   "node_m": 4.0,
+   "west": 490826.99,
+   "east": 506810.99,
+   "south": 89327.22,
+   "north": 97651.22
+  },
+  "Block_13B-14B_Mosaic": {
+   "sq_nm": 29.1,
+   "data_share_of_grid": 0.619,
+   "node_m": 4.0,
+   "west": 503487.59,
+   "east": 519923.59,
+   "south": 96124.41,
+   "north": 105900.41
+  },
+  "Block_13B_Mosaic_fill": {
+   "sq_nm": 0.3,
+   "data_share_of_grid": 0.671,
+   "node_m": 3.99,
+   "west": 509197.61,
+   "east": 510585.61,
+   "south": 99463.48,
+   "north": 100619.48
+  },
+  "Block_13C-15C_Mosaic": {
+   "sq_nm": 32.1,
+   "data_share_of_grid": 0.681,
+   "node_m": 4.0,
+   "west": 486625.52,
+   "east": 498033.52,
+   "south": 36315.03,
+   "north": 50515.03
+  },
+  "Block_13C_Mosaic": {
+   "sq_nm": 32.6,
+   "data_share_of_grid": 0.64,
+   "node_m": 4.0,
+   "west": 483713.59,
+   "east": 495117.59,
+   "south": 47999.54,
+   "north": 63311.54
+  },
+  "Block_14A-15A_Mosaic_S10": {
+   "sq_nm": 31.6,
+   "data_share_of_grid": 0.561,
+   "node_m": 4.0,
+   "west": 487965.63,
+   "east": 505249.63,
+   "south": 97532.6,
+   "north": 108708.6
+  },
+  "Block_14A_Mosaic_S10": {
+   "sq_nm": 20.6,
+   "data_share_of_grid": 0.503,
+   "node_m": 4.0,
+   "west": 489643.46,
+   "east": 505875.46,
+   "south": 93304.31,
+   "north": 101956.31
+  },
+  "Block_14B-15B_Mosaic": {
+   "sq_nm": 29.1,
+   "data_share_of_grid": 0.618,
+   "node_m": 4.0,
+   "west": 501893.37,
+   "east": 518297.37,
+   "south": 102491.97,
+   "north": 112271.97
+  },
+  "Block_14C-16C_Mosaic": {
+   "sq_nm": 29.2,
+   "data_share_of_grid": 0.449,
+   "node_m": 4.0,
+   "west": 493915.75,
+   "east": 504475.75,
+   "south": 40562.79,
+   "north": 61650.79
+  },
+  "Block_14C_Mosaic": {
+   "sq_nm": 28.3,
+   "data_share_of_grid": 0.484,
+   "node_m": 4.0,
+   "west": 491461.88,
+   "east": 501981.88,
+   "south": 50124.81,
+   "north": 69184.81
+  },
+  "Block_15A-16A_Mosaic_S6-S8": {
+   "sq_nm": 28.5,
+   "data_share_of_grid": 0.617,
+   "node_m": 4.0,
+   "west": 486770.25,
+   "east": 503318.25,
+   "south": 103928.33,
+   "north": 113484.33
+  },
+  "Block_15B-16B_Mosaic": {
+   "sq_nm": 19.7,
+   "data_share_of_grid": 0.56,
+   "node_m": 4.0,
+   "west": 501048.51,
+   "east": 516640.51,
+   "south": 108798.58,
+   "north": 116522.58
+  },
+  "Block_15C-17C_Mosaic": {
+   "sq_nm": 32.7,
+   "data_share_of_grid": 0.641,
+   "node_m": 4.0,
+   "west": 489697.42,
+   "east": 501105.42,
+   "south": 23984.47,
+   "north": 39300.47
+  },
+  "Block_16A-17A_Mosaic": {
+   "sq_nm": 32.9,
+   "data_share_of_grid": 0.655,
+   "node_m": 4.0,
+   "west": 484901.27,
+   "east": 501817.27,
+   "south": 109199.5,
+   "north": 119363.5
+  },
+  "Block_16B-17B_Mosaic-S3": {
+   "sq_nm": 21.7,
+   "data_share_of_grid": 0.549,
+   "node_m": 4.0,
+   "west": 499839.27,
+   "east": 515559.27,
+   "south": 112639.54,
+   "north": 121259.54
+  },
+  "Block_16C-18C_Mosaic": {
+   "sq_nm": 33.0,
+   "data_share_of_grid": 0.646,
+   "node_m": 4.0,
+   "west": 496248.24,
+   "east": 507668.24,
+   "south": 27715.489999999998,
+   "north": 42951.49
+  },
+  "Block_17A-18A_Mosaic": {
+   "sq_nm": 34.0,
+   "data_share_of_grid": 0.627,
+   "node_m": 4.0,
+   "west": 483304.7,
+   "east": 500620.7,
+   "south": 115601.03,
+   "north": 126281.03
+  },
+  "Block_17B-18B_Mosaic": {
+   "sq_nm": 21.5,
+   "data_share_of_grid": 0.544,
+   "node_m": 4.0,
+   "west": 497577.91,
+   "east": 513205.91,
+   "south": 122141.72,
+   "north": 130781.72
+  },
+  "Block_17B_Mosaic-S3": {
+   "sq_nm": 21.9,
+   "data_share_of_grid": 0.549,
+   "node_m": 4.0,
+   "west": 498656.91,
+   "east": 514396.91,
+   "south": 117392.77,
+   "north": 126028.77
+  },
+  "Block_17C-18C_Mosaic": {
+   "sq_nm": 30.4,
+   "data_share_of_grid": 0.546,
+   "node_m": 4.0,
+   "west": 492767.59,
+   "east": 509851.59,
+   "south": 19177.83,
+   "north": 30253.83
+  },
+  "Block_18A-19A_Mosaic": {
+   "sq_nm": 32.6,
+   "data_share_of_grid": 0.637,
+   "node_m": 4.0,
+   "west": 481708.43,
+   "east": 499052.43,
+   "south": 122004.73000000001,
+   "north": 132084.73
+  },
+  "Block_18B-19B_Mosaic": {
+   "sq_nm": 25.2,
+   "data_share_of_grid": 0.614,
+   "node_m": 4.0,
+   "west": 495883.25,
+   "east": 512151.25,
+   "south": 126810.17000000001,
+   "north": 135430.17
+  },
+  "Block_19A-20A_Mosaic": {
+   "sq_nm": 25.3,
+   "data_share_of_grid": 0.59,
+   "node_m": 4.0,
+   "west": 480643.07,
+   "east": 497111.07,
+   "south": 128284.68,
+   "north": 137208.68
+  },
+  "Block_19B-20B_Mosaic": {
+   "sq_nm": 28.5,
+   "data_share_of_grid": 0.62,
+   "node_m": 4.0,
+   "west": 494242.55,
+   "east": 510942.55,
+   "south": 132414.75,
+   "north": 141830.75
+  },
+  "Block_20A_Mosaic": {
+   "sq_nm": 28.2,
+   "data_share_of_grid": 0.607,
+   "node_m": 4.0,
+   "west": 479264.32,
+   "east": 496012.32,
+   "south": 133037.58,
+   "north": 142573.58
+  },
+  "Block_20B-21B_Mosaic": {
+   "sq_nm": 29.6,
+   "data_share_of_grid": 0.631,
+   "node_m": 4.0,
+   "west": 493085.59,
+   "east": 509361.59,
+   "south": 138361.25,
+   "north": 148229.25
+  },
+  "Block_21A_21B_Mosaic": {
+   "sq_nm": 29.8,
+   "data_share_of_grid": 0.36,
+   "node_m": 4.0,
+   "west": 477633.11,
+   "east": 507765.11,
+   "south": 143118.95,
+   "north": 152542.95
+  },
+  "Block_21A_Mosaic": {
+   "sq_nm": 26.3,
+   "data_share_of_grid": 0.568,
+   "node_m": 4.0,
+   "west": 478040.52,
+   "east": 494724.52,
+   "south": 138322.57,
+   "north": 147846.57
+  },
+  "Block_24A_Mosaic-S4": {
+   "sq_nm": 29.1,
+   "data_share_of_grid": 0.678,
+   "node_m": 4.0,
+   "west": 527392.22,
+   "east": 537644.22,
+   "south": 54923.56,
+   "north": 69211.56
+  },
+  "Block_24B_Mosaic-S3": {
+   "sq_nm": 29.9,
+   "data_share_of_grid": 0.698,
+   "node_m": 4.0,
+   "west": 530731.8,
+   "east": 541059.8,
+   "south": 42888.7,
+   "north": 57076.7
+  }
+ },
+ "along_line_nm_p1_p50_p99": [
+  -32.7,
+  11.6,
+  47.0
+ ],
+ "across_line_nm_p1_p50_p99": [
+  -36.5,
+  -18.7,
+  6.2
+ ],
+ "nearest_to_howland_nm": 10.4,
+ "chart": {
+  "grey_sq_nm": 4094,
+  "waitt_data_sq_nm": 2172,
+  "in_both_sq_nm": 2116,
+  "share_of_waitt_data_inside_grey": 0.974,
+  "share_of_grey_with_waitt_data": 0.517,
+  "waitt_data_outside_grey_sq_nm": 56,
+  "grey_without_waitt_data_sq_nm": 1978,
+  "best_shift_of_grey_cells_east_north": [
+   0,
+   0
+  ],
+  "in_both_at_best_shift_sq_nm": 2116
+ }
+}

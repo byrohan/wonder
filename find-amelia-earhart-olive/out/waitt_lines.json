@@ -1,0 +1,27 @@
+{
+ "raw_files": 13402,
+ "files_used": 11858,
+ "files_left_out": 1544,
+ "track_km": 11736.0,
+ "reach_m": 600.0,
+ "good_range_m": [
+  75.0,
+  550.0
+ ],
+ "cell_m": 40.0,
+ "footprint_sq_nm": 2177.8,
+ "share_of_footprint": {
+  "no pass listed within reach": 0.0579,
+  "held only under the vehicle or at the edge": 0.0495,
+  "one pass at a good range": 0.4988,
+  "two passes at a good range": 0.2808,
+  "three or more": 0.113
+ },
+ "sq_nm_without_a_good_look": 233.9,
+ "swath_sq_nm_outside_the_mosaics": 24.0,
+ "distance_to_next_track_m_p10_p50_p90": [
+  119,
+  496,
+  505
+ ]
+}

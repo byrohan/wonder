@@ -1,0 +1,234 @@
+{
+ "totals": {
+  "strip seen only under the vehicle or at the edge": {
+   "pieces_over_0p02_sq_nm": 617,
+   "pieces_over_0p3_sq_nm": 10,
+   "sq_nm": 107.7,
+   "share_of_what_remains_pct": 1.04,
+   "pct_per_100_sq_nm": 0.96,
+   "assumed_chance_found": 0.4
+  },
+  "no track listed": {
+   "pieces_over_0p02_sq_nm": 129,
+   "pieces_over_0p3_sq_nm": 26,
+   "sq_nm": 126.2,
+   "share_of_what_remains_pct": 0.46,
+   "pct_per_100_sq_nm": 0.36,
+   "assumed_chance_found": 0.8
+  },
+  "rough ground (held at a good range)": {
+   "pieces_over_0p02_sq_nm": 551,
+   "pieces_over_0p3_sq_nm": 48,
+   "sq_nm": 681.2,
+   "share_of_what_remains_pct": 7.22,
+   "pct_per_100_sq_nm": 1.06,
+   "assumed_chance_found": 0.4
+  }
+ },
+ "patches_listed": 84,
+ "min_sq_nm": 0.3,
+ "best_by_density": [
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 0.8981,
+   "lon": -176.9353,
+   "sq_nm": 0.35,
+   "length_km": 3.0,
+   "width_km": 0.82,
+   "share_of_what_remains_pct": 0.0055,
+   "pct_per_100_sq_nm": 1.57
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.194,
+   "lon": -177.0135,
+   "sq_nm": 4.5,
+   "length_km": 7.9,
+   "width_km": 4.54,
+   "share_of_what_remains_pct": 0.0693,
+   "pct_per_100_sq_nm": 1.54
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.2345,
+   "lon": -176.9972,
+   "sq_nm": 1.3,
+   "length_km": 5.0,
+   "width_km": 1.81,
+   "share_of_what_remains_pct": 0.02,
+   "pct_per_100_sq_nm": 1.54
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 0.8667,
+   "lon": -176.8867,
+   "sq_nm": 0.43,
+   "length_km": 1.9,
+   "width_km": 0.94,
+   "share_of_what_remains_pct": 0.0066,
+   "pct_per_100_sq_nm": 1.52
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 0.933,
+   "lon": -176.9076,
+   "sq_nm": 0.53,
+   "length_km": 3.0,
+   "width_km": 0.94,
+   "share_of_what_remains_pct": 0.0081,
+   "pct_per_100_sq_nm": 1.52
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 0.8564,
+   "lon": -176.9066,
+   "sq_nm": 1.37,
+   "length_km": 4.8,
+   "width_km": 1.29,
+   "share_of_what_remains_pct": 0.0205,
+   "pct_per_100_sq_nm": 1.49
+  },
+  {
+   "kind": "strip seen only under the vehicle or at the edge",
+   "lat": 1.3339,
+   "lon": -177.0818,
+   "sq_nm": 0.36,
+   "length_km": 24.4,
+   "width_km": 0.13,
+   "share_of_what_remains_pct": 0.0053,
+   "pct_per_100_sq_nm": 1.47
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.1928,
+   "lon": -176.9411,
+   "sq_nm": 0.51,
+   "length_km": 2.7,
+   "width_km": 1.05,
+   "share_of_what_remains_pct": 0.0074,
+   "pct_per_100_sq_nm": 1.47
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.1151,
+   "lon": -176.9444,
+   "sq_nm": 18.09,
+   "length_km": 16.9,
+   "width_km": 8.16,
+   "share_of_what_remains_pct": 0.2637,
+   "pct_per_100_sq_nm": 1.46
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.2326,
+   "lon": -176.9602,
+   "sq_nm": 0.71,
+   "length_km": 3.3,
+   "width_km": 1.33,
+   "share_of_what_remains_pct": 0.0104,
+   "pct_per_100_sq_nm": 1.46
+  }
+ ],
+ "largest_by_share": [
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 0.4885,
+   "lon": -176.8306,
+   "sq_nm": 380.34,
+   "length_km": 69.5,
+   "width_km": 33.01,
+   "share_of_what_remains_pct": 4.2645,
+   "pct_per_100_sq_nm": 1.12
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.0669,
+   "lon": -176.8027,
+   "sq_nm": 125.78,
+   "length_km": 36.5,
+   "width_km": 20.4,
+   "share_of_what_remains_pct": 1.1245,
+   "pct_per_100_sq_nm": 0.89
+  },
+  {
+   "kind": "no track listed",
+   "lat": 1.0362,
+   "lon": -177.0118,
+   "sq_nm": 54.63,
+   "length_km": 27.8,
+   "width_km": 7.54,
+   "share_of_what_remains_pct": 0.2639,
+   "pct_per_100_sq_nm": 0.48
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.1151,
+   "lon": -176.9444,
+   "sq_nm": 18.09,
+   "length_km": 16.9,
+   "width_km": 8.16,
+   "share_of_what_remains_pct": 0.2637,
+   "pct_per_100_sq_nm": 1.46
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.4425,
+   "lon": -176.8762,
+   "sq_nm": 28.61,
+   "length_km": 20.9,
+   "width_km": 10.68,
+   "share_of_what_remains_pct": 0.2204,
+   "pct_per_100_sq_nm": 0.77
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.119,
+   "lon": -177.1382,
+   "sq_nm": 13.51,
+   "length_km": 10.9,
+   "width_km": 7.48,
+   "share_of_what_remains_pct": 0.1709,
+   "pct_per_100_sq_nm": 1.27
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.2487,
+   "lon": -176.9036,
+   "sq_nm": 7.62,
+   "length_km": 8.1,
+   "width_km": 6.11,
+   "share_of_what_remains_pct": 0.0877,
+   "pct_per_100_sq_nm": 1.15
+  },
+  {
+   "kind": "no track listed",
+   "lat": 1.0713,
+   "lon": -177.2457,
+   "sq_nm": 25.92,
+   "length_km": 19.7,
+   "width_km": 8.67,
+   "share_of_what_remains_pct": 0.0712,
+   "pct_per_100_sq_nm": 0.27
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.194,
+   "lon": -177.0135,
+   "sq_nm": 4.5,
+   "length_km": 7.9,
+   "width_km": 4.54,
+   "share_of_what_remains_pct": 0.0693,
+   "pct_per_100_sq_nm": 1.54
+  },
+  {
+   "kind": "rough ground (held at a good range)",
+   "lat": 1.3677,
+   "lon": -176.8196,
+   "sq_nm": 6.44,
+   "length_km": 7.4,
+   "width_km": 5.6,
+   "share_of_what_remains_pct": 0.041,
+   "pct_per_100_sq_nm": 0.64
+  }
+ ]
+}

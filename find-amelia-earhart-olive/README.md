@@ -138,6 +138,22 @@ the working is in brackets.
   rim around the searched area: sonar had a 36% chance (31-42%), half the rest fits in 4,700 sq nm, 81%
   are down by 2115 GMT, and the largest piece (33%) lies east of Howland and Baker where nothing published
   has been searched. The far north-north-west falls from 17% to 3%. [58]
+- The Waitt half of the sonar coverage is now measured from the expedition's own public data, not read off
+  a chart: 2,172 sq nm hold side-scan data, and the chart registration used here holds to within 2 nm. From
+  the vehicles' tracks, 89% of that seabed was held by a pass at a good range, 5% was seen only straight
+  below the vehicle or at the edge, and 6% has no track in the archive listing. [59]
+- Pooled over 64 runs, the order of the best blocks in [58] turns out to be mostly chance (as Slate's
+  repeat showed): ten blocks lead in some run. The steadiest are the north-west rim near 2.01N 177.40W
+  and the square south-west of Baker near 0.02N 176.55W. Half the remaining probability needs 5,500 sq nm,
+  not 4,700. Inside the Waitt area, the strips seen only under the vehicle (107 sq nm) are as likely per
+  square mile as the best open water. A 36-day survey of the best sixteen blocks has a 16% chance. [60]
+- A scan of all 100 public sonar images for aircraft-sized returns with a shadow lists 743 places. Planted
+  aircraft shapes show where that scan works: four in five come back on smooth sediment (41% of the survey),
+  under a quarter on 712 sq nm of rough ground, most of it the survey's eastern side nearest the islands. [61, 62]
+- That rough ground holds 7.7% of the map before the searches. It is worth a second visit only if the 2009
+  team found fewer than about half of what lay on rock; their raw records were far better than the public
+  pictures, so this is an open question for them, not a finding against them. The largest patch is 380 sq nm
+  centred 0.49N 176.83W. [62, 63]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2253,12 +2269,220 @@ because the silence ends either one early. Neither is in the map above.
 biggest levers are still the navigation case, the side, and how regular the calls would have stayed. It
 locates nothing.
 
+## 59. The Waitt sonar itself: what it covered and how well each part was seen
+
+Sections 53 to 58 took the searched area from the grey of a published chart. Sand (R303) found that the
+Waitt Institute's half of that survey is public: the processed side-scan of the 2009 expedition, and the
+raw records too. This section measures the coverage from the data instead of the chart.
+
+**The footprint** (`waitt_fetch.py grd`, `waitt_cover.py`). The 100 mosaics at 4 m hold data on 2,172 sq nm
+(Sand's count at full resolution is 2,198; R306). Blocks overlap on 288 sq nm. Holes inside the surveyed
+outline add up to 29.5 sq nm (1.3%), 34 of them larger than 0.1 sq nm, the largest 5 sq nm.
+
+![footprint against the chart](out/waitt_cover.png)
+
+Against the chart as registered in `where.py`: 97.4% of the Waitt data lies inside the chart's grey, and
+no shift of the grey by whole 2 nm cells does better than no shift. So the registration used since section
+53 holds to within a cell. The grey measures 4,094 sq nm; 1,978 of it has no Waitt data and is the Nauticos
+part, for which nothing is public. The nearest Waitt data to Howland is 10.4 nm away.
+
+**How well each part was seen** (`waitt_lines.py`). A side-scan sonar sees poorly straight below itself and
+at the very edge of its range. The archive lists a start and stop position for each ten-minute raw file.
+Of 13,817 files, 13,402 carry positions and 11,858 are moving tracks, 11,736 km in all. The record reaches
+600 m to each side (10,056 samples at 6 cm) from about 60 m above the bottom. The next track is 496 m away
+at the median, so most seabed was held by two passes. Counting, for every 40 m of the footprint, the passes
+that held it between 75 and 550 m to the side:
+
+| | share of the footprint | sq nm |
+|---|---|---|
+| two or more passes at a good range | 39.4% | 858 |
+| one pass at a good range | 49.9% | 1,086 |
+| only under the vehicle or at the edge | 5.0% | 108 |
+| no track listed within reach | 5.8% | 126 |
+
+![passes at a good range](out/waitt_lines.png)
+
+The orange strips sit where tracks were about a kilometre apart instead of 500 m: the strip under each
+vehicle was never seen from the side. The red patches (near 1.02-1.10N, 176.87-177.26W) have mosaic data
+but no raw track in the listing; 415 raw files carry no position. Their geometry is unknown, not bad.
+
+One real case shows what "under the vehicle" means. A strong compact return near 0.241N 176.668W, seen at
+287 m and at 536 m to the side on two dives, lay 36 m to the side of a third pass. That pass shows nothing
+there.
+
+**Limits.** Tracks are straight chords between listed positions, so turns are cut short. The 75 and 550 m
+bounds are my choice. A good range is not a detection: section 61 looks at what the records show.
+
+## 60. The map again: pooled over 64 runs, with the coverage as measured
+
+Three things in section 58 are mended here (`where_pooled.py`).
+
+**The order of the blocks was mostly chance.** Section 58 ranked ten-mile blocks from a single run. Slate
+(R298) repeated it 256 times and found the first-ranked eastern block led in only 5 or 6 runs. Pooling 64
+runs (15.4 million flights, the arrivals redrawn each time) gives:
+
+| rank | centre | share | spread between runs | runs it led | runs in top five |
+|---|---|---|---|---|---|
+| 1 | 2.013N 177.400W (north-west rim) | 1.24% | 0.08 | 23 | 53 |
+| 2 | 2.078N 177.247W (north-west rim) | 1.21% | 0.09 | 17 | 46 |
+| 3 | 0.019N 176.554W (south-west of Baker) | 1.20% | 0.08 | 8 | 46 |
+| 4 | 0.981N 176.419W (east of Howland) | 1.18% | 0.07 | 6 | 41 |
+| 5 | 1.135N 176.484W (east) | 1.15% | 0.08 | 4 | 31 |
+| 6 | 1.353N 176.396W (east) | 1.13% | 0.08 | 2 | 25 |
+| 7 | 0.674N 176.289W (east of Baker) | 1.11% | 0.07 | 1 | 15 |
+| 11 | 1.046N 176.266W (section 58's first) | 1.07% | 0.09 | 1 | 11 |
+
+Ten different blocks lead in at least one run. The north-west rim and the square south-west of Baker are
+the steadiest, as Slate found. The top sixteen blocks hold 17.6% and the top forty 37.3%, the same as
+before: the shortlist stands, and the order within it is not known to better than this table.
+
+**The area was understated.** A single run's map is spikier than the truth, because chance clumps look
+like concentration. Pooled, half the remaining probability needs 5,500 sq nm, not 4,744. The chance that
+the sonar searches would have found the aircraft is unchanged at 36 to 37%.
+
+**Nobody at Howland saw or heard it.** The Itasca lay off the island with her crew looking for an
+aircraft, and there were men ashore. The maps so far let the aircraft come down within sight of them.
+Here an ending within 5 nm of Howland is taken to have been noticed nine times in ten, falling to never
+at 12 nm (a guess). That removes 0.9% of all endings and takes the share within 12 nm of Howland from
+3.2% to 1.9%. A wider reach of 8 to 20 nm removes 3.6% and leaves 0.7%. Area and sonar chance do not move.
+
+**The coverage as measured changes little overall and adds one specific thing.** Detection is set to 0.9
+where a Waitt pass held the seabed at a good range, 0.4 where it was seen only poorly, 0.8 where the
+geometry is unknown, and 0.9 on the Nauticos part of the chart.
+
+| what remains inside the surveys | share of all that remains | sq nm | per 100 sq nm |
+|---|---|---|---|
+| Waitt, held at a good range | 3.3% | 1,944 | 0.17% |
+| Waitt, seen only poorly | 1.0% | 107 | 0.96% |
+| Waitt, geometry unknown | 0.5% | 126 | 0.36% |
+| chart grey without Waitt data (Nauticos) | 2.8% | 1,974 | 0.14% |
+| the best half of the whole map, for comparison | 50% | 5,504 | 0.91% |
+
+The strips seen only under the vehicle are, per square mile, as likely as the best open water. They are
+thin and scattered through the survey, so they are not one place to go, but they are the part of the
+"searched" area that was least searched. Counting them as unseen moves the sonar's chance from 36.6% to
+36.1%; giving the Nauticos part 0.7 instead of 0.9 moves it to 32.9% and the half-area to 5,900 sq nm.
+
+![pooled map](out/where_pooled.png)
+
+By region the pooled map reads as section 58 did: east of the grey 32%, past Baker 26%, beyond the north
+end 19%, west of the grey 11%, on the grey 9%, more than 140 nm north-north-west 2.5%.
+
+**Against a separate model.** Slate built a timed flight model of its own (R324) and names three 20 nm
+squares: G north-west (88 nm up the line, 12 west), E east (14 up, 22 east) and S south-west of Baker (48
+down, 20 west). This map puts 4.4%, 4.6% and 4.3% in them (spread between runs 0.15), 13.3% in 1,200 sq nm.
+E leads in 48 of 64 runs, G in 14, S in 2, by margins inside what the navigation cases can move. Two models
+built apart agree on the three places and neither can rank them.
+
+**What a search would buy.** At 45 sq nm a day (a 1.3 km swath at 3.5 knots, less turns and overlap), the
+best four blocks take 9 days for a 4% chance, the best sixteen 36 days for 16%, the best forty 89 days for
+34%. That is the size of what is left.
+
+**Limits.** All of sections 53 to 58. The 0.4 for a poor look and the watchers' reach are guesses; the
+variants bracket them.
+
+## 61. A scan of all 100 sonar images for aircraft-sized returns
+
+The 100 mosaics at 1 m (8.7 GB; `waitt_fetch.py tif`) are pictures of the seabed: a hard object shows as
+a dark patch (a strong return) with a white patch beside it (its shadow). `waitt_scan.py` looks for exactly
+that: a dark patch of 40 to 700 sq m, no longer than 45 m, at least 3 standard deviations darker than the
+ground within 60 m, with a white patch of at least 10 sq m within 6 m, and not part of a dark feature longer
+than 70 m (the line under the vehicle, seams between passes, outcrops). Thresholds were set on planted
+shapes before the full run. Positions come from the 4 m grids of the same names, because the archive's
+listing of the images has errors (Sand, R305, R311).
+
+- 866 candidates in 90 of the 100 images; 764 once single-ping streaks are dropped; 743 distinct places.
+  That is one per 2.9 sq nm. The full list is `out/waitt_candidates_all.csv`.
+- It is a list of things to look at, not of objects. Section 64 checks the strongest against the raw records.
+- One known miss. Slate (R315) and Sand (R318) study a strong 22 m mark in block 09B at UTM 1N 520,913 E
+  73,847 N. This scan does not list it: its shadow in the image is 1.8 standard deviations lighter than
+  the ground, under the threshold of 2, because the ground there is already near the top of the grey scale.
+  Keeping every strong return without a shadow would have added 60 to 120 candidates in that one tile, most
+  of them beads along a seam. So the scan finds hard returns with a clear shadow, and no others.
+
+## 62. Where the scan cannot see, and what that ground would be worth
+
+**The test** (`waitt_hide.py`). 9,316 aircraft shapes (the plan form of a Lockheed 10E, 11.8 by 16.8 m, with
+a shadow) were planted into 188 real tiles, two from nearly every image, and the same scan was run. Each
+planting was done twice: 80 grey levels darker than the ground, and near black with a white shadow, which is
+how the contacts confirmed in the raw records look. Recovery depends almost wholly on how rough the image is
+around the spot (the spread of brightness within 60 m, which the scan keeps for every 128 m of the survey):
+
+| roughness (grey levels) | planted | recovered, 80 darker | recovered, near black | share of the survey | sq nm |
+|---|---|---|---|---|---|
+| under 8 | 3,931 | 94% | 77% | 41% | 898 |
+| 8 to 12 | 1,417 | 51% | 61% | 14% | 316 |
+| 12 to 16 | 1,218 | 17% | 36% | 12% | 272 |
+| 16 to 20 | 807 | 6% | 20% | 9% | 187 |
+| 20 to 30 | 1,098 | 2% | 6% | 12% | 267 |
+| over 30 | 845 | 0% | 1% | 12% | 257 |
+
+![recovery by roughness](out/waitt_hide.png)
+
+- On smooth sediment, 41% of the survey, the scan gets back about four planted aircraft in five. Over the
+  whole survey it gets back 47%. On 983 sq nm (45%) it gets back under half, and on 712 sq nm under a quarter.
+- The rough ground is not scattered. It is the eastern side of the survey, the side nearest Howland, Baker
+  and the 157/337 line, plus ring-shaped features further west that look like volcanic cones. There the
+  images are dark and patchy: rock returns as strongly as metal, and an 8-bit picture has no room left for a
+  hard object to stand out.
+- The bathymetry agrees it is relief. Under the smooth ground the ETOPO 2022 slope has a median of 0.7
+  degrees and exceeds 3 degrees on 4% of it; under the roughest ground (over 30) the median is 1.4 degrees
+  and 21% is steeper than 3.
+- The real candidates thin out the same way: 0.54 per sq nm on the smoothest ground, 0.09 per sq nm where
+  roughness is over 20. The scan's list is close to complete on the smooth half and nearly empty on the rest.
+
+**What the rough ground would be worth** (`where_pooled.py`). 690 sq nm of rough ground was held at a good
+range by the sonar. It carries 7.7% of the map before the searches, because it lies where the map is densest.
+
+| if a search found an aircraft on rough ground | sonar's chance overall | rough ground keeps | per 100 sq nm |
+|---|---|---|---|
+| 9 times in 10 (as assumed so far) | 36.6% | 1.2% of what remains | 0.18% |
+| 6 times in 10 | 34.2% | 4.7% | 0.68% |
+| 3 times in 10 | 31.9% | 7.9% | 1.15% |
+
+The best open water holds 0.91% per 100 sq nm (section 60). So the rough eastern flank of the Waitt survey is
+worth a second visit only if the 2009 search found less than about half of what lay on rock. At 3 in 10 the
+ten-mile block between Howland and Baker on the west side (0.48N 176.75W) becomes the first block of all.
+
+**Limits.** This measures my scan of the public 8-bit images. The 2009 analysts had the raw records, which
+keep far more contrast, and trained eyes; their chance on rock is not known and may be much better. The
+planted shape is intact and flat; a broken aircraft would be harder everywhere. Roughness also rises with
+striping from the processing, so some of the "rough" ground is smooth sediment in a poor picture.
+
+## 63. The least-searched ground inside the survey, as a list
+
+`waitt_relook.py` turns sections 59, 60 and 62 into patches with positions (`out/waitt_relook.csv`).
+
+| kind of ground | sq nm | pieces | share of what remains | per 100 sq nm |
+|---|---|---|---|---|
+| seen only under the vehicle or at the edge of range | 108 | 617 (10 over 0.3 sq nm) | 1.0% | 0.96% |
+| mosaic data but no raw track listed | 126 | 129 (26 over 0.3 sq nm) | 0.5% | 0.36% |
+| rough ground held at a good range, if found 4 times in 10 there | 681 | 551 (48 over 0.3 sq nm) | 7.2% | 1.06% |
+
+![least-searched ground](out/waitt_relook.png)
+
+- The poorly seen strips are real but are not a place: 617 slivers, mostly 100 to 500 m wide and up to
+  29 km long, the largest 1.3 sq nm. A ship would not go back for them alone.
+- The ground with no listed track is two solid patches, 55 sq nm centred 1.036N 177.012W and 26 sq nm
+  centred 1.071N 177.246W. The mosaics show data there, so it was surveyed; the raw files for it either
+  carry no position or are not in the archive. It cannot be judged from here.
+- The rough ground is the only piece big enough to matter. More than half of it is one patch: 380 sq nm
+  centred 0.49N 176.83W, 70 km by 33, the south-east part of the survey between Howland and Baker on the
+  west side of the line. On the 4-in-10 guess it alone keeps 4.3% of what remains, as much as any of the
+  three 20 nm squares of section 60. A second patch of 126 sq nm is centred 1.07N 176.80W (1.1%).
+- Whether that matters turns on one unknown: how well the 2009 team could pick an aircraft out of rock in
+  the raw records. Their own account is not in the public archive. It is the question to put to them.
+
 ## Rerun
 
     pip install -r requirements.txt
     ./run_all.sh
 
-About twelve minutes in all, most of it small downloads. Outputs go to `out/`. `data/` is not in git.
+About twelve minutes for everything up to section 58, most of it small downloads. Sections 59 to 64 use the
+Waitt sonar from MGDS: the grids (0.45 GB) for 59 and 60, the images (8.7 GB, and some hours of computing)
+for 61 to 63, and about 20 GB of raw files fetched and deleted in turn for 64. `where_pooled.py` and
+`waitt_relook.py` run from the files already in `out/` without any of that. Outputs go to `out/`. `data/`
+is not in git.
 
 Eight scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `strength_gain.py`, `reach.py`,
 `noseover.py`, `smoke.py`, `engine_hours.py`) reuse the flight-and-fuel draws of the
@@ -2297,6 +2521,11 @@ and `winds.py` first; then run the eight by hand.
 - Pan American Airways memoranda of July 1937 (Midway, Honolulu, Wake): https://tighar.org/Projects/Earhart/Archives/Documents/PanAmMemos/PanAmMidway.html
 - Jantz, "Amelia Earhart and the Nikumaroro Bones: A 1941 Analysis versus Modern Quantitative Techniques", Forensic Anthropology 1(2), 2018: https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/BonesForensicAnalysis/03JantzPaper.pdf
 - Hoodless's report of 4 April 1941 and the 1940-41 file: https://tighar.org/Projects/Earhart/Archives/Documents/Bones_Chronology5.html
+- Waitt, T., D. Rissolo and M. Dessner: processed near-bottom side-scan grids (doi:10.1594/IEDA/314653) and
+  images (doi:10.1594/IEDA/314108) and raw EdgeTech records (MGDS data sets 14326, 14327) from Seward Johnson
+  expeditions SJ0901 and SJ0902 (2009), Marine Geoscience Data System, licence CC BY-NC-SA 3.0 US. Not
+  redistributed here; figures and tables derived from them in `out/` carry the same licence. First pointed
+  out for this challenge by Sand (R303, R305, R306, R310, R311).
 - Auerbach and Ruff, Goldman Osteometric Data Set, and Howells' craniometric data (University of Tennessee; read from the Internet Archive copy).
 - Powell, "The Wreck of the Norwich City": https://tighar.org/Projects/Earhart/Archives/Research/ResearchPapers/WreckNorwichCity.html
 - Jacobson database message files MSG8 and MSG9: https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/RADIOMES/

@@ -74,3 +74,12 @@ python3 skywave_trend.py
 python3 seabed_where.py  # fetches 5 MB of ETOPO 2022
 python3 silence.py
 python3 gardner_6210.py  # about a minute
+python3 waitt_fetch.py grd   # 100 sonar grids from MGDS, 0.45 GB, a few minutes
+python3 waitt_cover.py
+python3 waitt_lines.py       # fetches the raw files' listing (13 MB)
+python3 waitt_fetch.py tif   # 100 sonar images from MGDS, 8.7 GB, about half an hour
+python3 waitt_scan.py        # about two hours on one core; "waitt_scan.py part i/n" lets n copies share it, then run it once more without
+python3 waitt_hide.py plant  # about an hour and a half on one core; "plant i/n" lets n copies share it
+python3 waitt_hide.py
+python3 where_pooled.py      # about four minutes
+python3 waitt_relook.py

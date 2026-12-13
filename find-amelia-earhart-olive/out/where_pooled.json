@@ -1,0 +1,347 @@
+{
+ "runs": 64,
+ "flights": 15360000,
+ "watchers": {
+  "nobody watching (as section 58)": {
+   "share_of_endings_ruled_out": 0.0,
+   "chance_sonar_would_have_found_it": 0.363,
+   "sq_nm_holding_half": 5512,
+   "share_within_12nm_of_howland": 0.0318
+  },
+  "watchers": {
+   "share_of_endings_ruled_out": 0.0088,
+   "chance_sonar_would_have_found_it": 0.366,
+   "sq_nm_holding_half": 5504,
+   "share_within_12nm_of_howland": 0.0186
+  },
+  "watchers reaching 8 to 20 nm": {
+   "share_of_endings_ruled_out": 0.0363,
+   "chance_sonar_would_have_found_it": 0.364,
+   "sq_nm_holding_half": 5512,
+   "share_within_12nm_of_howland": 0.0066
+  }
+ },
+ "detection": {
+  "good": 0.9,
+  "poor": 0.4,
+  "unknown": 0.8,
+  "chart": 0.9
+ },
+ "layers": {
+  "chart grey at 0.9 (section 58)": {
+   "chance_sonar_would_have_found_it": 0.368,
+   "sq_nm_holding_half": 5460,
+   "sq_nm_holding_90pct": 19504
+  },
+  "measured": {
+   "chance_sonar_would_have_found_it": 0.366,
+   "sq_nm_holding_half": 5504,
+   "sq_nm_holding_90pct": 19556
+  },
+  "measured, poorly seen strips count as unseen": {
+   "chance_sonar_would_have_found_it": 0.361,
+   "sq_nm_holding_half": 5564,
+   "sq_nm_holding_90pct": 19528
+  },
+  "measured, poorly seen strips at 0.7": {
+   "chance_sonar_would_have_found_it": 0.369,
+   "sq_nm_holding_half": 5460,
+   "sq_nm_holding_90pct": 19560
+  },
+  "measured, Nauticos part at 0.7": {
+   "chance_sonar_would_have_found_it": 0.329,
+   "sq_nm_holding_half": 5892,
+   "sq_nm_holding_90pct": 19268
+  }
+ },
+ "inside_the_surveys_after_them": {
+  "Waitt, held at a good range": {
+   "share_of_remaining_chance": 0.0328,
+   "sq_nm": 1944,
+   "pct_per_100_sq_nm": 0.169
+  },
+  "Waitt, seen only poorly": {
+   "share_of_remaining_chance": 0.0103,
+   "sq_nm": 107,
+   "pct_per_100_sq_nm": 0.962
+  },
+  "Waitt, geometry unknown": {
+   "share_of_remaining_chance": 0.0046,
+   "sq_nm": 126,
+   "pct_per_100_sq_nm": 0.364
+  },
+  "chart grey without Waitt data": {
+   "share_of_remaining_chance": 0.0284,
+   "sq_nm": 1974,
+   "pct_per_100_sq_nm": 0.144
+  }
+ },
+ "pct_per_100_sq_nm_in_the_best_half": 0.908,
+ "top_blocks": [
+  {
+   "rank": 1,
+   "along_nm": 85.0,
+   "across_nm": -15.0,
+   "lat": 2.013,
+   "lon": -177.4,
+   "share_pct": 1.239,
+   "sd_across_runs_pct": 0.075,
+   "cumulative_pct": 1.24,
+   "runs_first": 23,
+   "runs_in_top5": 53,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 2,
+   "along_nm": 85.0,
+   "across_nm": -5.0,
+   "lat": 2.078,
+   "lon": -177.247,
+   "share_pct": 1.211,
+   "sd_across_runs_pct": 0.093,
+   "cumulative_pct": 2.45,
+   "runs_first": 17,
+   "runs_in_top5": 46,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 3,
+   "along_nm": -45.0,
+   "across_nm": -15.0,
+   "lat": 0.019,
+   "lon": -176.554,
+   "share_pct": 1.198,
+   "sd_across_runs_pct": 0.078,
+   "cumulative_pct": 3.65,
+   "runs_first": 8,
+   "runs_in_top5": 46,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 4,
+   "along_nm": 5.0,
+   "across_nm": 15.0,
+   "lat": 0.981,
+   "lon": -176.419,
+   "share_pct": 1.175,
+   "sd_across_runs_pct": 0.065,
+   "cumulative_pct": 4.82,
+   "runs_first": 6,
+   "runs_in_top5": 41,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 5,
+   "along_nm": 15.0,
+   "across_nm": 15.0,
+   "lat": 1.135,
+   "lon": -176.484,
+   "share_pct": 1.152,
+   "sd_across_runs_pct": 0.075,
+   "cumulative_pct": 5.97,
+   "runs_first": 4,
+   "runs_in_top5": 31,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 6,
+   "along_nm": 25.0,
+   "across_nm": 25.0,
+   "lat": 1.353,
+   "lon": -176.396,
+   "share_pct": 1.131,
+   "sd_across_runs_pct": 0.078,
+   "cumulative_pct": 7.11,
+   "runs_first": 2,
+   "runs_in_top5": 25,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 7,
+   "along_nm": -15.0,
+   "across_nm": 15.0,
+   "lat": 0.674,
+   "lon": -176.289,
+   "share_pct": 1.107,
+   "sd_across_runs_pct": 0.07,
+   "cumulative_pct": 8.21,
+   "runs_first": 1,
+   "runs_in_top5": 15,
+   "runs_in_top20": 63
+  },
+  {
+   "rank": 8,
+   "along_nm": -5.0,
+   "across_nm": 15.0,
+   "lat": 0.828,
+   "lon": -176.354,
+   "share_pct": 1.101,
+   "sd_across_runs_pct": 0.068,
+   "cumulative_pct": 9.31,
+   "runs_first": 0,
+   "runs_in_top5": 12,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 9,
+   "along_nm": 15.0,
+   "across_nm": 25.0,
+   "lat": 1.2,
+   "lon": -176.331,
+   "share_pct": 1.094,
+   "sd_across_runs_pct": 0.082,
+   "cumulative_pct": 10.41,
+   "runs_first": 1,
+   "runs_in_top5": 15,
+   "runs_in_top20": 63
+  },
+  {
+   "rank": 10,
+   "along_nm": -45.0,
+   "across_nm": -25.0,
+   "lat": -0.046,
+   "lon": -176.707,
+   "share_pct": 1.084,
+   "sd_across_runs_pct": 0.081,
+   "cumulative_pct": 11.49,
+   "runs_first": 1,
+   "runs_in_top5": 11,
+   "runs_in_top20": 64
+  },
+  {
+   "rank": 11,
+   "along_nm": 5.0,
+   "across_nm": 25.0,
+   "lat": 1.046,
+   "lon": -176.266,
+   "share_pct": 1.071,
+   "sd_across_runs_pct": 0.089,
+   "cumulative_pct": 12.56,
+   "runs_first": 1,
+   "runs_in_top5": 11,
+   "runs_in_top20": 60
+  },
+  {
+   "rank": 12,
+   "along_nm": 75.0,
+   "across_nm": -25.0,
+   "lat": 1.795,
+   "lon": -177.489,
+   "share_pct": 1.041,
+   "sd_across_runs_pct": 0.08,
+   "cumulative_pct": 13.6,
+   "runs_first": 0,
+   "runs_in_top5": 7,
+   "runs_in_top20": 60
+  }
+ ],
+ "blocks_with_one_run_first": 10,
+ "share_top16_pct": 17.57,
+ "share_top40_pct": 37.26,
+ "regions_after_sonar": {
+  "on the grey (searched)": 0.091,
+  "beside the grey, east side": 0.317,
+  "beside the grey, west side": 0.112,
+  "beyond its north end, up to 60 nm further": 0.194,
+  "beyond that, further north-north-west": 0.025,
+  "beyond its south end (past Baker)": 0.261,
+  "the box 80-120 nm up the line, 20 nm either side (1,600 sq nm)": 0.108,
+  "candidate_areas": {
+   "north box (80 to 120 nm up the line, 20 nm either side)": {
+    "share": 0.108,
+    "sq_nm": 1600,
+    "share_per_1000_sq_nm": 0.068
+   },
+   "east strip (40 nm SSE to 80 nm NNW of Howland, 5 to 30 nm east of the line)": {
+    "share": 0.214,
+    "sq_nm": 2320,
+    "share_per_1000_sq_nm": 0.092
+   },
+   "south box (40 to 100 nm down the line, 25 nm either side)": {
+    "share": 0.146,
+    "sq_nm": 2996,
+    "share_per_1000_sq_nm": 0.049
+   }
+  }
+ },
+ "squares_of_another_model": {
+  "G, north-west, centre 88 up the line and 12 west": {
+   "share_pct": 4.4,
+   "sd_across_runs_pct": 0.14
+  },
+  "E, east, centre 14 up and 22 east": {
+   "share_pct": 4.58,
+   "sd_across_runs_pct": 0.15
+  },
+  "S, south-west of Baker, centre 48 down and 20 west": {
+   "share_pct": 4.3,
+   "sd_across_runs_pct": 0.14
+  },
+  "runs_led_by_G_E_S": [
+   14,
+   48,
+   2
+  ]
+ },
+ "survey_days": {
+  "sq_nm_a_day": 45.0,
+  "best 4 blocks": {
+   "sq_nm": 400,
+   "days": 9,
+   "share_pct": 4.8,
+   "chance_found_pct": 4.3
+  },
+  "best 16 blocks": {
+   "sq_nm": 1600,
+   "days": 36,
+   "share_pct": 17.6,
+   "chance_found_pct": 15.8
+  },
+  "best 40 blocks": {
+   "sq_nm": 4000,
+   "days": 89,
+   "share_pct": 37.3,
+   "chance_found_pct": 33.5
+  }
+ },
+ "rough_ground": {
+  "sq_nm": 690,
+  "share_of_the_map_before_the_searches": 0.0773,
+  "what_if": {
+   "found 0.9 of the time on rough ground": {
+    "chance_sonar_would_have_found_it": 0.366,
+    "sq_nm_holding_half": 5504,
+    "share_of_what_remains_on_rough_ground": 0.0122,
+    "pct_per_100_sq_nm": 0.18,
+    "top10_blocks_on_rough_ground": []
+   },
+   "found 0.6 of the time on rough ground": {
+    "chance_sonar_would_have_found_it": 0.342,
+    "sq_nm_holding_half": 5692,
+    "share_of_what_remains_on_rough_ground": 0.047,
+    "pct_per_100_sq_nm": 0.68,
+    "top10_blocks_on_rough_ground": []
+   },
+   "found 0.3 of the time on rough ground": {
+    "chance_sonar_would_have_found_it": 0.319,
+    "sq_nm_holding_half": 5588,
+    "share_of_what_remains_on_rough_ground": 0.0795,
+    "pct_per_100_sq_nm": 1.15,
+    "top10_blocks_on_rough_ground": [
+     {
+      "along_nm": -15,
+      "across_nm": -15,
+      "share_pct": 1.19,
+      "rank": 1
+     },
+     {
+      "along_nm": 5,
+      "across_nm": -15,
+      "share_pct": 1.03,
+      "rank": 9
+     }
+    ]
+   }
+  }
+ }
+}
