@@ -1062,6 +1062,64 @@ the sand the whole beach was in shade then; with a 20 m fringe of scrub in front
 it. The reports do not say how near the sand the tall trees stood, and that is now the number that matters.
 An aerial photograph of that shore from 1938 or 1939 would give it.
 
+## 39. Two photographs of December 1938: how tall the trees were and how near the sand
+
+Section 38 ended on one unknown: how near the sand the tall trees stood. Two photographs on tighar.org, both
+taken in December 1938, bear on it. `photos_1938.py` fetches them and does the measuring; the pictures are not
+copied into this repository.
+
+**A photograph from sea level** (Research Bulletin 80) shows the wreck with men standing on the reef under
+its bow, and the shore north of the wreck behind. The men are 13 to 17 rows of the picture tall, so one row
+at the bow is 0.10 to 0.13 m. The tree line behind stands 103 to 114 rows above the back of the beach. The
+trees are farther from the camera than the bow, so they were at least that many rows times that scale:
+
+| where | rows, back of beach to canopy top | least height of the canopy above the beach |
+|---|---|---|
+| right of the bow | 114 | 11.4 to 14.9 m (37 to 49 ft) |
+| left of the stern | 103 | 10.3 to 13.5 m (34 to 44 ft) |
+
+A camera 500 m from the bow would make these about a third larger. This agrees with the surveyors' "up to 60
+feet" and is independent of it.
+
+**An aerial photograph of 1 December 1938** from HMS Leander's aircraft (Research Bulletin 68, shown there cut
+into six strips) has the surf line, reef, beach and forest of this shore in one frame, looking in from the
+sea. Rows are turned into distance by taking the reef as 260 m wide in each column. In eleven columns north of
+the wreck:
+
+| | median | range by column |
+|---|---|---|
+| bright sand | about 40 m | 33 to 64 m |
+| back of the sand to the first dark, closed vegetation | about 30 m | 16 to 59 m (one column, across a bare patch, far more) |
+
+Between the sand and the dark vegetation the photograph shows separate bushes on bare ground. What it cannot
+show at this size (the frame is 900 pixels wide) is whether the dark edge is the tall forest itself or dense
+low scrub with the forest further back. So the tall trees began at least about 15 m, and more likely 30 m or
+more, behind the sand. Prints at full resolution are held by the RNZAF Museum, according to TIGHAR.
+
+**What that does to the shadow.** The beach beside the strip faces 281 degrees, not due west, so the shadow
+that matters is the part thrown square to the beach. That is about a tenth shorter than the figures in
+sections 37 and 38. Sand in shade on 9 July 1937, in metres from the back of the beach:
+
+| GMT | 14 m trees 10 m back | 14 m, 30 m back | 18 m trees 10 m back | 18 m, 30 m back | either, 50 m back |
+|---|---|---|---|---|---|
+| 1913 | 23 | 3 | 33 | 13 | 0 |
+| 1930 | 17 | 0 | 24 | 4 | 0 |
+| 2000 | 9 | 0 | 15 | 0 | 0 |
+| 2030 | 4 | 0 | 8 | 0 | 0 |
+| 2048 | 2 | 0 | 5 | 0 | 0 |
+
+With the trees 30 m back, which is what the 1938 photograph most nearly shows, the sand was in full sun from
+about 1930 GMT on. Only with tall trees within about 10 m of the sand, and only in the first half hour, was
+most of a 20 to 40 m beach in shade. So shade does not explain a missed aircraft on this beach. That goes back
+on what section 38 suggested, and the reason is the measurement of the set-back, which section 38 did not have.
+It rests on one small photograph taken 17 months later, in a drought.
+
+**The tide on the day of the aerial photograph.** The hindcast for 1 December 1938 has the strip dry until
+about 0940 local solar time and under 0.1 to 0.4 m of water from about 1020 to 1520. Sun glint low in the frame
+puts the Sun high, so late morning or midday, and TIGHAR reads the same photograph as taken at high tide with
+water standing on the reef flat. That agrees with the hindcast, loosely: the time of the photograph was not
+recorded.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -1096,3 +1154,5 @@ and `winds.py` first; then run the eight by hand.
 - Gibson, general report of the survey, 28 February 1939: https://tighar.org/Projects/Earhart/Archives/Documents/New_Zealand_Survey_Report/generalreport.html
 - Hay's journal (a later recollection): https://tighar.org/Projects/Earhart/Archives/Documents/Hay_Journal/hayjournal.html
 - "A View to the Sea", TIGHAR Tracks 11(4), 1995, for the time of the 9 July 1937 photograph: https://tighar.org/Publications/TTracks/11_4/ViewSea.html
+- "The Long Farewell of the Norwich City", TIGHAR Research Bulletin 80 (dated photographs of the wreck): https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/80_LongFarewell/80_LongFarewellNC.html
+- "Lost & Found", TIGHAR Research Bulletin 68 (the 1 December 1938 aerial photographs): https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/68_LostandFound/68_LostandFound.html

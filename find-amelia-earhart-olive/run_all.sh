@@ -46,6 +46,7 @@ python3 daylight.py
 python3 shadow.py
 python3 behind_beach.py
 python3 survey_1938.py
+python3 photos_1938.py
 python3 mckean.py
 # python3 reach.py     # same requirement as arrival.py
 # python3 arrival_sensitivity.py
