@@ -17,5 +17,7 @@
  "weakest_target_chased_x_floor": 3.1,
  "photo_height_sites_on_rough_ground": 2,
  "within_150m_of_a_scan_candidate": 0,
- "within_150m_of_a_confirmed_contact": 0
+ "within_150m_of_a_confirmed_contact": 0,
+ "share_of_track_flown_before_the_first_second_look": 0.297,
+ "share_of_track_flown_before_the_second": 0.587
 }

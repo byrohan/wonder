@@ -1,0 +1,718 @@
+{
+ "planted_per_strip": 24,
+ "noise": 0.15,
+ "speckle": 0.4,
+ "false_alarm_rates_per_sq_km": [
+  3.0,
+  1.0,
+  0.3,
+  0.1
+ ],
+ "smooth": {
+  "strips": 62,
+  "sq_km": 34.5,
+  "mean_roughness": 4.9,
+  "whole, 5 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.953,
+   "found at 1 false alarms per sq km": 0.774,
+   "found at 0.3 false alarms per sq km": 0.449,
+   "found at 0.1 false alarms per sq km": 0.124,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.051
+  },
+  "whole, 5 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.897,
+   "found at 1 false alarms per sq km": 0.55,
+   "found at 0.3 false alarms per sq km": 0.017,
+   "found at 0.1 false alarms per sq km": 0.0,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.0
+  },
+  "whole, 10 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.993,
+   "found at 1 false alarms per sq km": 0.963,
+   "found at 0.3 false alarms per sq km": 0.833,
+   "found at 0.1 false alarms per sq km": 0.481,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.308
+  },
+  "whole, 10 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.99,
+   "found at 1 false alarms per sq km": 0.958,
+   "found at 0.3 false alarms per sq km": 0.579,
+   "found at 0.1 false alarms per sq km": 0.231,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.083
+  },
+  "whole, 20 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.999,
+   "found at 1 false alarms per sq km": 0.991,
+   "found at 0.3 false alarms per sq km": 0.913,
+   "found at 0.1 false alarms per sq km": 0.641,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.477
+  },
+  "whole, 20 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.997,
+   "found at 1 false alarms per sq km": 0.989,
+   "found at 0.3 false alarms per sq km": 0.769,
+   "found at 0.1 false alarms per sq km": 0.479,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.198
+  },
+  "whole, 50 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.997,
+   "found at 0.3 false alarms per sq km": 0.929,
+   "found at 0.1 false alarms per sq km": 0.692,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.543
+  },
+  "whole, 50 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.999,
+   "found at 0.3 false alarms per sq km": 0.836,
+   "found at 0.1 false alarms per sq km": 0.588,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.247
+  },
+  "centre section, 5 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.802,
+   "found at 1 false alarms per sq km": 0.436,
+   "found at 0.3 false alarms per sq km": 0.13,
+   "found at 0.1 false alarms per sq km": 0.001,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.0
+  },
+  "centre section, 5 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.501,
+   "found at 1 false alarms per sq km": 0.009,
+   "found at 0.3 false alarms per sq km": 0.0,
+   "found at 0.1 false alarms per sq km": 0.0,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.0
+  },
+  "centre section, 10 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.978,
+   "found at 1 false alarms per sq km": 0.878,
+   "found at 0.3 false alarms per sq km": 0.596,
+   "found at 0.1 false alarms per sq km": 0.214,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.103
+  },
+  "centre section, 10 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.957,
+   "found at 1 false alarms per sq km": 0.788,
+   "found at 0.3 false alarms per sq km": 0.14,
+   "found at 0.1 false alarms per sq km": 0.013,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.0
+  },
+  "centre section, 20 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.997,
+   "found at 1 false alarms per sq km": 0.979,
+   "found at 0.3 false alarms per sq km": 0.858,
+   "found at 0.1 false alarms per sq km": 0.505,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.352
+  },
+  "centre section, 20 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.994,
+   "found at 1 false alarms per sq km": 0.972,
+   "found at 0.3 false alarms per sq km": 0.594,
+   "found at 0.1 false alarms per sq km": 0.272,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.108
+  },
+  "centre section, 50 times the sediment floor, bright and shadow": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.989,
+   "found at 0.3 false alarms per sq km": 0.915,
+   "found at 0.1 false alarms per sq km": 0.603,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.433
+  },
+  "centre section, 50 times the sediment floor, bright alone": {
+   "planted": 1488,
+   "found at 3 false alarms per sq km": 0.998,
+   "found at 1 false alarms per sq km": 0.987,
+   "found at 0.3 false alarms per sq km": 0.72,
+   "found at 0.1 false alarms per sq km": 0.396,
+   "found with no false alarm in the sample (under 1 per 34 sq km)": 0.188
+  }
+ },
+ "7 to 12": {
+  "strips": 20,
+  "sq_km": 10.76,
+  "mean_roughness": 8.3,
+  "whole, 5 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.821,
+   "found at 1 false alarms per sq km": 0.608,
+   "found at 0.3 false alarms per sq km": 0.306,
+   "found at 0.1 false alarms per sq km": 0.281,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.169
+  },
+  "whole, 5 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.652,
+   "found at 1 false alarms per sq km": 0.304,
+   "found at 0.3 false alarms per sq km": 0.104,
+   "found at 0.1 false alarms per sq km": 0.027,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.019
+  },
+  "whole, 10 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.956,
+   "found at 1 false alarms per sq km": 0.84,
+   "found at 0.3 false alarms per sq km": 0.719,
+   "found at 0.1 false alarms per sq km": 0.681,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.56
+  },
+  "whole, 10 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.871,
+   "found at 1 false alarms per sq km": 0.738,
+   "found at 0.3 false alarms per sq km": 0.64,
+   "found at 0.1 false alarms per sq km": 0.515,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.487
+  },
+  "whole, 20 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.996,
+   "found at 1 false alarms per sq km": 0.954,
+   "found at 0.3 false alarms per sq km": 0.879,
+   "found at 0.1 false alarms per sq km": 0.86,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.735
+  },
+  "whole, 20 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.988,
+   "found at 1 false alarms per sq km": 0.906,
+   "found at 0.3 false alarms per sq km": 0.854,
+   "found at 0.1 false alarms per sq km": 0.746,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.706
+  },
+  "whole, 50 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.998,
+   "found at 0.3 false alarms per sq km": 0.948,
+   "found at 0.1 false alarms per sq km": 0.933,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.86
+  },
+  "whole, 50 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.994,
+   "found at 0.3 false alarms per sq km": 0.965,
+   "found at 0.1 false alarms per sq km": 0.883,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.867
+  },
+  "centre section, 5 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.683,
+   "found at 1 false alarms per sq km": 0.302,
+   "found at 0.3 false alarms per sq km": 0.075,
+   "found at 0.1 false alarms per sq km": 0.058,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.008
+  },
+  "centre section, 5 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.379,
+   "found at 1 false alarms per sq km": 0.006,
+   "found at 0.3 false alarms per sq km": 0.0,
+   "found at 0.1 false alarms per sq km": 0.0,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.0
+  },
+  "centre section, 10 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.879,
+   "found at 1 false alarms per sq km": 0.681,
+   "found at 0.3 false alarms per sq km": 0.442,
+   "found at 0.1 false alarms per sq km": 0.404,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.26
+  },
+  "centre section, 10 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.742,
+   "found at 1 false alarms per sq km": 0.512,
+   "found at 0.3 false alarms per sq km": 0.292,
+   "found at 0.1 false alarms per sq km": 0.158,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.129
+  },
+  "centre section, 20 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.983,
+   "found at 1 false alarms per sq km": 0.885,
+   "found at 0.3 false alarms per sq km": 0.725,
+   "found at 0.1 false alarms per sq km": 0.679,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.544
+  },
+  "centre section, 20 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.921,
+   "found at 1 false alarms per sq km": 0.79,
+   "found at 0.3 false alarms per sq km": 0.662,
+   "found at 0.1 false alarms per sq km": 0.498,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.463
+  },
+  "centre section, 50 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.983,
+   "found at 0.3 false alarms per sq km": 0.879,
+   "found at 0.1 false alarms per sq km": 0.846,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.752
+  },
+  "centre section, 50 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.996,
+   "found at 1 false alarms per sq km": 0.963,
+   "found at 0.3 false alarms per sq km": 0.856,
+   "found at 0.1 false alarms per sq km": 0.727,
+   "found with no false alarm in the sample (under 1 per 11 sq km)": 0.679
+  }
+ },
+ "12 to 18": {
+  "strips": 26,
+  "sq_km": 14.41,
+  "mean_roughness": 15.0,
+  "whole, 5 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.455,
+   "found at 1 false alarms per sq km": 0.349,
+   "found at 0.3 false alarms per sq km": 0.236,
+   "found at 0.1 false alarms per sq km": 0.149,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.131
+  },
+  "whole, 5 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.024,
+   "found at 1 false alarms per sq km": 0.016,
+   "found at 0.3 false alarms per sq km": 0.013,
+   "found at 0.1 false alarms per sq km": 0.011,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.008
+  },
+  "whole, 10 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.755,
+   "found at 1 false alarms per sq km": 0.627,
+   "found at 0.3 false alarms per sq km": 0.494,
+   "found at 0.1 false alarms per sq km": 0.393,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.372
+  },
+  "whole, 10 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.354,
+   "found at 1 false alarms per sq km": 0.252,
+   "found at 0.3 false alarms per sq km": 0.171,
+   "found at 0.1 false alarms per sq km": 0.147,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.082
+  },
+  "whole, 20 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.96,
+   "found at 1 false alarms per sq km": 0.928,
+   "found at 0.3 false alarms per sq km": 0.873,
+   "found at 0.1 false alarms per sq km": 0.816,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.811
+  },
+  "whole, 20 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.857,
+   "found at 1 false alarms per sq km": 0.811,
+   "found at 0.3 false alarms per sq km": 0.726,
+   "found at 0.1 false alarms per sq km": 0.688,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.591
+  },
+  "whole, 50 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 1.0,
+   "found at 0.3 false alarms per sq km": 0.998,
+   "found at 0.1 false alarms per sq km": 0.997,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.997
+  },
+  "whole, 50 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.998,
+   "found at 0.3 false alarms per sq km": 0.997,
+   "found at 0.1 false alarms per sq km": 0.995,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.984
+  },
+  "centre section, 5 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.229,
+   "found at 1 false alarms per sq km": 0.127,
+   "found at 0.3 false alarms per sq km": 0.064,
+   "found at 0.1 false alarms per sq km": 0.034,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.03
+  },
+  "centre section, 5 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.016,
+   "found at 1 false alarms per sq km": 0.011,
+   "found at 0.3 false alarms per sq km": 0.008,
+   "found at 0.1 false alarms per sq km": 0.003,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.002
+  },
+  "centre section, 10 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.466,
+   "found at 1 false alarms per sq km": 0.361,
+   "found at 0.3 false alarms per sq km": 0.247,
+   "found at 0.1 false alarms per sq km": 0.171,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.152
+  },
+  "centre section, 10 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.109,
+   "found at 1 false alarms per sq km": 0.056,
+   "found at 0.3 false alarms per sq km": 0.029,
+   "found at 0.1 false alarms per sq km": 0.024,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.019
+  },
+  "centre section, 20 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.853,
+   "found at 1 false alarms per sq km": 0.779,
+   "found at 0.3 false alarms per sq km": 0.668,
+   "found at 0.1 false alarms per sq km": 0.587,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.545
+  },
+  "centre section, 20 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.595,
+   "found at 1 false alarms per sq km": 0.494,
+   "found at 0.3 false alarms per sq km": 0.377,
+   "found at 0.1 false alarms per sq km": 0.317,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.215
+  },
+  "centre section, 50 times the sediment floor, bright and shadow": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 0.989,
+   "found at 0.3 false alarms per sq km": 0.976,
+   "found at 0.1 false alarms per sq km": 0.958,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.952
+  },
+  "centre section, 50 times the sediment floor, bright alone": {
+   "planted": 624,
+   "found at 3 false alarms per sq km": 0.981,
+   "found at 1 false alarms per sq km": 0.968,
+   "found at 0.3 false alarms per sq km": 0.928,
+   "found at 0.1 false alarms per sq km": 0.91,
+   "found with no false alarm in the sample (under 1 per 14 sq km)": 0.861
+  }
+ },
+ "18 to 25": {
+  "strips": 20,
+  "sq_km": 11.54,
+  "mean_roughness": 21.2,
+  "whole, 5 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.369,
+   "found at 1 false alarms per sq km": 0.269,
+   "found at 0.3 false alarms per sq km": 0.094,
+   "found at 0.1 false alarms per sq km": 0.094,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.079
+  },
+  "whole, 5 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.062,
+   "found at 1 false alarms per sq km": 0.048,
+   "found at 0.3 false alarms per sq km": 0.044,
+   "found at 0.1 false alarms per sq km": 0.042,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.029
+  },
+  "whole, 10 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.498,
+   "found at 1 false alarms per sq km": 0.396,
+   "found at 0.3 false alarms per sq km": 0.163,
+   "found at 0.1 false alarms per sq km": 0.163,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.144
+  },
+  "whole, 10 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.198,
+   "found at 1 false alarms per sq km": 0.177,
+   "found at 0.3 false alarms per sq km": 0.15,
+   "found at 0.1 false alarms per sq km": 0.129,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.083
+  },
+  "whole, 20 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.869,
+   "found at 1 false alarms per sq km": 0.769,
+   "found at 0.3 false alarms per sq km": 0.421,
+   "found at 0.1 false alarms per sq km": 0.421,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.379
+  },
+  "whole, 20 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.685,
+   "found at 1 false alarms per sq km": 0.571,
+   "found at 0.3 false alarms per sq km": 0.429,
+   "found at 0.1 false alarms per sq km": 0.367,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.252
+  },
+  "whole, 50 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 1.0,
+   "found at 0.3 false alarms per sq km": 0.954,
+   "found at 0.1 false alarms per sq km": 0.954,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.938
+  },
+  "whole, 50 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 1.0,
+   "found at 1 false alarms per sq km": 1.0,
+   "found at 0.3 false alarms per sq km": 0.998,
+   "found at 0.1 false alarms per sq km": 0.988,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.923
+  },
+  "centre section, 5 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.235,
+   "found at 1 false alarms per sq km": 0.14,
+   "found at 0.3 false alarms per sq km": 0.054,
+   "found at 0.1 false alarms per sq km": 0.054,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.042
+  },
+  "centre section, 5 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.046,
+   "found at 1 false alarms per sq km": 0.042,
+   "found at 0.3 false alarms per sq km": 0.033,
+   "found at 0.1 false alarms per sq km": 0.033,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.01
+  },
+  "centre section, 10 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.281,
+   "found at 1 false alarms per sq km": 0.21,
+   "found at 0.3 false alarms per sq km": 0.081,
+   "found at 0.1 false alarms per sq km": 0.081,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.069
+  },
+  "centre section, 10 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.138,
+   "found at 1 false alarms per sq km": 0.09,
+   "found at 0.3 false alarms per sq km": 0.058,
+   "found at 0.1 false alarms per sq km": 0.058,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.048
+  },
+  "centre section, 20 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.577,
+   "found at 1 false alarms per sq km": 0.448,
+   "found at 0.3 false alarms per sq km": 0.223,
+   "found at 0.1 false alarms per sq km": 0.223,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.194
+  },
+  "centre section, 20 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.36,
+   "found at 1 false alarms per sq km": 0.273,
+   "found at 0.3 false alarms per sq km": 0.198,
+   "found at 0.1 false alarms per sq km": 0.173,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.119
+  },
+  "centre section, 50 times the sediment floor, bright and shadow": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.985,
+   "found at 1 false alarms per sq km": 0.95,
+   "found at 0.3 false alarms per sq km": 0.702,
+   "found at 0.1 false alarms per sq km": 0.702,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.648
+  },
+  "centre section, 50 times the sediment floor, bright alone": {
+   "planted": 480,
+   "found at 3 false alarms per sq km": 0.96,
+   "found at 1 false alarms per sq km": 0.925,
+   "found at 0.3 false alarms per sq km": 0.804,
+   "found at 0.1 false alarms per sq km": 0.733,
+   "found with no false alarm in the sample (under 1 per 12 sq km)": 0.51
+  }
+ },
+ "rough": {
+  "strips": 60,
+  "sq_km": 33.41,
+  "mean_roughness": 34.0,
+  "whole, 5 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.159,
+   "found at 1 false alarms per sq km": 0.112,
+   "found at 0.3 false alarms per sq km": 0.079,
+   "found at 0.1 false alarms per sq km": 0.062,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.043
+  },
+  "whole, 5 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.072,
+   "found at 1 false alarms per sq km": 0.065,
+   "found at 0.3 false alarms per sq km": 0.056,
+   "found at 0.1 false alarms per sq km": 0.047,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.003
+  },
+  "whole, 10 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.217,
+   "found at 1 false alarms per sq km": 0.165,
+   "found at 0.3 false alarms per sq km": 0.126,
+   "found at 0.1 false alarms per sq km": 0.09,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.065
+  },
+  "whole, 10 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.135,
+   "found at 1 false alarms per sq km": 0.117,
+   "found at 0.3 false alarms per sq km": 0.097,
+   "found at 0.1 false alarms per sq km": 0.079,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.043
+  },
+  "whole, 20 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.474,
+   "found at 1 false alarms per sq km": 0.375,
+   "found at 0.3 false alarms per sq km": 0.261,
+   "found at 0.1 false alarms per sq km": 0.179,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.109
+  },
+  "whole, 20 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.36,
+   "found at 1 false alarms per sq km": 0.277,
+   "found at 0.3 false alarms per sq km": 0.21,
+   "found at 0.1 false alarms per sq km": 0.157,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.084
+  },
+  "whole, 50 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.84,
+   "found at 1 false alarms per sq km": 0.789,
+   "found at 0.3 false alarms per sq km": 0.676,
+   "found at 0.1 false alarms per sq km": 0.561,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.312
+  },
+  "whole, 50 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.838,
+   "found at 1 false alarms per sq km": 0.781,
+   "found at 0.3 false alarms per sq km": 0.699,
+   "found at 0.1 false alarms per sq km": 0.586,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.193
+  },
+  "centre section, 5 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.092,
+   "found at 1 false alarms per sq km": 0.058,
+   "found at 0.3 false alarms per sq km": 0.045,
+   "found at 0.1 false alarms per sq km": 0.035,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.017
+  },
+  "centre section, 5 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.049,
+   "found at 1 false alarms per sq km": 0.038,
+   "found at 0.3 false alarms per sq km": 0.023,
+   "found at 0.1 false alarms per sq km": 0.008,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.003
+  },
+  "centre section, 10 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.152,
+   "found at 1 false alarms per sq km": 0.106,
+   "found at 0.3 false alarms per sq km": 0.087,
+   "found at 0.1 false alarms per sq km": 0.062,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.047
+  },
+  "centre section, 10 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.089,
+   "found at 1 false alarms per sq km": 0.077,
+   "found at 0.3 false alarms per sq km": 0.067,
+   "found at 0.1 false alarms per sq km": 0.059,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.019
+  },
+  "centre section, 20 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.29,
+   "found at 1 false alarms per sq km": 0.201,
+   "found at 0.3 false alarms per sq km": 0.138,
+   "found at 0.1 false alarms per sq km": 0.101,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.069
+  },
+  "centre section, 20 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.181,
+   "found at 1 false alarms per sq km": 0.138,
+   "found at 0.3 false alarms per sq km": 0.114,
+   "found at 0.1 false alarms per sq km": 0.092,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.047
+  },
+  "centre section, 50 times the sediment floor, bright and shadow": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.668,
+   "found at 1 false alarms per sq km": 0.549,
+   "found at 0.3 false alarms per sq km": 0.409,
+   "found at 0.1 false alarms per sq km": 0.286,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.146
+  },
+  "centre section, 50 times the sediment floor, bright alone": {
+   "planted": 1440,
+   "found at 3 false alarms per sq km": 0.615,
+   "found at 1 false alarms per sq km": 0.491,
+   "found at 0.3 false alarms per sq km": 0.389,
+   "found at 0.1 false alarms per sq km": 0.274,
+   "found with no false alarm in the sample (under 1 per 33 sq km)": 0.087
+  }
+ },
+ "planted_aircraft_in_the_unit_of_section_64": {
+  "whole, 5 times the sediment floor": {
+   "median": 4.3,
+   "p10": 3.8,
+   "p90": 4.9
+  },
+  "whole, 10 times the sediment floor": {
+   "median": 8.5,
+   "p10": 7.5,
+   "p90": 9.7
+  },
+  "whole, 20 times the sediment floor": {
+   "median": 16.8,
+   "p10": 14.9,
+   "p90": 19.2
+  },
+  "whole, 50 times the sediment floor": {
+   "median": 42.2,
+   "p10": 37.3,
+   "p90": 47.8
+  },
+  "centre section, 5 times the sediment floor": {
+   "median": 4.1,
+   "p10": 3.7,
+   "p90": 4.7
+  },
+  "centre section, 10 times the sediment floor": {
+   "median": 8.1,
+   "p10": 7.2,
+   "p90": 9.2
+  },
+  "centre section, 20 times the sediment floor": {
+   "median": 16.1,
+   "p10": 14.1,
+   "p90": 18.3
+  },
+  "centre section, 50 times the sediment floor": {
+   "median": 40.1,
+   "p10": 35.0,
+   "p90": 45.9
+  }
+ }
+}

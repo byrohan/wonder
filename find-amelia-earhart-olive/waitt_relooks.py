@@ -224,6 +224,13 @@ def main():
                photo_height_sites_on_rough_ground=sum(r["roughness"] != "" and r["roughness"] > 16 for r in photo),
                within_150m_of_a_scan_candidate=sum(r["nearest_scan_candidate_m"] <= 150 for r in rows),
                within_150m_of_a_confirmed_contact=sum(r["nearest_confirmed_contact_m"] != "" and r["nearest_confirmed_contact_m"] <= 150 for r in rows))
+    # how much of the survey had been flown by the first second look, and by the second
+    L = np.array([np.hypot(q["x1"] - q["x0"], q["y1"] - q["y0"]) for q in segs])
+    ok = (L > 50) & (L < 2500) & (np.array([q["y0"] for q in segs]) > 0)
+    day = np.array([q["start"][:10] for q in segs])
+    firsts = sorted(r["start"][:10] for r in photo)
+    res["share_of_track_flown_before_the_first_second_look"] = round(float(L[ok & (day < firsts[0])].sum() / L[ok].sum()), 3) if firsts else None
+    res["share_of_track_flown_before_the_second"] = round(float(L[ok & (day < firsts[1])].sum() / L[ok].sum()), 3) if len(firsts) > 1 else None
     json.dump(res, open(os.path.join(O, "waitt_relooks.json"), "w"), indent=1)
     for r in rows:
         print("%2d %-9s %8.5fN %10.5fW  %s  %5.1f min  %4.1f m up  %3d kHz %3d m  extent %4d m  turns %2d  rough %-5s  scan %5d m  confirmed %s  %s" % (

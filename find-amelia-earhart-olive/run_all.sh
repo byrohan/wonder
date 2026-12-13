@@ -83,8 +83,13 @@ python3 waitt_hide.py plant  # about an hour and a half on one core; "plant i/n"
 python3 waitt_hide.py
 python3 where_pooled.py      # about four minutes
 python3 waitt_relook.py
-python3 waitt_contacts.py 320   # about 20 GB of raw files in turn, 75 minutes on one core; "waitt_contacts.py 320 i/n" lets n copies share it
+python3 waitt_contacts.py 743 south   # the 320 strongest and every other candidate south of 0.68N: about 33 GB of raw files in turn, two hours on one core; "waitt_contacts.py 743 i/n south" lets n copies share it
 python3 waitt_clutter.py fetch   # 72 raw files, about 2 GB in all, fetched one at a time and deleted once read; 15 minutes
 python3 waitt_clutter.py
 python3 waitt_relooks.py fetch   # 98 raw files, 12.6 GB in all, fetched and deleted in turn; 25 minutes with "fetch i/3" three times
 python3 waitt_relooks.py
+python3 where_other.py
+python3 waitt_plant.py fetch   # 38 more raw files, about 1 GB, fetched and deleted in turn; 10 minutes
+python3 waitt_plant.py
+python3 where_final.py
+python3 waitt_site.py   # 14 raw files, 0.3 GB

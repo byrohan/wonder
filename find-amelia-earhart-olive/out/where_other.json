@@ -1,0 +1,60 @@
+{
+ "area_sq_nm": 5430.0,
+ "chance_of_detection": 0.9,
+ "west_edge_of_published_coverage_nm": -50.0,
+ "remaining_probability_west_of": {
+  "45 nm": 0.187,
+  "60 nm": 0.0684,
+  "75 nm": 0.0177,
+  "87 nm": 0.0062,
+  "100 nm": 0.0022
+ },
+ "5430 sq nm": {
+  "rectangles_tried": 53965,
+  "most_it_could_hold": 0.2664,
+  "that_rectangle": {
+   "width_nm": 96.0,
+   "height_nm": 56.6,
+   "west_edge_nm": -82.0,
+   "south_edge_nm": 28.0
+  },
+  "median_over_rectangles": 0.0302,
+  "least": 0.0,
+  "most_if_wholly_west_of_Howland": 0.2525,
+  "most_if_clear_of_published_coverage": 0.1644,
+  "most_it_could_remove_at_this_detection": 0.2398,
+  "median_removed": 0.0272
+ },
+ "5810 sq nm": {
+  "rectangles_tried": 55944,
+  "most_it_could_hold": 0.2852,
+  "that_rectangle": {
+   "width_nm": 100.0,
+   "height_nm": 58.1,
+   "west_edge_nm": -82.0,
+   "south_edge_nm": 28.0
+  },
+  "median_over_rectangles": 0.0322,
+  "least": 0.0,
+  "most_if_wholly_west_of_Howland": 0.2708,
+  "most_if_clear_of_published_coverage": 0.1677,
+  "most_it_could_remove_at_this_detection": 0.2567,
+  "median_removed": 0.029
+ },
+ "3930 sq nm": {
+  "rectangles_tried": 45637,
+  "most_it_could_hold": 0.1908,
+  "that_rectangle": {
+   "width_nm": 56.0,
+   "height_nm": 70.2,
+   "west_edge_nm": -82.0,
+   "south_edge_nm": 28.0
+  },
+  "median_over_rectangles": 0.022,
+  "least": 0.0,
+  "most_if_wholly_west_of_Howland": 0.1908,
+  "most_if_clear_of_published_coverage": 0.1457,
+  "most_it_could_remove_at_this_detection": 0.1718,
+  "median_removed": 0.0198
+ }
+}

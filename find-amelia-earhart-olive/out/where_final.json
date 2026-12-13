@@ -1,0 +1,322 @@
+{
+ "detection": {
+  "sediment": 0.95,
+  "poor": 0.4,
+  "unknown": 0.8,
+  "chart": 0.9
+ },
+ "section_60": {
+  "chance_sonar_would_have_found_it": 0.366
+ },
+ "cases": {
+  "whole aircraft, 20 times the sediment floor, 3 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.355,
+   "sq_nm_holding_half": 5572,
+   "mean_detection_on_good_waitt_seabed": 0.854,
+   "share_of_what_remains_inside_that_seabed": 0.049,
+   "relative_to_sediment": [
+    1.0,
+    0.997,
+    0.961,
+    0.87,
+    0.474
+   ],
+   "first_block": {
+    "lat": 2.013,
+    "lon": -177.4,
+    "share_pct": 1.22
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 10,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 41,
+   "its_share_pct": 0.68,
+   "detection_in_it": 0.68,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 2.6
+  },
+  "whole aircraft, 20 times the sediment floor, 0.3 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.336,
+   "sq_nm_holding_half": 5584,
+   "mean_detection_on_good_waitt_seabed": 0.769,
+   "share_of_what_remains_inside_that_seabed": 0.075,
+   "relative_to_sediment": [
+    1.0,
+    0.963,
+    0.956,
+    0.461,
+    0.286
+   ],
+   "first_block": {
+    "lat": 2.013,
+    "lon": -177.4,
+    "share_pct": 1.18
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 10,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 11,
+   "its_share_pct": 1.03,
+   "detection_in_it": 0.48,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 4.1
+  },
+  "whole aircraft, 10 times the sediment floor, 1 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.317,
+   "sq_nm_holding_half": 5592,
+   "mean_detection_on_good_waitt_seabed": 0.677,
+   "share_of_what_remains_inside_that_seabed": 0.102,
+   "relative_to_sediment": [
+    1.0,
+    0.872,
+    0.651,
+    0.411,
+    0.171
+   ],
+   "first_block": {
+    "lat": 0.479,
+    "lon": -176.749,
+    "share_pct": 1.21
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 8,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 1,
+   "its_share_pct": 1.21,
+   "detection_in_it": 0.35,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 5.2
+  },
+  "whole aircraft, 50 times the sediment floor, 1 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.37,
+   "sq_nm_holding_half": 5448,
+   "mean_detection_on_good_waitt_seabed": 0.921,
+   "share_of_what_remains_inside_that_seabed": 0.026,
+   "relative_to_sediment": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.791
+   ],
+   "first_block": {
+    "lat": 2.013,
+    "lon": -177.4,
+    "share_pct": 1.25
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 10,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 102,
+   "its_share_pct": 0.35,
+   "detection_in_it": 0.86,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 1.2
+  },
+  "centre section aircraft, 20 times the sediment floor, 1 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.326,
+   "sq_nm_holding_half": 5600,
+   "mean_detection_on_good_waitt_seabed": 0.718,
+   "share_of_what_remains_inside_that_seabed": 0.09,
+   "relative_to_sediment": [
+    1.0,
+    0.904,
+    0.796,
+    0.458,
+    0.205
+   ],
+   "first_block": {
+    "lat": 2.013,
+    "lon": -177.4,
+    "share_pct": 1.17
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 9,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 3,
+   "its_share_pct": 1.13,
+   "detection_in_it": 0.41,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 4.7
+  },
+  "centre section aircraft, 10 times the sediment floor, 1 false alarms per sq km": {
+   "chance_sonar_would_have_found_it": 0.298,
+   "sq_nm_holding_half": 5532,
+   "mean_detection_on_good_waitt_seabed": 0.588,
+   "share_of_what_remains_inside_that_seabed": 0.126,
+   "relative_to_sediment": [
+    1.0,
+    0.776,
+    0.411,
+    0.239,
+    0.121
+   ],
+   "first_block": {
+    "lat": 0.479,
+    "lon": -176.749,
+    "share_pct": 1.38
+   },
+   "of_the_central_top_ten_still_in_the_top_ten": 6,
+   "rank_of_the_rock_block_between_Howland_and_Baker": 1,
+   "its_share_pct": 1.38,
+   "detection_in_it": 0.23,
+   "share_of_what_remains_on_ground_rougher_than_18_pct": 6.1
+  }
+ },
+ "share_found_by_roughness": {
+  "roughness": [
+   4.9,
+   8.3,
+   15.0,
+   21.2,
+   34.0
+  ],
+  "found": [
+   0.991,
+   0.954,
+   0.928,
+   0.769,
+   0.375
+  ],
+  "relative_to_sediment": [
+   1.0,
+   0.963,
+   0.936,
+   0.776,
+   0.378
+  ]
+ },
+ "central": {
+  "case": "whole aircraft, 20 times the sediment floor, 1 false alarms per sq km",
+  "chance_sonar_would_have_found_it": 0.347,
+  "sq_nm_holding_half": 5604,
+  "mean_detection_on_waitt_seabed_held_at_a_good_range": 0.818,
+  "share_of_what_remains_inside_that_seabed": 0.06,
+  "top_blocks": [
+   {
+    "rank": 1,
+    "along_nm": 85.0,
+    "across_nm": -15.0,
+    "lat": 2.013,
+    "lon": -177.4,
+    "share_pct": 1.2,
+    "cumulative_pct": 1.2,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 2,
+    "along_nm": 85.0,
+    "across_nm": -5.0,
+    "lat": 2.078,
+    "lon": -177.247,
+    "share_pct": 1.18,
+    "cumulative_pct": 2.38,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 3,
+    "along_nm": -45.0,
+    "across_nm": -15.0,
+    "lat": 0.019,
+    "lon": -176.554,
+    "share_pct": 1.16,
+    "cumulative_pct": 3.55,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 4,
+    "along_nm": 5.0,
+    "across_nm": 15.0,
+    "lat": 0.981,
+    "lon": -176.419,
+    "share_pct": 1.14,
+    "cumulative_pct": 4.69,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 5,
+    "along_nm": 15.0,
+    "across_nm": 15.0,
+    "lat": 1.135,
+    "lon": -176.484,
+    "share_pct": 1.12,
+    "cumulative_pct": 5.81,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 6,
+    "along_nm": 25.0,
+    "across_nm": 25.0,
+    "lat": 1.353,
+    "lon": -176.396,
+    "share_pct": 1.1,
+    "cumulative_pct": 6.91,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 7,
+    "along_nm": -15.0,
+    "across_nm": 15.0,
+    "lat": 0.674,
+    "lon": -176.289,
+    "share_pct": 1.08,
+    "cumulative_pct": 7.98,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 8,
+    "along_nm": -5.0,
+    "across_nm": 15.0,
+    "lat": 0.828,
+    "lon": -176.354,
+    "share_pct": 1.07,
+    "cumulative_pct": 9.05,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 9,
+    "along_nm": 15.0,
+    "across_nm": 25.0,
+    "lat": 1.2,
+    "lon": -176.331,
+    "share_pct": 1.06,
+    "cumulative_pct": 10.11,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 10,
+    "along_nm": -45.0,
+    "across_nm": -25.0,
+    "lat": -0.046,
+    "lon": -176.707,
+    "share_pct": 1.05,
+    "cumulative_pct": 11.17,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 11,
+    "along_nm": 5.0,
+    "across_nm": 25.0,
+    "lat": 1.046,
+    "lon": -176.266,
+    "share_pct": 1.04,
+    "cumulative_pct": 12.21,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   },
+   {
+    "rank": 12,
+    "along_nm": 75.0,
+    "across_nm": -25.0,
+    "lat": 1.795,
+    "lon": -177.489,
+    "share_pct": 1.01,
+    "cumulative_pct": 13.22,
+    "share_of_block_surveyed_by_waitt": 0.0,
+    "mean_detection_there": null
+   }
+  ],
+  "share_top4_pct": 4.7,
+  "share_top16_pct": 17.1,
+  "rank_of_the_rock_block_between_Howland_and_Baker": 29,
+  "its_share_pct": 0.81,
+  "detection_in_it": 0.6,
+  "share_of_what_remains_on_ground_rougher_than_18_pct": 3.2
+ },
+ "ground_rougher_than_18_sq_nm": 592
+}

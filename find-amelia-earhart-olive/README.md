@@ -163,7 +163,21 @@ the working is in brackets.
   kilometre (0.06 on sediment), and the sonar's beam cannot tell an aircraft from a boulder its size. [65]
 - The 2009 team's second looks are in the public archive, unlisted: six sites flown at 8 to 10 m with a
   410 kHz sonar. On sediment it went back for returns as weak as 3 times the floor; on rock once, for one
-  of 13. It did not go back to the contact at 0.2411N 176.6678W. [66]
+  of 13. It did not go back to the contact at 0.2411N 176.6678W, and flew no second look at anything in
+  the south-east block of the survey, which it searched first. [66]
+- That contact is the smallest of a family: within 1.2 km the raw records hold 16 hard returns confirmed
+  on two passes, six of them stronger, five longer than 25 m, hardly any with a shadow. A brighter patch
+  46 m long lies 290 m east of it and ledges up to 220 m long 450 m north-east. Rock showing through thin
+  sediment is the plain reading. All 278 scan candidates south of 0.68N have now been checked against the
+  raw records; no other is confirmed at aircraft size except one weak one. [64, 70]
+- A Lockheed 10E planted in the raw records is found 99 times in 100 on flat sediment and 38 on the
+  roughest rock (16 if it echoes weakly, 20 if only the centre section is left), at one false alarm per
+  square kilometre. [68]
+- With detection set by kind of seabed, the map barely moves: the sonar's chance is 35% (30 to 37), the
+  same rim leads, and rock inside the survey keeps 3% of what remains (1 to 6). [69]
+- One search has no public footprint: Deep Sea Vision's 5,400 sq nm of 2023-24, with a target 100 miles
+  west of Howland that proved to be rock. Laid anywhere that holds that point, it most likely took 3% of
+  what remains on this map and at most 27%, the high figures only if it ran along the north-west rim. [67]
 - From the published record: the sextant box number is on a 1938 list of USS Bushnell's instruments, and the
   lagoon object examined in October 2026 was found to be trees. [46]
 
@@ -2492,13 +2506,19 @@ passes that ran 40 to 590 m to the side of each (about 20 GB, each file deleted 
 each pass for a compact return within 60 m of the spot. A candidate is "confirmed" when two passes at a
 good range (75 to 550 m) each show a return at least 3 times the floor.
 
-| outcome | candidates |
-|---|---|
-| confirmed on two passes | 13 |
-| shown by the only pass at a good range | 30 |
-| shown by one pass of two to four | 29 |
-| not shown by any pass at a good range | 218 |
-| no pass at a good range in the listing | 30 |
+| outcome | the 320 strongest | 187 more south of 0.68N |
+|---|---|---|
+| confirmed on two passes | 13 | 6 |
+| shown by the only pass at a good range | 30 | 10 |
+| shown by one pass of two to four | 29 | 2 |
+| not shown by any pass at a good range | 218 | 152 |
+| no pass at a good range in the listing | 30 | 17 |
+
+The second column was added after section 66 showed that the 2009 team flew no second look in the
+south-east block of the survey. It takes every remaining candidate south of 0.68N (`waitt_contacts.py 743
+south`), so that all 278 candidates in the southern part have now been put to the raw records. Six more
+are confirmed and none is of aircraft size: five are 18 to 180 m long (rock), and one, 0.2553N
+176.6716W, is a hard patch 12 to 24 m long and under half a metre high, 1.6 km north of A.
 
 ![confirmed contacts](out/waitt_contacts.png)
 
@@ -2511,7 +2531,8 @@ good range (75 to 550 m) each show a return at least 3 times the floor.
   from where I looked would be scored as not shown.
 - **Chance alone confirms about one.** In 1,758 windows of the same size on smooth ground with no
   candidate in them, 6.8% hold a return of 3 times the floor (2.0% one of 5 times). From that, 0.8 of the
-  320 would be confirmed by chance and 28 would be shown once; 13 and 59 were. So the single showings are
+  320 would be confirmed by chance and 28 would be shown once; 13 and 59 were (for all 507: 1.2 and 44
+  expected, 19 and 71 found). So the single showings are
   half noise, and the thirteen are mostly real things on the seabed. On rough ground the chance rate is
   34%, and nine of the thirteen lie in one rocky field (0.60 to 0.80N, 176.77 to 176.86W, 12 to 15 nm
   west-south-west of Howland), so a few of those nine may be two different rocks.
@@ -2530,6 +2551,18 @@ good range (75 to 550 m) each show a return at least 3 times the floor.
   as a scatter on two lines of one dive. That is what a boulder field on the flank of Baker's seamount
   looks like, 11 nm west of the island. It is also what wreckage looks like. Sonar at this resolution
   cannot tell them apart (section 65).
+- **Ping by ping, A does not have an intact aircraft's profile** (`out/waitt_contacts_profiles.csv`). In
+  the pass at 287 m ten pings return 7 to 24 times the floor. Only three of them, together at one end,
+  throw a shadow (heights 2.1, 3.1 and 0.4 m). The other six, 11 m of it, throw none, so that part
+  stands under about 0.4 m. A Lockheed 10E on its belly stands 1.5 to 2 m along the whole fuselage and
+  would shadow every ping across it; seen nose-on it would be tallest in the middle with a wing each
+  side. A is low for 11 m and tall for 4 m at one end. A slab of rock with a boulder on its end fits. So
+  would flat wreckage with one piece standing, which nothing here can test.
+- **Its height rests on one pass.** The pass from 536 m shows eleven pings of echo, 9 to 18 times the
+  floor, and no shadow behind any of them. A 3 m object should throw a shadow of about 25 m there, and
+  that pass does record shadows elsewhere (down to 0.3 of the floor). So the 3.1 m of the table comes from
+  three pings of the nearer pass alone. Something that is bright from both sides but dark behind from only
+  one is more likely a step or ledge in rock than an object standing clear of the seabed.
 - One more is worth naming because it is alone: 1.42870N 176.75729W, two looks ten minutes apart on one
   dive, 12 m across with a shadow that makes it 4 to 7 m high, with two smaller returns within 60 m.
   That is taller than a Lockheed 10E in any attitude it could lie in (3 m on its wheels).
@@ -2538,9 +2571,9 @@ good range (75 to 550 m) each show a return at least 3 times the floor.
 
 None of this identifies anything. The table is a list of places where the 2009 records show a hard
 object of the right size twice, for whoever next has a camera or a finer sonar in that water. Positions
-are from the mosaics and carry their 25 to 115 m uncertainty. `out/waitt_contacts.csv` has all 320.
+are from the mosaics and carry their 25 to 115 m uncertainty. `out/waitt_contacts.csv` has all 507.
 
-**Limits.** Only the 320 strongest of 743 were checked. The threshold of 3 is low (see the chance rate).
+**Limits.** North of 0.68N only the 320 strongest of the 743 were checked. The threshold of 3 is low (see the chance rate).
 Length is the count of pings less the beam's width and can be 5 m out either way; height assumes a flat
 floor. A has no measured width worth the name: 3 m is the range extent of its echo, not the object.
 
@@ -2625,6 +2658,13 @@ bottom, and switched to its 410 kHz sonar at 50 to 100 m of range; the rest are 
   anywhere before 13 March. Either the team judged A to be rock from the outcrops around it, or second
   looks had not begun in February, or the record is in a dive the archive lacks (six dive numbers are
   missing: 16A, 32A, 54A, 2B, 14B, 31B). The archive cannot say which.
+- **The second looks came late.** None is recorded before 13 March, by when 30% of the track had been
+  flown: the south-east block of the survey, 0.10 to 0.68N and 176.64 to 177.01W, the part nearest Baker.
+  Five of the six came after 13 April, in the last 41% of the survey. That south-east block was searched
+  without a recorded second look at anything in it.
+- The release names four things photographed. Four of the six sites are a single small object or a line,
+  one is rock and one shows nothing in the sonar, so the count fits and the record of second looks is
+  probably complete.
 - **None of the six is at anything my scan listed** (nearest candidate 450 m to 2.2 km away). The scan
   looks for aircraft-sized patches with shadows and does not see metre-sized objects, so it is no stand-in
   for the team's own eyes on sediment. It is a second opinion only on things of an aircraft's size.
@@ -2640,6 +2680,184 @@ right size that two survey passes show and no close pass visited.
 inside the nine March dives of one vehicle, whose files are all large, would not stand out by size and
 were not looked for. Site positions are the middle of the low track, good to some tens of metres.
 
+## 67. A search with no public footprint: how much of the map could it have taken?
+
+`where_other.py`, `out/where_other.json`.
+
+The maps here subtract the Nauticos and Waitt surveys. One more search has been made. Deep Sea Vision
+reported about 5,200 square statute miles surveyed in late 2023 and 1,500 square nautical miles more in
+2024, some 5,400 sq nm in all, and a sonar target "about 100 miles west of Howland" which it found in
+November 2024 to be rock. Where the rest of that survey lay is not public. That is more seabed than
+Nauticos and Waitt together, so it matters whether it overlaps the map.
+
+The script asks the bounded question. Take every rectangle of that area, 40 to 120 nm wide, sides
+north-south and east-west, that contains a point 87 nm from Howland on a bearing between 250 and 290
+degrees (54,000 rectangles). How much of the remaining probability of section 60 lies inside each?
+
+| | share of the remaining probability inside |
+|---|---|
+| the middle rectangle of the 54,000 | 3.0% |
+| the worst case | 26.6% (82 nm west to 14 nm east of Howland, 28 to 85 nm north) |
+| worst case lying wholly west of Howland | 25.3% |
+| worst case that does not overlap the published coverage | 16.4% |
+| the least | 0% |
+
+West of 60 nm from Howland the map holds 6.8% of what remains; west of 87 nm, 0.6%.
+
+**Reading.** A search centred where its target was, 100 miles west, sits in ground this map gives almost
+nothing: it most likely took about 3% from the map. It could have taken a quarter only if it was laid
+across the north-west rim of the earlier surveys, which is one of the two leading areas of section 60. So
+the north-west rim (2.01N 177.40W) carries a caveat the square south-west of Baker does not: the one
+search that could have covered it already is the one whose footprint is not public. The firm's own
+reasoning, an error of about 60 miles to the west, also puts the aircraft where this map says it is not:
+the Waitt survey covered 40 to 50 nm west of the island and the map's weight beyond it falls off fast.
+
+**Limits.** The rectangle is a stand-in for an unknown shape. The 2024 addition may lie apart from the
+2023 survey. The area figures are from press reports.
+
+## 68. An Electra planted in the raw records: how findable was it on each kind of seabed?
+
+`waitt_plant.py`, `out/waitt_plant.json`, `out/waitt_plant.png`.
+
+Sections 62 and 65 left one number open: the 2009 search's chance of finding an aircraft on rock. Section
+62 measured my own scan of the public pictures, which is not the team's search. This section goes to the
+raw records, which is what the team had.
+
+The script takes raw strips over five kinds of ground (188 strips, 105 sq km: the smooth and rough samples
+of section 65 and 38 more files over ground in between, all from the same 30 dives). Into each it plants a
+Lockheed 10E lying flat and whole: 11.8 m long, 16.8 m across, 0.7 to 1.9 m high. For every ping it works
+out how much of the beam the aircraft fills, gives that part an echo of so many times the sediment floor,
+and puts the ground behind in acoustic shadow as far as the vehicle's height allows. A second shape is the
+centre section alone, for an aircraft that broke up. A detector then asks of every 12 m square whether it
+holds more echo than the 200 m around it and whether the ground just beyond it is darker. Peaks in the
+strip before planting are false alarms. The table is the share of planted aircraft found when the bar is
+set to let through one false alarm per square kilometre.
+
+| planted | reads, in the unit of section 64 | sediment (5) | 7 to 12 (8) | 12 to 18 (15) | 18 to 25 (21) | rock (34) |
+|---|---|---|---|---|---|---|
+| whole aircraft, echo 5 times the sediment floor | 4 times the floor | 77% | 61% | 35% | 27% | 11% |
+| whole aircraft, echo 10 times the sediment floor | 8 times the floor | 96% | 84% | 63% | 40% | 16% |
+| whole aircraft, echo 20 times the sediment floor | 17 times the floor | 99% | 95% | 93% | 77% | 38% |
+| whole aircraft, echo 50 times the sediment floor | 42 times the floor | 100% | 100% | 100% | 100% | 79% |
+| centre section, echo 5 times the sediment floor | 4 times the floor | 44% | 30% | 13% | 14% | 6% |
+| centre section, echo 10 times the sediment floor | 8 times the floor | 88% | 68% | 36% | 21% | 11% |
+| centre section, echo 20 times the sediment floor | 16 times the floor | 98% | 88% | 78% | 45% | 20% |
+| centre section, echo 50 times the sediment floor | 40 times the floor | 99% | 98% | 99% | 95% | 55% |
+
+![planted aircraft](out/waitt_plant.png)
+
+- **How strong an echo?** The second column says what each planted aircraft would read in the unit used for
+  the real contacts. The metre-sized object the team flew back to on 6 May (section 66) read 9.9 times the
+  floor from 563 m; the other man-made things read 3 to 5. An aircraft at "10 times" reads 8.5, no more
+  than that one small object. With two engines and 45 sq m of metal it should read more: "20 times" (17 in
+  that unit) is taken as the middle case, "10 times" as the low one.
+- **On sediment the aircraft is found** at 20 times: 99 in 100, and still 91 in 100 with the bar three
+  times stricter. This agrees with what the team did there (section 66).
+- **On rock it is not.** At 20 times, 38% on the roughest ground, and 20% for the centre section alone.
+  At 10 times, 16%. Only an echo of 50 times stands out of rock, and then only if the aircraft is whole.
+- The fall is gradual. Ground of roughness 12 to 18 still gives 93%; the loss is on ground rougher than
+  about 18, which is 592 sq nm of the survey.
+- The picture on the right is the plain version: 24 aircraft planted in each strip. On the left strip all
+  24 are obvious. On the right one, most cannot be seen.
+
+**Limits.** The detector is mine. An analyst who knows aircraft shapes may do better on rock than a rule
+about echo and shadow; one who is tired may do worse. The planted aircraft is a flat-topped model with one
+echo strength all over, where a real one has glints and gaps. Rock strips were chosen from the 8-bit
+roughness of section 62, so some hold sediment patches, which flatters the rock figures.
+
+## 69. The map with detection by kind of seabed
+
+`where_final.py`, `out/where_final.json`, `out/where_final.csv`, `out/where_final.png`.
+
+Section 60 gave all Waitt seabed held at a good range one chance of detection, 0.9. This section replaces
+it: 0.95 on flat sediment (the team identified things the size of an oil drum there), scaled down on
+rougher ground by the share found in section 68 relative to sediment, using the roughness of every 128 m
+of the survey. Everything else is as in section 60.
+
+| case | detection on Waitt seabed held at a good range | sonar's chance overall | what remains inside that seabed | on ground rougher than 18 | the rock block 0.48N 176.75W |
+|---|---|---|---|---|---|
+| **whole aircraft, 20 times, 1 false alarm per sq km** | 0.82 | 34.7% | 6.0% | 3.2% | 0.81%, rank 29 |
+| whole aircraft, 20 times, 3 false alarms per sq km | 0.85 | 35.5% | 4.9% | 2.6% | 0.68%, rank 41 |
+| whole aircraft, 20 times, 0.3 false alarms per sq km | 0.77 | 33.6% | 7.5% | 4.1% | 1.03%, rank 11 |
+| whole aircraft, 10 times, 1 false alarm per sq km | 0.68 | 31.7% | 10.2% | 5.2% | 1.21%, rank 1 |
+| whole aircraft, 50 times, 1 false alarm per sq km | 0.92 | 37.0% | 2.6% | 1.2% | 0.35%, rank 102 |
+| centre section, 20 times, 1 false alarm per sq km | 0.72 | 32.6% | 9.0% | 4.7% | 1.13%, rank 3 |
+| centre section, 10 times, 1 false alarm per sq km | 0.59 | 29.8% | 12.6% | 6.1% | 1.38%, rank 1 |
+
+![the map with detection by kind of seabed](out/where_final.png)
+
+The ten leading ten-mile blocks in the middle case:
+
+| rank | block centre | share of what remains |
+|---|---|---|
+| 1 | 2.013N 177.400W | 1.20% |
+| 2 | 2.078N 177.247W | 1.18% |
+| 3 | 0.019N 176.554W | 1.16% |
+| 4 | 0.981N 176.419W | 1.14% |
+| 5 | 1.135N 176.484W | 1.12% |
+| 6 | 1.353N 176.396W | 1.10% |
+| 7 | 0.674N 176.289W | 1.08% |
+| 8 | 0.828N 176.354W | 1.07% |
+| 9 | 1.200N 176.331W | 1.06% |
+| 10 | 0.046S 176.707W | 1.05% |
+
+- **The map of section 60 stands.** In the middle case the sonar's chance of having found the aircraft is
+  34.7% (36.6% in section 60; 30 to 37% over the cases), half of what remains needs 5,604 sq nm, and the ten
+  leading blocks are the same rim: north-west of the surveys, south-west of Baker, and the strip east of
+  Howland. No block holds more than 1.4%.
+- **The rock inside the survey is a real but minor part.** Ground rougher than 18 keeps 3.2% of what
+  remains (1.2 to 6.1% over the cases). The ten-mile block on it between Howland and Baker, 0.48N 176.75W,
+  ranks 29th in the middle case. It is first only if the aircraft echoes no more strongly than the one
+  small object the team photographed, or broke up and echoes weakly.
+- So the answer to section 62's open question is: the 2009 team probably found less than half of what lay
+  on the roughest rock, but there is too little such rock under the dense part of the map for it to lead.
+  The better case for going back inside the survey is still a single place: the contact of section 64.
+
+**Limits.** As section 68. The Nauticos half of the coverage is still taken from a chart at 0.9 with no
+data on its seabed; if it holds rock like the Waitt half does, the sonar's chance is a point or two lower
+again. The search of section 67 is not subtracted.
+
+## 70. The contact west of Baker in its setting
+
+`waitt_site.py`, `out/waitt_site_A.json`, `out/waitt_site_A.csv`, `out/waitt_site_A.png`.
+
+Section 64 looked at 180 m around each candidate. Whether a hard object is alone on mud or one of a
+family is the first thing to ask of it, and that needs the ground around. This script fetches every raw
+file whose track runs within 1.3 km of contact A (14 files of dives 4B and 8B, read as four continuous
+records), lays each swath on the map, and lists every compact return of 5 times the floor or more within
+1.2 km. Returns from different passes within 45 m of each other count as one object.
+
+![hard returns round contact A](out/waitt_site_A.png)
+
+| within 1.2 km of A | |
+|---|---|
+| ground covered, and covered by two passes or more | 4.2 and 3.0 sq km |
+| hard returns | 100 |
+| confirmed on two passes | 16 (5.4 per sq km) |
+| of those, stronger than A | 6 |
+| of those, longer than 25 m | 5 |
+| of those, with a shadow on most looks | 2 |
+
+- **A is real and it is not alone.** Both passes show it again here (10.3 and 8.0 times the floor, about
+  12 m long, 5 m across), 32 m apart, which is the navigation difference between the two dives.
+- Nothing else lies within 250 m of it. Then, 275 to 295 m east, both passes show a larger and brighter
+  patch: 15 to 21 times the floor, 8 to 10 m across, and 46 m long on the pass that ran along it. Four more
+  returns lie 320 to 370 m east. Cobalt 2 found the same neighbour in the 4 m grid (R370).
+- 420 to 560 m to the north-east are returns 73, 89, 129, 150 and 220 m long, 18 to 35 times the floor.
+  Those are ledges of rock. A kilometre to the west-south-west a line of confirmed returns runs north to
+  south for 500 m, two of them 70 and 90 m long.
+- Hardly any of it throws a shadow, A included by this test. The ground here is hard and low: rock
+  showing through thin sediment, not blocks standing on it.
+
+**Reading.** A is the smallest and most compact member of a family of low hard patches and ledges that
+runs round it at 300 to 1,100 m. Its size is the size of an aircraft; so, by chance, is the size of one
+outcrop among many of all sizes from 2 to 220 m. With section 64 (no shadow from the second pass, a
+profile that is low for 11 m) this makes rock the plain reading. It stays on the list of places for a
+camera only because it costs a single dive to settle and nothing nearer the mark is known.
+
+**Limits.** One contact only; the same map for the other three aircraft-sized contacts, all in the rocky
+field west-south-west of Howland, would say what is already known of them. Only two dives saw this ground.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -2647,8 +2865,9 @@ were not looked for. Site positions are the middle of the low track, good to som
 
 About twelve minutes for everything up to section 58, most of it small downloads. Sections 59 to 64 use the
 Waitt sonar from MGDS: the grids (0.45 GB) for 59 and 60, the images (8.7 GB, and some hours of computing)
-for 61 to 63, and about 35 GB of raw files fetched and deleted in turn for 64 to 66. `where_pooled.py` and
-`waitt_relook.py` run from the files already in `out/` without any of that. Outputs go to `out/`. `data/`
+for 61 to 63, and about 50 GB of raw files fetched and deleted in turn for 64 to 66, 68 and 70. `where_pooled.py`,
+`waitt_relook.py`, `where_other.py` and `where_final.py` run from the files already in `out/` without any of
+that. Outputs go to `out/`. `data/`
 is not in git.
 
 Eight scripts (`arrival.py`, `arrival_sensitivity.py`, `strength.py`, `strength_gain.py`, `reach.py`,
@@ -2707,4 +2926,6 @@ and `winds.py` first; then run the eight by hand.
 - Eric Chater's report of 25 July 1937 (Lae): https://tighar.org/Projects/Earhart/Archives/Documents/Chater_Report.html
 - PyIRI, a Python implementation of the International Reference Ionosphere (Forsythe et al., US Naval Research Laboratory): https://github.com/victoriyaforsythe/PyIRI
 - Nauticos, "Nauticos/Waitt Combined Amelia Earhart Coverage" chart, 2021: https://nauticos.com/wp-content/uploads/2024/01/2021-06-Amelia_Chart.jpg
+- Deep Sea Vision's survey and target, from press reports: NPR, 29 January 2024 (https://www.npr.org/2024/01/29/1227574179/amelia-earharts-lost-plane-howland-island) and 25 November 2024 (https://www.npr.org/2024/11/25/nx-s1-5205033/amelia-earhart-plane-rock-formation); PBS NewsHour (https://www.pbs.org/newshour/nation/has-amelia-earharts-vanished-plane-finally-been-found).
+- Waitt Institute for Discovery, press release on the 2009 search (PR Newswire): https://www.prnewswire.com/news-releases/the-waitt-institute-for-discovery-publishes-results-from-largest-ever-private-deepwater-search-82143657.html
 - Jacobson database, ships' hourly weather (WEATHER.PDF): https://tighar.org/Projects/Earhart/Archives/Research/JacobsonDatabase/WEATHER/WEATHER.PDF

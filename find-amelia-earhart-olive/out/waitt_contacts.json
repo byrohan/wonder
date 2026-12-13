@@ -1,22 +1,27 @@
 {
- "checked": 320,
+ "checked": 507,
  "verdicts": {
-  "one look": 30,
-  "no good pass": 30,
-  "real": 13,
-  "gone": 218,
-  "one of 2": 25,
+  "one look": 40,
+  "no good pass": 47,
+  "real": 19,
+  "gone": 370,
+  "one of 2": 27,
   "one of 3": 2,
   "one of 4": 2
  },
  "aircraft_sized": 4,
- "not_shown_and_on_the_500m_join": 94,
- "not_shown": 218,
+ "not_shown_and_on_the_500m_join": 115,
+ "not_shown": 370,
  "chance": {
   "rate_per_pass": 0.0677,
-  "confirmed_expected": 0.8,
-  "shown_once_expected": 28.0,
-  "confirmed": 13,
-  "shown_once": 59
+  "confirmed_expected": 1.2,
+  "shown_once_expected": 43.7,
+  "confirmed": 19,
+  "shown_once": 71
+ },
+ "south_of_0.68N": {
+  "checked": 278,
+  "confirmed": 12,
+  "aircraft_sized": 2
  }
 }

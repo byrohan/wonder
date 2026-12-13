@@ -50,6 +50,9 @@ def candidates(n):
     return out
 
 
+SOUTH = 0.68        # degrees north: everything south of this was flown before 13 March 2009
+
+
 def check(r, segs, keep=False):
     e, n = float(r["utm_e"]), float(r["utm_n"])
     found = wr.fetch([s for s in wr.near(e, n, segs=segs) if 40 <= s["dist"] <= 590][:5])       # passes straight over it show nothing useful
@@ -90,12 +93,14 @@ def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 60
     os.makedirs(C, exist_ok=True)
     segs = wr.segments()
-    if len(sys.argv) > 2:                      # "i/n": fill the cache for every n-th candidate only, so that copies can share the work
+    south = "south" in sys.argv                # beyond the first 320, only the ground flown before the first second look (section 66)
+    wanted = lambda k, r: k < 320 or not south or float(r["lat"]) < SOUTH
+    if len(sys.argv) > 2 and "/" in sys.argv[2]:      # "i/n": fill the cache for every n-th candidate only, so that copies can share the work
         i, m = (int(v) for v in sys.argv[2].split("/"))
         wr.J = wr.J + "_%d" % i               # each copy keeps its raw files apart
         for k, r in enumerate(candidates(n)):
             cache = os.path.join(C, "%s_%s_%s.npz" % (r["block"], r["col"], r["row"]))
-            if k % m == i and not os.path.exists(cache):
+            if k % m == i and not os.path.exists(cache) and wanted(k, r):
                 passes = check(r, segs)
                 np.savez_compressed(cache + ".part.npz", passes=np.array(passes, dtype=object))
                 os.replace(cache + ".part.npz", cache)
@@ -105,6 +110,8 @@ def main():
     every = [q for q in csv.DictReader(open(os.path.join(O, "waitt_candidates_all.csv"))) if waitt_scan.solid(q)]
     ae, an = np.array([float(q["utm_e"]) for q in every]), np.array([float(q["utm_n"]) for q in every])
     for k, r in enumerate(candidates(n)):
+        if not wanted(k, r):
+            continue
         cache = os.path.join(C, "%s_%s_%s.npz" % (r["block"], r["col"], r["row"]))
         if os.path.exists(cache):
             passes = list(np.load(cache, allow_pickle=True)["passes"])
@@ -150,10 +157,48 @@ def main():
         summary["chance"] = dict(rate_per_pass=q, confirmed_expected=round(sum(1 - (1 - q) ** n - n * q * (1 - q) ** (n - 1) for n in n_good if n >= 2), 1),
                                  shown_once_expected=round(sum(n * q * (1 - q) ** (n - 1) for n in n_good), 1),
                                  confirmed=sum(r["passes_showing_it"] >= 2 for r in rows), shown_once=sum(r["passes_showing_it"] == 1 for r in rows))
+    so = [r for r in rows if float(r["lat"]) < SOUTH]
+    summary["south_of_%.2fN" % SOUTH] = dict(checked=len(so), confirmed=sum(r["verdict"] == "real" for r in so), aircraft_sized=sum(r["aircraft_sized"] for r in so))
     json.dump(summary, open(os.path.join(O, "waitt_contacts.json"), "w"), indent=1)
     print(json.dumps(summary))
     figure(keepers)
+    profiles(keepers)
     figure(reals[:36], name="waitt_contacts_all.png", title="every contact seen in two or more passes (the first 36)")
+
+
+def profiles(keepers):
+    """Ping by ping through each aircraft-sized contact: the strongest echo (1 m of range), how much range the
+    echo covers, and the height its shadow implies.  An object that stands up shadows every ping across it."""
+    from scipy import ndimage
+    rows = []
+    for row, seen in keepers:
+        for p in seen:
+            f = np.where(np.isfinite(p["img"]), p["img"], 1.0)
+            fine = ndimage.uniform_filter1d(f, 4, axis=1)
+            low = ndimage.uniform_filter1d(f, 6, axis=1) < 0.6
+            sm = ndimage.uniform_filter(f, (3, 16))
+            j, i = np.unravel_index(np.argmax(sm), sm.shape)
+            c0 = max(i - 60, 0)
+            for y in range(max(j - 12, 0), min(j + 13, f.shape[0])):
+                strong = np.nonzero(fine[y, c0:i + 60] > 3.0)[0]
+                if len(strong) == 0:
+                    continue
+                a, b = strong.min() + c0, strong.max() + c0
+                seg = low[y, b + 1:b + 1 + 480]
+                sh = 0.0
+                if seg[:12].any():
+                    st = int(np.argmax(seg[:12]))
+                    rest = seg[st:]
+                    sh = (st + (int(np.argmax(~rest)) if (~rest).any() else len(rest))) * 0.25
+                g = p["g_first"] + b * 0.25
+                rows.append(dict(rank=row["rank"], lat=row["lat"], lon=row["lon"], dive=p["dive"], file=p["file"], range_m=p["range_m"], along_track_m=round((y - j) * p["sp"], 1),
+                                 strongest_x_floor=round(float(fine[y, c0:i + 60].max()), 1), echo_range_extent_m=round((b - a + 1) * 0.25, 1), shadow_m=round(sh, 1),
+                                 height_m=round(sh * p["alt_m"] / (g + sh), 1) if sh > 0 else 0.0))
+    if rows:
+        with open(os.path.join(O, "waitt_contacts_profiles.csv"), "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
 
 
 def figure(keepers, name="waitt_contacts.png", zoom=35.0, title="contacts seen in two or more passes and of an aircraft's size"):
