@@ -46,7 +46,7 @@ def main():
                                   pass_steamer_gmt_h=q(R["tc_s"][g]), pass_steamer_nm=q(R["cpa_s"][g]),
                                   share_within_12nm_of_ontario=round(float(np.mean(R["cpa_o"][g] < 12)), 4), share_within_12nm_of_steamer=round(float(np.mean(R["cpa_s"][g] < 12)), 4))
     print(json.dumps(out["on_time_flights"]))
-    json.dump(out, open(os.path.join(O, "sighting2d.json"), "w"), indent=1)
+    json.dump(out, open(os.path.join(O, "sighting2d%s.json" % ("_r54" if os.environ.get("STEAMER_POS") == "r54" else "")), "w"), indent=1)
 
 if __name__ == "__main__":
     main()

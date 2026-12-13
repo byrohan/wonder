@@ -289,7 +289,9 @@ Raw downloads go to `data/` (not committed).
     new position (`STEAMER_POS=r54 python speedup.py`, outputs `out/speedup_r54.json` and
     `out/speedup_fuel_r54.json`): steamer flights that also meet the line 1842-1918 GMT fall
     to 325 (aim 90 nm, was 1,596) and 8,812 (aim 60 nm, was 17,174); they have 125 gal at 1912
-    and run dry at a median 2208. The steamer figures in items 11-13 still use the old position.
+    and run dry at a median 2208. Item 11 re-run (`out/sighting2d_r54.json`): on a direct track the
+    steamer is passed within 12 nm at 1015-1115 GMT in 0.08 % of draws (was 0.47 %), so Ontario
+    is 139 times the likelier sighting (was 25). Items 12-13 still use the old position.
 
 ## Limits
 
