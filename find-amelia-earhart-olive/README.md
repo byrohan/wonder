@@ -351,3 +351,30 @@ One of five was logged with the water rising over the next hour; a random hour d
 so one in five is what chance gives. The Wailupe timing of section 15 stands as a single coincidence, not as
 part of a pattern. The Paxton report conflicts with Gardner twice over: it was logged at low water, about
 80 minutes after sunrise there.
+
+## 17. The catalog against its own propagation figures
+
+Every entry of TIGHAR's catalog carries a "Reception Probability", defined there as "the probability that a
+reported signal, if sent from NR16020 at Gardner, would be heard at the receiver site" (computed by TIGHAR
+with the ICEPAC ionospheric program), and a rating. `catalog_probability.py` reads both. Where an entry gives
+several figures the largest for a Gardner origin is used.
+
+| rating | entries | with a figure | median probability | below 0.01 | 0.5 or more |
+|---|---|---|---|---|---|
+| credible | 57 | 57 | 0.009 | 29 | 21 |
+| uncertain | 25 | 25 | 0.73 | 6 | 14 |
+| not credible | 38 | 27 | 0.0001 | 16 | 9 |
+
+- Half of the receptions rated credible (29 of 57) had, by the catalog's own figure, less than a 1% chance of
+  being heard from Gardner. The credible entries split in two: 21 heard in the central Pacific (Itasca,
+  Howland, Baker, Nauru, Samoa, two ships) at 0.5 to 0.99, and 31 heard in Hawaii, Wake, Midway, San Francisco
+  and by home listeners at 0.05 or less.
+- San Francisco: 8 credible receptions, the best at 0.007. Even if the aircraft had sent 200 separate
+  transmissions, each with that best chance, 1.4 receptions would be expected; 8 or more has a chance of 1 in
+  9,000. Wake: 3 credible receptions, best 0.001; 0.2 expected, chance 1 in 900.
+- 200 is generous: the stations that should have heard nearly everything (Howland, Baker, Itasca, 0.88) logged
+  13 credible receptions between them, which points to about 15 transmissions.
+
+Either the computed probabilities are far too low for the long paths, or those receptions did not come from
+Gardner. The ratings do not follow the propagation figures either way: the "uncertain" entries carry much
+higher figures (median 0.73) than the "credible" ones.

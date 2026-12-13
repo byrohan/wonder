@@ -22,6 +22,7 @@ python3 windows_1937.py
 python3 seabed.py
 python3 msg281.py
 python3 water_messages.py
+python3 catalog_probability.py
 # python3 reach.py     # same requirement as arrival.py
 # python3 arrival_sensitivity.py
 # python3 strength.py

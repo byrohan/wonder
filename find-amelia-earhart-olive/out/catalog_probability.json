@@ -1,0 +1,302 @@
+{
+ "definition": "probability that a reported signal, if sent from NR16020 at Gardner, would be heard at the receiver site (TIGHAR, ICEPAC)",
+ "by_rating": {
+  "credible": {
+   "entries": 57,
+   "with_a_figure": 57,
+   "median": 0.009,
+   "below_0p01": 29,
+   "below_0p05": 31,
+   "at_least_0p5": 21,
+   "at_least_0p85": 18
+  },
+  "uncertain": {
+   "entries": 25,
+   "with_a_figure": 25,
+   "median": 0.73,
+   "below_0p01": 6,
+   "below_0p05": 7,
+   "at_least_0p5": 14,
+   "at_least_0p85": 11
+  },
+  "not credible": {
+   "entries": 38,
+   "with_a_figure": 27,
+   "median": 0.0001,
+   "below_0p01": 16,
+   "below_0p05": 17,
+   "at_least_0p5": 9,
+   "at_least_0p85": 4
+  }
+ },
+ "credible_by_site": {
+  "Nauru, Samoa, two ships": {
+   "credible_receptions": 8,
+   "figures": [
+    0.86,
+    0.86,
+    0.86,
+    0.88,
+    0.88,
+    0.88,
+    0.94,
+    0.94
+   ],
+   "largest": 0.94,
+   "median": 0.88,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 188.0,
+   "chance_of_at_least_this_many": 1.0
+  },
+  "San Francisco (Coast Guard)": {
+   "credible_receptions": 8,
+   "figures": [
+    7.5e-08,
+    7.5e-07,
+    0.0005,
+    0.0017,
+    0.003,
+    0.0038,
+    0.0038,
+    0.007
+   ],
+   "largest": 0.007,
+   "median": 0.00235,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 1.4,
+   "chance_of_at_least_this_many": 0.000107
+  },
+  "Wake (Pan American)": {
+   "credible_receptions": 3,
+   "figures": [
+    7.9e-05,
+    0.0006,
+    0.001
+   ],
+   "largest": 0.001,
+   "median": 0.0006,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 0.2,
+   "chance_of_at_least_this_many": 0.00115
+  },
+  "Midway (Pan American)": {
+   "credible_receptions": 3,
+   "figures": [
+    0.00037,
+    0.0066,
+    0.015
+   ],
+   "largest": 0.015,
+   "median": 0.0066,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 3.0,
+   "chance_of_at_least_this_many": 0.577
+  },
+  "Oahu (Mokapu, Honolulu, Wailupe)": {
+   "credible_receptions": 12,
+   "figures": [
+    0.0009,
+    0.0021,
+    0.004,
+    0.004,
+    0.0055,
+    0.006,
+    0.007,
+    0.009,
+    0.06,
+    0.2,
+    0.2,
+    0.28
+   ],
+   "largest": 0.28,
+   "median": 0.006500000000000001,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 56.0,
+   "chance_of_at_least_this_many": 1.0
+  },
+  "Howland, Baker, Itasca": {
+   "credible_receptions": 13,
+   "figures": [
+    0.5,
+    0.5,
+    0.78,
+    0.85,
+    0.85,
+    0.85,
+    0.88,
+    0.89,
+    0.89,
+    0.96,
+    0.99,
+    0.99,
+    0.99
+   ],
+   "largest": 0.99,
+   "median": 0.88,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 198.0,
+   "chance_of_at_least_this_many": 1.0
+  },
+  "Home listeners (North America, Australia)": {
+   "credible_receptions": 10,
+   "figures": [
+    4e-05,
+    0.0004,
+    0.0013,
+    0.002,
+    0.003,
+    0.003,
+    0.0083,
+    0.009,
+    0.016,
+    0.05
+   ],
+   "largest": 0.05,
+   "median": 0.003,
+   "expected_receptions_if_200_transmissions_at_the_largest_figure": 10.0,
+   "chance_of_at_least_this_many": 0.542
+  }
+ },
+ "credible_below_0p01": [
+  {
+   "id": "30800LE",
+   "who": "Mrs. Mabel Larremore",
+   "p": 0.0083
+  },
+  {
+   "id": "31057CC",
+   "who": "Coast Guard Commander Hawaiian Sector (COMHAWSEC)",
+   "p": 0.007
+  },
+  {
+   "id": "31900PX",
+   "who": "Nina Paxton",
+   "p": 0.003
+  },
+  {
+   "id": "40834PU",
+   "who": "Pan American Airways radio direction finding stati",
+   "p": 0.0009
+  },
+  {
+   "id": "41022PU",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.0055
+  },
+  {
+   "id": "41031PU",
+   "who": "Pan American Airways radio direction finding stati",
+   "p": 0.004
+  },
+  {
+   "id": "41035CC",
+   "who": "Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",
+   "p": 0.004
+  },
+  {
+   "id": "41200CC",
+   "who": "Coast Guard Commander, Hawaiian Section (COMHAWSEC",
+   "p": 0.0021
+  },
+  {
+   "id": "41215WD",
+   "who": "Pan American Airways radio direction finding stati",
+   "p": 7.9e-05
+  },
+  {
+   "id": "41500CB",
+   "who": "Mrs. Ernest Crabb",
+   "p": 0.009
+  },
+  {
+   "id": "41512PY",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.00037
+  },
+  {
+   "id": "41523PU",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.009
+  },
+  {
+   "id": "41553PY",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.0066
+  },
+  {
+   "id": "50730CV",
+   "who": "COMFRANDIV",
+   "p": 7.5e-07
+  },
+  {
+   "id": "50815CV",
+   "who": "COMFRANDIV",
+   "p": 0.003
+  },
+  {
+   "id": "50915CV",
+   "who": "COMFRANDIV",
+   "p": 0.0005
+  },
+  {
+   "id": "50948WD",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.001
+  },
+  {
+   "id": "51015CV",
+   "who": "COMFRANDIV",
+   "p": 0.0017
+  },
+  {
+   "id": "51115CV",
+   "who": "COMFRANDIV",
+   "p": 0.0038
+  },
+  {
+   "id": "51130WE",
+   "who": "Navy radio station Wailupe",
+   "p": 0.006
+  },
+  {
+   "id": "51200ME",
+   "who": "Unnamed ham radio operator",
+   "p": 0.002
+  },
+  {
+   "id": "51215CV",
+   "who": "COMFRANDIV",
+   "p": 0.0038
+  },
+  {
+   "id": "51223WD",
+   "who": "Pan American Airways Radio direction finding stati",
+   "p": 0.0006
+  },
+  {
+   "id": "51305CV",
+   "who": "COMFRANDIV",
+   "p": 7.5e-08
+  },
+  {
+   "id": "51417CV",
+   "who": "COMFRANDIV",
+   "p": 0.007
+  },
+  {
+   "id": "51700CB",
+   "who": "Mrs. Ernest Crabb",
+   "p": 4e-05
+  },
+  {
+   "id": "52130KK",
+   "who": "Betty Klenck",
+   "p": 0.0013
+  },
+  {
+   "id": "61400CB",
+   "who": "Mrs. Ernest Crabb",
+   "p": 0.003
+  },
+  {
+   "id": "71230LC",
+   "who": "Thelma Lovelace",
+   "p": 0.0004
+  }
+ ],
+ "transmissions_assumed": 200
+}

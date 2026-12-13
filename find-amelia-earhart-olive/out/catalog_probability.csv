@@ -1,0 +1,121 @@
+id,rating,site,who,freq,probability_text,p
+30200MC,not credible,"Home listeners (North America, Australia)","Walter McMenamy, radio amateur",6210,Less than one chance in a quadrillion.,1e-12
+30400PN,not credible,"Home listeners (North America, Australia)","Karl Pierson, radio amateur",3105,Less than one chance in a quadrillion.,1e-12
+30517PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways radio direction finding stati,3105,0.45,0.45
+30530IA,uncertain,"Howland, Baker, Itasca",Itasca,3105,"0.99 for signal from Gardner, 0.1 for signal from west coast aircraft.",0.99
+30555PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways radio direction finding stati,3105,0.57,0.57
+30555IA,credible,"Howland, Baker, Itasca",Itasca,3105,0.99,0.99
+30600AS,credible,"Nauru, Samoa, two ships","HMS Achilles , British Royal Navy warship",3105,0.94,0.94
+30600NW,credible,"Nauru, Samoa, two ships","Cargo Liner New Zealand Star, Blue Star Lines Ltd",3105,0.94,0.94
+30604IA,credible,"Howland, Baker, Itasca",Itasca,3105,0.99,0.99
+30607IA,credible,"Howland, Baker, Itasca",Itasca,3105,0.99,0.99
+30727CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",3105,0.06,0.06
+30800CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",6210,0.28,0.28
+30800LE,credible,"Home listeners (North America, Australia)",Mrs. Mabel Larremore,unknown,3105 kHz: 0.00000000013; 6210 kHz: 0.000022; 9315 kHz: 0.00019; 12420 kHz: 0.00026; 15525 kHz: 0.0083.,0.0083
+30831NA,credible,"Nauru, Samoa, two ships",Nauru Radio (Amalgamated Wireless station),6210 [second harmonic of 3105],0.88,0.88
+30833IA,uncertain,"Howland, Baker, Itasca",Itasca,3105,0.89,0.89
+30837IA,uncertain,"Howland, Baker, Itasca",Itasca,3105,0.89,0.89
+30843NA,credible,"Nauru, Samoa, two ships",Nauru Radio (Amalgamated Wireless station),6210 [second harmonic of 3105],0.88,0.88
+30843IA,credible,"Howland, Baker, Itasca",Itasca,3105,0.89 (origin Gardner); 0.000000000009 (origin west coast),0.89
+30854NA,credible,"Nauru, Samoa, two ships",Nauru Radio (Amalgamated Wireless station),6210 [second harmonic of 3105],0.88,0.88
+30900IA,uncertain,"Howland, Baker, Itasca",Itasca,3105,0.89,0.89
+30920MC,not credible,"Home listeners (North America, Australia)","Walter McMenamy, Karl Pierson, Kenneth Bartell, an",3105,Less than one chance in a quadrillion.,1e-12
+31057CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Coast Guard Commander Hawaiian Sector (COMHAWSEC),3105,0.007,0.007
+31115MC,not credible,"Home listeners (North America, Australia)","Walter McMenamy and Robert Rypinski, radio amateur",Not given.,n/a.,
+31330CF,not credible,"Home listeners (North America, Australia)",CGFS,3105,Less than one chance in a quadrillion.,1e-12
+31455ML,not credible,"Home listeners (North America, Australia)",Charles Miguel,“about 86 meters” (3488 kHz),n/a,
+31655BL,not credible,"Home listeners (North America, Australia)",Kenneth Bartell and Walter McMenamy,Unknown,"At 3105 kHz, less than one chance in a quadrillion until 1655Z, when the probability was zero because the entire propagation path was then i",1e-12
+31900PX,credible,"Home listeners (North America, Australia)",Nina Paxton,Unknown,"0.003 on 24,840 kHz, the 4 th harmonic of Earhart’s day frequency (6210 kHz); less than one chance in a quadrillion on any lower frequency.",0.003
+4xxxxMY,not credible,"Home listeners (North America, Australia)","Ray Mahoney, radio amateur",unknown,Not computed because specific times and frequencies not given. But continuous reception “throughout yesterday” on any given single frequency,
+40620CC,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",3105,0.024,0.024
+40645IA,uncertain,"Howland, Baker, Itasca",Itasca,3110 kHz,0.87,0.87
+40650HD,credible,"Howland, Baker, Itasca",Amateur radio operator,3105 kHz. (Assumed. Not stated,0.96,0.96
+40653IA,uncertain,"Howland, Baker, Itasca",Itasca,3110,0.96,0.96
+40720BR,credible,"Howland, Baker, Itasca",Amateur radio operator Paul Yat Lum,3105,0.85,0.85
+40834PU,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways radio direction finding stati,3105,0.0009,0.0009
+40850IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.91,0.91
+40851IA,uncertain,"Howland, Baker, Itasca",Itasca,near 3105,0.92,0.92
+40854IA,not credible,"Howland, Baker, Itasca",Itasca,3105 (approximately),0.92,0.92
+40936IA,not credible,"Howland, Baker, Itasca",Itasca,3105 approximately,0.92,0.92
+41005IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.91,0.91
+41012PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.0082,0.0082
+41022PU,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.0055,0.0055
+41031PU,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways radio direction finding stati,3105,0.004,0.004
+41031PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways radio direction finding stati,3105,0.0076,0.0076
+41035CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Sector (COMHAWSEC)",3105,0.004 at Honolulu,0.004
+41037IA,not credible,"Howland, Baker, Itasca",Itasca,3105 kHz,0.44,0.44
+41057IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.74,0.74
+41059IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.74,0.74
+41110PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.0076,0.0076
+41114IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.69,0.69
+41122IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.68,0.68
+41127IA,not credible,"Howland, Baker, Itasca",Itasca,3105,0.68,0.68
+41200CV,uncertain,San Francisco (Coast Guard),COMFRANDIV,6210,0.14,0.14
+41153CV,uncertain,San Francisco (Coast Guard),COMFRANDIV,3105 and 6210,0.07,0.07
+41200CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Section (COMHAWSEC",3105,0.0021 (Gardner); 0.0003 (west coast),0.0021
+41215WD,credible,Wake (Pan American),Pan American Airways radio direction finding stati,3105,0.000079 (Gardner); less than 1 chance in a quadrillion for a signal from the west coast.,7.9e-05
+41200DN,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Mr. Donaldson,3105 (assumed),"0.0021 on 3105 kHz, and 0.18 on 6210 kHz",0.18
+41330MC,not credible,"Home listeners (North America, Australia)","Walter McMenamy, Karl Pierson and “Bo” McKneely",6210,n/a,
+41437PY,uncertain,Midway (Pan American),Pan American Airways radio direction finding stati,3105,0.00037,0.00037
+41500RH,credible,"Home listeners (North America, Australia)",Dana Randolph,15525,0.016,0.016
+41500CB,credible,"Home listeners (North America, Australia)",Mrs. Ernest Crabb,18630 kHz,0.009,0.009
+41512PY,credible,Midway (Pan American),Pan American Airways Radio direction finding stati,3105,0.00037 (Gardner); less than 1 chance in a quadrillion for a signal from the west coast.,0.00037
+41523PU,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.009,0.009
+41553PY,credible,Midway (Pan American),Pan American Airways Radio direction finding stati,3105,0.0066,0.0066
+50630PU,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.2,0.2
+50630CC,credible,"Oahu (Mokapu, Honolulu, Wailupe)","Coast Guard Commander, Hawaiian Section (COMHAWSEC",3105,0.2,0.2
+50638PY,credible,Midway (Pan American),Pan American Airways Radio direction finding stati,3105,0.015 (Gardner); 0.00025 (west coast),0.015
+50700TA,credible,"Nauru, Samoa, two ships",U.S. Navy radio station,3105,0.86,0.86
+50714TA,credible,"Nauru, Samoa, two ships",U.S. Navy radio station,3105,0.86,0.86
+50727TA,credible,"Nauru, Samoa, two ships",U.S. Navy radio station,3105,0.86,0.86
+50730CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.00000075,7.5e-07
+5xxxxUN,not credible,"Home listeners (North America, Australia)",Thelma Dunham,"23,077 (13 meters)",n/a,
+50815CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.003,0.003
+50907HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.84,0.84
+50908HD,credible,"Howland, Baker, Itasca",Itasca detachment,3105,0.88,0.88
+50910BR,credible,"Howland, Baker, Itasca",Ham radio operator,3105,0.85,0.85
+50915CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.0005,0.0005
+50916HD,credible,"Howland, Baker, Itasca",Ham radio operator K6GNW,3105,0.85,0.85
+50916CS,credible,"Home listeners (North America, Australia)",Howard Coons,15525,0.05,0.05
+50916HN,not credible,"Home listeners (North America, Australia)",Earnest Henderson,Unknown,3105 kHz: less than one chance in one quadrillion; 15525 kHz: 0.013,0.013
+50925HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.93,0.93
+50948WD,credible,Wake (Pan American),Pan American Airways Radio direction finding stati,3105,0.001,0.001
+51015CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.0017,0.0017
+51105HD,credible,"Howland, Baker, Itasca",Itasca detachment,3105,0.78,0.78
+51115CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.0038,0.0038
+51130WE,credible,"Oahu (Mokapu, Honolulu, Wailupe)",Navy radio station Wailupe,Not given. Assume 3105.,0.006,0.006
+51200ME,credible,"Home listeners (North America, Australia)",Unnamed ham radio operator,3105 (assumed),0.002,0.002
+51215CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.0038,0.0038
+51223WD,credible,Wake (Pan American),Pan American Airways Radio direction finding stati,3105,0.0006,0.0006
+51230PN,not credible,"Home listeners (North America, Australia)","Karl Pierson, Radio engineer and Ham radio operato",Not given. 3105 kHz assumed,0.00000005 at Los Angeles; 0.00009 at COMFRANDIV.,9e-05
+51305CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.000000075,7.5e-08
+51350PU,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)",Pan American Airways Radio direction finding stati,3105,0.0097,0.0097
+51417CV,credible,San Francisco (Coast Guard),COMFRANDIV,3105,0.007 (Morse code); 0.000025 (voice),0.007
+51700CB,credible,"Home listeners (North America, Australia)",Mrs. Ernest Crabb,18630,0.00004,4e-05
+52130KK,credible,"Home listeners (North America, Australia)",Betty Klenck,24840 (4 th harmonic of Earhar,Varied from 0.0013 to 0.00000067 during the period,0.0013
+60812HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.96,0.96
+60831RL,not credible,"Home listeners (North America, Australia)",Charles L. Russell,Unknown,3105 kHz: zero; 6210 kHz: 0.00002; 9315 kHz: 0.0000001; 12420 kHz: 0.00000066; and 15525 kHz: 0.0085.,0.0085
+60500YG,not credible,"Home listeners (North America, Australia)",Mrs. Young,Unknown,Less than one chance in a quadrillion on 3105 kHz.,1e-12
+61040CV,not credible,"Home listeners (North America, Australia)",Unknown,3105,"Unknown, due to lack of signal date/time",
+61400CB,credible,"Home listeners (North America, Australia)",Mrs. Ernest Crabb,18630,0.003,0.003
+61435ML,not credible,"Home listeners (North America, Australia)",Charles Miguel,"Unknown, assumed to be “About ",n/a,
+6xxxxKV,not credible,"Oahu (Mokapu, Honolulu, Wailupe)",Radio amateur station K6NTV,Unknown,n/a,
+70330TN,not credible,"Home listeners (North America, Australia)","W. H. Tippin, amateur radio operator W5SFQ",3105,Zero. Nearly the entire propagation path from Gardner to El Paso was in daylight.,
+70700TN,not credible,"Home listeners (North America, Australia)","W. H. Tippin, amateur radio operator W5SFQ",3105,0.000000016,1.6e-08
+70747KB,uncertain,"Oahu (Mokapu, Honolulu, Wailupe)","Mr. Stanley, Radio station KGMB",3105,"Signal from Gardner: 0.001 at Hawaii; one chance in a trillion at Los Angeles/Whittier. Nicaraguan station YNN3 at Moyogalpa (3105 kHz, 50 w",0.001
+71125HD,credible,"Howland, Baker, Itasca",Itasca detachment,3105,0.5 (Gardner); less than one chance in a quadrillion for a signal from the west coast.,0.5
+71210ML,not credible,"Home listeners (North America, Australia)",Charles Miguel,Unknown,0.000000000001744 (approximately two chances in a trillion),1.744e-12
+71220HD,credible,"Howland, Baker, Itasca",Itasca detachment,3105,0.5 (Gardner); 0.0000000000035 (west coast).,0.5
+71230LC,credible,"Home listeners (North America, Australia)",Thelma Lovelace,15525,0.0004,0.0004
+71430ML,not credible,"Home listeners (North America, Australia)",Charles Miguel,Not given (3105 assumed),Less than one chance in a quadrillion.,1e-12
+80245FZ,not credible,"Oahu (Mokapu, Honolulu, Wailupe)",Manuel Fernandez,1420 kHz,n/a,
+80540HS,not credible,"Home listeners (North America, Australia)",Ray Havens,3105,Less than 1 chance in a quadrillion.,1e-12
+80710HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.89 (transmitter at Gardner); 0.0009 (transmitter in Nicaragua),0.89
+80718HD,credible,"Howland, Baker, Itasca",Itasca detachment,3105,0.89 (Gardner); 0.00000045 (west coast),0.89
+90200MS,not credible,"Home listeners (North America, Australia)",Arthur Monsees,Apparently 6210 kHz.,Less than one chance in a quadrillion during the period.,1e-12
+90300AD,not credible,"Home listeners (North America, Australia)",Mrs. Joe Arnold,Unspecified,Less than one chance in a quadrillion on 6210 kHz (Earhart’s day frequency) and all harmonics up to 24840 kHz.,1e-12
+90300RD,not credible,"Home listeners (North America, Australia)",Mr. And Mrs. George Roland,Unspecified,Less than one chance in a quadrillion on 6210 kHz (Earhart’s day frequency) and all harmonics up to 24840 kHz.,1e-12
+90712HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.97,0.97
+90800FS,not credible,"Home listeners (North America, Australia)",Frank Freitas,Unspecified,"3105 kHz: less than 1 chance in a quadrillion, at all times; 15525 kHz: 0.0001 at 0000Z, decreasing to 0.00000002 at 0600Z.",0.0001
+90844HD,uncertain,"Howland, Baker, Itasca",Itasca detachment,3105,0.73,0.73
+10xxxxUN,not credible,"Home listeners (North America, Australia)",Unspecified radio amateur,1400,n/a,
