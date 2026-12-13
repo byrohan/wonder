@@ -1,0 +1,100 @@
+{
+ "passes_low": 119,
+ "passes_high": 56,
+ "reef_pixels": 31155,
+ "share_of_low_water_brightness_kept_percentiles": {
+  "10": 0.08,
+  "25": 0.14,
+  "50": 0.3,
+  "75": 0.9,
+  "90": 1.17,
+  "95": 1.4,
+  "99": 1.96
+ },
+ "bands": {
+  "0-0.25": {
+   "pixels": 13783,
+   "share": 0.4424,
+   "median_m_from_vegetation": 70.0,
+   "median_m_from_open_sea": 120.0
+  },
+  "0.25-0.5": {
+   "pixels": 5199,
+   "share": 0.1669,
+   "median_m_from_vegetation": 114.0,
+   "median_m_from_open_sea": 76.0
+  },
+  "0.5-0.7": {
+   "pixels": 2217,
+   "share": 0.0712,
+   "median_m_from_vegetation": 122.0,
+   "median_m_from_open_sea": 85.0
+  },
+  "0.7-0.9": {
+   "pixels": 1720,
+   "share": 0.0552,
+   "median_m_from_vegetation": 112.0,
+   "median_m_from_open_sea": 94.0
+  },
+  "0.9-9": {
+   "pixels": 7828,
+   "share": 0.2513,
+   "median_m_from_vegetation": 28.0,
+   "median_m_from_open_sea": 244.0
+  }
+ },
+ "stays bright and steady (scatter under 0.2)": {
+  "pixels": 3218,
+  "share_of_reef": 0.103,
+  "median_m_from_vegetation": 20,
+  "median_m_from_open_sea": 267,
+  "share_within_30m_of_vegetation": 0.76,
+  "share_more_than_60m_from_vegetation": 0.04,
+  "median_low_water_brightness": 1951
+ },
+ "stays bright and flickers (scatter 0.2 or more)": {
+  "pixels": 6330,
+  "share_of_reef": 0.203,
+  "median_m_from_vegetation": 82,
+  "median_m_from_open_sea": 92,
+  "share_within_30m_of_vegetation": 0.34,
+  "share_more_than_60m_from_vegetation": 0.56,
+  "median_low_water_brightness": 1344
+ },
+ "steady_bright_pixels_more_than_60m_from_vegetation": 125,
+ "patches_300m_or_longer": 0,
+ "longest_patches": [
+  {
+   "length_m": 180,
+   "mean_width_m": 23,
+   "pixels": 41,
+   "lat": -4.6858,
+   "lon": -174.5109,
+   "median_m_from_vegetation": 71
+  },
+  {
+   "length_m": 67,
+   "mean_width_m": 21,
+   "pixels": 14,
+   "lat": -4.68,
+   "lon": -174.4992,
+   "median_m_from_vegetation": 85
+  },
+  {
+   "length_m": 40,
+   "mean_width_m": 20,
+   "pixels": 8,
+   "lat": -4.6552,
+   "lon": -174.5401,
+   "median_m_from_vegetation": 66
+  },
+  {
+   "length_m": 38,
+   "mean_width_m": 16,
+   "pixels": 6,
+   "lat": -4.6849,
+   "lon": -174.5134,
+   "median_m_from_vegetation": 64
+  }
+ ]
+}

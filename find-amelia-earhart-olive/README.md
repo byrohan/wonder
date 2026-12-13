@@ -715,10 +715,9 @@ The satellite measurement puts the highest reef strip at +0.02 m, and finds no 3
 atoll bare once the sea is 0.16 m above its mean (sections 5 and 7). The disagreement is the height of the
 reef, and that is the thing measured here.
 
-Was there higher reef to stand on? In the whole-atoll map of section 7, of the 9,744 reef pixels whose
-flooding level could be fitted (28% of the reef within 300 m of the open sea), the highest floods at +0.26 m;
-eight flood at +0.20 m or above and none at +0.30 m. Ground that was dry with the sea at +0.48 m was ground
-that does not flood at all in eleven years of images: beach, not reef flat.
+Was there higher ground to stand on? Section 32 looks, without fitting. Away from the upper shore it finds
+125 pixels of steady dry ground on the whole atoll at such sea levels, the largest patch 180 m by 23 m on the
+south coast and nothing of that kind longer than 40 m within a kilometre of the wreck.
 
 So section 29's geometric fit to Gardner rests mostly on bearings that an aircraft on that reef could hardly
 have sent and those stations could hardly have heard.
@@ -745,6 +744,32 @@ above its mean, the strip is under half its low-tide brightness; in 22 it is und
 stayed dry until the sea stood 0.65 m above its mean, as TIGHAR's 2006 table assumes for the aircraft's
 position, would be as bright in those passes as at low tide. With near-infrared loss of 4 to 8 per metre the
 12-15% corresponds to 0.24 to 0.52 m of water, which is what the fitted level (+0.02 m) gives.
+
+## 32. Is there any high ground on the reef?
+
+Section 7 fitted a flooding level to 28% of the reef pixels; the highest floods at +0.26 m. That leaves the
+pixels with no fit. `high_ground.py` covers all 31,155 reef pixels without fitting: for each, the median
+brightness in clear passes with the sea at +0.30 m or more (56 passes) over its median with the sea below
+-0.25 m (119 passes).
+
+| brightness kept at high sea level | share of reef pixels | what it is |
+|---|---|---|
+| under 25% | 44% | floods deeply |
+| 25 to 50% | 17% | floods |
+| 50 to 70% | 7% | shallow or partly flooded |
+| 70% or more, flickering from pass to pass | 20% | surf: median 92 m from the open sea |
+| 70% or more, steady | 10% | upper shore: median 20 m from the vegetation, 76% within 30 m |
+
+Surf at the reef edge is as bright as dry rock, so the two are told apart by steadiness (scatter between passes
+under 0.2). Steady dry ground more than 60 m out from the vegetation comes to 125 pixels on the whole atoll.
+No patch is 300 m long. The largest is 180 m by 23 m on the south coast (4.6858 S 174.5109 W). The nearest to
+the Norwich City wreck is 40 m by 20 m, about 780 m to its north-east (4.6552 S 174.5401 W).
+
+So with the sea 0.3 m or more above its mean, as it was when the Midway 175 and Mokapu 213 bearings were
+taken, an aircraft on Gardner was either in water, or up against the vegetation on the beach, or on one of a
+few patches no bigger than a tennis court or two. An earlier draft of this README said "beach, not reef
+flat" on the strength of the fitted pixels alone; this section replaces that. The steadiness threshold and
+the 60 m rule are choices, and a raised spot under 10 m across would not show.
 
 ## Rerun
 
