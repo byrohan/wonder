@@ -1,0 +1,76 @@
+{
+ "passes_high": 26,
+ "strip_starts_m_in_from_reef_edge": 60,
+ "strip_ends_m_in_from_reef_edge": 210,
+ "reef_width_edge_to_beach_m": 260,
+ "in_half_the_passes_or_more": {
+  "brighter_than_500": {
+   "surf_band_width_m_p50_p90": [
+    10,
+    20
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    30,
+    150
+   ],
+   "share_of_strip": 0.018
+  },
+  "brighter_than_700": {
+   "surf_band_width_m_p50_p90": [
+    0,
+    1
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    0,
+    3
+   ],
+   "share_of_strip": 0.002
+  },
+  "brighter_than_1000": {
+   "surf_band_width_m_p50_p90": [
+    0,
+    0
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    0,
+    0
+   ],
+   "share_of_strip": 0.0
+  }
+ },
+ "in_a_quarter_of_the_passes_or_more": {
+  "brighter_than_500": {
+   "surf_band_width_m_p50_p90": [
+    70,
+    110
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    140,
+    211
+   ],
+   "share_of_strip": 0.234
+  },
+  "brighter_than_700": {
+   "surf_band_width_m_p50_p90": [
+    40,
+    50
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    50,
+    150
+   ],
+   "share_of_strip": 0.081
+  },
+  "brighter_than_1000": {
+   "surf_band_width_m_p50_p90": [
+    30,
+    30
+   ],
+   "inner_limit_m_in_from_reef_edge_p50_p90": [
+    40,
+    50
+   ],
+   "share_of_strip": 0.04
+  }
+ }
+}

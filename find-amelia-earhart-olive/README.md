@@ -817,6 +817,35 @@ sand in front of the scrub, where the Navy flyers of 9 July were looking. An air
 have had water round it at the hours of the best bearings (section 30). Neither is ruled out by this; it
 narrows what a Gardner landing has to look like.
 
+## 34. How far in does the surf reach?
+
+The Gardner story has the aircraft washed off the reef by surf within a week. Breaking water is white, so it
+shows in near infrared where still water is black. `surf.py` scans each row beside the strip from the reef
+edge toward the beach in the 26 clear passes with the sea 0.30 m or more above its mean.
+
+A first version scored each pass on its own. Its five "roughest" passes, when drawn, were small clouds over
+the reef that the clear-pass filter had let through, not surf. So the published version uses only the median
+and the upper quartile across passes, which a few clouded passes cannot move.
+
+| | surf band width (median row, 90th percentile row) | inner limit from the reef edge | share of the strip |
+|---|---|---|---|
+| bright in half the passes or more (above 500) | 10 m, 20 m | 30 m, 150 m | 1.8% |
+| bright in half the passes or more (above 700) | 0 m, 1 m | 0 m, 3 m | 0.2% |
+| bright in a quarter of the passes or more (above 700) | 40 m, 50 m | 50 m, 150 m | 8% |
+| bright in a quarter of the passes or more (above 1000) | 30 m, 30 m | 40 m, 50 m | 4% |
+
+The strip begins 60 m in from the reef edge and ends 210 m in; the reef is 260 m wide here from edge to beach.
+On a typical high water the breaking surf is a line about one pixel (10 m) wide at the reef edge and the strip
+lies in unbroken water. In the rougher quarter of passes white water reaches 40 to 50 m in, about to the
+strip's seaward side; that quarter still includes some cloud, so it is an upper bound.
+
+What this does and does not say: these are the sea states of 2022 to 2026 at the satellite's pass time, on days
+clear enough to see the reef. Storm days are cloudy and are not sampled. It says that ordinary high water
+does not put breaking surf on the strip; it does not say what a week of July 1937 weather did.
+
+The same drawing settles one number in section 31: the single pass there with the strip brighter than half
+its low-tide value at high sea level (24 June 2023) is a cloud over the strip.
+
 ## Rerun
 
     pip install -r requirements.txt

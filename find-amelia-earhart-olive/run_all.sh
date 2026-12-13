@@ -37,6 +37,7 @@ python3 bearings_tide.py
 python3 figure.py
 python3 moments.py
 python3 beach.py
+python3 surf.py
 # python3 reach.py     # same requirement as arrival.py
 # python3 arrival_sensitivity.py
 # python3 strength.py
