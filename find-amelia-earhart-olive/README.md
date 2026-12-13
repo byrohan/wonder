@@ -189,6 +189,10 @@ the working is in brackets.
   readings point at the north-west rim; readings under 60 nm point east of Howland; Nauticos's December
   2026 statement (just out of visual range at 0800), taken as 20 to 30 nm at that call, puts the block
   8 nm west of Baker first. Nauticos has the number; it has not published it. [76]
+- The searchers' own chart has a frame drawn on it, 112 by 48 nm. 1,914 sq nm of it is bare sea, mostly
+  its east side past Howland. That bare sea holds 14% of what remains (11% to 43% as the radio is read
+  loosely or tightly); the same area chosen from the map holds 22%, and 76% of what remains is outside the
+  frame. [78]
 - A 1999 sonar survey north-west of Howland (Timmer and Zajonc with Williamson & Associates; 600 or
   2,000 square miles by different accounts) is on no published chart and in no map here. Laid anywhere in
   that quarter it holds 6% of what remains at the median and 13% at most, the most if it ran along the
@@ -3319,6 +3323,66 @@ Williamson & Associates' 1999 track lines would settle it, and so would the posi
 **Limits.** Both size figures are second-hand. A rectangle is a stand-in. Nothing is known here about what
 that sonar could resolve.
 
+## 78. The frame on the searchers' own chart
+
+`frame.py`, `out/frame.json`, `out/frame.png`.
+
+The Nauticos/Waitt coverage chart has a thin yellow rectangle drawn round the sonar mosaic. Nothing on the
+chart says what it is. Its west, north and south sides hug the mosaic. Its east side does not: it runs 13 nm
+east of Howland and takes in Baker, and the sea between the mosaic and that side is bare.
+
+Measured from the chart and placed as in section 75:
+
+| | |
+|---|---|
+| sides | 111.6 by 48.3 nm, 5,391 sq nm |
+| long axis | 166.8 degrees true |
+| corners | 1.869N 177.473W; 2.063N 176.686W; 0.250N 176.259W; 0.062N 177.036W |
+| mosaic inside it | 3,470 sq nm |
+| **bare sea inside it** | **1,914 sq nm** |
+
+Two things about its direction. The sonar lines of 2002 and 2006 run at 66.5 degrees true (measured from the
+stripes of the mosaic; 65.9 on the west fringe where single lines end), square to the 157/337 line taken as
+true bearings. The frame is turned ten degrees from that. Compass variation at Howland in July 1937 was
+9.49 degrees east (IGRF), so 157 read off a compass is 166.5 true, and the frame's axis is 166.8. A frame
+drawn by hand to fit the mosaic would also do; I cannot tell which it is.
+
+**On the map.** Before any sonar the frame held 47% of the map. Of what remains, 24% is inside it, 14% on its
+bare sea, and 76% is outside the frame altogether. The same 1,914 sq nm chosen freely from the map would hold
+22%.
+
+| bare sea inside the frame | sq nm | share of what remains |
+|---|---|---|
+| north of 60 nm north of Howland | 321 | 3.2% |
+| 20 to 60 nm north | 362 | 3.8% |
+| round Howland, 20 nm south to 20 nm north | 788 | 4.2% |
+| south of that, toward Baker | 444 | 2.9% |
+
+**By the reading of the radio** (section 76: how far out "strength 5" allows):
+
+| strength 5 means | on the frame's bare sea | of that, round Howland | same area chosen freely | outside the frame |
+|---|---|---|---|---|
+| inside 20 nm | 43% | 26% | 68% | 37% |
+| inside 40 nm | 20% | 9% | 39% | 65% |
+| inside 60 nm | 16% | 6% | 28% | 72% |
+| inside 87 nm | 14% | 4% | 23% | 76% |
+| no limit | 11% | 3% | 21% | 81% |
+| inside 20 nm (at 19:28 GMT only) | 24% | 10% | 39% | 62% |
+
+(These come from eight runs each, as in section 76; the figures above them from the pooled map of 64.)
+
+**Reading.** If a fourth expedition finishes this frame, its chance on this map is one in seven as the map
+stands, one in five if strength 5 means inside 40 nm, and over two in five if it means inside 20 nm, nearly
+all of the gain being the 790 sq nm round Howland. In every reading the same effort placed by the map does
+better by half or more, because most of what remains lies outside the frame: east of it, and beyond its
+north-west corner.
+
+Two small yellow squares, 2.7 nm on a side, are drawn inside the mosaic at 1.482N 176.730W and
+1.200N 176.749W. The chart does not say what they mark.
+
+**Limits.** Read from a 943-pixel JPEG. If the frame belongs to the chart's base map and not to the mosaic
+layer (section 75) it is 119.5 by 51.7 nm. The map inherits every assumption of sections 54 to 76.
+
 ## Rerun
 
     pip install -r requirements.txt
@@ -3347,6 +3411,7 @@ and `winds.py` first; then run the eight by hand.
 - ICOADS Release 3.1 marine reports (NOAA NCEI).
 - Sentinel-2 L2A cloud-optimised images, AWS Open Data, through the Earth Search catalog (Element 84).
   Contains modified Copernicus Sentinel data, 2019 to 2026.
+- Compass variation for 1937: International Geomagnetic Reference Field, through the `ppigrf` package.
 - VIIRS day-night band imagery (Suomi NPP, NOAA-20, NOAA-21) from NASA's Global Imagery Browse Services (GIBS),
   part of NASA's Earth Science Data and Information System (ESDIS).
 - Landsat 8 and 9 Collection 2 Level-2 (USGS), through the Microsoft Planetary Computer catalog (one pass, section 73).

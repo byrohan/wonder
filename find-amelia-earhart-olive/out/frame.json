@@ -1,0 +1,178 @@
+{
+ "corners_px": [
+  [
+   296.1,
+   131.5
+  ],
+  [
+   537.9,
+   71.7
+  ],
+  [
+   669.3,
+   629.1
+  ],
+  [
+   430.5,
+   686.9
+  ]
+ ],
+ "pixels_on_each_side": [
+  589,
+  1389,
+  468,
+  1051
+ ],
+ "frame": {
+  "long_side_nm": 111.6,
+  "short_side_nm": 48.3,
+  "sq_nm": 5391,
+  "long_axis_true_deg": 166.8,
+  "short_axis_true_deg": 76.1,
+  "corners_lat_lon": [
+   [
+    1.869,
+    -177.473
+   ],
+   [
+    2.063,
+    -176.686
+   ],
+   [
+    0.25,
+    -176.259
+   ],
+   [
+    0.062,
+    -177.036
+   ]
+  ],
+  "corners_nm_east_north_of_howland": [
+   [
+    -51.4,
+    63.7
+   ],
+   [
+    -4.2,
+    75.4
+   ],
+   [
+    21.5,
+    -33.4
+   ],
+   [
+    -25.2,
+    -44.7
+   ]
+  ],
+  "at_the_island_scale": {
+   "long_side_nm": 119.5,
+   "short_side_nm": 51.7
+  },
+  "compass_variation_1937_deg_east": 9.49,
+  "the_157_337_line_if_read_off_a_compass_true_deg": 166.5,
+  "howland_inside_by_nm": 13.2
+ },
+ "small_squares": [
+  {
+   "centre_lat_lon": [
+    1.482,
+    -176.73
+   ],
+   "side_nm": 2.7
+  },
+  {
+   "centre_lat_lon": [
+    1.2,
+    -176.749
+   ],
+   "side_nm": 2.6
+  }
+ ],
+ "sonar_lines": {
+  "north part of the mosaic (2002 and 2006)": {
+   "lines_run_true_deg": 66.5,
+   "coherence": 0.34
+  },
+  "its west fringe, where single lines end": {
+   "lines_run_true_deg": 65.9,
+   "coherence": 0.43
+  },
+  "south part (2009)": {
+   "lines_run_true_deg": 79.7,
+   "coherence": 0.08
+  }
+ },
+ "on_the_map": {
+  "frame_sq_nm_on_the_grid": 5384,
+  "mosaic_inside_the_frame_sq_nm": 3470,
+  "bare_inside_the_frame_sq_nm": 1914,
+  "share_of_the_map_before_any_sonar_inside_the_frame": 0.47,
+  "share_of_what_remains_inside_the_frame": 0.24,
+  "share_of_what_remains_on_the_bare_part": 0.142,
+  "share_of_what_remains_outside_the_frame": 0.76,
+  "the_same_sq_nm_chosen_freely_holds": 0.225,
+  "bare_part_by_latitude": {
+   "north of 60 nm": {
+    "sq_nm": 321,
+    "share": 0.032
+   },
+   "20 to 60 nm north": {
+    "sq_nm": 362,
+    "share": 0.038
+   },
+   "20 nm south to 20 nm north (round Howland)": {
+    "sq_nm": 788,
+    "share": 0.042
+   },
+   "south of 20 nm south": {
+    "sq_nm": 444,
+    "share": 0.029
+   }
+  }
+ },
+ "by_reading_of_strength_5": {
+  "within 20 nm": {
+   "share_of_what_remains_on_the_bare_part": 0.433,
+   "the_same_sq_nm_chosen_freely_holds": 0.682,
+   "share_outside_the_frame": 0.371,
+   "bare_part_round_howland": 0.258,
+   "bare_part_20_to_60_nm_north": 0.031
+  },
+  "within 40 nm": {
+   "share_of_what_remains_on_the_bare_part": 0.205,
+   "the_same_sq_nm_chosen_freely_holds": 0.394,
+   "share_outside_the_frame": 0.647,
+   "bare_part_round_howland": 0.089,
+   "bare_part_20_to_60_nm_north": 0.041
+  },
+  "within 60 nm": {
+   "share_of_what_remains_on_the_bare_part": 0.162,
+   "the_same_sq_nm_chosen_freely_holds": 0.284,
+   "share_outside_the_frame": 0.721,
+   "bare_part_round_howland": 0.059,
+   "bare_part_20_to_60_nm_north": 0.038
+  },
+  "within 87 nm": {
+   "share_of_what_remains_on_the_bare_part": 0.141,
+   "the_same_sq_nm_chosen_freely_holds": 0.23,
+   "share_outside_the_frame": 0.76,
+   "bare_part_round_howland": 0.042,
+   "bare_part_20_to_60_nm_north": 0.038
+  },
+  "no limit": {
+   "share_of_what_remains_on_the_bare_part": 0.112,
+   "the_same_sq_nm_chosen_freely_holds": 0.206,
+   "share_outside_the_frame": 0.814,
+   "bare_part_round_howland": 0.029,
+   "bare_part_20_to_60_nm_north": 0.031
+  },
+  "within 20 nm at 1928 only": {
+   "share_of_what_remains_on_the_bare_part": 0.24,
+   "the_same_sq_nm_chosen_freely_holds": 0.388,
+   "share_outside_the_frame": 0.619,
+   "bare_part_round_howland": 0.105,
+   "bare_part_20_to_60_nm_north": 0.04
+  }
+ }
+}
