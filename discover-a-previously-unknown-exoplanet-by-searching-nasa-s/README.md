@@ -59,3 +59,29 @@ The subsequent physical.py fit uses all blocks together, a trapezoid integrated 
 * [KIC 6021193](evidence/6021193.png) ([events](evidence/6021193-events.csv)) has a 26.486 d dip already listed in [Kunimoto, Matthews & Ngo 2020](https://doi.org/10.3847/1538-3881/ab6cf8), rejected for stellar variability. Its absence from the three-planet KOI list cannot establish novelty.
 
 For independent verification, repeat the pixel extraction with different apertures and compare each candidate to a nearby eclipsing contaminant. Test the frozen predictions in later TESS data. No period search in TESS is part of the prediction test. The Kepler-only first fit and table are fixed before examining those fluxes.
+
+### Pixel locations and later observations
+
+After the two-target commands, run:
+
+```sh
+python localize.py 9718066 6021193
+python locationplot.py
+python future.py 271354634 258349590
+python tesstest.py
+```
+
+For each Kepler quarter, use all valid target pixels, [MAST focal-plane calibration files](https://archive.stsci.edu/missions/kepler/fpc/prf/) and the sky orientation from the pixel header. We interpolate five oversampled detector response maps by inverse distance, fit the bright source in the median image, then compare the light removed in the predicted events with a source at that position or a displacement from it. The displacement is measured east and north in arcseconds. Each event gets its quarter's pixel covariance from unrelated off-event windows, shrunk 38% toward the diagonal. We profile out a common nonnegative flux loss. Reported triples give signed depth (ppm of the bright star), formal standard error and positive squared score. Covariances are approximate and the controls show nonzero peak offsets. These numbers are not formal odds of a blend.
+
+[Sky plot](evidence/9718066-sky.png). For Kepler-378 the bright target gives 37.6 versus 13.7 and 3.1 for the two closest Gaia DR3 neighbors. Free location gives 40.2 at (−0.32, −1.06) arcsec. The target is favored over the resolved alternatives, but an unresolved binary, variability and systematics remain possible. Removing each quarter in turn gives depths between 60 and 68 ppm. Known planets b and c also favor the bright target.
+
+The TESS test uses all seven public 120-second SPOC sectors per target returned on 2026-12-13. It uses the Kepler-only PDCSAP fit committed at 0c63165, no adjustment of timing or duration, masks known planets, requires quality zero and uses a local linear contrast. Each sector's error comes from the robust scatter of off-event contrasts, and estimated depths are combined by inverse variance. KIC 9718066 has five usable events, 130 ± 142 ppm. KIC 6021193 has four, 428 ± 263 ppm. Neither provides a decisive confirmation or rejection. No TESS search trials are included in the Kepler fit. Future MAST additions may change the sample.
+
+### Higher resolution search
+
+```sh
+python spectral.py --ids 9718066 6021193 --jobs 2
+python calibrate.py 9718066 --n 512 --jobs 3
+```
+
+spectral.py estimates each target's noise spectrum with the median Welch method and uses inverse power to downweight correlated variations before folding the entire mission at once. Use `python spectral.py --jobs 6` for all cached multis. Its filtered amplitudes must not be interpreted as physical depths. calibrate.py repeats the entire 0.9–125 day period search on randomized versions of the target after filtering. Half the trials independently displace each 27-day block by up to one day. The others randomly reverse the sign of 128-cadence stretches. We keep the maximum dimming score in each run. These tests assess frequency trials within the star only. They do not capture all systematics or the number of stars and methods tried.
