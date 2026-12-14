@@ -189,3 +189,19 @@ python singles.py --jobs 5
 ```
 
 This extension selects systems with exactly one non-false-positive cumulative entry and a DR25 trigger. Require stellar radius below 1.15 solar, planet radius below 3.5 Earth, orbital period above 5 days and Kepler magnitude under 15.7. Where supplied, require disposition score above 0.7. Use the same two-sided spectral scan. For triage, inspect grid scores ≥7.25 with local contrast scores ≥6 and inspect their brightening controls. Re-run the second command if more downloads arrive.
+
+## Whole-sample controls for the original Kepler search
+
+After `python archive.py` and `python transit.py --jobs 5`, run:
+
+```sh
+python ranking.py
+python reserved.py
+python registry.py
+```
+
+[Target registry](evidence/multis.csv) and [screened peaks](evidence/screen.csv). Of 739 hosts, 734 had at least 8,000 usable discovery samples. Five were skipped. The 17,616 selected peaks include both signs. The initial screen requires event scores ≥5 in training, ≥3 in reserved data, ≥7 overall, at least three reserved events and a maximum single-event contribution below 35%. It accepted 87 dips on 30 hosts and 102 rises on 39 hosts. Multiple harmonics on the same star are common. The screen alone has low specificity.
+
+reserved.py uses the frozen two-sided periods and requires the full contrast window to fit inside a single reserved block. It computes signed ranks of linearly interpolated local depth contrasts after per-block noise and sample-count scaling. The tail probability is exact under independent symmetric signs with continuous values. Correlated noise, coherent variability and aliases break this null. The audit was designed after looking at results. There are 16,899 testable peaks. The screen table includes initial screen hits plus all peaks with rank tail ≤0.001. The complete rerun table is data/reserved.csv. The sign is +1 for dimming.
+
+Kepler-334 had a one-sided signed-rank tail of 0.000030 at the original discovery peak (80/122 positive), or 0.506 under a simple Bonferroni adjustment for 16,899 tests. Kepler-271 had 0.000756 (52/80 positive), or 1 after the adjustment. Neither alone establishes survey-wide significance. Many of the most extreme tails occur on the same stars for both signs. In the **post-hoc** subset of systems with at least three confirmed planets in the KOI table, Kepler-334 ranks first of 4,168 signed peaks. This subset was not preselected and cannot be used to reduce the trial penalty.
