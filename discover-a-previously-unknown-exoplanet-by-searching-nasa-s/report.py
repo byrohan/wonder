@@ -39,20 +39,33 @@ def evidence(k):
     ax.set_xlabel('Hours from fitted transit center',color=INK,labelpad=9)
     ax.set_ylabel('Relative brightness (ppm)',color=INK,labelpad=6)
     ax.set_title('Folded light curve',loc='left',fontsize=12,color=INK,fontweight='bold',pad=10)
+    dense=len(events)>100
+    if dense:
+        # Combine many weak events within each quarter, keeping the two subsets separate.
+        data=[]
+        for q in np.unique(events[:,1]):
+            for flag in (False,True):
+                sub=events[(events[:,1]==q)&(val==flag)]
+                if not len(sub):continue
+                wt=sub[:,4]**-2
+                data.append((flag,q,np.average(sub[:,2],weights=wt),np.average(sub[:,3],weights=wt),1./np.sqrt(wt.sum())))
+        events=np.array(data);val=events[:,0].astype(bool)
     for flag,color,label in [(False,INK,'Discovery'),(True,AMBER,'Reserved')]:
         use=val==flag
         bx.errorbar(events[use,2],events[use,3],yerr=events[use,4],fmt='o',ms=4,color=color,lw=1,capsize=2,label=label)
     bx.axhline(info['depth'],color=TEAL,lw=1.6,ls='--')
     bx.legend(frameon=False,ncol=2,fontsize=9,loc='upper left',bbox_to_anchor=(.45,1.135))
-    bx.set_title('Individual events',loc='left',fontsize=12,color=INK,fontweight='bold',pad=10)
+    bx.set_title('Quarterly means' if dense else 'Individual events',loc='left',fontsize=12,color=INK,fontweight='bold',pad=10)
     bx.set_ylabel('Depth (ppm)',color=INK,labelpad=6)
     bx.set_xlabel('Kepler time (BJD − 2,454,833)',color=INK,labelpad=9)
     bx.xaxis.set_major_locator(MaxNLocator(6))
-    name={9718066:'Kepler-378',6021193:'Kepler-363'}[k]
+    name={9718066:'Kepler-378',6021193:'Kepler-363',8280511:'Kepler-271'}[k]
     fig.text(.036,.92,f'{name}   /   {info["period"]:.5f}-day signal',fontsize=19,color=INK,fontweight='bold')
-    fig.text(.037,.86,f'KIC {k}     •     {len(events)} measured events     •     {info["depth"]:.0f} ± {info["se"][3]:.0f} ppm     •     {d*24:.2f} hours',color=SLATE,fontsize=11)
+    fig.text(.037,.86,f'KIC {k}     •     {info["n"]} measured events     •     {info["depth"]:.0f} ± {info["se"][3]:.0f} ppm     •     {d*24:.2f} hours',color=SLATE,fontsize=11)
     fig.text(.037,.047,'Kepler quarterly PDCSAP photometry. The final fit uses both sets of blocks. Error bars show formal uncertainties. Planetary origin remains unverified.',color=SLATE,fontsize=9)
     fig.savefig(ART/f'{k}.png',dpi=155)
     plt.close(fig)
 if __name__=='__main__':
-    for k in SEEDS:evidence(k)
+    ap=argparse.ArgumentParser()
+    ap.add_argument('ids',nargs='*',type=int)
+    for k in ap.parse_args().ids or SEEDS:evidence(k)

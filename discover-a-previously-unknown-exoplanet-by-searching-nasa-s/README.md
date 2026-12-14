@@ -47,8 +47,8 @@ From the setup above, reproduce the **two-target** analysis without downloading 
 python archive.py --ids 9718066 6021193
 python transit.py --ids 9718066 6021193 --jobs 2
 python vet.py --detail 9718066:1 6021193:0
-python physical.py
-python report.py
+python physical.py 9718066 6021193
+python report.py 9718066 6021193
 ```
 
 The index after the colon is zero based. The blind discovery predictions are fixed before vet.py runs. It downloads separate quarterly FITS products from [MAST on AWS](https://registry.opendata.aws/stsci/), uses quality-zero cadences and subtracts the line joining two side bands at 0.72–2 durations on each side. It requires coverage on each side, rejects six-sigma local contrasts, and weights events by the scatter of analogous windows in their own quarter. Arrays give depth, standard error, score, number positive, number usable. SAP/PDC use ppm, centroid X/Y use milli-pixels. Off-phase scores are descriptive checks at this period only. All Kepler products refer to the same underlying exposures.
@@ -68,7 +68,7 @@ After the two-target commands, run:
 python localize.py 9718066 6021193
 python locationplot.py
 python future.py 271354634 258349590
-python tesstest.py
+python tesstest.py 9718066 6021193
 ```
 
 For each Kepler quarter, use all valid target pixels, [MAST focal-plane calibration files](https://archive.stsci.edu/missions/kepler/fpc/prf/) and the sky orientation from the pixel header. We interpolate five oversampled detector response maps by inverse distance, fit the bright source in the median image, then compare the light removed in the predicted events with a source at that position or a displacement from it. The displacement is measured east and north in arcseconds. Each event gets its quarter's pixel covariance from unrelated off-event windows, shrunk 38% toward the diagonal. We profile out a common nonnegative flux loss. Reported triples give signed depth (ppm of the bright star), formal standard error and positive squared score. Covariances are approximate and the controls show nonzero peak offsets. These numbers are not formal odds of a blend.
@@ -85,3 +85,24 @@ python calibrate.py 9718066 --n 512 --jobs 3
 ```
 
 spectral.py estimates each target's noise spectrum with the median Welch method and uses inverse power to downweight correlated variations before folding the entire mission at once. Use `python spectral.py --jobs 6` for all cached multis. Its filtered amplitudes must not be interpreted as physical depths. calibrate.py repeats the entire 0.9–125 day period search on randomized versions of the target after filtering. Half the trials independently displace each 27-day block by up to one day. The others randomly reverse the sign of 128-cadence stretches. We keep the maximum dimming score in each run. These tests assess frequency trials within the star only. They do not capture all systematics or the number of stars and methods tried.
+
+## Kepler-271 (KIC 8280511) • priority for independent review
+
+[Plot](evidence/8280511.png) and [individual measurements](evidence/8280511-events.csv). This lead did not meet the initial 7.0 event-score screen (6.726), but was the strongest dimming in the finer, full-data spectral search of this star. It was also the fifth-ranked discovery peak in the first search. Its discovery-only ephemeris predicted additional dips in reserved data. Because the lead was selected for further vetting after using the full dataset, the reserved score is descriptive, **not** an independent significance test.
+
+```sh
+python archive.py --ids 8280511
+python transit.py --ids 8280511 --jobs 1
+python spectral.py --ids 8280511 --jobs 1
+python vet.py --detail 8280511:4
+python physical.py 8280511
+python report.py 8280511
+python localize.py 8280511
+python provenance.py
+```
+
+The fixed first-pass period 4.0901766042 d, epoch BKJD 859.32735107 and 2.625 h window give a raw aperture contrast of 36.0 ± 5.3 ppm over 226 usable predictions, 38.4 ± 6.6 ppm in discovery blocks and 31.5 ± 9.0 ppm in reserved blocks. Odd and even depths are 36.3 and 35.7 ppm. The secondary test is weak (1.07). With the mask, coverage and fitting changes described above, the all-block fit gives 4.090159 ± 0.000050 d, BKJD 859.3293 ± 0.0053, 2.86 ± 0.27 h, 30 ± 6 ppm. The nominal central duration is 2.63 h. A simple depth conversion gives 0.51 Earth radii and an equilibrium temperature of 1120 K if on target. Different local baselines move the estimate.
+
+The pixel model measures 33.5 ± 5.9 ppm over 220 usable events with a peak displaced 0.52 arcsec from the primary and a target-centered squared score of 32.6 versus a free maximum of 33.6. The depth ranges from 31.2 to 36.1 ppm when excluding one quarter at a time. No other Gaia DR3 source was found within 8 arcsec. The common aperture and pixel data have the same noise source.
+
+provenance.py checks NASA Q1–12, Q1–16, DR24 and DR25 threshold crossings, the cumulative KOI list, KeplerARCH and other DR25 stars at the same period or selected integer aliases. No matching entry was found for this signal. Catalog absence does not establish priority. It needs independent investigation of timing coherence, variability, instrumental effects, blends and the look-elsewhere effect before treating it as an exoplanet.

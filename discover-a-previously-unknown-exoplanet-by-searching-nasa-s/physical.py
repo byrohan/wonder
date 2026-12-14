@@ -7,7 +7,7 @@ from scipy.optimize import least_squares
 from scipy.stats import chi2
 from urllib.parse import urlencode
 
-SEEDS={9718066:(1,271354634),6021193:(0,258349590)}
+SEEDS={9718066:(1,271354634),6021193:(0,258349590),8280511:(4,164414655)}
 
 def gaia(k):
     r=groups()[k]['koi'][0]
@@ -99,7 +99,9 @@ def physics(k,info):
                 central_h=24*info['period']/np.pi*np.arcsin(.00465047*r/au))
 
 if __name__=='__main__':
-    for k in SEEDS:
+    ap=argparse.ArgumentParser()
+    ap.add_argument('ids',nargs='*',type=int)
+    for k in ap.parse_args().ids or SEEDS:
         trial=predictions(k,SEEDS[k][0])
         for field,outer,strict in [('pdc',3.,False),('pdc',2.,True),('sap',2.,True),('sap',3.,False),('pdc',4.,False)]:
             fitinfo,events,data=fit(k,trial,field,outer,strict)

@@ -44,7 +44,9 @@ def tessstat(k,field='PDCSAP_FLUX',outer=2.0,mask_known=True):
     return events,(depth,sigma,depth/sigma)
 
 if __name__=='__main__':
-    for k in SEEDS:
+    ap=argparse.ArgumentParser()
+    ap.add_argument('ids',nargs='*',type=int)
+    for k in ap.parse_args().ids or SEEDS:
         for field in ('PDCSAP_FLUX','SAP_FLUX'):
             events,result=tessstat(k,field)
             print(k,field,json.dumps(result))
