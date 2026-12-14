@@ -55,7 +55,7 @@ def evaluate(data,trial,outer=2.,nshift=511):
     w=w.reshape(times.shape);dep=dep.reshape(times.shape);qs=qs.reshape(times.shape)
     a=np.nan_to_num(dep)*w
     scores=a.sum(axis=0)/np.sqrt(np.maximum(w.sum(axis=0),1.e-30))
-    off=abs(phase(shifts,p,0))>min(p/4,2.8*d)
+    off=(abs(phase(shifts,p,0))>min(p/4,2.8*d))&(w.sum(axis=0)>0)
     scatter=mad(scores[off]) if off.sum()>10 else 1.
     def stats(ids):
         use=ids&(w[:,0]>0)
@@ -66,7 +66,7 @@ def evaluate(data,trial,outer=2.,nshift=511):
         return [round(depth,4),round(std,4),round(depth/std,3),int((aa>0).sum()),len(aa)]
     val=blocks(centers)[1]
     result=dict(all=stats(n==n),train=stats(~val),test=stats(val),odd=stats(n%2==1),even=stats(n%2==0),
-              null_sigma=round(scatter,3),shift_z=round(scores[0]/max(.001,scatter),3),
+              null_sigma=round(scatter,3),shift_z=round(scores[0]/scatter,3) if scatter>.05 and off.sum()>10 else None,
               higher_shifts=int((scores[off]>=scores[0]).sum()),N_shift=int(off.sum()))
     if nshift:result['secondary_z']=round(scores[len(scores)//2],3)
     return result,np.column_stack((centers,n,qs[:,0],dep[:,0],w[:,0]))

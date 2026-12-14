@@ -16,7 +16,7 @@ def samples(k,field='SAP_FLUX'):
     return t[keep],y[keep]
 
 def sc_events(k,field='SAP_FLUX',outer=3.,trial=None):
-    if trial is None:trial=predictions(k,SEEDS[k][0])
+    if trial is None:trial=lead(k)
     p,e,d=[trial[x] for x in ('period','epoch','duration')]
     t,y=samples(k,field)
     cad=CAD/30
@@ -51,7 +51,7 @@ def cluster_depth(data,template):
     return np.array([dep,sig,dep/sig,len(w),np.sum(a>0)])
 
 def check(k,field,outer):
-    trial=predictions(k,SEEDS[k][0]);d=trial['duration']
+    trial=lead(k);d=trial['duration']
     data=sc_events(k,field,outer,trial)
     if data is None:return
     vec=cluster_depth(data,shape(data[:,0],d,CAD/30))
@@ -60,7 +60,7 @@ def check(k,field,outer):
     return data,vec
 
 def plot(k,data):
-    d=predictions(k,SEEDS[k][0])['duration']
+    d=lead(k)['duration']
     t,y,s,n=data.T
     fig,ax=plt.subplots(figsize=(8,4.6))
     fig.subplots_adjust(left=.12,right=.97,top=.77,bottom=.23)

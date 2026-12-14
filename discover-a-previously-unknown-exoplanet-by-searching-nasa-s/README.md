@@ -150,3 +150,42 @@ Run each target's archive.py and transit.py steps above first. The check downloa
 * [Kepler-271](evidence/8280511-short.png) has just 13 usable events, 46 ± 16 ppm in SAP.
 * [Kepler-378](evidence/9718066-short.png) has 9, 76 ± 17 ppm in SAP.
 * [Kepler-363](evidence/6021193-short.png) has 4, 76 ± 35 ppm in SAP.
+
+## Transit geometry and the Kepler-969 caveat
+
+```sh
+python archive.py --ids 10657406
+python spectral.py --ids 10657406 --jobs 1
+python vet.py --folder spectral --detail 10657406:0
+python physical.py 10657406
+python report.py 10657406
+python localize.py 10657406
+python provenance.py
+python clocks.py 10657406
+python geometry.py 10657406
+python future.py 158785055
+python tesstest.py 10657406
+```
+
+[Kepler-969 plot](evidence/10657406.png) and [event estimates](evidence/10657406-events.csv). KIC 10657406 had no matching entry in the four TCE releases, KOIs or KeplerARCH. The spectral search used all blocks and found 9.930565 d at BKJD 860.07398 with a 1.04 h window. The strict raw contrast is 94 ± 15 ppm across 95 events with alternating 97/90 ppm. The refined duration falls below the sampling time. With that shorter window the pixel fit gives 139 ± 23 ppm at target, with no close Gaia alternative. No Kepler short-cadence product was listed. At the extrapolated ephemeris TESS gives a brightening (−1172 ± 695 ppm depth), with large timing and measurement uncertainty. The shape and source are unresolved.
+
+clocks.py profiles a finite-exposure box over the same observed samples in barycentric time, in free-running detector cadence time and, where relevant, at an exact integer number of exposures. An exact 486-cadence clock explains less of the signal than the freely fitted period. The two free clocks give comparable fits. This does not exclude a detector effect. geometry.py fits stellar limb darkening using KeplerARCH coefficients, numerical quadrature over a circular occultor and a locally straight chord, integrating each exposure. Speed multipliers are relative to a circular orbit, with radii limited to 2.5 or 16 Earth radii. At Kepler-969 both caps drive their respective fits to the radius boundary. Do not infer the planet size from this dip.
+
+After retrieving the corresponding light curves in the earlier steps, rerun:
+
+```sh
+python clocks.py 10130039 8280511 9718066
+python geometry.py 10130039 8280511 9718066
+python geometry.py --short 10130039
+```
+
+For Kepler-334 the short-cadence circular fit on raw photometry gives impact parameter 0.974, duration 43 minutes and radius 1.24 Earth radii. Corrected photometry gives 0.975, 42 minutes and 1.09 Earth radii. The near-limb path means a depth-only radius underestimates size. These are conditional model fits, not precise size measurements. Kepler-271 gives ~0.54 Earth radii with impact parameter near zero, and Kepler-378 ~0.60 Earth radii under the same circular assumption.
+
+## Extension sample
+
+```sh
+python singles.py --fetch
+python singles.py --jobs 5
+```
+
+This extension selects systems with exactly one non-false-positive cumulative entry and a DR25 trigger. Require stellar radius below 1.15 solar, planet radius below 3.5 Earth, orbital period above 5 days and Kepler magnitude under 15.7. Where supplied, require disposition score above 0.7. Use the same two-sided spectral scan. For triage, inspect grid scores ≥7.25 with local contrast scores ≥6 and inspect their brightening controls. Re-run the second command if more downloads arrive.

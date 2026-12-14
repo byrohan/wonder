@@ -8,15 +8,16 @@ ART=Path('evidence')
 ART.mkdir(exist_ok=True)
 INK='#122d45';TEAL='#007b72';AMBER='#bd571e';SLATE='#516579'
 def evidence(k):
-    trial=predictions(k,SEEDS[k][0])
+    trial=lead(k)
     info,events,data=fit(k,trial)
     t,y,w,n,model=data.T
     val=blocks(events[:,2])[1]
+    if k==10657406:val[:]=False
     with (ART/f'{k}-events.csv').open('w') as f:
         wr=csv.writer(f,lineterminator='\n')
         wr.writerow(['cycle','quarter','predicted_BKJD','depth_ppm','formal_error_ppm','block_at_center'])
         for (num,q,e,dp,err),flag in zip(events,val):
-            wr.writerow([int(num),int(q),round(e,7),round(dp,2),round(err,2),'reserved' if flag else 'discovery'])
+            wr.writerow([int(num),int(q),round(e,7),round(dp,2),round(err,2),'full' if k==10657406 else 'reserved' if flag else 'discovery'])
     fig,(ax,bx)=plt.subplots(1,2,figsize=(12,5),gridspec_kw={'width_ratios':[1,1.25]})
     fig.subplots_adjust(left=.084,right=.966,bottom=.225,top=.755,wspace=.26)
     for a in (ax,bx):
@@ -52,6 +53,8 @@ def evidence(k):
         events=np.array(data);val=events[:,0].astype(bool)
     for flag,color,label in [(False,INK,'Discovery'),(True,AMBER,'Reserved')]:
         use=val==flag
+        if k==10657406 and flag:continue
+        if k==10657406:label='Full mission'
         bx.errorbar(events[use,2],events[use,3],yerr=events[use,4],fmt='o',ms=4,color=color,lw=1,capsize=2,label=label)
     bx.axhline(info['depth'],color=TEAL,lw=1.6,ls='--')
     bx.legend(frameon=False,ncol=2,fontsize=9,loc='upper left',bbox_to_anchor=(.45,1.135))
@@ -59,10 +62,11 @@ def evidence(k):
     bx.set_ylabel('Depth (ppm)',color=INK,labelpad=6)
     bx.set_xlabel('Kepler time (BJD − 2,454,833)',color=INK,labelpad=9)
     bx.xaxis.set_major_locator(MaxNLocator(6))
-    name={9718066:'Kepler-378',6021193:'Kepler-363',8280511:'Kepler-271',10130039:'Kepler-334'}[k]
+    name={9718066:'Kepler-378',6021193:'Kepler-363',8280511:'Kepler-271',10130039:'Kepler-334',10657406:'Kepler-969'}[k]
     fig.text(.036,.92,f'{name}   /   {info["period"]:.5f}-day signal',fontsize=19,color=INK,fontweight='bold')
     fig.text(.037,.86,f'KIC {k}     •     {info["n"]} measured events     •     {info["depth"]:.0f} ± {info["se"][3]:.0f} ppm     •     {d*24:.2f} hours',color=SLATE,fontsize=11)
     fig.text(.037,.047,'Kepler quarterly PDCSAP photometry. The final fit uses both sets of blocks. Error bars show formal uncertainties. Planetary origin remains unverified.',color=SLATE,fontsize=9)
+    if k==10657406:fig.texts[-1].set_text('Kepler PDCSAP photometry. All blocks contributed to selection. The fitted width is shorter than one exposure. Planetary origin remains unverified.')
     fig.savefig(ART/f'{k}.png',dpi=155)
     plt.close(fig)
 if __name__=='__main__':

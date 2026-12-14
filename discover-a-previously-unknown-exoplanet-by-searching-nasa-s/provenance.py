@@ -32,7 +32,7 @@ def contamination(k,r):
 if __name__=='__main__':
     releases(sorted(SEEDS))
     for k,(i,tic) in SEEDS.items():
-        r=predictions(k,i)
+        r=lead(k)
         print('DR25 cross-star matches',k,contamination(k,r))
         print('KOI periods',sorted(num(x['koi_period']) for x in groups()[k]['koi']))
         print('KeplerARCH periods',sorted(num(x['Period']) for x in groups()[k]['arch']))
