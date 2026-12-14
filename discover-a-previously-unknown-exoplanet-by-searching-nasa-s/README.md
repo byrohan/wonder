@@ -1,6 +1,6 @@
 # Looking for overlooked planets • Pink
 
-Two independent searches. This is exploratory research, not a planet announcement.
+**Two leads merit follow-up.** [Kepler-334](evidence/10130039-short.png) has very short dips every 3.14587 days. [Kepler-271](evidence/8280511.png) has fainter dips every 4.09018 days. Another analyst reproduced both using Kepler observations. Neither signal establishes a new planet. Their [randomized comparisons](evidence/controls.csv) test each star separately. The whole-sample controls below show why that distinction matters.
 
 ## Set up
 
@@ -205,3 +205,53 @@ python registry.py
 reserved.py uses the frozen two-sided periods and requires the full contrast window to fit inside a single reserved block. It computes signed ranks of linearly interpolated local depth contrasts after per-block noise and sample-count scaling. The tail probability is exact under independent symmetric signs with continuous values. Correlated noise, coherent variability and aliases break this null. The audit was designed after looking at results. There are 16,899 testable peaks. The screen table includes initial screen hits plus all peaks with rank tail ≤0.001. The complete rerun table is data/reserved.csv. The sign is +1 for dimming.
 
 Kepler-334 had a one-sided signed-rank tail of 0.000030 at the original discovery peak (80/122 positive), or 0.506 under a simple Bonferroni adjustment for 16,899 tests. Kepler-271 had 0.000756 (52/80 positive), or 1 after the adjustment. Neither alone establishes survey-wide significance. Many of the most extreme tails occur on the same stars for both signs. In the **post-hoc** subset of systems with at least three confirmed planets in the KOI table, Kepler-334 ranks first of 4,168 signed peaks. This subset was not preselected and cannot be used to reduce the trial penalty.
+
+## Final search snapshots
+
+To repeat the completed subset from a clean checkout after setup, use the lists of stars that returned scores. These commands require substantial CPU and network time.
+
+```sh
+for sample in spectral singles; do
+    python archive.py --ids $(cat evidence/$sample-ids.txt)
+    python spectral.py --jobs 5 --folder "$sample" --ids $(cat evidence/$sample-ids.txt)
+done
+python export_search.py spectral singles
+```
+
+The finer search returned 17,640 peaks for 735 multi-candidate systems. [Thirty dips and eleven brightenings](evidence/spectral-hits.csv) meet the same two cuts. Multiple periods from one star can represent harmonics. The [extension](evidence/singles-hits.csv) covers only the first 186 completed systems of 777 selected. Three of four dimming peaks are close to a known trigger or multiples of it on KIC 4139254. The other, KIC 9573539 at 108.06609 days, still needs checks against the raw flux, individual events, neighboring stars and prior reports. A hit is a starting point for review. Sign +1 denotes a dip.
+
+### Maxima in randomized light curves
+
+```sh
+python archive.py --ids 9718066 8280511 10130039
+python spectral.py --ids 9718066 8280511 10130039 --jobs 3
+python calibrate.py 9718066 --n 348
+python calibrate.py 8280511 --n 256
+python calibrate.py 10130039 --n 198
+python export_search.py controls
+```
+
+| Star | Observed grid score | Largest randomized peak | Trials reaching observed |
+|---|---:|---:|---:|
+| Kepler-378 | 8.227 | 7.465 | 0 / 348 |
+| Kepler-271 | 7.475 | 6.888 | 0 / 256 |
+| Kepler-334 | 9.208 | 6.982 | 0 / 198 |
+
+These are all completed runs at the time cutoff, split equally between time displacements and sign reversals. Neither procedure models all causes of spurious dips. Zero exceedances in a finite sample allow a nonzero false-alarm rate. Target selection, additional search methods and survey-wide trials remain unaccounted for. Kepler-378 was previously flagged.
+
+### Ground-based checks
+
+```sh
+python eso.py tap
+python eso.py rank
+python velocities.py --run
+python eso.py fetch $(cat stars.txt)
+python crossrv.py
+python more_rv.py
+python test_dace.py
+python export_search.py rv
+```
+
+The tables contain derived statistics. The public archives change, and the header fetch was incomplete at cutoff. Expect coverage differences. [HARPS](evidence/harps_scan.csv) lists the strongest of five peaks per star for 705 stars. [Cross-instrument tests](evidence/prediction.csv) cover 27 stars with at least 15 nights in each instrument. Each direction uses five peaks after fitting offsets and a quadratic trend. We project a fixed phase onto the other series and compare the predicted and measured amplitudes in m/s. A positive fixed_dchi2 favors the exact prediction. Ten predictions passed the descriptive source cuts in crossrv.py. Only the known HD 102117 control improved the fixed-amplitude fit among these. No convincing new planet emerged from this comparison.
+
+[DACE comparisons](evidence/dace_test.csv) use the public [Data and Analysis Center for Exoplanets](https://dace.unige.ch/pythonAPI/tutorials/spectroscopy/PublicDataAccessSpectroscopy.html), University of Geneva. Overlap denotes another reduction from the same instrument during the original time range. Later denotes HARPS data after that range. Other denotes instruments outside HARPS. The H prefix is an internal group label. The table includes 102, 5 and 33 stars respectively, with possible overlap between categories. HD 157172 gives a similar amplitude in HIRES at 105.04 days, but this period appears in [Mayor et al.](https://cdn3.eso.org/public/archives/releases/sciencepapers/eso1134/eso1134b.pdf). The scores assume independent noise after fitting nuisance terms. Activity, long trends and many trials can make these comparisons look more persuasive than they are.

@@ -32,6 +32,8 @@ def contamination(k,r):
 if __name__=='__main__':
     releases(sorted(SEEDS))
     for k,(i,tic) in SEEDS.items():
+        folder="spectral" if k==10657406 else "blind"
+        if not (D/folder/f"{k}.json").exists():continue
         r=lead(k)
         print('DR25 cross-star matches',k,contamination(k,r))
         print('KOI periods',sorted(num(x['koi_period']) for x in groups()[k]['koi']))
