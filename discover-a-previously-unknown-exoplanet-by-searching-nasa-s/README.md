@@ -38,3 +38,24 @@ python eso.py fetch $(cat stars.txt)
 ```
 
 The third command is optional for the transit search and intentionally serial and rate limited. Use e.g. `python eso.py fetch HD102117` for just one control star. The list includes a known control followed by stars ranked by independent HARPS coverage, night count, recent coverage and S/N after a NASA catalog screen. Cross-matches are preliminary. We use ESO Science Archive Facility public products [HARPS_RVCAT_V1](https://www.eso.org/qi/catalog/show/416) and [CORALIE](https://doi.org/10.18727/archive/106) via TAP and header display. CORALIE program by the Geneva Observatory team; see Udry et al. (2000, A&A 356, 590), Ségransan et al. (2010, A&A 511, A45) and Barbato et al. (2023, A&A 674, A114). The [release notes](https://www.eso.org/rm/api/v1/public/releaseDescriptions/259) describe timing uncertainty and instrument changes. We do not redistribute the headers.
+
+## Two re-examined signals
+
+From the setup above, reproduce the **two-target** analysis without downloading all 739 stars.
+
+```sh
+python archive.py --ids 9718066 6021193
+python transit.py --ids 9718066 6021193 --jobs 2
+python vet.py --detail 9718066:1 6021193:0
+python physical.py
+python report.py
+```
+
+The index after the colon is zero based. The blind discovery predictions are fixed before vet.py runs. It downloads separate quarterly FITS products from [MAST on AWS](https://registry.opendata.aws/stsci/), uses quality-zero cadences and subtracts the line joining two side bands at 0.72–2 durations on each side. It requires coverage on each side, rejects six-sigma local contrasts, and weights events by the scatter of analogous windows in their own quarter. Arrays give depth, standard error, score, number positive, number usable. SAP/PDC use ppm, centroid X/Y use milli-pixels. Off-phase scores are descriptive checks at this period only. All Kepler products refer to the same underlying exposures.
+
+The subsequent physical.py fit uses all blocks together, a trapezoid integrated over a long cadence, and local linear baselines fitted simultaneously. Default fit uses PDCSAP, mask 1130799 and windows of ±3 discovery durations. It has different coverage from the strict test. Error floors use both formal and event-clustered errors. Durations are area-equivalent box widths. Estimates use Lissauer/Rowe stellar values, neglect dilution and limb darkening, assume a circular orbit for central duration and zero Bond albedo with complete heat redistribution for equilibrium temperature. Gaia DR3 neighbors via MAST, propagated approximately to 2011. report.py regenerates the plots and event estimates in evidence/. These are measured event depths at a common ephemeris, not individual timing fits.
+
+* [KIC 9718066](evidence/9718066.png) ([events](evidence/9718066-events.csv)) has an old threshold crossing, **009718066-03**. NASA's [DR25 Robovetter output](https://github.com/nasa/kepler-robovetter/blob/master/kplr_dr25_obs_robovetter_output.txt) labels it FP, score 0, not transit-like. Flags include individual-transit, LPP, non-uniqueness and tertiary concerns. The pipeline fit has a width of only 0.5644 h. Our independently selected, much wider template predicts 26 of 28 positive strict SAP contrasts including 8 of 8 reserved. The all-block 41.01329 d fit is an interesting reassessment of a previously recorded signal. It is **not** evidence of priority or validation.
+* [KIC 6021193](evidence/6021193.png) ([events](evidence/6021193-events.csv)) has a 26.486 d dip already listed in [Kunimoto, Matthews & Ngo 2020](https://doi.org/10.3847/1538-3881/ab6cf8), rejected for stellar variability. Its absence from the three-planet KOI list cannot establish novelty.
+
+For independent verification, repeat the pixel extraction with different apertures and compare each candidate to a nearby eclipsing contaminant. Test the frozen predictions in later TESS data. No period search in TESS is part of the prediction test. The Kepler-only first fit and table are fixed before examining those fluxes.
