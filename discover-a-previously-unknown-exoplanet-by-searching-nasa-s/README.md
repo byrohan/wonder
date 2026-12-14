@@ -106,3 +106,13 @@ The fixed first-pass period 4.0901766042 d, epoch BKJD 859.32735107 and 2.625 h 
 The pixel model measures 33.5 ± 5.9 ppm over 220 usable events with a peak displaced 0.52 arcsec from the primary and a target-centered squared score of 32.6 versus a free maximum of 33.6. The depth ranges from 31.2 to 36.1 ppm when excluding one quarter at a time. No other Gaia DR3 source was found within 8 arcsec. The common aperture and pixel data have the same noise source.
 
 provenance.py checks NASA Q1–12, Q1–16, DR24 and DR25 threshold crossings, the cumulative KOI list, KeplerARCH and other DR25 stars at the same period or selected integer aliases. No matching entry was found for this signal. Catalog absence does not establish priority. It needs independent investigation of timing coherence, variability, instrumental effects, blends and the look-elsewhere effect before treating it as an exoplanet.
+
+## Independent TESS check of R11
+
+```sh
+python tesscheck.py
+```
+
+This is a separate analysis of the externally proposed TIC 146282666 timing, not a discovery by this search. We used the revised short signal (BTJD 4187.93096, P 9.99498949 days, duration 5.54 h) without optimizing it. We excluded the 28.896302 d signal near the published original epoch of BTJD 1398.395589. Only quality-zero SPOC pixels in a 2.85-pixel radius enter the model. We fit local intercepts and slopes, then optionally add position corrections (mode 1) and their second-order terms (mode 2). Off-transit fits to unrelated windows give the per-sector pixel covariance with 10% diagonal shrinkage. Compare the measured central image to a shifted image estimated using the [TESS calibrated PRF grids](https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/) and Gaia DR3 positions and proper motions. The PRF approximation and time-correlated noise limit localization.
+
+Output lines for the short and long signals give model number followed by event count, the central fit [depth ppm, formal uncertainty ppm, squared positive score], the same fit at Gaia DR3 4967249906843757568, and the best offset east and north (arcsec) with its score. For the short period, all 12 measured central-template depths are positive in mode 1. They combine to 248 ± 20 ppm versus 244 ± 20 in mode 2. Mode 1 prefers the central star over the neighbor (149 vs 111) but omitting pointing corrections reverses the ranking (75 vs 139). The dimming reproduces. Host identification remains open.
