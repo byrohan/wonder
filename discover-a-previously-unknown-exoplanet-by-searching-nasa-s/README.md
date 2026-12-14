@@ -137,3 +137,16 @@ The strongest peak in both scans was at 3.14587 d. In the initial scan it missed
 The 0.87-hour search window is short for this star. The nominal central transit would last 2.65 h, so a circular transit would require a grazing or near-grazing geometry. These data span only one or two long cadences per event. Width and depth vary with processing. For such short events physical.py uses a wider ±4.5 duration sensitivity test in place of ±2 to supply enough baseline points. The 49 ppm all-block depth would nominally correspond to 0.76 Earth radii and ~1374 K. The usual radius conversion is especially unreliable in this geometry. Both the nature of the signal and its novelty need further testing.
 
 Kepler-271 follow-up: `python future.py 164414655 && python tesstest.py 8280511` after its Kepler fit gives 74 ± 148 ppm in TESS PDCSAP, too noisy to decide. The neighbor list in localize.py now extends to 10 arcsec. The reported absence of a Kepler-271 neighbor within 8 arcsec still holds.
+
+### Short-cadence verification
+
+```sh
+python shortcheck.py 10130039 8280511 9718066 6021193
+```
+
+Run each target's archive.py and transit.py steps above first. The check downloads monthly ~1 minute MAST files. Using the original discovery ephemeris without refinement, it subtracts a line fitted to the surrounding data and integrates the fixed template at the short exposure time. At least 60% of a duration is required both inside and on each side. Output arrays give [depth ppm, standard error, ratio, number of usable events, number with positive depth]. The errors have a within-window noise floor and allow for scatter across events. Repeat with 2, 3 and 4 duration baseline radii. The short products observe **the same photons** at finer time resolution, so they cannot be multiplied into the long-cadence significance as independent evidence.
+
+* [Kepler-334](evidence/10130039-short.png) has 125 usable events. SAP gives 59 ± 7 ppm with 97 positive events and PDCSAP 42 ± 8 ppm. SAP varies from 57 to 60 ppm across the three baseline choices. TESS [SPOC](https://archive.stsci.edu/missions-and-data/tess) check after the Kepler fit: `python future.py 158394479 && python tesstest.py 10130039` gives −51 ± 180 ppm in PDCSAP. The TESS test is inconclusive.
+* [Kepler-271](evidence/8280511-short.png) has just 13 usable events, 46 ± 16 ppm in SAP.
+* [Kepler-378](evidence/9718066-short.png) has 9, 76 ± 17 ppm in SAP.
+* [Kepler-363](evidence/6021193-short.png) has 4, 76 ± 35 ppm in SAP.
