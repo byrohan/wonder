@@ -7,7 +7,7 @@ from scipy.optimize import least_squares
 from scipy.stats import chi2
 from urllib.parse import urlencode
 
-SEEDS={9718066:(1,271354634),6021193:(0,258349590),8280511:(4,164414655)}
+SEEDS={9718066:(1,271354634),6021193:(0,258349590),8280511:(4,164414655),10130039:(0,158394479)}
 
 def gaia(k):
     r=groups()[k]['koi'][0]
@@ -86,9 +86,10 @@ def fit(k,r,field='pdc',outer=3.,strict=False,skip=0,scale=1):
     template=project(shape(diff,dur))
     dep=-sumg(y0*template)/np.maximum(sumg(template**2),1e-9)
     for i,s in enumerate(seg):
+        if np.sum(template[group==i]**2)<1.e-8:continue
         events.append([s[3],s[4],e+shift+(p+delta)*s[3],dep[i],err[group==i][0]/np.sqrt(np.sum(template[group==i]**2))])
     info=dict(period=p+delta,epoch=e+shift,duration=dur,depth=depth,se=se.tolist(),
-              covariance=cov.tolist(),n=len(seg),nominal_dchi2=float(np.sum((y0/err)**2)-np.sum(result.fun**2)))
+              covariance=cov.tolist(),n=len(events),nominal_dchi2=float(np.sum((y0/err)**2)-np.sum(result.fun**2)))
     return info,np.array(events),np.column_stack([diff,corrected,err,num,model])
 
 def physics(k,info):
@@ -104,6 +105,7 @@ if __name__=='__main__':
     for k in ap.parse_args().ids or SEEDS:
         trial=predictions(k,SEEDS[k][0])
         for field,outer,strict in [('pdc',3.,False),('pdc',2.,True),('sap',2.,True),('sap',3.,False),('pdc',4.,False)]:
+            if trial['duration']<.05 and outer==2.:outer=4.5
             fitinfo,events,data=fit(k,trial,field,outer,strict)
             print(k,field,outer,strict,fitinfo['n'],*[round(float(fitinfo[x]),7) for x in ['period','epoch','duration','depth']],np.round(fitinfo['se'],6),int((events[:,3]>0).sum()))
             if field=='pdc' and outer==3.:

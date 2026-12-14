@@ -12,7 +12,7 @@ def tap(query,stem):
 def releases(ids):
     for table in ['q1_q12_tce','q1_q16_tce','q1_q17_dr24_tce','q1_q17_dr25_tce']:
         query=f"select kepid,tce_period,tce_time0bk,tce_duration from {table} where kepid in ({','.join(map(str,ids))})"
-        result=tap(query,table+'-subset')
+        result=tap(query,table+'-'+'-'.join(map(str,ids)))
         print(table)
         for k in ids:print(k,sorted([num(x['tce_period']) for x in result if int(x['kepid'])==k]))
 

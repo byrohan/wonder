@@ -116,3 +116,24 @@ python tesscheck.py
 This is a separate analysis of the externally proposed TIC 146282666 timing, not a discovery by this search. We used the revised short signal (BTJD 4187.93096, P 9.99498949 days, duration 5.54 h) without optimizing it. We excluded the 28.896302 d signal near the published original epoch of BTJD 1398.395589. Only quality-zero SPOC pixels in a 2.85-pixel radius enter the model. We fit local intercepts and slopes, then optionally add position corrections (mode 1) and their second-order terms (mode 2). Off-transit fits to unrelated windows give the per-sector pixel covariance with 10% diagonal shrinkage. Compare the measured central image to a shifted image estimated using the [TESS calibrated PRF grids](https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/) and Gaia DR3 positions and proper motions. The PRF approximation and time-correlated noise limit localization.
 
 Output lines for the short and long signals give model number followed by event count, the central fit [depth ppm, formal uncertainty ppm, squared positive score], the same fit at Gaia DR3 4967249906843757568, and the best offset east and north (arcsec) with its score. For the short period, all 12 measured central-template depths are positive in mode 1. They combine to 248 ± 20 ppm versus 244 ± 20 in mode 2. Mode 1 prefers the central star over the neighbor (149 vs 111) but omitting pointing corrections reverses the ranking (75 vs 139). The dimming reproduces. Host identification remains open.
+
+## Kepler-334 (KIC 10130039) • unusually short signal
+
+[Plot](evidence/10130039.png) and [event measurements](evidence/10130039-events.csv).
+
+```sh
+python archive.py --ids 10130039
+python transit.py --ids 10130039 --jobs 1
+python spectral.py --ids 10130039 --jobs 1
+python vet.py --detail 10130039:0
+python physical.py 10130039
+python report.py 10130039
+python localize.py 10130039
+python provenance.py
+```
+
+The strongest peak in both scans was at 3.14587 d. In the initial scan it missed our event-score cutoff on the reserved blocks (2.57 versus 3). On quarterly quality-zero raw photometry with independent sidebands, the original training timing gives 43.3 ± 5.4 ppm across 358 measurements (discovery 45.8 ± 6.5, reserved 38.2 ± 9.3). Odd/even depths are 40.8 and 45.8 ppm. This additional screen was selected with knowledge of the entire time series. The pixel fit gives 36.4 ± 6.2 ppm at the target. The nearest Gaia DR3 alternative is ~8.4 arcsec away with a much worse template fit. The freely fit position is within 0.1 arcsec of the target, smaller than the systematic offsets observed on known planets, so the displacement should not be interpreted as that level of astrometric precision.
+
+The 0.87-hour search window is short for this star. The nominal central transit would last 2.65 h, so a circular transit would require a grazing or near-grazing geometry. These data span only one or two long cadences per event. Width and depth vary with processing. For such short events physical.py uses a wider ±4.5 duration sensitivity test in place of ±2 to supply enough baseline points. The 49 ppm all-block depth would nominally correspond to 0.76 Earth radii and ~1374 K. The usual radius conversion is especially unreliable in this geometry. Both the nature of the signal and its novelty need further testing.
+
+Kepler-271 follow-up: `python future.py 164414655 && python tesstest.py 8280511` after its Kepler fit gives 74 ± 148 ppm in TESS PDCSAP, too noisy to decide. The neighbor list in localize.py now extends to 10 arcsec. The reported absence of a Kepler-271 neighbor within 8 arcsec still holds.

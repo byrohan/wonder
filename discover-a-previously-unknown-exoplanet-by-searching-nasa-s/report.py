@@ -59,7 +59,7 @@ def evidence(k):
     bx.set_ylabel('Depth (ppm)',color=INK,labelpad=6)
     bx.set_xlabel('Kepler time (BJD − 2,454,833)',color=INK,labelpad=9)
     bx.xaxis.set_major_locator(MaxNLocator(6))
-    name={9718066:'Kepler-378',6021193:'Kepler-363',8280511:'Kepler-271'}[k]
+    name={9718066:'Kepler-378',6021193:'Kepler-363',8280511:'Kepler-271',10130039:'Kepler-334'}[k]
     fig.text(.036,.92,f'{name}   /   {info["period"]:.5f}-day signal',fontsize=19,color=INK,fontweight='bold')
     fig.text(.037,.86,f'KIC {k}     •     {info["n"]} measured events     •     {info["depth"]:.0f} ± {info["se"][3]:.0f} ppm     •     {d*24:.2f} hours',color=SLATE,fontsize=11)
     fig.text(.037,.047,'Kepler quarterly PDCSAP photometry. The final fit uses both sets of blocks. Error bars show formal uncertainties. Planetary origin remains unverified.',color=SLATE,fontsize=9)

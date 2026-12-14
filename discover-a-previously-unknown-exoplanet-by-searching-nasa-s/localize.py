@@ -108,7 +108,7 @@ def localize(meas,stars):
     offsets=[]
     for star in stars[1:]:
         xy=np.array([star[x]-stars[0][x] for x in ['east','north']])
-        if np.linalg.norm(xy)>8:continue
+        if np.linalg.norm(xy)>10:continue
         offsets.append((star['id'],xy.tolist(),star['g'],profile(meas,xy)[2],np.linalg.norm(xy)))
     leave=[]
     for q in sorted(set(x[0] for x in meas)):
